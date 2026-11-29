@@ -1,0 +1,137 @@
+{
+  "post_date": "2026-11-29",
+  "week_start": "2026-11-23",
+  "week_label": "November 23–29, 2026",
+  "theme": "AI",
+  "related_themes": [
+    "Mainstream Press",
+    "AI Agents",
+    "Ai Model Companies",
+    "Ai Newsletters",
+    "AI Models"
+  ],
+  "tag_counts": [
+    {
+      "tag": "AI",
+      "count": 23
+    },
+    {
+      "tag": "Mainstream Press",
+      "count": 21
+    },
+    {
+      "tag": "AI Agents",
+      "count": 12
+    },
+    {
+      "tag": "Ai Model Companies",
+      "count": 12
+    },
+    {
+      "tag": "Ai Newsletters",
+      "count": 10
+    },
+    {
+      "tag": "AI Models",
+      "count": 7
+    }
+  ],
+  "stories_reviewed": 73,
+  "runs_used": [
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-29"
+  ],
+  "sources_count": 21,
+  "citations": [
+    {
+      "date": "2026-11-25",
+      "title": "🚀 The story behind “Drone 2”: My KubeCon + CloudNativeCon North America 2026 keynote",
+      "url": "https://www.cncf.io/blog/2026/11/25/%f0%9f%9a%80-the-story-behind-drone-2-my-kubecon-cloudnativecon-north-america-2026-keynote/",
+      "source_name": "CNCF",
+      "tags": [
+        "AI",
+        "AI Agents",
+        "Kubernetes",
+        "Cloud",
+        "Open Source",
+        "Open Source Foundations"
+      ],
+      "summary": "The KubeCon + CloudNativeCon NA 2026 closing keynote, titled “Cloud Native Without Limits: What Can AI Agents...”, will discuss an open source project involving Kubernetes, agent-substrate, kagent, AI agents, and drones.",
+      "why": "This indicates future directions in cloud-native computing, potentially integrating AI agents and autonomous systems with Kubernetes, which could impact infrastructure design and AI deployment strategies.",
+      "score": 0.8578
+    },
+    {
+      "date": "2026-11-28",
+      "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
+      "url": "https://cs.stanford.edu/~knuth/moratorium.html",
+      "source_name": "Hacker News",
+      "tags": [
+        "AI",
+        "Hacker News"
+      ],
+      "summary": "Donald Knuth has suspended error bounties due to an influx of AI-generated reports.",
+      "why": "The suspension of bounties due to AI-generated reports indicates a new challenge in managing technical feedback and quality assurance processes, potentially impacting how software integrity is maintained and rewarded in the future.",
+      "score": 0.8568
+    },
+    {
+      "date": "2026-11-23",
+      "title": "Piramal Finance Scales Its Internal Agentic AI Assistant With MongoDB",
+      "url": "https://www.mongodb.com/company/blog/innovation/piramal-finance-scales-internal-agentic-ai-assistant",
+      "source_name": "MongoDB Blog",
+      "tags": [
+        "AI",
+        "AI Agents",
+        "Databases"
+      ],
+      "summary": "Piramal Finance Limited is an NBFC with a pan-India presence, offering retail lending products like housing loans, microfinance, and personal loans, alongside wholesale lending solutions.",
+      "why": "This information provides context on the operational scope of a financial institution that is scaling an internal agentic AI assistant, which is relevant for understanding the application environment for data and AI systems.",
+      "score": 0.8399
+    },
+    {
+      "date": "2026-11-23",
+      "title": "Connected intelligence for in-house legal",
+      "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
+      "source_name": "OpenAI",
+      "tags": [
+        "AI",
+        "Ai Model Companies"
+      ],
+      "summary": "OpenAI's Stacey Wang and Craig Bruney, along with Mary O’Carroll and Richard Segal, discussed how AI can assist in-house legal teams in connecting business context and building reusable workflows.",
+      "why": "This indicates a focus on applying AI to improve operational efficiency and data utilization within enterprise legal functions, which can involve significant data integration and workflow automation challenges.",
+      "score": 0.829
+    },
+    {
+      "date": "2026-11-23",
+      "title": "Richpanel helps companies automate 50% of support in 30 days",
+      "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
+      "source_name": "OpenAI",
+      "tags": [
+        "AI",
+        "AI Agents",
+        "Ai Model Companies"
+      ],
+      "summary": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.",
+      "why": "Signals how frontier-model capabilities and access may shift for AI engineers and product teams.",
+      "score": 0.829
+    },
+    {
+      "date": "2026-11-25",
+      "title": "Where scientists draw the line on AI agents",
+      "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
+      "source_name": "Hugging Face",
+      "tags": [
+        "AI",
+        "AI Agents",
+        "Ai Model Companies"
+      ],
+      "summary": "The provided source text did not contain any information to summarize regarding where scientists draw the line on AI agents.",
+      "why": "Without source content, it is not possible to determine why this topic matters to data and AI engineers.",
+      "score": 0.8244
+    }
+  ]
+}
