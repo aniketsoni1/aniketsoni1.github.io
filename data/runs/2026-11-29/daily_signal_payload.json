@@ -1,0 +1,302 @@
+{
+  "post_date": "2026-11-29",
+  "display_date": "November 29, 2026",
+  "title": "The Daily Tech Signal - November 29, 2026",
+  "edition": "standard",
+  "opening_summary": "Today's AI landscape presents a mix of innovation and controversy, with allegations surfacing that Nvidia seeded pirated books and shared them with Adobe, while Google's \"custom-agent\" Antigravity ACP is reportedly consuming 4x quota per token. As schools grapple with hiding Google's AI search answers, the broader conversation around AI agents and their enterprise implications continues, highlighted by Leopold Aschenbrenner's ambitious bet on billions of robots. Meanwhile, mainstream press and research feeds offer insights into managing screen time and the ongoing evolution of GPU technology.",
+  "news_items": [
+    {
+      "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+      "published_at": "2026-11-29T16:24:27Z",
+      "category": "aggregators",
+      "tags": [
+        "GPUs",
+        "Hacker News"
+      ],
+      "confidence_score": 0.662,
+      "importance_score": 0.8493,
+      "source_type": "aggregator",
+      "ai_generated_summary": "The provided source text did not contain any information to summarize.",
+      "why_it_matters": "Without source text, it is not possible to determine why this matters to data engineers, AI engineers, cloud architects, or enterprise tech leaders.",
+      "guid": "hn-50689389"
+    },
+    {
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "published_at": "2026-11-29T10:46:31Z",
+      "category": "aggregators",
+      "tags": [
+        "AI Agents",
+        "Hacker News"
+      ],
+      "confidence_score": 0.7,
+      "importance_score": 0.8258,
+      "source_type": "aggregator",
+      "ai_generated_summary": "No abstract provided.",
+      "why_it_matters": "No information is available to determine why this matters.",
+      "guid": "hn-50686688"
+    },
+    {
+      "title": "The author of ‘The Anxious Generation’ shares 2 tips for parents figuring out their kids' screen time",
+      "summary": "Jonathan Haidt, a social psychologist, is among the parents who have rung the alarm about the effects of screens and social media on children.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/the-anxious-generation-author-jonathan-haidt-tips-children-screen-time-2026-11",
+      "published_at": "2026-11-29T20:40:26Z",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7571,
+      "source_type": "news",
+      "ai_generated_summary": "Jonathan Haidt, a social psychologist, has raised concerns regarding the impact of screens and social media on children.",
+      "why_it_matters": "Understanding the societal impact of technology, including screen use, can inform ethical AI development and responsible data practices related to user engagement and well-being.",
+      "guid": "https://www.businessinsider.com/the-anxious-generation-author-jonathan-haidt-tips-children-screen-time-2026-11"
+    },
+    {
+      "title": "197 Best Black Friday Deals (2026): Discounts on Our Editors’ Favs",
+      "summary": "Here are the best Black Friday deals for 2026 on WIRED-tested favorites—vetted for price hikes and fake deals.",
+      "source_name": "Wired",
+      "source_url": "https://www.wired.com/story/best-black-friday-deals-11-29-2026/",
+      "published_at": "2026-11-29T20:35:24Z",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.82,
+      "importance_score": 0.7567,
+      "source_type": "news",
+      "ai_generated_summary": "This article presents a list of Black Friday deals for 2026 on products that have been tested by WIRED. The deals were vetted to ensure there were no price hikes or fake offers.",
+      "why_it_matters": "Understanding how deals are vetted for authenticity and value can inform strategies for procurement of technology resources and tools, ensuring cost-effectiveness and reliability in enterprise environments.",
+      "guid": "69271d9a58e4e06eb6f254cb"
+    },
+    {
+      "title": "😸 Schools are hiding Google’s AI search answers",
+      "summary": "Google’s new school settings will keep AI answers bundled with Search.",
+      "source_name": "The Neuron",
+      "source_url": "https://www.theneurondaily.com/p/schools-are-hiding-google-s-ai-search-answers",
+      "published_at": "2026-11-29T18:30:00Z",
+      "category": "ai_newsletters",
+      "tags": [
+        "AI",
+        "Ai Newsletters"
+      ],
+      "confidence_score": 0.64,
+      "importance_score": 0.748,
+      "source_type": "news",
+      "ai_generated_summary": "Google's new school settings will bundle AI answers with Search.",
+      "why_it_matters": "This indicates how AI-powered features are being integrated into core search products, impacting data retrieval and information access strategies.",
+      "guid": "https://www.theneurondaily.com/p/schools-are-hiding-google-s-ai-search-answers"
+    },
+    {
+      "title": "My grandmother and mother wore the same wedding dress from 1957. I'm the third generation to walk down the aisle in it.",
+      "summary": "I wore the same vintage wedding dress as my mother and grandmother. I altered this family heirloom to make it my own while preserving its history.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/three-generations-wearing-same-dress-wedding-day-grandma-mom-photos-2026-11",
+      "published_at": "2026-11-29T20:18:01Z",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7555,
+      "source_type": "news",
+      "ai_generated_summary": "A person wore the same vintage wedding dress as their mother and grandmother, making alterations while preserving its history.",
+      "why_it_matters": "This article does not contain information relevant to data engineers, AI engineers, cloud architects, or enterprise tech leaders.",
+      "guid": "https://www.businessinsider.com/three-generations-wearing-same-dress-wedding-day-grandma-mom-photos-2026-11"
+    },
+    {
+      "title": "Leopold Aschenbrenner’s next big AI bet: billions of robots",
+      "summary": "Situational Awareness' leaked memo reveals its Physical Intelligence investment and search for robotics supply chain opportunities.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/leopold-aschenbrenner-says-robotics-chatgpt-moment-could-come-in-2027-2026-11",
+      "published_at": "2026-11-29T20:12:01Z",
+      "category": "mainstream_press",
+      "tags": [
+        "AI",
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7551,
+      "source_type": "news",
+      "ai_generated_summary": "Situational Awareness' leaked memo indicates an investment in Physical Intelligence and a search for robotics supply chain opportunities.",
+      "why_it_matters": "This suggests potential future demand for AI models and data infrastructure to support robotic systems and their supply chains.",
+      "guid": "https://www.businessinsider.com/leopold-aschenbrenner-says-robotics-chatgpt-moment-could-come-in-2027-2026-11"
+    },
+    {
+      "title": "The 8 Best Black Friday Deals on Expert-Tested Laptops (2026): Up to $470 Off",
+      "summary": "These deals on WIRED’s recommended laptops of the year have dropped to new low prices for Black Friday.",
+      "source_name": "Wired",
+      "source_url": "https://www.wired.com/story/black-friday-laptop-deals-11-29-2026/",
+      "published_at": "2026-11-29T19:58:15Z",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.82,
+      "importance_score": 0.7542,
+      "source_type": "news",
+      "ai_generated_summary": "WIRED's recommended laptops of the year are available at new low prices for Black Friday.",
+      "why_it_matters": "Hardware acquisition, even for personal use, can influence tool familiarity and contribute to a well-rounded technical perspective.",
+      "guid": "6af765514cc15bc558d8c4ba"
+    },
+    {
+      "title": "I Found the 55 Best Black Friday Tech Deals, Up to 50% Off (2026)",
+      "summary": "The best Black Friday tech deals offer deep discounts on all the gear we love, but they won't be here forever.",
+      "source_name": "Wired",
+      "source_url": "https://www.wired.com/story/best-black-friday-tech-deals-11-29-26/",
+      "published_at": "2026-11-29T18:40:00Z",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.82,
+      "importance_score": 0.7487,
+      "source_type": "news",
+      "ai_generated_summary": "Black Friday tech deals offer discounts on gear, but these deals are temporary.",
+      "why_it_matters": "Understanding the transient nature of these deals can inform procurement strategies for technology infrastructure and tools.",
+      "guid": "691cb8e0f1455f4577555698"
+    },
+    {
+      "title": "Sunday Special: A material harder than diamonds",
+      "summary": "Sunday Special: A material harder than diamonds Superhuman AI",
+      "source_name": "Superhuman (Zain Kahn)",
+      "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9fV0s3RHhXUGF4Zk9DM1dXV1E5RUFWUEk1UTZJM2p1NkEzdHhyRzJoOFpwNG9DMUFCa3BrdndZTlNSemU4ZVlBT3I0T1FQbWc3d1RSMDB1ZGlyalJlbk94elhySjgxbUE5RjZIOWR2VktPX2szcDRZMTNLSWpReU0?oc=5",
+      "published_at": "2026-11-29T16:56:53Z",
+      "category": "ai_newsletters",
+      "tags": [
+        "AI",
+        "Ai Newsletters"
+      ],
+      "confidence_score": 0.64,
+      "importance_score": 0.7416,
+      "source_type": "news",
+      "ai_generated_summary": "Sunday Special: A material harder than diamonds Superhuman AI",
+      "why_it_matters": "Worth tracking for data and AI engineering practitioners.",
+      "guid": "CBMif0FVX3lxTE9fV0s3RHhXUGF4Zk9DM1dXV1E5RUFWUEk1UTZJM2p1NkEzdHhyRzJoOFpwNG9DMUFCa3BrdndZTlNSemU4ZVlBT3I0T1FQbWc3d1RSMDB1ZGlyalJlbk94elhySjgxbUE5RjZIOWR2VktPX2szcDRZMTNLSWpReU0"
+    },
+    {
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+      "source_name": "TechCrunch - AI",
+      "source_url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "published_at": "2026-11-29T15:36:00Z",
+      "category": "enterprise_technology",
+      "tags": [
+        "Enterprise Technology"
+      ],
+      "confidence_score": 0.82,
+      "importance_score": 0.7359,
+      "source_type": "news",
+      "ai_generated_summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+      "why_it_matters": "Context for technology leaders planning enterprise architecture and vendor strategy.",
+      "guid": "https://techcrunch.com/?p=3192870"
+    },
+    {
+      "title": "Our 10 Favorite DIY Hands On Projects, 2026 Edition",
+      "summary": "Like these? Hate them? Missed your favorite? Let us know!",
+      "source_name": "IEEE Spectrum",
+      "source_url": "https://spectrum.ieee.org/hands-on-diy-2678501503",
+      "published_at": "2026-11-29T14:00:01Z",
+      "category": "research_feeds",
+      "tags": [
+        "Research Feeds"
+      ],
+      "confidence_score": 0.89,
+      "importance_score": 0.7293,
+      "source_type": "news",
+      "ai_generated_summary": "The provided source text is a call for feedback on a list of DIY projects.",
+      "why_it_matters": "The source text does not contain information relevant to data engineers, AI engineers, cloud architects, or enterprise tech leaders.",
+      "guid": "https://spectrum.ieee.org/hands-on-diy-2678501503"
+    }
+  ],
+  "events": [
+    {
+      "event_name": "AWS re:Invent 2026",
+      "organizer": "Amazon Web Services",
+      "event_url": "https://reinvent.awsevents.com/",
+      "start_date": "2026-11-30",
+      "end_date": "2026-12-04",
+      "location": "Las Vegas, NV, USA",
+      "event_state": "upcoming",
+      "summary": "AWS's global cloud & AI conference; in 2026 re:Inforce security content merges in.",
+      "relevance_tags": [
+        "cloud",
+        "aws",
+        "ai",
+        "serverless",
+        "data_engineering",
+        "security"
+      ],
+      "source_url": "https://aws.amazon.com/events/reinvent/"
+    },
+    {
+      "event_name": "Microsoft Ignite 2026",
+      "organizer": "Microsoft",
+      "event_url": "https://ignite.microsoft.com/",
+      "start_date": "2026-11-17",
+      "end_date": "2026-11-20",
+      "location": "Moscone Center, San Francisco, CA, USA",
+      "event_state": "recent",
+      "summary": "Microsoft's enterprise IT and developer conference spanning Azure, Fabric, and Copilot.",
+      "relevance_tags": [
+        "azure",
+        "enterprise",
+        "ai",
+        "copilot",
+        "cloud"
+      ],
+      "source_url": "https://ignite.microsoft.com/en-US/home"
+    },
+    {
+      "event_name": "KubeCon + CloudNativeCon North America 2026",
+      "organizer": "Cloud Native Computing Foundation (CNCF)",
+      "event_url": "https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/",
+      "start_date": "2026-11-09",
+      "end_date": "2026-11-12",
+      "location": "Salt Lake City, UT, USA",
+      "event_state": "recent",
+      "summary": "The premier Kubernetes and cloud-native ecosystem gathering in North America.",
+      "relevance_tags": [
+        "cloud_native",
+        "kubernetes",
+        "open_source",
+        "platform_engineering"
+      ],
+      "source_url": "https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/"
+    }
+  ],
+  "history_item": {
+    "date": "11-30",
+    "title": "ChatGPT launches",
+    "year": 2022,
+    "description": "OpenAI released ChatGPT on 30 November 2022, igniting the generative-AI era and a wave of data & MLOps investment.",
+    "category": "ai",
+    "source_url": "https://en.wikipedia.org/wiki/ChatGPT",
+    "confidence_score": 0.99,
+    "importance": 0.95
+  },
+  "takeaway": "**Aniket's Takeaway:**\n\nThe sheer volume of AI news, from mainstream press to research feeds and Hacker News, underscores the rapid evolution of AI agents and enterprise technology. My focus remains on discerning practical applications and GPU implications amidst the noise, ensuring our work stays grounded in tangible progress.",
+  "categories": [
+    "AI",
+    "Data Engineering",
+    "Technology"
+  ],
+  "tags": [
+    "GPUs",
+    "Hacker News",
+    "AI Agents",
+    "Mainstream Press",
+    "AI",
+    "Ai Newsletters",
+    "Enterprise Technology",
+    "Research Feeds"
+  ],
+  "disclaimer": "This daily brief is AI-assisted and source-reviewed for public technology awareness.",
+  "generated_at": "2026-11-29T21:24:23.158318Z"
+}
