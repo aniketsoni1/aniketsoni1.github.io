@@ -1,0 +1,825 @@
+{
+  "generated_at": "2026-12-04T21:31:44.309209+00:00",
+  "post_date": "2026-12-04",
+  "sources_checked": 48,
+  "candidates": 45,
+  "items": [
+    {
+      "title": "2026 World Tour NY Keynote in Under 5 Minutes",
+      "summary": "",
+      "source_name": "Salesforce News",
+      "source_url": "https://www.salesforce.com/news/linked-content/2026-world-tour-ny-keynote-in-under-5-minutes/",
+      "published_at": "2026-12-04T18:00:31+00:00",
+      "category": "enterprise_technology",
+      "tags": [
+        "Enterprise Technology"
+      ],
+      "confidence_score": 0.82,
+      "importance_score": 0.8853,
+      "source_type": "official_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.salesforce.com/?post_type=sf_linked_content&p=97563"
+    },
+    {
+      "title": "Expanding AI access for California’s public servants",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "source_name": "OpenAI",
+      "source_url": "https://openai.com/index/expanding-ai-access-california-government",
+      "published_at": "2026-12-04T16:00:00+00:00",
+      "category": "ai_model_companies",
+      "tags": [
+        "AI",
+        "Ai Model Companies"
+      ],
+      "confidence_score": 0.99,
+      "importance_score": 0.877,
+      "source_type": "official_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://openai.com/index/expanding-ai-access-california-government"
+    },
+    {
+      "title": "Don’t vibe code your CRM — vibe code with it",
+      "summary": "As AI lowers the cost of writing code, enterprises are discovering where DIY pays off — and why security, compliance, and business logic still belong on an established platform.",
+      "source_name": "Salesforce News",
+      "source_url": "https://www.salesforce.com/news/stories/vibe-code-with-your-crm/",
+      "published_at": "2026-12-04T16:00:00+00:00",
+      "category": "enterprise_technology",
+      "tags": [
+        "AI",
+        "Security",
+        "Enterprise Technology"
+      ],
+      "confidence_score": 0.84,
+      "importance_score": 0.877,
+      "source_type": "official_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.salesforce.com/?p=97453"
+    },
+    {
+      "title": "CRI-O ended support for container-level restore",
+      "summary": "TL;DR Background: Checkpoint and restore in CRI-O CRI-O is a container runtime that Kubernetes uses to run containers on each node. Normally, starting a container launches its application from the beginning. With container-level restore enabled, CRI-O...",
+      "source_name": "CNCF",
+      "source_url": "https://www.cncf.io/blog/2026/12/04/cri-o-ended-support-for-container-level-restore/",
+      "published_at": "2026-12-04T12:30:00+00:00",
+      "category": "open_source_foundations",
+      "tags": [
+        "Kubernetes",
+        "Open Source Foundations"
+      ],
+      "confidence_score": 0.89,
+      "importance_score": 0.8624,
+      "source_type": "official_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.cncf.io/?p=178142"
+    },
+    {
+      "title": "Into which trinitarian heresy hath ye fallen?",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://blesswrong.com",
+      "published_at": "2026-12-04T17:48:54+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.6545,
+      "importance_score": 0.8545,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-50764235"
+    },
+    {
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://an.dywa.ng/ecc.html",
+      "published_at": "2026-12-04T16:00:11+00:00",
+      "category": "aggregators",
+      "tags": [
+        "AI",
+        "Hacker News"
+      ],
+      "confidence_score": 0.7,
+      "importance_score": 0.847,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-50762585"
+    },
+    {
+      "title": "HN Jobs Trends",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://hnjobs.mathieularose.com/",
+      "published_at": "2026-12-04T15:57:57+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.6725,
+      "importance_score": 0.8468,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-50762554"
+    },
+    {
+      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://cleanyour.tv",
+      "published_at": "2026-12-04T15:44:29+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.687,
+      "importance_score": 0.8459,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-50762368"
+    },
+    {
+      "title": "Claude still falls for old jailbreak exploits",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "published_at": "2026-12-04T18:03:19+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.6445,
+      "importance_score": 0.8417,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-50764475"
+    },
+    {
+      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+      "published_at": "2026-12-04T13:35:38+00:00",
+      "category": "aggregators",
+      "tags": [
+        "AI",
+        "Google Cloud",
+        "Hacker News"
+      ],
+      "confidence_score": 0.7,
+      "importance_score": 0.8369,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-50760520"
+    },
+    {
+      "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+      "published_at": "2026-12-04T12:37:52+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Security",
+        "Hacker News"
+      ],
+      "confidence_score": 0.7,
+      "importance_score": 0.8329,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-50759957"
+    },
+    {
+      "title": "Got PQC?",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://www.gotpqc.com",
+      "published_at": "2026-12-04T11:50:20+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.686,
+      "importance_score": 0.8296,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-50759568"
+    },
+    {
+      "title": "Docker and the move to post-quantum cryptography",
+      "summary": "On December 2, the NSA advised organizations to speed up their move to post-quantum cryptography. A joint statement from ONCD, NSA and CISA said recent advances do not present an immediate and widespread threat. We agree with the direction, and we are speeding up our own work.",
+      "source_name": "Docker Blog",
+      "source_url": "https://www.docker.com/blog/docker-and-the-move-to-post-quantum-cryptography/",
+      "published_at": "2026-12-04T18:07:50+00:00",
+      "category": "developer_platforms",
+      "tags": [
+        "Containers",
+        "Developer Platforms"
+      ],
+      "confidence_score": 0.87,
+      "importance_score": 0.8259,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.docker.com/?p=96595"
+    },
+    {
+      "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
+      "summary": "When a new open model is released, inference teams need to get it into production quickly and efficiently. That means selecting a compatible checkpoint,...",
+      "source_name": "NVIDIA Developer Blog",
+      "source_url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
+      "published_at": "2026-12-04T17:49:23+00:00",
+      "category": "mlops",
+      "tags": [
+        "GPUs",
+        "AI Models",
+        "Mlops"
+      ],
+      "confidence_score": 0.89,
+      "importance_score": 0.8246,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://developer.nvidia.com/blog/?p=125118"
+    },
+    {
+      "title": "A guide to improve your brand safety",
+      "summary": "As part of Google Cloud's forward deployed engineering (FDE) team, we build and launch consumer-facing AI agents with our enterprise customers. Across these deployments, we consistently see customers face hurdles across industries. That’s why we’ve compiled this guide to help you identify ways to get ahead of potential issues. Ultimately, it comes down to: Defining brand guidelines early: Agree on priority risks early, not at the end of the project. Acknowledging system…",
+      "source_name": "Google Cloud Blog",
+      "source_url": "https://cloud.google.com/blog/topics/consulting/catch-ai-brand-safety-risks/",
+      "published_at": "2026-12-04T17:00:00+00:00",
+      "category": "cloud_providers",
+      "tags": [
+        "AI",
+        "AI Agents",
+        "Cloud",
+        "Google Cloud",
+        "Cloud Providers"
+      ],
+      "confidence_score": 0.94,
+      "importance_score": 0.8211,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://cloud.google.com/blog/topics/consulting/catch-ai-brand-safety-risks/"
+    },
+    {
+      "title": "How GKE customers use Managed Lustre to keep accelerators busy during AI training and inference",
+      "summary": "As enterprise AI usage evolves from isolated model experiments to massive multi-node training runs and long-context agentic inference, the primary bottleneck shifts from raw compute to intensive data movement. GPUs and TPUs process data at extraordinary speeds but frequently sit idle when loading datasets for distributed training. Furthermore, their processing pipelines face severe external network bottlenecks during burst checkpoint writes, and internal memory-bandwidth…",
+      "source_name": "Google Cloud Blog",
+      "source_url": "https://cloud.google.com/blog/products/containers-kubernetes/ai-training-and-kv-cache-inference-on-gke-with-managed-lustre/",
+      "published_at": "2026-12-04T17:00:00+00:00",
+      "category": "cloud_providers",
+      "tags": [
+        "AI",
+        "AI Agents",
+        "Data Pipelines",
+        "GPUs",
+        "AI Models",
+        "Cloud Providers"
+      ],
+      "confidence_score": 0.94,
+      "importance_score": 0.8211,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://cloud.google.com/blog/products/containers-kubernetes/ai-training-and-kv-cache-inference-on-gke-with-managed-lustre/"
+    },
+    {
+      "title": "Modernizing cross-border payment settlement with Google Cloud Universal Ledger",
+      "summary": "As one of the Middle East’s leaders in crafting cryptocurrency policy and the first country in the region to mandate open banking, it’s natural that the Kingdom of Bahrain now has a vision of becoming an architect of next-generation payments infrastructure. That ambition is driven by strong government backing and a national digital transformation agenda. And it’s the catalyst behind the recent growth of Bahrain's fintech ecosystem growth and an acceleration of initiatives…",
+      "source_name": "Google Cloud Blog",
+      "source_url": "https://cloud.google.com/blog/topics/financial-services/modernizing-cross-border-payment-settlement-with-google-cloud-universal-ledger/",
+      "published_at": "2026-12-04T17:00:00+00:00",
+      "category": "cloud_providers",
+      "tags": [
+        "Cloud",
+        "Google Cloud",
+        "Cloud Providers"
+      ],
+      "confidence_score": 0.94,
+      "importance_score": 0.8211,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://cloud.google.com/blog/topics/financial-services/modernizing-cross-border-payment-settlement-with-google-cloud-universal-ledger/"
+    },
+    {
+      "title": "What’s new with Google Cloud",
+      "summary": "Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip : Not sure where to find what you’re looking for on the Google Cloud blog? Start here: Google Cloud blog 101: Full list of topics, links, and resources . aside_block <ListValue: []> Nov 30 - Dec 4 Dynamic LLM Routing on Gemini platform: Cut Inference Costs Without Retraining Route…",
+      "source_name": "Google Cloud Blog",
+      "source_url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
+      "published_at": "2026-12-04T17:00:00+00:00",
+      "category": "cloud_providers",
+      "tags": [
+        "LLMs",
+        "Cloud",
+        "Google Cloud",
+        "Cloud Providers"
+      ],
+      "confidence_score": 0.94,
+      "importance_score": 0.8211,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/"
+    },
+    {
+      "title": "Add a knowledge and context layer to Gemini with the Neo4j Agent",
+      "summary": "With Gemini , you can bring third-party agents from leading enterprise applications into one place and use them together to answer complex questions. But those agents don't know how the entities in one system relate to the entities in another. In this post, we show how adding the Neo4j Agent gives Gemini a knowledge and context layer: a graph of your accounts, people and systems that helps multi-agent workflows resolve cross-system questions accurately. The Google Cloud…",
+      "source_name": "Google Cloud Blog",
+      "source_url": "https://cloud.google.com/blog/products/ai-machine-learning/add-knowledge-graphs-to-your-context-layer-in-gemini-with-the-neo4j-agent/",
+      "published_at": "2026-12-04T17:00:00+00:00",
+      "category": "cloud_providers",
+      "tags": [
+        "AI Agents",
+        "Cloud",
+        "Google Cloud",
+        "Cloud Providers"
+      ],
+      "confidence_score": 0.94,
+      "importance_score": 0.8211,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://cloud.google.com/blog/products/ai-machine-learning/add-knowledge-graphs-to-your-context-layer-in-gemini-with-the-neo4j-agent/"
+    },
+    {
+      "title": "An OS with no threads: The Actor Model",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+      "published_at": "2026-12-04T09:34:13+00:00",
+      "category": "aggregators",
+      "tags": [
+        "AI Models",
+        "Hacker News"
+      ],
+      "confidence_score": 0.6815,
+      "importance_score": 0.8202,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-50758542"
+    },
+    {
+      "title": "How I almost found the eMudhra d=4 Private Key",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+      "published_at": "2026-12-04T09:15:31+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.7,
+      "importance_score": 0.8189,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-50758376"
+    },
+    {
+      "title": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
+      "summary": "In LLM training, Model FLOPs Utilization (MFU) and Hardware FLOPs Utilization (HFU) are key measures of ML training efficiency. But how do we measure them at...",
+      "source_name": "NVIDIA Developer Blog",
+      "source_url": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/",
+      "published_at": "2026-12-04T16:00:00+00:00",
+      "category": "mlops",
+      "tags": [
+        "LLMs",
+        "GPUs",
+        "AI Models",
+        "Mlops"
+      ],
+      "confidence_score": 0.89,
+      "importance_score": 0.817,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://developer.nvidia.com/blog/?p=126127"
+    },
+    {
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "summary": "",
+      "source_name": "Hugging Face",
+      "source_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "published_at": "2026-12-04T15:30:06+00:00",
+      "category": "ai_model_companies",
+      "tags": [
+        "AI",
+        "AI Models",
+        "Ai Model Companies"
+      ],
+      "confidence_score": 0.9,
+      "importance_score": 0.8149,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+    },
+    {
+      "title": "Avoiding embarrassment is getting expensive",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://tornikeo.com/avoiding-embarrassment/",
+      "published_at": "2026-12-04T07:29:18+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.7,
+      "importance_score": 0.8115,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-50757548"
+    },
+    {
+      "title": "Intellectual Debt After Generative AI",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "published_at": "2026-12-04T07:24:44+00:00",
+      "category": "aggregators",
+      "tags": [
+        "AI",
+        "GenAI",
+        "Hacker News"
+      ],
+      "confidence_score": 0.7,
+      "importance_score": 0.8112,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-50757517"
+    },
+    {
+      "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+      "summary": "Hi HN, I built Weavon, a drop-in Pandoc 3.13 replacement written in safe Rust. Pandoc ships as a 195 MB binary, and producing PDFs usually requires installing gigabytes of TeX Live. Weavon is a single 9.3 MB stripped binary on macOS ARM64 with no runtime dependencies beyond libSystem. It supports…",
+      "source_name": "Hacker News",
+      "source_url": "https://github.com/weavon/weavon",
+      "published_at": "2026-12-04T16:03:19+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.633,
+      "importance_score": 0.8047,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-50762625"
+    },
+    {
+      "title": "Keeping HTTPS Connections Safe in Chrome",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "published_at": "2026-12-04T05:16:56+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.7,
+      "importance_score": 0.8023,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-50756729"
+    },
+    {
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "summary": "Mid-conversation instruction and tool changes preview",
+      "source_name": "Google AI (The Keyword)",
+      "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "published_at": "2026-12-03T18:00:00+00:00",
+      "category": "ai_model_companies",
+      "tags": [
+        "APIs",
+        "Ai Model Companies"
+      ],
+      "confidence_score": 0.92,
+      "importance_score": 0.7853,
+      "source_type": "official_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+    },
+    {
+      "title": "Rare books destroyed in truck crash, upending Oakland man's future",
+      "summary": "https://oaklandside.org/2026/06/15/pratum-eviction-occult-bo... https://oaklandside.org/2026/07/29/sold-oakland-bookseller-e...",
+      "source_name": "Hacker News",
+      "source_url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
+      "published_at": "2026-12-04T17:56:12+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.621,
+      "importance_score": 0.7825,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-50764364"
+    },
+    {
+      "title": "The latest AI news we announced in November 2026",
+      "summary": "iframe showing a hero asset moving through image cards depicting different AI news updates",
+      "source_name": "Google AI (The Keyword)",
+      "source_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "published_at": "2026-12-03T17:00:00+00:00",
+      "category": "ai_model_companies",
+      "tags": [
+        "AI",
+        "Ai Model Companies"
+      ],
+      "confidence_score": 0.92,
+      "importance_score": 0.7811,
+      "source_type": "official_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
+    },
+    {
+      "title": "Wax: A User-Friendly Syntax for WebAssembly",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://tarides.com/blog/2026-11-26-wax/",
+      "published_at": "2026-12-04T15:12:21+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.6235,
+      "importance_score": 0.7774,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-50761885"
+    },
+    {
+      "title": "Icewind Dale",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://www.filfre.net/2026/12/icewind-dale/",
+      "published_at": "2026-12-04T17:08:25+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.6185,
+      "importance_score": 0.773,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-50763626"
+    },
+    {
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "source_name": "OpenAI",
+      "source_url": "https://openai.com/business/customer-stories/intuit",
+      "published_at": "2026-12-03T14:00:00+00:00",
+      "category": "ai_model_companies",
+      "tags": [
+        "Ai Model Companies"
+      ],
+      "confidence_score": 0.97,
+      "importance_score": 0.7687,
+      "source_type": "official_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://openai.com/business/customer-stories/intuit"
+    },
+    {
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "summary": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an airplane window with a text prompt on the right.",
+      "source_name": "Google AI (The Keyword)",
+      "source_url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+      "published_at": "2026-12-03T14:00:00+00:00",
+      "category": "ai_model_companies",
+      "tags": [
+        "Ai Model Companies"
+      ],
+      "confidence_score": 0.92,
+      "importance_score": 0.7686,
+      "source_type": "official_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/"
+    },
+    {
+      "title": "Rebuilding a 2,500-VM test lab on KubeVirt: Keeping IPMI provisioning with KubeVirtBMC",
+      "summary": "One of KubeVirtBMC’s adopters rebuilt its 2,500-VM test lab on CNCF projects: Kubernetes as the platform, KubeVirt to run the VMs, and Metal3 to provision and manage them over IPMI, with cert-manager and Helm handling certificates...",
+      "source_name": "CNCF",
+      "source_url": "https://www.cncf.io/blog/2026/12/03/rebuilding-2500-vm-test-lab-on-kubevirt/",
+      "published_at": "2026-12-03T12:30:00+00:00",
+      "category": "open_source_foundations",
+      "tags": [
+        "Kubernetes",
+        "Open Source Foundations"
+      ],
+      "confidence_score": 0.87,
+      "importance_score": 0.7624,
+      "source_type": "official_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.cncf.io/?p=177888"
+    },
+    {
+      "title": "Scale AI is laying off dozens of employees on its frontier data team",
+      "summary": "Scale AI cuts jobs on its frontier data team as it doubles down on building custom AI solutions for companies.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/scale-ai-layoffs-frontier-data-jobs-reshapes-training-business-2026-12",
+      "published_at": "2026-12-04T21:18:10+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "AI",
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7591,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/scale-ai-layoffs-frontier-data-jobs-reshapes-training-business-2026-12"
+    },
+    {
+      "title": "I tried every Trader Joe's frozen pasta dish I could find. I'd buy more than half of them again.",
+      "summary": "From sweet potato gnocchi to penne arrabbiata, I tried all the frozen pasta dishes I could find from Trader Joe's to see which were worth buying again.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/trying-trader-joes-best-frozen-pasta-meals-review-2025-12",
+      "published_at": "2026-12-04T21:16:46+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.759,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/trying-trader-joes-best-frozen-pasta-meals-review-2025-12"
+    },
+    {
+      "title": "GitLab named a Leader in the 2026 Gartner Magic Quadrant for Application Security Testing",
+      "summary": "For the first time, Gartner has named GitLab a Leader in the 2026 Gartner® Magic Quadrant™ for Application Security Testing . GitLab was evaluated for Ability to Execute and Completeness of Vision . Download the report. This recognition follows GitLab's placement as a Leader in the 2026 Gartner® Magic Quadrant™ for DevSecOps Platforms . We believe these results reflect a shift underway across our customers: As AI agents write a growing share of code, organizations need a…",
+      "source_name": "GitLab Blog",
+      "source_url": "https://about.gitlab.com/blog/gitlab-gartner-mq-ast-2026/",
+      "published_at": "2026-12-04T00:00:00+00:00",
+      "category": "developer_platforms",
+      "tags": [
+        "AI",
+        "AI Agents",
+        "Security",
+        "Developer Platforms"
+      ],
+      "confidence_score": 0.86,
+      "importance_score": 0.7503,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://about.gitlab.com/blog/gitlab-gartner-mq-ast-2026/"
+    },
+    {
+      "title": "The Future of Transistor Wires Is the Topological Conductor",
+      "summary": "As interconnects shrink below the 10-nm threshold, physics gets weird",
+      "source_name": "IEEE Spectrum",
+      "source_url": "https://spectrum.ieee.org/semiconductor-transistor-interconnects-topological-conductors",
+      "published_at": "2026-12-04T18:00:01+00:00",
+      "category": "research_feeds",
+      "tags": [
+        "Research Feeds"
+      ],
+      "confidence_score": 0.89,
+      "importance_score": 0.7453,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://spectrum.ieee.org/semiconductor-transistor-interconnects-topological-conductors"
+    },
+    {
+      "title": "Video Friday: The Robot You’ll Want to Hug",
+      "summary": "Your weekly selection of awesome robot videos",
+      "source_name": "IEEE Spectrum",
+      "source_url": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
+      "published_at": "2026-12-04T17:00:01+00:00",
+      "category": "research_feeds",
+      "tags": [
+        "Research Feeds"
+      ],
+      "confidence_score": 0.89,
+      "importance_score": 0.7411,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://spectrum.ieee.org/video-friday-general-purpose-robot"
+    },
+    {
+      "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+      "summary": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. The plugin, called HiveMind, supports more than 50 commands, according to a detailed technical report published by Kaspersky. The exact initial infection vector remains unknown. EAGERBEE (",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+      "published_at": "2026-12-04T16:16:11+00:00",
+      "category": "cybersecurity",
+      "tags": [
+        "Vector Databases",
+        "Research",
+        "Cybersecurity"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7381,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html"
+    },
+    {
+      "title": "Sabi unveils Brain-LLM, a thought-reading model",
+      "summary": "Sabi unveils Brain-LLM, a thought-reading model Superhuman AI",
+      "source_name": "Superhuman (Zain Kahn)",
+      "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYNEREenFPSmxHVFVoVkdGenRDTm5pbVVmbzBfSElYYTZNTENPcmpXT0pRanR4NWFJR25pampVMzJPM0tieWJUTDVxMzNtM3JseVJFV1JmSGFVZ294QmlDN2NVb1B4OXBxSW1SbWwwakdMQTd0bkMxTF9wNHk3VVk?oc=5",
+      "published_at": "2026-12-04T13:44:23+00:00",
+      "category": "ai_newsletters",
+      "tags": [
+        "AI",
+        "LLMs",
+        "AI Models",
+        "Ai Newsletters"
+      ],
+      "confidence_score": 0.64,
+      "importance_score": 0.7275,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "CBMif0FVX3lxTFBYNEREenFPSmxHVFVoVkdGenRDTm5pbVVmbzBfSElYYTZNTENPcmpXT0pRanR4NWFJR25pampVMzJPM0tieWJUTDVxMzNtM3JseVJFV1JmSGFVZ294QmlDN2NVb1B4OXBxSW1SbWwwakdMQTd0bkMxTF9wNHk3VVk"
+    },
+    {
+      "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+      "summary": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has revealed. Operation ShadowCloud is the moniker assigned to a cyber attack cluster that has targeted government sectors in Asia and Africa using backdoors",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+      "published_at": "2026-12-04T12:02:04+00:00",
+      "category": "cybersecurity",
+      "tags": [
+        "Developer Tools",
+        "Cybersecurity"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7204,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html"
+    },
+    {
+      "title": "😺 Google's health AI skips Wi-Fi",
+      "summary": "PLUS: Jensen Huang faces senators, LinkedIn's AI flood",
+      "source_name": "The Neuron",
+      "source_url": "https://www.theneurondaily.com/p/december-4-wednesday",
+      "published_at": "2026-12-04T09:30:00+00:00",
+      "category": "ai_newsletters",
+      "tags": [
+        "AI",
+        "Ai Newsletters"
+      ],
+      "confidence_score": 0.64,
+      "importance_score": 0.7099,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.theneurondaily.com/p/december-4-wednesday"
+    },
+    {
+      "title": "Connecting MongoDB Atlas Managed MCP to AWS Quick: A Step-by-Step Guide",
+      "summary": "Operational questions often start in the same place: an order changed status, an event arrived, or a customer record was updated in MongoDB Atlas. Bringing MongoDB Atlas Managed MCP Server into AWS Quick gives teams a conversational way to investigate that live data through an AI assistant, without first flattening documents into tables or operating their own MCP server. In this blog post, we'll create least-privilege Atlas MCP credentials, register the remote server as a…",
+      "source_name": "MongoDB Blog",
+      "source_url": "https://www.mongodb.com/company/blog/technical/connecting-atlas-managed-mcp-aws-quick-step-by-step-guide",
+      "published_at": "2026-12-02T21:44:53+00:00",
+      "category": "databases",
+      "tags": [
+        "AI",
+        "AWS",
+        "Databases"
+      ],
+      "confidence_score": 0.8,
+      "importance_score": 0.6409,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.mongodb.com/company/blog/technical/connecting-atlas-managed-mcp-aws-quick-step-by-step-guide"
+    }
+  ]
+}
