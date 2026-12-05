@@ -1,0 +1,808 @@
+{
+  "post_date": "2026-12-05",
+  "sources_checked": 48,
+  "count": 45,
+  "items": [
+    {
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "summary": "Joint statement from Anthropic and OpenAI on recent advances in cryptography Anthropic",
+      "source_name": "Anthropic",
+      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90X09tUXlQQnU2emdNdXcycE5xWHVBTDV3aWdtZ1o2VWcxWTVGSk4tTnphU2ltTVVBZmZWbnlraGdSRTdyelNvTEd0M0ZhelpONmVRaHl3alkxUmpmS3p2WUNYQlB5VGZhVkFB?oc=5",
+      "published_at": "2026-12-05T17:26:01Z",
+      "category": "ai_model_companies",
+      "tags": [
+        "Ai Model Companies"
+      ],
+      "confidence_score": 0.99,
+      "importance_score": 0.8837,
+      "source_type": "official_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "CBMia0FVX3lxTE90X09tUXlQQnU2emdNdXcycE5xWHVBTDV3aWdtZ1o2VWcxWTVGSk4tTnphU2ltTVVBZmZWbnlraGdSRTdyelNvTEd0M0ZhelpONmVRaHl3alkxUmpmS3p2WUNYQlB5VGZhVkFB"
+    },
+    {
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "source_name": "OpenAI",
+      "source_url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "published_at": "2026-12-05T09:00:00Z",
+      "category": "ai_model_companies",
+      "tags": [
+        "Ai Model Companies"
+      ],
+      "confidence_score": 0.99,
+      "importance_score": 0.8485,
+      "source_type": "official_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+    },
+    {
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://mistral.ai/products/vibe/",
+      "published_at": "2026-12-05T15:38:36Z",
+      "category": "aggregators",
+      "tags": [
+        "AI Agents",
+        "Hacker News"
+      ],
+      "confidence_score": 0.663,
+      "importance_score": 0.8462,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-50774578"
+    },
+    {
+      "title": "Website where an animated cat generates your password",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://www.catpassword.com",
+      "published_at": "2026-12-05T13:49:49Z",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.652,
+      "importance_score": 0.8387,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-50773516"
+    },
+    {
+      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+      "summary": "https://www.undeadly.org/cgi?action=article;sid=202612051219... https://web.archive.org/web/20261205154533/https://www.undea...",
+      "source_name": "Hacker News",
+      "source_url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+      "published_at": "2026-12-05T12:51:07Z",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.7,
+      "importance_score": 0.8346,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-50772977"
+    },
+    {
+      "title": "Your Attention Costs $100k",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://tornikeo.com/your-attention-costs-100k/",
+      "published_at": "2026-12-05T10:41:53Z",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.7,
+      "importance_score": 0.8256,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-50772169"
+    },
+    {
+      "title": "California to require businesses to provide customers with human support",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+      "published_at": "2026-12-05T08:00:58Z",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.7,
+      "importance_score": 0.8144,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-50771319"
+    },
+    {
+      "title": "Why not rewrite ESLint in Rust?",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://github.com/eslint/eslint/discussions/21626",
+      "published_at": "2026-12-05T13:19:55Z",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.6405,
+      "importance_score": 0.8128,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-50773224"
+    },
+    {
+      "title": "Google Play Integrity locks out alternative operating systems",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+      "published_at": "2026-12-05T06:44:19Z",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.7,
+      "importance_score": 0.8091,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-50770970"
+    },
+    {
+      "title": "FreeHand",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://microsoft.github.io/FreeHand/",
+      "published_at": "2026-12-05T05:29:40Z",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.7,
+      "importance_score": 0.8039,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-50770612"
+    },
+    {
+      "title": "2026 World Tour NY Keynote in Under 5 Minutes",
+      "summary": "",
+      "source_name": "Salesforce News",
+      "source_url": "https://www.salesforce.com/news/linked-content/2026-world-tour-ny-keynote-in-under-5-minutes/",
+      "published_at": "2026-12-04T18:00:31Z",
+      "category": "enterprise_technology",
+      "tags": [
+        "Enterprise Technology"
+      ],
+      "confidence_score": 0.8,
+      "importance_score": 0.7861,
+      "source_type": "official_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.salesforce.com/?post_type=sf_linked_content&p=97563"
+    },
+    {
+      "title": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
+      "published_at": "2026-12-05T17:09:04Z",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.6215,
+      "importance_score": 0.7812,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-50775540"
+    },
+    {
+      "title": "Don’t vibe code your CRM — vibe code with it",
+      "summary": "As AI lowers the cost of writing code, enterprises are discovering where DIY pays off — and why security, compliance, and business logic still belong on an established platform.",
+      "source_name": "Salesforce News",
+      "source_url": "https://www.salesforce.com/news/stories/vibe-code-with-your-crm/",
+      "published_at": "2026-12-04T16:00:00Z",
+      "category": "enterprise_technology",
+      "tags": [
+        "AI",
+        "Security",
+        "Enterprise Technology"
+      ],
+      "confidence_score": 0.82,
+      "importance_score": 0.7777,
+      "source_type": "official_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.salesforce.com/?p=97453"
+    },
+    {
+      "title": "Expanding AI access for California’s public servants",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "source_name": "OpenAI",
+      "source_url": "https://openai.com/index/expanding-ai-access-california-government",
+      "published_at": "2026-12-04T16:00:00Z",
+      "category": "ai_model_companies",
+      "tags": [
+        "AI",
+        "Ai Model Companies"
+      ],
+      "confidence_score": 0.97,
+      "importance_score": 0.7777,
+      "source_type": "official_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://openai.com/index/expanding-ai-access-california-government"
+    },
+    {
+      "title": "Exercise may increase muscle size primarily by reducing protein breakdown",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1",
+      "published_at": "2026-12-05T14:34:08Z",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.6215,
+      "importance_score": 0.7704,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-50773964"
+    },
+    {
+      "title": "CRI-O ended support for container-level restore",
+      "summary": "TL;DR Background: Checkpoint and restore in CRI-O CRI-O is a container runtime that Kubernetes uses to run containers on each node. Normally, starting a container launches its application from the beginning. With container-level restore enabled, CRI-O...",
+      "source_name": "CNCF",
+      "source_url": "https://www.cncf.io/blog/2026/12/04/cri-o-ended-support-for-container-level-restore/",
+      "published_at": "2026-12-04T12:30:00Z",
+      "category": "open_source_foundations",
+      "tags": [
+        "Kubernetes",
+        "Open Source Foundations"
+      ],
+      "confidence_score": 0.87,
+      "importance_score": 0.7631,
+      "source_type": "official_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.cncf.io/?p=178142"
+    },
+    {
+      "title": "I moved across the country for love, got dumped, and lost my job. Renovating a Victorian house helped me start over.",
+      "summary": "Samantha McGinnis moved from Denver to Maryland for her boyfriend. The relationship ended a week later. Buying a fixer-upper helped her heal.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/moved-across-country-boyfriend-breakup-bought-fixer-upper-2026-12",
+      "published_at": "2026-12-05T20:47:01Z",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7576,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/moved-across-country-boyfriend-breakup-bought-fixer-upper-2026-12"
+    },
+    {
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "source_name": "TechCrunch - AI",
+      "source_url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "published_at": "2026-12-05T20:22:40Z",
+      "category": "enterprise_technology",
+      "tags": [
+        "Security",
+        "Research",
+        "Enterprise Technology"
+      ],
+      "confidence_score": 0.82,
+      "importance_score": 0.7559,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://techcrunch.com/?p=3195735"
+    },
+    {
+      "title": "A Brooklyn arts center apologizes for hosting Palantir’s holiday bash: ‘We got this wrong.’",
+      "summary": "When Pioneer Works, an arts center in Brooklyn, hosted Palantir's holiday party, the backlash from the New York art world came swiftly.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/palantir-holiday-party-art-world-backlash-pioneer-works-2026-12",
+      "published_at": "2026-12-05T20:03:59Z",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7546,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/palantir-holiday-party-art-world-backlash-pioneer-works-2026-12"
+    },
+    {
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "source_name": "TechCrunch - AI",
+      "source_url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "published_at": "2026-12-05T18:51:03Z",
+      "category": "enterprise_technology",
+      "tags": [
+        "AI",
+        "Enterprise Technology"
+      ],
+      "confidence_score": 0.82,
+      "importance_score": 0.7496,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://techcrunch.com/?p=3195729"
+    },
+    {
+      "title": "I usually pack December with holiday activities for my kids. This year, I stuffed all the Christmas magic into 3 days.",
+      "summary": "Instead of filling our month with holiday activities, I planned one family trip to celebrate Christmas and packed the festivities into three days.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/did-trip-to-celebrate-christmas-instead-of-activities-plans-2026-12",
+      "published_at": "2026-12-05T18:30:01Z",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7481,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/did-trip-to-celebrate-christmas-instead-of-activities-plans-2026-12"
+    },
+    {
+      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+      "summary": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on. \"The weaknesses are in the underlying mathematics and have always existed,\" the companies said. According to",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+      "published_at": "2026-12-05T18:12:30Z",
+      "category": "cybersecurity",
+      "tags": [
+        "AI",
+        "AI Models",
+        "Research",
+        "Cybersecurity"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7469,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
+    },
+    {
+      "title": "Anthropic and OpenAI say they worked together to alert the government to cryptographic threats",
+      "summary": "Anthropic and OpenAI were behind the NSA's disclosure of cracks in cryptography, the companies said Saturday.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/anthropic-openai-nsa-disclosure-cryptography-2026-12",
+      "published_at": "2026-12-05T18:03:24Z",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7463,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/anthropic-openai-nsa-disclosure-cryptography-2026-12"
+    },
+    {
+      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+      "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least October. The tools automate intrusion steps from reconnaissance to data theft, but human attackers still direct them.",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+      "published_at": "2026-12-05T17:28:53Z",
+      "category": "cybersecurity",
+      "tags": [
+        "AI",
+        "Cybersecurity"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7439,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html"
+    },
+    {
+      "title": "Elon Musk brands Lewis Hamilton a 'hypocrite' after the F1 driver calls out the ultra-rich",
+      "summary": "F1 driver Lewis Hamilton, one of the world's highest-paid athletes, criticized wealth inequality during a recent press conference.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/lewis-hamilton-elon-musk-ultra-rich-billionaires-trillionaires-wealth-inequality-2026-12",
+      "published_at": "2026-12-05T17:15:42Z",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.743,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/lewis-hamilton-elon-musk-ultra-rich-billionaires-trillionaires-wealth-inequality-2026-12"
+    },
+    {
+      "title": "My teens want gift cards instead of toys for Christmas, and it makes me sad",
+      "summary": "I miss the holidays when the kids got stacks of toys. Now that three of my four are teens, they enjoy typical teen things, and I'm adjusting.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/christmas-with-teens-mom-redefine-holiday-magic-2026-12",
+      "published_at": "2026-12-05T17:10:01Z",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7426,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/christmas-with-teens-mom-redefine-holiday-magic-2026-12"
+    },
+    {
+      "title": "Jensen Huang does not recall",
+      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+      "source_name": "TechCrunch - AI",
+      "source_url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "published_at": "2026-12-05T16:45:11Z",
+      "category": "enterprise_technology",
+      "tags": [
+        "GPUs",
+        "Enterprise Technology"
+      ],
+      "confidence_score": 0.82,
+      "importance_score": 0.7408,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://techcrunch.com/?p=3195721"
+    },
+    {
+      "title": "Robotics Special: OpenMind puts the 'human' in humanoid",
+      "summary": "Robotics Special: OpenMind puts the 'human' in humanoid Superhuman AI",
+      "source_name": "Superhuman (Zain Kahn)",
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQb3F2QU8zVDJacExXR045NWhZZmRlZkdLbHkzcjhFbTQ4SDhxdXVCcEN3UUoyWHYteTFFa1kza3NKdldxZl95cG9YbFp4cTdzYTA4YzZyRDV5THlXOWNmS1ZkWUlua0QwRkl3NjJ3RUExSWpDaW0tQk5obk45bFMxRHEtaGpjeHc?oc=5",
+      "published_at": "2026-12-05T16:22:14Z",
+      "category": "ai_newsletters",
+      "tags": [
+        "AI",
+        "Ai Newsletters"
+      ],
+      "confidence_score": 0.64,
+      "importance_score": 0.7392,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "CBMihwFBVV95cUxQb3F2QU8zVDJacExXR045NWhZZmRlZkdLbHkzcjhFbTQ4SDhxdXVCcEN3UUoyWHYteTFFa1kza3NKdldxZl95cG9YbFp4cTdzYTA4YzZyRDV5THlXOWNmS1ZkWUlua0QwRkl3NjJ3RUExSWpDaW0tQk5obk45bFMxRHEtaGpjeHc"
+    },
+    {
+      "title": "Our relationship ended after 7 months. So far, our friendship has lasted a decade.",
+      "summary": "I didn't think it was possible to be friends with an ex, but our relationship got stronger after we split. We travel together and support each other.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/after-breaking-up-stayed-friends-for-years-travel-together-2026-12",
+      "published_at": "2026-12-05T15:43:01Z",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7365,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/after-breaking-up-stayed-friends-for-years-travel-together-2026-12"
+    },
+    {
+      "title": "Our family of 4 traded a house in the countryside for a smaller apartment in the city",
+      "summary": "We moved from a house in the English countryside to a smaller apartment in an old building in the city of Alberta. Downsizing has had pros and cons.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/family-moved-from-house-to-apartment-save-money-downsizing-2026-12",
+      "published_at": "2026-12-05T15:26:01Z",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7353,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/family-moved-from-house-to-apartment-save-money-downsizing-2026-12"
+    },
+    {
+      "title": "My family went to London for the holidays. Here's what I loved, and what I'd skip next time.",
+      "summary": "A multigenerational holiday trip to London didn't exactly go as planned, but I'd still go again. I'd just do things differently.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/family-trip-london-holidays-pros-cons-2026-12",
+      "published_at": "2026-12-05T14:03:01Z",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7296,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/family-trip-london-holidays-pros-cons-2026-12"
+    },
+    {
+      "title": "The Ups and Downs of Robot Sounds",
+      "summary": "Should our robots talk to us, or can we do better?",
+      "source_name": "IEEE Spectrum",
+      "source_url": "https://spectrum.ieee.org/robot-sounds",
+      "published_at": "2026-12-05T14:00:01Z",
+      "category": "research_feeds",
+      "tags": [
+        "Research Feeds"
+      ],
+      "confidence_score": 0.89,
+      "importance_score": 0.7294,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://spectrum.ieee.org/robot-sounds"
+    },
+    {
+      "title": "Excel world title changes hands with less than a minute on the clock",
+      "summary": "China's Zhang Yunyi overtakes Andrew Ngai, claiming $20,000 plus spreadsheet esports' championship belt",
+      "source_name": "The Register",
+      "source_url": "https://www.theregister.com/offbeat/2026/12/05/excel-world-title-changes-hands-with-less-than-a-minute-on-the-clock/5314686",
+      "published_at": "2026-12-05T14:00:00Z",
+      "category": "enterprise_technology",
+      "tags": [
+        "Enterprise Technology"
+      ],
+      "confidence_score": 0.82,
+      "importance_score": 0.7294,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.theregister.com/a/5314686"
+    },
+    {
+      "title": "We ditched Christmas presents for family vacations. The key was getting our kids on board months ahead of time.",
+      "summary": "My husband and I stopped buying piles of Christmas gifts for our two sons. Now we spend the holidays traveling and making memories.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/family-dont-exchange-gifts-no-christmas-presents-alternative-idea-kids-2026-12",
+      "published_at": "2026-12-05T13:57:01Z",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7292,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/family-dont-exchange-gifts-no-christmas-presents-alternative-idea-kids-2026-12"
+    },
+    {
+      "title": "I worked with Warren Buffett. He was probably the smartest person in the world — here's the best advice he gave me.",
+      "summary": "The CEO of a Berkshire Hathaway subsidiary company shares what it was like to have the late Warren Buffett as her mentor.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/i-work-with-warren-buffett-berkshire-hathaway-borsheims-ceo-2024-9",
+      "published_at": "2026-12-05T13:33:42Z",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7275,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/i-work-with-warren-buffett-berkshire-hathaway-borsheims-ceo-2024-9"
+    },
+    {
+      "title": "Yes, P-256 is probably cooked",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+      "published_at": "2026-12-05T17:37:21Z",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.599,
+      "importance_score": 0.727,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-50775795"
+    },
+    {
+      "title": "Docker and the move to post-quantum cryptography",
+      "summary": "On December 2, the NSA advised organizations to speed up their move to post-quantum cryptography. A joint statement from ONCD, NSA and CISA said recent advances do not present an immediate and widespread threat. We agree with the direction, and we are speeding up our own work.",
+      "source_name": "Docker Blog",
+      "source_url": "https://www.docker.com/blog/docker-and-the-move-to-post-quantum-cryptography/",
+      "published_at": "2026-12-04T18:07:50Z",
+      "category": "developer_platforms",
+      "tags": [
+        "Containers",
+        "Developer Platforms"
+      ],
+      "confidence_score": 0.85,
+      "importance_score": 0.7266,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.docker.com/?p=96595"
+    },
+    {
+      "title": "Nvidia C.E.O. Said He Met With Alice Huang After Trump’s May Visit to China",
+      "summary": "In a closed-door session, Jensen Huang also told House members that he met with a woman linked to Chinese intelligence after he joined President Trump on a trip to China in May.",
+      "source_name": "The New York Times - Technology",
+      "source_url": "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html",
+      "published_at": "2026-12-05T13:08:28Z",
+      "category": "mainstream_press",
+      "tags": [
+        "GPUs",
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.84,
+      "importance_score": 0.7258,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html"
+    },
+    {
+      "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
+      "summary": "When a new open model is released, inference teams need to get it into production quickly and efficiently. That means selecting a compatible checkpoint,...",
+      "source_name": "NVIDIA Developer Blog",
+      "source_url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
+      "published_at": "2026-12-04T17:49:23Z",
+      "category": "mlops",
+      "tags": [
+        "GPUs",
+        "AI Models",
+        "Mlops"
+      ],
+      "confidence_score": 0.87,
+      "importance_score": 0.7253,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://developer.nvidia.com/blog/?p=125118"
+    },
+    {
+      "title": "A guide to improve your brand safety",
+      "summary": "As part of Google Cloud's forward deployed engineering (FDE) team, we build and launch consumer-facing AI agents with our enterprise customers. Across these deployments, we consistently see customers face hurdles across industries. That’s why we’ve compiled this guide to help you identify ways to get ahead of potential issues. Ultimately, it comes down to: Defining brand guidelines early: Agree on priority risks early, not at the end of the project. Acknowledging system…",
+      "source_name": "Google Cloud Blog",
+      "source_url": "https://cloud.google.com/blog/topics/consulting/catch-ai-brand-safety-risks/",
+      "published_at": "2026-12-04T17:00:00Z",
+      "category": "cloud_providers",
+      "tags": [
+        "AI",
+        "AI Agents",
+        "Cloud",
+        "Google Cloud",
+        "Cloud Providers"
+      ],
+      "confidence_score": 0.92,
+      "importance_score": 0.7219,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://cloud.google.com/blog/topics/consulting/catch-ai-brand-safety-risks/"
+    },
+    {
+      "title": "How GKE customers use Managed Lustre to keep accelerators busy during AI training and inference",
+      "summary": "As enterprise AI usage evolves from isolated model experiments to massive multi-node training runs and long-context agentic inference, the primary bottleneck shifts from raw compute to intensive data movement. GPUs and TPUs process data at extraordinary speeds but frequently sit idle when loading datasets for distributed training. Furthermore, their processing pipelines face severe external network bottlenecks during burst checkpoint writes, and internal memory-bandwidth…",
+      "source_name": "Google Cloud Blog",
+      "source_url": "https://cloud.google.com/blog/products/containers-kubernetes/ai-training-and-kv-cache-inference-on-gke-with-managed-lustre/",
+      "published_at": "2026-12-04T17:00:00Z",
+      "category": "cloud_providers",
+      "tags": [
+        "AI",
+        "AI Agents",
+        "Data Pipelines",
+        "GPUs",
+        "AI Models",
+        "Cloud Providers"
+      ],
+      "confidence_score": 0.92,
+      "importance_score": 0.7219,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://cloud.google.com/blog/products/containers-kubernetes/ai-training-and-kv-cache-inference-on-gke-with-managed-lustre/"
+    },
+    {
+      "title": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
+      "summary": "In LLM training, Model FLOPs Utilization (MFU) and Hardware FLOPs Utilization (HFU) are key measures of ML training efficiency. But how do we measure them at...",
+      "source_name": "NVIDIA Developer Blog",
+      "source_url": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/",
+      "published_at": "2026-12-04T16:00:00Z",
+      "category": "mlops",
+      "tags": [
+        "LLMs",
+        "GPUs",
+        "AI Models",
+        "Mlops"
+      ],
+      "confidence_score": 0.87,
+      "importance_score": 0.7177,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://developer.nvidia.com/blog/?p=126127"
+    },
+    {
+      "title": "GitLab named a Leader in the 2026 Gartner Magic Quadrant for Application Security Testing",
+      "summary": "For the first time, Gartner has named GitLab a Leader in the 2026 Gartner® Magic Quadrant™ for Application Security Testing . GitLab was evaluated for Ability to Execute and Completeness of Vision . Download the report. This recognition follows GitLab's placement as a Leader in the 2026 Gartner® Magic Quadrant™ for DevSecOps Platforms . We believe these results reflect a shift underway across our customers: As AI agents write a growing share of code, organizations need a…",
+      "source_name": "GitLab Blog",
+      "source_url": "https://about.gitlab.com/blog/gitlab-gartner-mq-ast-2026/",
+      "published_at": "2026-12-04T00:00:00Z",
+      "category": "developer_platforms",
+      "tags": [
+        "AI",
+        "AI Agents",
+        "Security",
+        "Developer Platforms"
+      ],
+      "confidence_score": 0.84,
+      "importance_score": 0.651,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://about.gitlab.com/blog/gitlab-gartner-mq-ast-2026/"
+    },
+    {
+      "title": "The Future of Transistor Wires Is the Topological Conductor",
+      "summary": "As interconnects shrink below the 10-nm threshold, physics gets weird",
+      "source_name": "IEEE Spectrum",
+      "source_url": "https://spectrum.ieee.org/semiconductor-transistor-interconnects-topological-conductors",
+      "published_at": "2026-12-04T18:00:01Z",
+      "category": "research_feeds",
+      "tags": [
+        "Research Feeds"
+      ],
+      "confidence_score": 0.87,
+      "importance_score": 0.646,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://spectrum.ieee.org/semiconductor-transistor-interconnects-topological-conductors"
+    },
+    {
+      "title": "Sabi unveils Brain-LLM, a thought-reading model",
+      "summary": "Sabi unveils Brain-LLM, a thought-reading model Superhuman AI",
+      "source_name": "Superhuman (Zain Kahn)",
+      "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYNEREenFPSmxHVFVoVkdGenRDTm5pbVVmbzBfSElYYTZNTENPcmpXT0pRanR4NWFJR25pampVMzJPM0tieWJUTDVxMzNtM3JseVJFV1JmSGFVZ294QmlDN2NVb1B4OXBxSW1SbWwwakdMQTd0bkMxTF9wNHk3VVk?oc=5",
+      "published_at": "2026-12-04T13:44:23Z",
+      "category": "ai_newsletters",
+      "tags": [
+        "AI",
+        "LLMs",
+        "AI Models",
+        "Ai Newsletters"
+      ],
+      "confidence_score": 0.62,
+      "importance_score": 0.6283,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "CBMif0FVX3lxTFBYNEREenFPSmxHVFVoVkdGenRDTm5pbVVmbzBfSElYYTZNTENPcmpXT0pRanR4NWFJR25pampVMzJPM0tieWJUTDVxMzNtM3JseVJFV1JmSGFVZ294QmlDN2NVb1B4OXBxSW1SbWwwakdMQTd0bkMxTF9wNHk3VVk"
+    }
+  ]
+}
