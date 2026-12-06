@@ -1,0 +1,22 @@
+{
+  "post_date": "2026-12-06",
+  "generated_at": "2026-12-06T17:47:26.477303-05:00",
+  "model_provider": "gemini",
+  "model_name": "gemini-2.5-flash",
+  "fallback_used": false,
+  "stories_reviewed": 66,
+  "runs_used": [
+    "2026-11-30",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06"
+  ],
+  "citations": 6,
+  "output_post_path": "_posts/2026-12-06-signal-perspective.md",
+  "validation_status": "passed",
+  "notes": [
+    "validate_perspective: passed; live_links=6 dead_links=0"
+  ]
+}
