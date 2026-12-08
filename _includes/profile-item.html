@@ -3,9 +3,11 @@
   Params: item (required), cat (section key, used by the client-side filter).
   The evidence panel renders ONLY when the item carries a significance note
   or evidence links - the page never shows empty "TBD" placeholders.
+  Optional: `id` (anchor for cross-links), `authors` (published order, bold =
+  `me: true` via profile-authors.html) and `related` (internal cross-links).
 {%- endcomment -%}
 {%- assign it = include.item -%}
-<article class="pf-card" data-cat="{{ include.cat }}">
+<article class="pf-card" data-cat="{{ include.cat }}"{% if it.id %} id="{{ it.id }}"{% endif %}>
   <div class="pf-card-top">
     {%- if it.kind %}<span class="pf-chip">{{ it.kind }}</span>{% endif -%}
     {%- if it.date %}<span class="pf-date">{{ it.date }}</span>{% endif -%}
@@ -18,10 +20,20 @@
     {%- if it.location %}<span class="pf-sep">·</span><span>{{ it.location }}</span>{% endif -%}
   </p>
   {%- endif %}
+  {%- if it.authors %}
+  <p class="pf-authors">{% include profile-authors.html authors=it.authors %}</p>
+  {%- endif %}
   {%- if it.summary %}<p class="pf-card-sum">{{ it.summary }}</p>{% endif %}
   {%- if it.highlights %}
   <ul class="pf-highlights">
     {%- for h in it.highlights %}<li>{{ h }}</li>{% endfor %}
+  </ul>
+  {%- endif %}
+  {%- if it.related %}
+  <ul class="pf-xrefs">
+    {%- for r in it.related %}
+    <li><a href="{{ r.href }}">{{ r.label }}&nbsp;<span aria-hidden="true">→</span></a></li>
+    {%- endfor %}
   </ul>
   {%- endif %}
   {%- if it.significance or it.evidence %}

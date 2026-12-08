@@ -77,20 +77,28 @@
           {% for c in P.certifications %}{ "@type": "EducationalOccupationalCredential", "name": {{ c.title | jsonify }}, "credentialCategory": "certification", "recognizedBy": { "@type": "Organization", "name": {{ c.org | jsonify }} } }{% unless forloop.last %},{% endunless %}{% endfor %}
         ]
       },
+      {%- comment -%} Only published works and preprints are listed. Presented and forthcoming
+          works have no publication record yet, so they are left out and never get a datePublished. {%- endcomment -%}
+      {%- assign works = "" | split: "" -%}
+      {%- for w in P.publications -%}{%- if w.status == 'published' or w.status == 'preprint' -%}{%- assign works = works | push: w -%}{%- endif -%}{%- endfor %}
       {
         "@type": "ItemList",
         "@id": {{ canonical | append: '#works' | jsonify }},
         "name": "Books and scholarly publications by {{ me.name }}",
         "itemListElement": [
-          {% for w in P.publications %}{
+          {% for w in works %}{%- assign doi = w.evidence | where: "type", "doi" | first -%}{
             "@type": "ListItem", "position": {{ forloop.index }},
             "item": {
               "@type": {% if w.kind == 'Book' %}"Book"{% elsif w.kind == 'Book chapter' %}"Chapter"{% else %}"ScholarlyArticle"{% endif %},
               "name": {{ w.title | jsonify }},
-              "author": { "@id": "https://aniketsoni.com/#person" },
-              {% if w.evidence %}"url": {{ w.evidence[0].url | jsonify }},{% endif %}
-              "publisher": {{ w.org | jsonify }}{% if w.year %},
-              "datePublished": "{{ w.year }}"{% endif %}
+              "author": [{% for a in w.authors %}{% if a.me %}{ "@id": "https://aniketsoni.com/#person" }{% else %}{ "@type": "Person", "name": {{ a.name | jsonify }} }{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}],
+              {% if doi %}"url": {{ doi.url | jsonify }},
+              "identifier": { "@type": "PropertyValue", "propertyID": "DOI", "value": {{ doi.url | remove: "https://doi.org/" | jsonify }} },
+              {% elsif w.evidence %}"url": {{ w.evidence[0].url | jsonify }},
+              {% endif %}{% if w.isbn %}"isbn": {{ w.isbn | jsonify }},
+              {% endif %}"publisher": { "@type": "Organization", "name": {{ w.publisher | default: w.org | jsonify }} },
+              "creativeWorkStatus": {% if w.status == 'preprint' %}"Preprint"{% else %}"Published"{% endif %},
+              "datePublished": "{{ w.year }}"
             }
           }{% unless forloop.last %},{% endunless %}{% endfor %}
         ]
@@ -144,10 +152,18 @@
       </div>
     </header>
 
+    {%- comment -%} Publication status counts, computed once from `publications` and reused by the
+        metric strip, the overview tile and the Scholarly Authorship breakdown. {%- endcomment -%}
+    {%- assign pub_conf = P.publications | where: "kind", "Conference" -%}
+    {%- assign pub_conf_pub = pub_conf | where: "status", "published" -%}
+    {%- assign pub_conf_x = pub_conf_pub | where: "publisher", "IEEE" -%}
+    {%- assign pub_conf_other = pub_conf_pub.size | minus: pub_conf_x.size -%}
+    {%- assign pub_conf_pres = pub_conf | where: "status", "presented" -%}
+
     <!-- ══ Research metrics ══ -->
     <section class="pf-metrics" aria-label="Research metrics">
       {%- for m in P.metrics.items %}
-      <div class="pf-metric"><span class="pf-metric-v">{% if m.stat %}{{ P.stats[m.stat] }}{% else %}{{ m.value }}{% endif %}</span><span class="pf-metric-l">{{ m.label }}</span></div>
+      <div class="pf-metric"><span class="pf-metric-v">{% if m.stat %}{{ P.stats[m.stat] }}{% elsif m.calc == 'conference_papers' %}{{ pub_conf_x.size }} + {{ pub_conf_pres.size }}{% else %}{{ m.value }}{% endif %}</span><span class="pf-metric-l">{{ m.label }}</span></div>
       {%- endfor %}
     </section>
 
@@ -216,6 +232,7 @@
           <span class="pf-ov-foot">
             <span class="pf-ov-count">{{ n }} <small>{{ s.unit | default: 'items' }}</small></span>
             {%- if s.key == 'judging' %}<span class="pf-ov-extra">{{ P.stats.judging_appointments }} appointments · {{ P.stats.peer_reviews }} peer reviews</span>{% endif %}
+            {%- if s.key == 'publications' %}<span class="pf-ov-extra">{{ pub_conf_x.size }} in IEEE Xplore · {{ pub_conf_pres.size }} presented</span>{% endif %}
           </span>
         </a>
         {%- endfor %}
@@ -361,13 +378,52 @@
       </div>
 
       {%- if s.key == 'publications' %}
+        {%- comment -%} Status breakdown, computed from the data. Every publication needs a `status`
+            (published | presented | forthcoming | preprint) or it is not listed. {%- endcomment -%}
+        {%- assign pub_books = P.publications | where: "kind", "Book" -%}
+        {%- assign pub_chap_pub = P.publications | where: "kind", "Book chapter" | where: "status", "published" -%}
+        {%- assign pub_chap_fc = P.publications | where: "kind", "Book chapter" | where: "status", "forthcoming" -%}
+        {%- assign pub_conf_fc = pub_conf | where: "status", "forthcoming" -%}
+        {%- assign pub_pre = P.publications | where: "status", "preprint" -%}
+        <ul class="pf-pub-breakdown" aria-label="Publications by status">
+          {%- if pub_conf_x.size > 0 %}<li><b>{{ pub_conf_x.size }}</b> conference paper{% if pub_conf_x.size != 1 %}s{% endif %} published in IEEE Xplore</li>{% endif %}
+          {%- if pub_conf_other > 0 %}<li><b>{{ pub_conf_other }}</b> conference paper{% if pub_conf_other != 1 %}s{% endif %} published elsewhere</li>{% endif %}
+          {%- if pub_conf_pres.size > 0 %}<li><b>{{ pub_conf_pres.size }}</b> presented conference paper{% if pub_conf_pres.size != 1 %}s{% endif %}, proceedings not yet published</li>{% endif %}
+          {%- if pub_conf_fc.size > 0 %}<li><b>{{ pub_conf_fc.size }}</b> accepted conference paper{% if pub_conf_fc.size != 1 %}s{% endif %}, forthcoming</li>{% endif %}
+          {%- if pub_books.size > 0 %}<li><b>{{ pub_books.size }}</b> book{% if pub_books.size != 1 %}s{% endif %}</li>{% endif %}
+          {%- if pub_chap_pub.size > 0 %}<li><b>{{ pub_chap_pub.size }}</b> book chapter{% if pub_chap_pub.size != 1 %}s{% endif %}</li>{% endif %}
+          {%- if pub_chap_fc.size > 0 %}<li><b>{{ pub_chap_fc.size }}</b> forthcoming book chapter{% if pub_chap_fc.size != 1 %}s{% endif %}</li>{% endif %}
+          {%- if pub_pre.size > 0 %}<li><b>{{ pub_pre.size }}</b> preprint{% if pub_pre.size != 1 %}s{% endif %}</li>{% endif %}
+        </ul>
         {%- for kind in page.publication_order %}
           {%- assign group = P.publications | where: "kind", kind -%}
           {%- if group.size > 0 %}
+            {%- if kind == 'Conference' %}
+              {%- comment -%} Conference papers: published first, then presented, then forthcoming. {%- endcomment -%}
+              {%- if pub_conf_pub.size > 0 %}
+          <h3 class="pf-h3">Conference papers · published <span>{{ pub_conf_pub.size }}</span></h3>
+          <div class="pf-grid">
+            {%- for it in pub_conf_pub %}{% include profile-pub.html item=it cat=s.key %}{% endfor %}
+          </div>
+              {%- endif %}
+              {%- if pub_conf_pres.size > 0 %}
+          <h3 class="pf-h3">Conference papers · presented, proceedings not yet published <span>{{ pub_conf_pres.size }}</span></h3>
+          <div class="pf-grid">
+            {%- for it in pub_conf_pres %}{% include profile-pub.html item=it cat=s.key %}{% endfor %}
+          </div>
+              {%- endif %}
+              {%- if pub_conf_fc.size > 0 %}
+          <h3 class="pf-h3">Conference papers · accepted, forthcoming <span>{{ pub_conf_fc.size }}</span></h3>
+          <div class="pf-grid">
+            {%- for it in pub_conf_fc %}{% include profile-pub.html item=it cat=s.key %}{% endfor %}
+          </div>
+              {%- endif %}
+            {%- else %}
           <h3 class="pf-h3">{{ kind }}{% if group.size > 1 %}s{% endif %} <span>{{ group.size }}</span></h3>
           <div class="pf-grid">
-            {%- for it in group %}{% include profile-item.html item=it cat=s.key %}{% endfor %}
+            {%- for it in group %}{% include profile-pub.html item=it cat=s.key %}{% endfor %}
           </div>
+            {%- endif %}
           {%- endif %}
         {%- endfor %}
 

@@ -446,3 +446,64 @@ i[class^="m-"] { display: inline-block; flex: none; width: 9px; height: 9px; bor
 .pf-more-thanks > summary span { color: var(--lime); }
 .pf-quotes-sm .pf-quote { font-size: .86rem; }
 @media print { .pf-more-thanks > summary { display: none; } .pf-thanks .pf-quote { break-inside: avoid; } }
+
+/* ── Scholarly Authorship: publication cards ──────────────────────────
+   Status is told apart by text, shape and border style, not color alone:
+   published (filled dot, solid edge) · presented (half dot, dashed edge) ·
+   forthcoming (ring, dotted edge) · preprint (diamond, solid grey edge). */
+.pf-pub-breakdown { list-style: none; display: flex; flex-wrap: wrap; gap: .5rem; margin: .1rem 0 .4rem; padding: 0; }
+.pf-pub-breakdown li { font-size: .8rem; color: var(--muted); background: var(--card-bg); border: 1px solid var(--border); border-radius: 14px; padding: .3rem .8rem; }
+.pf-pub-breakdown b { font-family: 'Bebas Neue', sans-serif; font-weight: 400; font-size: 1.1rem; letter-spacing: .02em; color: var(--lime); margin-right: .25rem; }
+
+.pf-pub { --st: var(--lime); }
+.pf-pub.is-published   { --st: #3ccf8e; }
+.pf-pub.is-presented   { --st: #e3a33b; border-left-style: dashed; }
+.pf-pub.is-forthcoming { --st: #79a8ff; border-left-style: dotted; }
+.pf-pub.is-preprint    { --st: #a0a7b0; }
+[data-theme="light"] .pf-pub.is-published   { --st: #1a7a46; }
+[data-theme="light"] .pf-pub.is-presented   { --st: #8f5f00; }
+[data-theme="light"] .pf-pub.is-forthcoming { --st: #2563c9; }
+[data-theme="light"] .pf-pub.is-preprint    { --st: #5b636c; }
+.pf-pub, .pf-pub:hover { border-left-color: var(--st); border-left-width: 3px; }
+
+.pf-pub-flags { display: inline-flex; flex-wrap: wrap; align-items: center; gap: .35rem; }
+.pf-status, .pf-badge { font-family: 'JetBrains Mono', monospace; font-size: .56rem; letter-spacing: .1em; text-transform: uppercase;
+  padding: .18rem .45rem; border-radius: 2px; white-space: nowrap; line-height: 1.4; }
+.pf-status { color: var(--st); border: 1px solid var(--st); }
+.pf-status::before { margin-right: .35rem; }
+.pf-status.is-published::before   { content: '\25CF'; }  /* filled dot */
+.pf-status.is-presented::before   { content: '\25D0'; }  /* half dot */
+.pf-status.is-forthcoming::before { content: '\25CB'; }  /* ring */
+.pf-status.is-preprint::before    { content: '\25C7'; }  /* diamond */
+.pf-badge { color: var(--bg); background: var(--lime); border: 1px solid var(--lime); }
+
+.pf-pub-in { font-weight: 400; color: var(--muted); }
+.pf-card-title cite { font-style: italic; }
+.pf-authors { font-size: .88rem; line-height: 1.55; color: var(--text); opacity: .92; }
+.pf-me { font-weight: 700; color: var(--text); text-decoration: underline; text-decoration-color: var(--lime); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.pf-authors-note { color: var(--muted); font-size: .78rem; }
+.pf-pub-meta { font-family: 'JetBrains Mono', monospace; font-size: .64rem; letter-spacing: .04em; color: var(--muted); }
+.pf-pub-note { font-size: .84rem; line-height: 1.5; color: var(--muted); padding-left: .6rem; border-left: 2px dashed var(--st); }
+.pf-pub-links { margin-top: .2rem; }
+.pf-pub-links li { display: inline-flex; align-items: baseline; gap: .3rem; }
+.pf-link-k { font-family: 'JetBrains Mono', monospace; font-size: .54rem; letter-spacing: .1em; text-transform: uppercase; color: var(--muted);
+  border: 1px solid var(--border); border-radius: 2px; padding: .05rem .3rem; }
+
+/* Internal cross-links (paper <-> award, paper <-> dataset) */
+.pf-xrefs { list-style: none; display: flex; flex-wrap: wrap; gap: .35rem .9rem; margin: .15rem 0 0; padding: 0; }
+.pf-xrefs a { font-size: .8rem; color: var(--lime); text-decoration: none; border-bottom: 1px dotted var(--lime-line); }
+.pf-xrefs a:hover, .pf-xrefs a:focus-visible { border-bottom-style: solid; border-color: var(--lime); outline: none; }
+.pf-card:target { outline: 2px solid var(--lime); outline-offset: 3px; }
+
+@media print {
+  /* Paper is white in every theme: use the light-mode status colors. */
+  .pf-pub.is-published   { --st: #1a7a46; }
+  .pf-pub.is-presented   { --st: #8f5f00; }
+  .pf-pub.is-forthcoming { --st: #2563c9; }
+  .pf-pub.is-preprint    { --st: #5b636c; }
+  .pf-pub-breakdown li { border-color: #ccc; }
+  .pf-pub, .pf-status, .pf-badge { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  .pf-badge { color: #fff; }
+  .pf-card:target { outline: none; }
+  .pf-xrefs a { border: 0; }
+}

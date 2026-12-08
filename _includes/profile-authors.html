@@ -1,0 +1,11 @@
+{%- comment -%}
+  Author list in the published order, used by every card that lists authors.
+  Param: authors (list of { name, me }).
+  Only the entry flagged `me: true` is highlighted. Names are never matched by
+  surname: co-author Jubin Abhishek Soni shares the surname and must render
+  as plain text.
+{%- endcomment -%}
+{%- for a in include.authors -%}
+  {%- if a.me -%}<strong class="pf-me">{{ a.name }}</strong>{%- else -%}<span class="pf-coauthor">{{ a.name }}</span>{%- endif -%}
+  {%- unless forloop.last %}, {% endunless -%}
+{%- endfor -%}

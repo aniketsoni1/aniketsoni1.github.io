@@ -1,0 +1,70 @@
+{%- comment -%}
+  One publication card on /profile/ (Scholarly Authorship).
+  Params: item (required), cat (section key, used by the client-side search).
+  Status chip (item.status): published | presented | forthcoming | preprint,
+  told apart by text and shape, not by color alone.
+  Authors come only from item.authors, in the published order, through
+  profile-authors.html (bold = `me: true`; never matched by surname).
+  Unknown details are simply omitted: the card never shows placeholders.
+{%- endcomment -%}
+{%- assign it = include.item -%}
+{%- assign st = false -%}
+{%- case it.status -%}
+  {%- when 'published' -%}{%- assign st = 'Published' -%}
+  {%- when 'presented' -%}{%- assign st = 'Presented' -%}
+  {%- when 'forthcoming' -%}{%- assign st = 'Forthcoming' -%}
+  {%- when 'preprint' -%}{%- assign st = 'Preprint' -%}
+{%- endcase -%}
+<article class="pf-card pf-pub{% if it.status %} is-{{ it.status }}{% endif %}" data-cat="{{ include.cat }}"{% if it.id %} id="{{ it.id }}"{% endif %}>
+  <div class="pf-card-top">
+    <span class="pf-pub-flags">
+      {%- if st %}<span class="pf-status is-{{ it.status }}">{{ st }}</span>{% endif -%}
+      {%- if it.badge %}<span class="pf-badge">{{ it.badge }}</span>{% endif -%}
+    </span>
+    {%- if it.date and it.date != st %}<span class="pf-date">{{ it.date }}</span>{% endif -%}
+  </div>
+  {%- if it.book %}
+  <h3 class="pf-card-title"><span class="pf-pub-in">Chapter in</span> <cite>{{ it.book }}</cite></h3>
+  {%- else %}
+  <h3 class="pf-card-title">{{ it.title }}</h3>
+  {%- endif %}
+  {%- if it.authors %}
+  <p class="pf-authors">{% include profile-authors.html authors=it.authors %}{% if it.authors_note %} <span class="pf-authors-note">({{ it.authors_note }})</span>{% endif %}</p>
+  {%- elsif it.role %}
+  <p class="pf-authors">{{ it.role }}</p>
+  {%- endif %}
+  {%- assign vname = it.venue | default: it.org %}
+  <p class="pf-card-org"><span>{{ vname }}</span>{% if it.location %}<span class="pf-sep">·</span><span>{{ it.location }}</span>{% endif %}</p>
+  {%- assign meta = "" | split: "" -%}
+  {%- if it.publisher == 'IEEE' -%}
+    {%- assign meta = meta | push: 'IEEE Xplore' -%}
+  {%- elsif it.publisher -%}
+    {%- unless vname contains it.publisher %}{% assign meta = meta | push: it.publisher %}{% endunless -%}
+  {%- endif -%}
+  {%- if it.pages %}{% assign pp = 'pp. ' | append: it.pages %}{% assign meta = meta | push: pp %}{% endif -%}
+  {%- if it.isbn -%}
+    {%- if it.isbn_of == 'book' %}{% assign ib = 'Book ISBN ' | append: it.isbn %}{% else %}{% assign ib = 'ISBN ' | append: it.isbn %}{% endif -%}
+    {%- assign meta = meta | push: ib -%}
+  {%- endif -%}
+  {%- if it.edition %}{% assign meta = meta | push: it.edition %}{% endif -%}
+  {%- if meta.size > 0 %}
+  <p class="pf-pub-meta">{{ meta | join: ' · ' }}</p>
+  {%- endif %}
+  {%- if it.note %}
+  <p class="pf-pub-note">{{ it.note }}</p>
+  {%- endif %}
+  {%- if it.evidence %}
+  <ul class="pf-links pf-pub-links">
+    {%- for e in it.evidence %}
+    <li{% if e.type %} class="is-{{ e.type }}"{% endif %}>{% if e.type == 'preprint' %}<span class="pf-link-k">Preprint</span>{% endif %}<a href="{{ e.url }}" rel="noopener" target="_blank">{{ e.label }} ↗</a></li>
+    {%- endfor %}
+  </ul>
+  {%- endif %}
+  {%- if it.related %}
+  <ul class="pf-xrefs">
+    {%- for r in it.related %}
+    <li><a href="{{ r.href }}">{{ r.label }}&nbsp;<span aria-hidden="true">→</span></a></li>
+    {%- endfor %}
+  </ul>
+  {%- endif %}
+</article>

@@ -58,6 +58,8 @@ person:
     - { label: "VS Marketplace", url: "https://marketplace.visualstudio.com/publishers/AniketSoni" }
     - { label: "Wikidata", url: "https://www.wikidata.org/wiki/Q134969255" }
     - { label: "Open Library", url: "https://openlibrary.org/authors/OL16440533A/Aniket_Abhishek_Soni" }
+    # TODO (parked Dec 2026, add later): IEEE Xplore author profile. Uncomment to publish.
+    # - { label: "IEEE Xplore", url: "https://authorprofile.ieee.org/author/956510466179511" }
 
 # ── Shared numbers ────────────────────────────────────────────────────
 # Single source of truth for every count shown on the homepage AND the
@@ -82,7 +84,9 @@ metrics:
     - { stat: citations_scholar, label: "Citations (Google Scholar)" }
     - { stat: h_scholar, label: "h-index (Google Scholar)" }
     - { stat: citations_rg, label: "Citations (ResearchGate)" }
-    - { stat: papers, label: "Peer-reviewed conference papers" }
+    # Computed from `publications`: published in IEEE Xplore + presented. Profile
+    # only; `stats.papers` above still feeds the homepage until that phase.
+    - { calc: conference_papers, label: "Conference papers · IEEE Xplore + presented" }
     - { stat: peer_reviews, label: "Peer reviews completed" }
     - { value: "1 + 1", label: "Book · Wiley chapter (forthcoming)" }
     - { value: "1 + 1", label: "US patent application · UK design" }
@@ -97,6 +101,10 @@ awards:
     year: 2026
     kind: "Research award"
     significance: "The paper \"Metaheuristic-Enabled AI Modernization for Performance and Resource Efficiency\" (with Rakesh Kumar Mali and Milan Parikh) was selected for the Best Paper in the Computer Vision category at ITAI 2026, held March 21-22, 2026. Certificate signed by Prof. Varshitha Manjunath, Lasell University, and Prof. Sandeep Kumar, CHRIST University."
+    # Cross-reference with the paper in Scholarly Authorship (both entries link to each other).
+    id: award-itai-2026
+    related:
+      - { label: "The awarded paper (presented at ITAI 2026)", href: "#pub-itai-2026" }
   - title: "Rising Stars 30"
     org: "Computing, The Channel Company"
     org_short: "The Channel Co. Computing"
@@ -452,14 +460,23 @@ contributions:
     date: "Jul 2026"
     year: 2026
     summary: "Open-source, offline-first 20-phase curriculum that builds a data ingester, DuckDB lakehouse, warehouse loads, a declarative data-quality engine, an orchestrator and an SLO monitor from first principles. Every lesson ships runnable code, tests and real datasets."
-  - title: "Dataset for Dynamic Context Tuning in Retrieval-Augmented Generation"
+  # Primary entry for the dataset (not counted as a publication). Date and
+  # author order as published on IEEE DataPort; `me: true` marks Aniket.
+  - id: contrib-dct-dataset
+    title: "Dataset for Dynamic Context Tuning in Retrieval-Augmented Generation"
     kind: "Open dataset"
     org: "IEEE DataPort"
-    role: "Co-author (with Jubin Abhishek Soni, Amit Anand and Rajesh Kumar Pandey)"
-    date: "Dec 2024"
-    year: 2024
+    date: "Jun 11, 2025"
+    year: 2025
+    authors:
+      - { name: "Jubin Abhishek Soni" }
+      - { name: "Amit Anand" }
+      - { name: "Rajesh Kumar Pandey" }
+      - { name: "Aniket Abhishek Soni", me: true }
     summary: "Published research dataset behind the Dynamic Context Tuning work (IEEE ICE2CPT 2025), released for reuse and independent replication."
     evidence: [ { label: "DOI 10.21227/b62f-z190", url: "https://doi.org/10.21227/b62f-z190" } ]
+    related:
+      - { label: "Associated paper: Dynamic Context Tuning (IEEE ICE2CPT 2025)", href: "#pub-ice2cpt-2025" }
   - title: "Offline speech recognition with custom language models"
     kind: "Research to practice"
     date: "2024 - 2025"
@@ -474,102 +491,232 @@ contributions:
     significance: "Confirmed in a letter from Agbeli Ameko, CEO and Founder of Climate Change Xplorers, and Dr. Keith E. Maull, Southern Arkansas University."
 
 # ── 06 · Scholarly Authorship ────────────────────────────────────────
-# Order matters (timeline + structured data follow it): books first, then
-# conference papers and preprints; any journal articles are always listed last.
+# Order matters (structured data follows it): books first, then conference
+# papers and preprints; any journal articles are always listed last.
+#
+# Rendered by _includes/profile-pub.html. Fields:
+#   id        anchor for cross-links (/profile/#<id>)
+#   status    published | presented | forthcoming | preprint. Drives the status
+#             label, the section breakdown and the structured data: only
+#             published works and preprints are listed there or get a date.
+#   authors   in the published order. `me: true` marks Aniket; names are never
+#             matched by surname (co-author Jubin Abhishek Soni shares it).
+#   badge     author-position badge, only where the published list proves it.
+#   venue / publisher / location / pages / isbn / edition / note: card details.
+#   evidence  links; `type` labels them (doi, preprint, publisher, record).
+# Shared views also read these entries: the Achievement Timeline uses title,
+# org, date and year; the map uses title, org, date, geo and the FIRST
+# evidence link. Change those only together with those sections.
 publications:
-  - title: "AI-Enabled Serverless Engineering for Autonomous Cloud Operations"
+  - id: pub-book-serverless
+    title: "AI-Enabled Serverless Engineering for Autonomous Cloud Operations"
     kind: "Book"
+    status: published
     org: "Technical Press"
+    publisher: "Technical Press"
     geo: IN
-    role: "Co-author (with Milan Parikh)"
     date: "2026"
     year: 2026
-    summary: "ISBN 978-81-69069-56-4 · First Edition"
+    isbn: "978-81-69069-56-4"
+    edition: "First edition"
+    authors:
+      - { name: "Milan Parikh" }
+      - { name: "Aniket Abhishek Soni", me: true }
     evidence:
-      - { label: "Publisher page", url: "https://www.thetechnicalpress.com/home/details/78" }
-      - { label: "Open Library", url: "https://openlibrary.org/works/OL45568656W/AI-Enabled_Serverless_Engineering_for_Autonomous_Cloud_Operations" }
-  - title: "Building Organizational Intelligence Using Digital Twins and Generative AI: Concepts, Applications and Case Studies"
+      - { label: "Publisher page", url: "https://www.thetechnicalpress.com/home/details/78", type: publisher }
+      - { label: "Open Library", url: "https://openlibrary.org/works/OL45568656W/AI-Enabled_Serverless_Engineering_for_Autonomous_Cloud_Operations", type: record }
+  # Forthcoming chapter. `book` is the volume the chapter will appear in; the
+  # chapter's own title, author list and publication date are not yet
+  # confirmed and are deliberately left out. (`title` repeats the book title
+  # only because the timeline reads that field.)
+  - id: pub-wiley-chapter
+    title: "Building Organizational Intelligence Using Digital Twins and Generative AI: Concepts, Applications and Case Studies"
+    book: "Building Organizational Intelligence Using Digital Twins and Generative AI: Concepts, Applications and Case Studies"
     kind: "Book chapter"
+    status: forthcoming
     org: "Wiley-Scrivener (John Wiley & Sons)"
+    publisher: "Wiley-Scrivener (John Wiley & Sons)"
     geo: US
     role: "Contributing author"
     date: "Forthcoming"
     year: 2026
-    summary: "Accepted chapter in a forthcoming 400-page edited hardback volume, ISBN 978-1-394-46527-9. The volume is listed by Wiley and is not yet published."
-    significance: "To be published under the Wiley-Scrivener imprint of John Wiley & Sons."
-  - title: "Scalable Predictive Analytics for Project Risk Management Using Data-Driven Machine Learning Approach"
+    isbn: "978-1-394-46527-9"
+    isbn_of: "book"
+    note: "Accepted chapter in an edited volume. Not yet published."
+  - id: pub-ciacon-2026
+    title: "Scalable Predictive Analytics for Project Risk Management Using Data-Driven Machine Learning Approach"
     kind: "Conference"
+    status: published
     org: "2nd International Conference on Computing, Intelligence, and Applications (CIACON 2026) · IEEE Kolkata Section technical sponsorship"
+    venue: "2026 International Conference on Computing, Intelligence, and Applications (CIACON)"
+    publisher: "IEEE"
+    location: "Durgapur, India"
     geo: IN
     date: "Jul 30-31, 2026"
     year: 2026
-    summary: "Published in IEEE Xplore on Sep 22, 2026."
+    pages: "1-7"
+    authors:
+      - { name: "Rethish Nair Rajendran" }
+      - { name: "Swapnil Chawande" }
+      - { name: "Aniket Abhishek Soni", me: true }
     evidence:
-      - { label: "DOI 10.1109/CIACON70148.2026.11689135", url: "https://doi.org/10.1109/CIACON70148.2026.11689135" }
-  - title: "Big Data Workload Profiling for Energy-Aware Cloud Resource Management"
+      - { label: "DOI 10.1109/CIACON70148.2026.11689135", url: "https://doi.org/10.1109/CIACON70148.2026.11689135", type: doi }
+  # Presented paper, no proceedings yet. `year` and `geo` are left out on
+  # purpose in Phase 1 so the Achievement Timeline and the map stay unchanged.
+  - id: pub-itai-2026
+    title: "Metaheuristic-Enabled AI Modernization for Performance and Resource Efficiency"
     kind: "Conference"
+    status: presented
+    org: "2nd International Conference on Information Technology and Artificial Intelligence (ITAI 2026)"
+    venue: "2nd International Conference on Information Technology and Artificial Intelligence (ITAI 2026)"
+    location: "Lasell University, Newton, MA, USA"
+    date: "Mar 21-22, 2026"
+    authors:
+      - { name: "Rakesh Kumar Mali" }
+      - { name: "Aniket Abhishek Soni", me: true }
+      - { name: "Milan Parikh" }
+    authors_note: "as listed on the conference's Best Paper certificate"
+    note: "Presented at the conference. Proceedings not yet published."
+    related:
+      - { label: "Best Paper Award - Computer Vision", href: "#award-itai-2026" }
+  - id: pub-daset-2026
+    title: "Big Data Workload Profiling for Energy-Aware Cloud Resource Management"
+    kind: "Conference"
+    status: presented
     org: "International Conference on Data Analytics for Sustainability and Engineering Technology (DASET 2026)"
+    venue: "International Conference on Data Analytics for Sustainability and Engineering Technology (DASET 2026)"
+    location: "Dundee, Scotland, UK (hybrid)"
     geo: GB
-    location: "Scotland"
     date: "Jan 2026"
     year: 2026
-    evidence: [ { label: "arXiv:2601.11935", url: "https://doi.org/10.48550/arXiv.2601.11935" } ]
-  - title: "Reinforcement Learning for Dynamic Workflow Optimization in CI/CD Pipelines"
+    authors:
+      - { name: "Milan Parikh" }
+      - { name: "Aniket Abhishek Soni", me: true }
+      - { name: "Sneja Mitinbhai Shah" }
+      - { name: "Ayush Raj Jha" }
+    authors_note: "as listed on the arXiv preprint"
+    note: "Presented in the conference's online session on Jan 16, 2026. Proceedings not yet published; the arXiv link is a preprint, not a proceedings version."
+    evidence: [ { label: "arXiv:2601.11935", url: "https://doi.org/10.48550/arXiv.2601.11935", type: preprint } ]
+  - id: pub-cicn-2025
+    title: "Reinforcement Learning for Dynamic Workflow Optimization in CI/CD Pipelines"
     kind: "Conference"
+    status: published
     org: "17th IEEE International Conference on Computational Intelligence and Communication Networks (CICN)"
+    venue: "2025 IEEE 17th International Conference on Computational Intelligence and Communication Networks (CICN)"
+    publisher: "IEEE"
+    location: "Goa, India"
     geo: IN
     date: "Dec 2025"
     year: 2025
-    summary: "Published in IEEE Xplore, pages 638-644."
+    pages: "638-644"
+    badge: "First author"
+    authors:
+      - { name: "Aniket Abhishek Soni", me: true }
+      - { name: "Milan Parikh" }
+      - { name: "Rashi Nimesh Kumar Dhenia" }
+      - { name: "Jubin Abhishek Soni" }
+      - { name: "Ayush Raj Jha" }
+      - { name: "Sneja Mitinbhai Shah" }
     evidence:
-      - { label: "DOI 10.1109/CICN67655.2025.11367872", url: "https://doi.org/10.1109/CICN67655.2025.11367872" }
-      - { label: "arXiv:2601.11647", url: "https://doi.org/10.48550/arXiv.2601.11647" }
-  - title: "Data Foundations for a Successful AI Strategy: A Blueprint for AI-Ready Enterprises"
+      - { label: "DOI 10.1109/CICN67655.2025.11367872", url: "https://doi.org/10.1109/CICN67655.2025.11367872", type: doi }
+      - { label: "arXiv:2601.11647", url: "https://doi.org/10.48550/arXiv.2601.11647", type: preprint }
+  - id: pub-dasa-2025
+    title: "Data Foundations for a Successful AI Strategy: A Blueprint for AI-Ready Enterprises"
     kind: "Conference"
+    status: published
     org: "International Conference on Decision Aid Sciences and Applications (DASA 2025)"
+    venue: "2025 International Conference on Decision Aid Sciences and Applications (DASA)"
+    publisher: "IEEE"
+    location: "Manama, Bahrain"
     geo: BH
-    location: "Bahrain"
     date: "Dec 1-2, 2025"
     year: 2025
-    summary: "Proceedings published in IEEE Xplore (May 2026)."
+    pages: "1-5"
+    authors:
+      - { name: "Rashi Nimesh Kumar Dhenia" }
+      - { name: "Sneja Mitinbhai Shah" }
+      - { name: "Ayush Raj Jha" }
+      - { name: "Milan Parikh" }
+      - { name: "Aniket Abhishek Soni", me: true }
     evidence:
-      - { label: "DOI 10.1109/DASA68193.2025.11498880", url: "https://doi.org/10.1109/DASA68193.2025.11498880" }
-      - { label: "TechRxiv preprint", url: "https://doi.org/10.36227/techrxiv.177126538.80978891/v1" }
-  - title: "Dynamic Context Tuning for Enhanced Multi-Turn Planning in Retrieval-Augmented Generation Systems"
+      - { label: "DOI 10.1109/DASA68193.2025.11498880", url: "https://doi.org/10.1109/DASA68193.2025.11498880", type: doi }
+      - { label: "TechRxiv", url: "https://doi.org/10.36227/techrxiv.177126538.80978891/v1", type: preprint }
+  # Author list from the final IEEE publication. The extended arXiv preprint
+  # lists only the first four authors; do not use it for this entry.
+  - id: pub-ice2cpt-2025
+    title: "Dynamic Context Tuning for Enhanced Multi-Turn Planning in Retrieval-Augmented Generation Systems"
     kind: "Conference"
+    status: published
     org: "IEEE ICE2CPT 2025 · NIT Jamshedpur"
+    venue: "2025 International Conference on Electrical, Electronics, and Computer Science with Advance Power Technologies - A Future Trends (ICE2CPT)"
+    publisher: "IEEE"
+    location: "NIT Jamshedpur, India"
     geo: IN
     date: "Oct 29-31, 2025"
     year: 2025
-    summary: "Published in IEEE Xplore. An extended preprint appears on arXiv as \"Dynamic Context Tuning for Retrieval-Augmented Generation: Enhancing Multi-Turn Planning and Tool Adaptation\"."
+    pages: "1-6"
+    authors:
+      - { name: "Jubin Abhishek Soni" }
+      - { name: "Amit Anand" }
+      - { name: "Rajesh Kumar Pandey" }
+      - { name: "Aniket Abhishek Soni", me: true }
+      - { name: "Akshay Mittal" }
+    note: "Author list as published by IEEE. The extended arXiv preprint (\"Dynamic Context Tuning for Retrieval-Augmented Generation: Enhancing Multi-Turn Planning and Tool Adaptation\") has a different title and lists four authors."
     evidence:
-      - { label: "DOI 10.1109/ICE2CPT66440.2025.11340514", url: "https://doi.org/10.1109/ICE2CPT66440.2025.11340514" }
-      - { label: "arXiv:2506.11092", url: "https://doi.org/10.48550/arXiv.2506.11092" }
-  - title: "Combining Threat Intelligence with IoT Scanning to Predict Cyber Attacks"
+      - { label: "DOI 10.1109/ICE2CPT66440.2025.11340514", url: "https://doi.org/10.1109/ICE2CPT66440.2025.11340514", type: doi }
+      - { label: "arXiv:2506.11092 (extended)", url: "https://doi.org/10.48550/arXiv.2506.11092", type: preprint }
+    related:
+      - { label: "Dataset (IEEE DataPort, in Original Contributions)", href: "#contrib-dct-dataset" }
+  - id: pub-aibthings-2025
+    title: "Combining Threat Intelligence with IoT Scanning to Predict Cyber Attacks"
     kind: "Conference"
+    status: published
     org: "3rd IEEE International Conference on AI, Blockchain and Internet of Things (AIBThings 2025)"
+    venue: "2025 3rd International Conference on Artificial Intelligence, Blockchain, and Internet of Things (AIBThings)"
+    publisher: "IEEE"
+    location: "Mt Pleasant, MI, USA"
     geo: US
     date: "Sep 2025"
     year: 2025
-    summary: "Proceedings published in IEEE Xplore (Dec 2025)."
+    pages: "1-6"
+    authors:
+      - { name: "Jubin Abhishek Soni" }
+      - { name: "Amit Anand" }
+      - { name: "Rajesh Kumar Pandey" }
+      - { name: "Aniket Abhishek Soni", me: true }
     evidence:
-      - { label: "DOI 10.1109/AIBThings66987.2025.11296194", url: "https://doi.org/10.1109/AIBThings66987.2025.11296194" }
-      - { label: "arXiv:2411.17931", url: "https://doi.org/10.48550/arXiv.2411.17931" }
-  - title: "Detection of Advance Malware Threats using Hybrid Deep Learning Model and Image Analysis"
+      - { label: "DOI 10.1109/AIBThings66987.2025.11296194", url: "https://doi.org/10.1109/AIBThings66987.2025.11296194", type: doi }
+      - { label: "arXiv:2411.17931", url: "https://doi.org/10.48550/arXiv.2411.17931", type: preprint }
+  - id: pub-ic3-2025
+    title: "Detection of Advance Malware Threats using Hybrid Deep Learning Model and Image Analysis"
     kind: "Conference"
+    status: published
     org: "International Conference on Contemporary Computing (IC3) · IEEE · JIIT Noida with University of Florida"
+    venue: "2025 Seventeenth International Conference on Contemporary Computing (IC3)"
+    publisher: "IEEE"
+    location: "Noida, India"
     geo: IN
     date: "Aug 7-9, 2025"
     year: 2025
-    evidence: [ { label: "DOI 10.1109/IC366947.2025.11290509", url: "https://doi.org/10.1109/IC366947.2025.11290509" } ]
-  - title: "Improving Speech Recognition Accuracy Using Custom Language Models with the Vosk Toolkit"
+    pages: "1-6"
+    authors:
+      - { name: "Sanjeev Kumar" }
+      - { name: "Amit Singh" }
+      - { name: "Aniket Abhishek Soni", me: true }
+    evidence: [ { label: "DOI 10.1109/IC366947.2025.11290509", url: "https://doi.org/10.1109/IC366947.2025.11290509", type: doi } ]
+  - id: pub-vosk-2025
+    title: "Improving Speech Recognition Accuracy Using Custom Language Models with the Vosk Toolkit"
     kind: "Preprint"
+    status: preprint
     org: "arXiv [cs.SD]"
+    publisher: "arXiv"
     geo: WW
-    role: "Sole author"
     date: "Mar 2025"
     year: 2025
-    evidence: [ { label: "arXiv:2503.21025", url: "https://arxiv.org/abs/2503.21025" } ]
+    badge: "Sole author"
+    authors:
+      - { name: "Aniket Abhishek Soni", me: true }
+    evidence: [ { label: "arXiv:2503.21025", url: "https://arxiv.org/abs/2503.21025", type: preprint } ]
 
 # ── 07 · Leading & Critical Role ─────────────────────────────────────
 roles:
