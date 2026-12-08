@@ -58,8 +58,7 @@ person:
     - { label: "VS Marketplace", url: "https://marketplace.visualstudio.com/publishers/AniketSoni" }
     - { label: "Wikidata", url: "https://www.wikidata.org/wiki/Q134969255" }
     - { label: "Open Library", url: "https://openlibrary.org/authors/OL16440533A/Aniket_Abhishek_Soni" }
-    # TODO (parked Dec 2026, add later): IEEE Xplore author profile. Uncomment to publish.
-    # - { label: "IEEE Xplore", url: "https://authorprofile.ieee.org/author/956510466179511" }
+    - { label: "IEEE Xplore", url: "https://authorprofile.ieee.org/author/956510466179511" }
 
 # ── Shared numbers ────────────────────────────────────────────────────
 # Single source of truth for every count shown on the homepage AND the
