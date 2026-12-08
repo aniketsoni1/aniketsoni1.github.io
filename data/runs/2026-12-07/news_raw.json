@@ -1,0 +1,819 @@
+{
+  "generated_at": "2026-12-08T03:03:39.690272+00:00",
+  "post_date": "2026-12-07",
+  "sources_checked": 48,
+  "candidates": 45,
+  "items": [
+    {
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "summary": "Abstract intersecting boxes",
+      "source_name": "Google AI (The Keyword)",
+      "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "published_at": "2026-12-07T18:00:00+00:00",
+      "category": "ai_model_companies",
+      "tags": [
+        "AI",
+        "Ai Model Companies"
+      ],
+      "confidence_score": 0.94,
+      "importance_score": 0.8623,
+      "source_type": "official_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
+    },
+    {
+      "title": "Ask (a Trailblazer’s) Slackbot",
+      "summary": "Advice for the agentic age from a columnist that always has the right context",
+      "source_name": "Salesforce News",
+      "source_url": "https://www.salesforce.com/news/stories/ask-slackbot-transition-to-slack-tips/",
+      "published_at": "2026-12-07T16:00:00+00:00",
+      "category": "enterprise_technology",
+      "tags": [
+        "AI Agents",
+        "Enterprise Technology"
+      ],
+      "confidence_score": 0.84,
+      "importance_score": 0.8539,
+      "source_type": "official_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.salesforce.com/?p=97522"
+    },
+    {
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "summary": "https://agus.red/writeups/tcp-port-hijack/",
+      "source_name": "Hacker News",
+      "source_url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "published_at": "2026-12-07T21:06:26+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.7,
+      "importance_score": 0.8452,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-50800677"
+    },
+    {
+      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://cohere.com/blog/transcribe-2",
+      "published_at": "2026-12-07T19:49:54+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.6845,
+      "importance_score": 0.8399,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-50799662"
+    },
+    {
+      "title": "Choosing a vendor-neutral AI coding harness",
+      "summary": "AI coding agents are quickly becoming part of the maintainer toolchain. For many developers, the question is no longer whether to use an agent, but which coding harness to choose. A coding harness connects an AI...",
+      "source_name": "CNCF",
+      "source_url": "https://www.cncf.io/blog/2026/12/07/choosing-a-vendor-neutral-ai-coding-harness/",
+      "published_at": "2026-12-07T12:30:00+00:00",
+      "category": "open_source_foundations",
+      "tags": [
+        "AI",
+        "AI Agents",
+        "Open Source Foundations"
+      ],
+      "confidence_score": 0.89,
+      "importance_score": 0.8393,
+      "source_type": "official_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.cncf.io/?p=178168"
+    },
+    {
+      "title": "Thank You HN: Six Years of Mathematics",
+      "summary": "Six years ago, the HN comment https://news.ycombinator.com/item?id=22407624 inspired me to sign up for a mathematics module at the Open University, Milton Keynes, United Kingdom. I had a full-time job and had been away from formal education for 15 years. I took up the study of mathematics as a…",
+      "source_name": "Hacker News",
+      "source_url": "https://news.ycombinator.com/item?id=50798828",
+      "published_at": "2026-12-07T18:46:09+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.7,
+      "importance_score": 0.8355,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-50798828"
+    },
+    {
+      "title": "They are vibecoding in the field",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+      "published_at": "2026-12-07T17:00:54+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.7,
+      "importance_score": 0.8281,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-50797510"
+    },
+    {
+      "title": "More room for your data and simpler application workflows in Redis 8.12",
+      "summary": "Redis 8.12 lets you fit larger audiences, leaderboards, and vector indexes into the memory you already have. Redis 8.12 delivers the following improvements: Compressed bitmaps delivered 5.4× the BITCOUNT throughput with 57% less server memory Comp...",
+      "source_name": "Redis Blog",
+      "source_url": "https://redis.io/blog/more-room-for-your-data-and-simpler-application-workflows-in-redis-812/",
+      "published_at": "2026-12-08T00:00:00+00:00",
+      "category": "databases",
+      "tags": [
+        "Vector Databases",
+        "Databases"
+      ],
+      "confidence_score": 0.82,
+      "importance_score": 0.8273,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://redis.io/blog/more-room-for-your-data-and-simpler-application-workflows-in-redis-812/"
+    },
+    {
+      "title": "Small acts of kindness matter more than you think (2023)",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+      "published_at": "2026-12-07T16:44:34+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.6965,
+      "importance_score": 0.827,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-50797321"
+    },
+    {
+      "title": "Simplify single sign-on to Amazon Redshift with trusted identity propagation for IAM federation",
+      "summary": "Amazon Redshift now supports single sign-on through your existing IAM federation (Okta, Microsoft Entra ID, Ping) using trusted identity propagation. Turn it on once in IAM, and each user signs in as themselves, with per-user auditing, automatic user creation, and group-based access, and no Amazon Redshift IAM Identity Center application to manage.",
+      "source_name": "AWS Big Data Blog",
+      "source_url": "https://aws.amazon.com/blogs/big-data/simplify-single-sign-on-to-amazon-redshift-with-trusted-identity-propagation-for-iam-federation/",
+      "published_at": "2026-12-07T23:52:44+00:00",
+      "category": "cloud_providers",
+      "tags": [
+        "Cloud Providers"
+      ],
+      "confidence_score": 0.92,
+      "importance_score": 0.8268,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "f7c568b15c46e303d2b08ff04b90493723a23530"
+    },
+    {
+      "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+      "summary": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt. Robotics working alongside people on factory floors are making everything from cars to supercomputers as safely and efficiently as possible. But […]",
+      "source_name": "NVIDIA Blog",
+      "source_url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+      "published_at": "2026-12-07T23:05:46+00:00",
+      "category": "enterprise_technology",
+      "tags": [
+        "GPUs",
+        "Enterprise Technology"
+      ],
+      "confidence_score": 0.89,
+      "importance_score": 0.8235,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://blogs.nvidia.com/?p=100509"
+    },
+    {
+      "title": "How enterprises are scaling agentic work with Gemini 4 Hydrogen and Neon on Google Cloud",
+      "summary": "Since launching Gemini 4 Hydrogen and Gemini 4 Neon on Google Cloud, forward-looking enterprises are moving fast to bring agents to production, with launch volume more than doubling what we saw for Gemini 3 Pro. 1 Today, we’ll share how you can make the most out of Hydrogen and Neon by showing real-world examples of how customers are already putting these models to work. Four ways customers are using Hydrogen and Neon 1. Running multi-step agents Enterprise agents have to…",
+      "source_name": "Google Cloud Blog",
+      "source_url": "https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-hydrogen-and-gemini-4-neon-on-google-cloud/",
+      "published_at": "2026-12-07T23:00:00+00:00",
+      "category": "cloud_providers",
+      "tags": [
+        "AI Agents",
+        "Cloud",
+        "Google Cloud",
+        "AI Models",
+        "Cloud Providers"
+      ],
+      "confidence_score": 0.94,
+      "importance_score": 0.8231,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-hydrogen-and-gemini-4-neon-on-google-cloud/"
+    },
+    {
+      "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+      "summary": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and adapt to tackle those challenges. The conference takes place through Saturday, Dec. 12, in Sydney, with satellite events in Atlanta […]",
+      "source_name": "NVIDIA Blog",
+      "source_url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+      "published_at": "2026-12-07T22:09:17+00:00",
+      "category": "enterprise_technology",
+      "tags": [
+        "Machine Learning",
+        "GPUs",
+        "AI Models",
+        "Research",
+        "Enterprise Technology"
+      ],
+      "confidence_score": 0.89,
+      "importance_score": 0.8196,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://blogs.nvidia.com/?p=100514"
+    },
+    {
+      "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+      "published_at": "2026-12-07T21:20:41+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.6365,
+      "importance_score": 0.8125,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-50800830"
+    },
+    {
+      "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://www.int08h.com/post/p-256-obituary/",
+      "published_at": "2026-12-07T13:02:00+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.7,
+      "importance_score": 0.8116,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-50794739"
+    },
+    {
+      "title": "Tesla and SpaceX end talks over merger",
+      "summary": "https://apnews.com/article/tesla-spacex-elon-musk-merger-ma-... https://www.wsj.com/livecoverage/stock-market-today-dow-sp-5...",
+      "source_name": "Hacker News",
+      "source_url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
+      "published_at": "2026-12-07T12:12:10+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.7,
+      "importance_score": 0.8081,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-50794287"
+    },
+    {
+      "title": "GitHub needs collective moderation primitives",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+      "published_at": "2026-12-07T16:54:26+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Developer Tools",
+        "Hacker News"
+      ],
+      "confidence_score": 0.6415,
+      "importance_score": 0.8064,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-50797440"
+    },
+    {
+      "title": "Critical Vulnerability Chain in TeamViewer Clients",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "published_at": "2026-12-07T11:35:17+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Security",
+        "Hacker News"
+      ],
+      "confidence_score": 0.7,
+      "importance_score": 0.8055,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-50793983"
+    },
+    {
+      "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+      "published_at": "2026-12-07T10:46:20+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.7,
+      "importance_score": 0.8021,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-50793627"
+    },
+    {
+      "title": "Lawmakers Probe Data Security at ID Verification Firms",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "published_at": "2026-12-07T15:19:41+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Security",
+        "Hacker News"
+      ],
+      "confidence_score": 0.6415,
+      "importance_score": 0.7998,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-50796259"
+    },
+    {
+      "title": "How to use Docker Sandboxes with Zed and Claude Code",
+      "summary": "Run Claude Code in Zed inside Docker Sandboxes. Connect the sandbox over ACP so the agent builds and runs containers in a microVM, away from your host Docker.",
+      "source_name": "Docker Blog",
+      "source_url": "https://www.docker.com/blog/docker-sandboxes-claude-code-in-zed/",
+      "published_at": "2026-12-07T17:09:52+00:00",
+      "category": "developer_platforms",
+      "tags": [
+        "AI Agents",
+        "Containers",
+        "Developer Platforms"
+      ],
+      "confidence_score": 0.87,
+      "importance_score": 0.7988,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.docker.com/?p=96627"
+    },
+    {
+      "title": "Automating CI/CD and AgentOps for BigQuery data agents",
+      "summary": "With Conversational Analytics in BigQuery generally available (GA), domain experts and analysts can build and publish no-code data agents in minutes. Putting those agents into production across an enterprise, however, requires more than manual console updates. In this post, we share a practical AgentOps blueprint for wrapping no-code BigQuery data agents in automated continuous integration and continuous delivery (CI/CD) pipelines — so you can version agent configurations in…",
+      "source_name": "Google Cloud Blog",
+      "source_url": "https://cloud.google.com/blog/products/data-analytics/how-to-build-cicd-pipelines-for-bigquery-data-agents/",
+      "published_at": "2026-12-07T17:00:00+00:00",
+      "category": "cloud_providers",
+      "tags": [
+        "AI Agents",
+        "Data Pipelines",
+        "Cloud Providers"
+      ],
+      "confidence_score": 0.94,
+      "importance_score": 0.7981,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://cloud.google.com/blog/products/data-analytics/how-to-build-cicd-pipelines-for-bigquery-data-agents/"
+    },
+    {
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "summary": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents, at one-third the cost appeared first on The GitHub Blog .",
+      "source_name": "The GitHub Blog",
+      "source_url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "published_at": "2026-12-07T16:54:29+00:00",
+      "category": "developer_platforms",
+      "tags": [
+        "AI Agents",
+        "Developer Tools",
+        "AI Models",
+        "Developer Platforms"
+      ],
+      "confidence_score": 0.92,
+      "importance_score": 0.7977,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://github.blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost"
+    },
+    {
+      "title": "Reduce Amazon EMR and Amazon MWAA debugging time with custom agent skills",
+      "summary": "Learn how to build custom AWS DevOps Agent skills for Amazon EMR and Amazon MWAA. Encode your team's failure patterns as SKILL.md decision trees, deploy them to your Agent Space, and validate them with induced failures. At ZS Associates, a custom Amazon MWAA skill cut root cause analysis time from about 2 hours to about 1.5 hours per incident.",
+      "source_name": "AWS Big Data Blog",
+      "source_url": "https://aws.amazon.com/blogs/big-data/reduce-amazon-emr-and-amazon-mwaa-debugging-time-with-custom-agent-skills/",
+      "published_at": "2026-12-07T16:46:38+00:00",
+      "category": "cloud_providers",
+      "tags": [
+        "AI Agents",
+        "AWS",
+        "Cloud Providers"
+      ],
+      "confidence_score": 0.92,
+      "importance_score": 0.7972,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "47729669c26dab7992f26451984a14db3c76a270"
+    },
+    {
+      "title": "Build cross-Region disaster recovery for private Amazon MQ for RabbitMQ",
+      "summary": "Set up cross-Region disaster recovery for private Amazon MQ for RabbitMQ brokers without public endpoints. This post walks through an active-passive architecture that uses Amazon MQ Private Networking, VPC Lattice, and AWS RAM with RabbitMQ federation and a message TTL policy to replicate messages across Regions over a private connection.",
+      "source_name": "AWS Big Data Blog",
+      "source_url": "https://aws.amazon.com/blogs/big-data/build-cross-region-disaster-recovery-for-private-amazon-mq-for-rabbitmq/",
+      "published_at": "2026-12-07T16:38:09+00:00",
+      "category": "cloud_providers",
+      "tags": [
+        "AWS",
+        "Cloud Providers"
+      ],
+      "confidence_score": 0.92,
+      "importance_score": 0.7966,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "80dd6bf41c3a8b28d23cf9e65d67841e33476fc1"
+    },
+    {
+      "title": "Compare data sharing consumer configurations with Amazon Redshift Test Drive",
+      "summary": "With Amazon Redshift data sharing, you can isolate a workload onto its own consumer warehouse, but sizing that consumer is guesswork. The new datashare mode in NodeConfigCompare, part of Amazon Redshift Test Drive, replays your real workload against multiple provisioned and serverless configurations and reports side-by-side benchmarks, with no production impact.",
+      "source_name": "AWS Big Data Blog",
+      "source_url": "https://aws.amazon.com/blogs/big-data/compare-data-sharing-consumer-configurations-with-amazon-redshift-test-drive/",
+      "published_at": "2026-12-07T16:37:24+00:00",
+      "category": "cloud_providers",
+      "tags": [
+        "Cloud Providers"
+      ],
+      "confidence_score": 0.92,
+      "importance_score": 0.7965,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "c191a947b1114bfc7407f1b55a905ffcfc528509"
+    },
+    {
+      "title": "Amazon’s central data team lowers Redshift costs, improves SLAs with RG",
+      "summary": "The Amazon BDT-Content team moved 14 production Amazon Redshift clusters from RA3 to the new Graviton-based RG nodes. With 30% fewer nodes, most jobs ran about 33% faster, and the team cut Amazon Redshift costs by 30%, with no query or endpoint changes. Here are their results and the lessons for planning your own RA3-to-RG upgrade.",
+      "source_name": "AWS Big Data Blog",
+      "source_url": "https://aws.amazon.com/blogs/big-data/amazons-central-data-team-lowers-redshift-costs-improves-slas-with-rg/",
+      "published_at": "2026-12-07T16:36:41+00:00",
+      "category": "cloud_providers",
+      "tags": [
+        "Cloud Providers"
+      ],
+      "confidence_score": 0.92,
+      "importance_score": 0.7965,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "dbbc69031e20dd9b1f11ec671743ba6823c7935b"
+    },
+    {
+      "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://defyallchallenges.com/",
+      "published_at": "2026-12-07T19:11:24+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.6335,
+      "importance_score": 0.7959,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-50799160"
+    },
+    {
+      "title": "4 Reliability Patterns for Production AI Applications",
+      "summary": "Reliability is a core requirement of production-grade applications. In modern AI applications, this means planning for failures you don’t control: a provider rate-limits you at peak traffic, an endpoint goes down, a model returns malformed output, or a response stalls halfway through. When one of these occurs, users should still see something useful rather than an error. Most reliability advice for AI applications is written with LLMs in mind. But production applications…",
+      "source_name": "MongoDB Blog",
+      "source_url": "https://www.mongodb.com/company/blog/technical/4-reliability-patterns-production-ai-applications",
+      "published_at": "2026-12-07T15:00:02+00:00",
+      "category": "databases",
+      "tags": [
+        "AI",
+        "LLMs",
+        "AI Models",
+        "Databases"
+      ],
+      "confidence_score": 0.82,
+      "importance_score": 0.7898,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.mongodb.com/company/blog/technical/4-reliability-patterns-production-ai-applications"
+    },
+    {
+      "title": "Nvidia’s Top Lawyer Says He Wonders if Affair Colored Jensen Huang’s Decisions",
+      "summary": "Tim Teter, Nvidia’s general counsel, told lawmakers he was no longer sure of Mr. Huang’s motivations after the C.E.O. admitted to an affair with a woman linked to Chinese intelligence.",
+      "source_name": "The New York Times - Technology",
+      "source_url": "https://www.nytimes.com/2026/12/07/technology/tim-teter-nvidia-lawyer-testimony.html",
+      "published_at": "2026-12-08T01:53:29+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "GPUs",
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.84,
+      "importance_score": 0.7551,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.nytimes.com/2026/12/07/technology/tim-teter-nvidia-lawyer-testimony.html"
+    },
+    {
+      "title": "What smart people are saying about Zohran Mamdani's 'tax the rich' rally",
+      "summary": "New York City Mayor Zohran Mamdani is set to host a \"Tax the Rich to Cut Our Costs\" rally on Tuesday evening at Brooklyn's Kings Theatre.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/mamdani-tax-the-rich-rally-smart-people-reactions-2026-12",
+      "published_at": "2026-12-08T01:08:16+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.752,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/mamdani-tax-the-rich-rally-smart-people-reactions-2026-12"
+    },
+    {
+      "title": "Meta Ends Confidentiality Agreements for Data Center Projects",
+      "summary": "Meta is joining Amazon and Microsoft in abandoning the nondisclosure agreements, as the companies face a backlash over the A.I. computing sites.",
+      "source_name": "The New York Times - Technology",
+      "source_url": "https://www.nytimes.com/2026/12/07/technology/meta-data-center-nda.html",
+      "published_at": "2026-12-08T01:06:58+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.84,
+      "importance_score": 0.7519,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.nytimes.com/2026/12/07/technology/meta-data-center-nda.html"
+    },
+    {
+      "title": "How China Exploited a Loophole to Gain Access to Nvidia Chips and American Money",
+      "summary": "Dozens of data center projects in Southeast Asia have deep ties to China, including many backed by billions in American investment, a Times analysis found.",
+      "source_name": "The New York Times - Technology",
+      "source_url": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html",
+      "published_at": "2026-12-08T00:29:11+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "GPUs",
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.84,
+      "importance_score": 0.7493,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html"
+    },
+    {
+      "title": "Jensen Huang and Nvidia’s Top Lawyer Can’t Get Their Stories Straight",
+      "summary": "In congressional testimony released Monday, Tim Teter offered a more cautious account than Jensen Huang of Nvidia’s efforts to comply with US export controls.",
+      "source_name": "Wired",
+      "source_url": "https://www.wired.com/story/jensen-huang-and-nvidias-top-lawyer-cant-get-their-stories-straight/",
+      "published_at": "2026-12-08T00:15:08+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "GPUs",
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.82,
+      "importance_score": 0.7483,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "6b172d8cc2fbefd0d5076f6a"
+    },
+    {
+      "title": "Here’s the latest.",
+      "summary": "",
+      "source_name": "The New York Times - Technology",
+      "source_url": "https://www.nytimes.com/live/2026/12/07/technology/nvidia-teter-jensen-huang/heres-the-latest",
+      "published_at": "2026-12-08T00:06:47+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.82,
+      "importance_score": 0.7477,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.nytimes.com/live/2026/12/07/technology/nvidia-teter-jensen-huang/heres-the-latest"
+    },
+    {
+      "title": "John Walsh spent 40 years climbing the ladder at Accenture. An 'undisclosed relationship' got him fired.",
+      "summary": "Walsh spent 40 years at Accenture before being fired. The firm said he'd violated policy by having an undisclosed relationship with a colleague.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/john-walsh-accenture-americas-ceo-career-fired-2026-12",
+      "published_at": "2026-12-07T23:59:02+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7472,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/john-walsh-accenture-americas-ceo-career-fired-2026-12"
+    },
+    {
+      "title": "Claude likes to silently change your contracts",
+      "summary": "When asked to write legalese, Anthropic's models are more likely to treat a spec as a mere starting point",
+      "source_name": "The Register",
+      "source_url": "https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165",
+      "published_at": "2026-12-07T23:52:05+00:00",
+      "category": "enterprise_technology",
+      "tags": [
+        "AI Models",
+        "Enterprise Technology"
+      ],
+      "confidence_score": 0.82,
+      "importance_score": 0.7467,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.theregister.com/a/5315165"
+    },
+    {
+      "title": "Tesla and SpaceX End Merger Talks as Companies Disgree on Valuation",
+      "summary": "The deal would have consolidated Elon Musk’s business empire, but the companies could not agree on terms, according to filings.",
+      "source_name": "The New York Times - Technology",
+      "source_url": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html",
+      "published_at": "2026-12-07T23:32:54+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.84,
+      "importance_score": 0.7454,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html"
+    },
+    {
+      "title": "Harness Adapters for All, Now!",
+      "summary": "",
+      "source_name": "Hugging Face",
+      "source_url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "category": "ai_model_companies",
+      "tags": [
+        "Ai Model Companies"
+      ],
+      "confidence_score": 0.88,
+      "importance_score": 0.7273,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://huggingface.co/blog/harness-adapters-for-all"
+    },
+    {
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. But last week, it seemed to be all anyone…",
+      "source_name": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "published_at": "2026-12-07T18:28:21+00:00",
+      "category": "research_feeds",
+      "tags": [
+        "AI",
+        "Research Feeds"
+      ],
+      "confidence_score": 0.89,
+      "importance_score": 0.7242,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.technologyreview.com/?p=1151431"
+    },
+    {
+      "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+      "summary": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the last.\" According to CrowdStrike Counter Adversary Operations (CAO), the \"human guided agentic attack\" took place between October 4 and 9, 2026, and involved the attacker compromising the Apereo",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+      "published_at": "2026-12-07T17:50:04+00:00",
+      "category": "cybersecurity",
+      "tags": [
+        "AI",
+        "LLMs",
+        "AI Agents",
+        "AI Models",
+        "Cybersecurity"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7216,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html"
+    },
+    {
+      "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+      "summary": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All feature in this week's security news. What's worth paying attention to is how little some of these attacks need from the victim. Even the software we use to get",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+      "published_at": "2026-12-07T16:12:42+00:00",
+      "category": "cybersecurity",
+      "tags": [
+        "AI",
+        "Security",
+        "Cybersecurity"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7148,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html"
+    },
+    {
+      "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+      "summary": "arXiv:2612.06323v1 Announce Type: new Abstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts through life events rather than explicit declarations. Whether a preference revision successfully registers with the assistant is therefore a property of the coupled interaction system rather than a capability of the model in isolation. We introduce a novel diagnostic framework…",
+      "source_name": "arXiv cs.AI",
+      "source_url": "https://arxiv.org/abs/2612.06323",
+      "published_at": "2026-12-07T05:00:00+00:00",
+      "category": "research_feeds",
+      "tags": [
+        "LLMs",
+        "AI Agents",
+        "AI Models",
+        "Research",
+        "Research Feeds"
+      ],
+      "confidence_score": 0.84,
+      "importance_score": 0.7081,
+      "source_type": "research",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "oai:arXiv.org:2612.06323v1"
+    },
+    {
+      "title": "The Brain Prompt",
+      "summary": "Plus: China Now Distills Gemini, Grok Still Waits in Line",
+      "source_name": "AI Secret",
+      "source_url": "https://aisecret.us/the-brain-prompt/",
+      "published_at": "2026-12-07T13:30:58+00:00",
+      "category": "ai_newsletters",
+      "tags": [
+        "Ai Newsletters"
+      ],
+      "confidence_score": 0.64,
+      "importance_score": 0.7036,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "6b1246157aa0157178b785c0"
+    },
+    {
+      "title": "Ex-Anthropic engineer's design tool goes viral",
+      "summary": "Ex-Anthropic engineer's design tool goes viral Superhuman AI",
+      "source_name": "Superhuman (Zain Kahn)",
+      "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02VXJvdV84YW1sMmRhdXpzTWJzampjOTZSaHdxcGNKbDJIeW1rNDNiR2lISHFvT3pSNFRFaWxUU3VjbDlrWUhfdl80cFZxeWF0cVBVSzVfcG14aXk0STdWTC11NDdjRjRFWW5DUmJXRzlVSEt6UlBOQk53TVVLV00?oc=5",
+      "published_at": "2026-12-07T12:26:46+00:00",
+      "category": "ai_newsletters",
+      "tags": [
+        "AI",
+        "Ai Newsletters"
+      ],
+      "confidence_score": 0.64,
+      "importance_score": 0.6991,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "CBMif0FVX3lxTE02VXJvdV84YW1sMmRhdXpzTWJzampjOTZSaHdxcGNKbDJIeW1rNDNiR2lISHFvT3pSNFRFaWxUU3VjbDlrWUhfdl80cFZxeWF0cVBVSzVfcG14aXk0STdWTC11NDdjRjRFWW5DUmJXRzlVSEt6UlBOQk53TVVLV00"
+    }
+  ]
+}
