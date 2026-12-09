@@ -494,6 +494,8 @@ i[class^="m-"] { display: inline-block; flex: none; width: 9px; height: 9px; bor
 .pf-xrefs a { font-size: .8rem; color: var(--lime); text-decoration: none; border-bottom: 1px dotted var(--lime-line); }
 .pf-xrefs a:hover, .pf-xrefs a:focus-visible { border-bottom-style: solid; border-color: var(--lime); outline: none; }
 .pf-card:target { outline: 2px solid var(--lime); outline-offset: 3px; }
+/* Deep links (/profile/#pub-...) land below the fixed nav + sticky search bar (about 136px). */
+.pf-card[id] { scroll-margin-top: 9.5rem; }
 
 @media print {
   /* Paper is white in every theme: use the light-mode status colors. */
