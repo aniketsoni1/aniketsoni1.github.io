@@ -1,0 +1,204 @@
+{%- comment -%}
+  Peer Review Activities dashboard, shown inside the Judging section of /profile/.
+  Every figure comes from _includes/peer-review-metrics.html (pr_* variables),
+  computed from site.data.profile.peer_review. Without JavaScript every row and
+  record is visible and the controls stay hidden; assets/js/peer-review.js adds
+  the top-10 view, sorting and filters and keeps the profile search working.
+  Aggregate counts only: nothing here identifies a reviewed manuscript.
+{%- endcomment -%}
+{%- assign pr_R = site.data.profile.peer_review -%}
+{%- assign pr_top = 10 -%}
+{%- capture pr_words %}zero,one,two,three,four,five,six,seven,eight,nine{% endcapture %}{% assign pr_words = pr_words | split: "," -%}
+<div class="pr-dash" id="peer-review" data-cat="judging">
+  <div class="pr-head">
+    <h3 class="pf-h3">Peer review activities</h3>
+    <span class="pr-asof">Reconciled {{ pr_R.as_of | date: "%B %-d, %Y" }}</span>
+  </div>
+  <p class="pr-lede">Completed manuscript reviews for international conferences, and open reviews of preprints. Every review counted here is backed by a review-system confirmation, a reviewer certificate, an organizer's statement or a public review record.</p>
+
+  {%- comment -%} 1 · Summary {%- endcomment %}
+  <div class="pr-summary">
+    <div class="pr-stat pr-stat--lead">
+      <span class="pr-stat-v">{{ pr_total }}</span>
+      <span class="pr-stat-l">Completed peer reviews</span>
+      <span class="pr-stat-sub"><b>{{ pr_conf }}</b> conference paper reviews <span class="pr-plus" aria-hidden="true">+</span> <b>{{ pr_open }}</b> open preprint reviews</span>
+    </div>
+    <div class="pr-stat"><span class="pr-stat-v">{{ pr_series_n }}</span><span class="pr-stat-l">Conference series</span><span class="pr-stat-note">Distinct recurring conferences</span></div>
+    <div class="pr-stat"><span class="pr-stat-v">{{ pr_editions_n }}</span><span class="pr-stat-l">Conference editions</span><span class="pr-stat-note">{{ pr_ed_years | last }}-{{ pr_ed_years | first }} editions</span></div>
+    <div class="pr-stat"><span class="pr-stat-v">{{ pr_country_n }}</span><span class="pr-stat-l">Countries</span><span class="pr-stat-note">Where the conferences are held</span></div>
+  </div>
+  {%- if pr_works != pr_total %}
+  {%- assign pr_mw = pr_words[pr_open_multi] | default: pr_open_multi %}
+  <p class="pr-foot">The {{ pr_total }} completed review records correspond to {{ pr_works }} unique reviewed works, because {{ pr_mw }} separately credited {{ pr_R.open_reviews.platform }} reports relate to {% if pr_open_multi_w == 1 %}the same preprint{% else %}{{ pr_open_multi_w }} preprints{% endif %}. <a href="#pr-method">How these numbers are calculated</a></p>
+  {%- endif %}
+
+  {%- comment -%} 2 · By completion year and by host country {%- endcomment %}
+  <div class="pr-grid2">
+    <figure class="pr-panel pr-years">
+      <figcaption class="pr-panel-h">Reviews by year completed</figcaption>
+      <ul class="pr-years-list">
+        {%- for pr_row in pr_year_rows %}{% assign pr_yp = pr_row | split: "|" %}
+        {%- assign pr_c = pr_yp[1] | plus: 0 %}{% assign pr_o = pr_yp[2] | plus: 0 %}
+        <li>
+          <span class="pr-y">{{ pr_yp[0] }}</span>
+          <span class="pr-ytrack" aria-hidden="true">
+            {%- if pr_c > 0 %}<span class="pr-seg pr-seg-conf" style="width:{{ pr_c | times: 100.0 | divided_by: pr_year_peak | round: 2 }}%"><span>{{ pr_c }}</span></span>{% endif -%}
+            {%- if pr_o > 0 %}<span class="pr-seg pr-seg-open" style="width:{{ pr_o | times: 100.0 | divided_by: pr_year_peak | round: 2 }}%"><span>{{ pr_o }}</span></span>{% endif -%}
+          </span>
+          <span class="pr-yt"><b>{{ pr_yp[3] }}</b><small>{{ pr_c }} conference{% if pr_o > 0 %} · {{ pr_o }} open preprint{% endif %}</small></span>
+        </li>
+        {%- endfor %}
+      </ul>
+      <p class="pr-legend"><span><i class="pr-swatch pr-swatch-conf"></i>Conference paper reviews</span><span><i class="pr-swatch pr-swatch-open"></i>Open preprint reviews</span></p>
+      <p class="pr-note">Counted by the year each review was submitted, which can precede the conference itself{% if pr_early > 0 %}: {{ pr_early }} of the {{ pr_conf }} conference reviews were completed in the year before their edition took place{% endif %}.</p>
+    </figure>
+
+    <figure class="pr-panel pr-geo">
+      <figcaption class="pr-panel-h">Conference reviews by host country <span>{{ pr_country_n }} countries</span></figcaption>
+      <ul class="pr-geo-list">
+        {%- for pr_row in pr_geo_rows %}{% assign pr_gp = pr_row | split: "|" %}{% assign pr_gn = pr_gp[3] | plus: 0 %}
+        <li><span class="pr-geo-c">{{ pr_gp[1] }}</span><span class="pr-geo-bar" aria-hidden="true"><span style="width:{{ pr_gn | times: 100.0 | divided_by: pr_geo_max | round: 2 }}%"></span></span><b>{{ pr_gn }}</b></li>
+        {%- endfor %}
+      </ul>
+      <p class="pr-note">Country where each conference took place. Reviewing is done remotely through the conferences' review systems.</p>
+    </figure>
+  </div>
+
+  {%- comment -%} 3 · Conference table: one row per series, edition-level counts inside {%- endcomment %}
+  {%- assign pr_ieee_org = pr_R.series | where_exp: "pr_v", "pr_v.ieee.role == 'organizer'" -%}
+  {%- assign pr_ieee_coorg = pr_R.series | where_exp: "pr_v", "pr_v.ieee.role == 'co_organizer'" -%}
+  {%- assign pr_ieee_co = pr_R.series | where_exp: "pr_v", "pr_v.ieee.role == 'co_sponsor'" -%}
+  {%- assign pr_proc = pr_eds | where_exp: "pr_v", "pr_v.proceedings" %}
+  <section class="pr-panel pr-confs" aria-labelledby="pr-confs-h">
+    <h4 id="pr-confs-h" class="pr-panel-h">Conference paper reviews by conference <span>{{ pr_series_n }} series · {{ pr_editions_n }} editions · {{ pr_conf }} reviews</span></h4>
+    <div class="pr-tools" hidden>
+      <div class="pr-sort" role="group" aria-label="Sort conferences">
+        <span class="pr-tools-l">Sort</span>
+        <button type="button" data-sort="reviews" aria-pressed="true">Most reviews</button>
+        <button type="button" data-sort="edition" aria-pressed="false">Latest edition</button>
+        <button type="button" data-sort="country" aria-pressed="false">Country</button>
+        <button type="button" data-sort="name" aria-pressed="false">A-Z</button>
+      </div>
+      <div class="pr-filters">
+        <label><span class="pr-tools-l">Completed</span>
+          <select data-filter="done"><option value="">All years</option>{% for pr_y in pr_years reversed %}<option value="{{ pr_y }}">{{ pr_y }}</option>{% endfor %}</select></label>
+        <label><span class="pr-tools-l">Edition</span>
+          <select data-filter="edition"><option value="">All editions</option>{% for pr_y in pr_ed_years %}<option value="{{ pr_y }}">{{ pr_y }}</option>{% endfor %}</select></label>
+        <label><span class="pr-tools-l">Country</span>
+          <select data-filter="country"><option value="">All countries</option>{% for pr_row in pr_geo_rows %}{% assign pr_gp = pr_row | split: "|" %}<option value="{{ pr_gp[2] }}">{{ pr_gp[1] }} ({{ pr_gp[3] }})</option>{% endfor %}</select></label>
+        <button type="button" class="pr-reset" hidden>Clear filters</button>
+      </div>
+    </div>
+    <p class="pr-status" role="status" aria-live="polite"></p>
+    <div class="pr-table-wrap">
+      <table class="pr-table" id="pr-table" data-top="{{ pr_top }}">
+        <caption class="pf-visually-hidden">Completed conference paper reviews by conference series, with the number of reviews for each edition</caption>
+        <thead><tr><th scope="col">Conference</th><th scope="col">Editions · reviews</th><th scope="col">Host country</th><th scope="col" class="pr-num">Reviews</th></tr></thead>
+        <tbody>
+        {%- for pr_row in pr_series_rows %}{% assign pr_sp = pr_row | split: "|" %}{% assign pr_sid = pr_sp[2] %}
+          {%- assign pr_s = pr_R.series | where: "id", pr_sid | first -%}
+          {%- assign pr_se = pr_eds | where: "series", pr_sid | sort: "edition" | reverse -%}
+          {%- assign pr_latest = pr_se | map: "edition" | first -%}
+          {%- assign pr_scodes = pr_se | map: "geo" | uniq -%}
+          {%- assign pr_c0 = pr_scodes | first %}{% assign pr_cname = site.data.geo[pr_c0].n %}
+          <tr id="pr-{{ pr_sid }}" class="pf-searchable{% if forloop.index > pr_top %} is-extra{% endif %}" data-n="{{ pr_sp[3] }}" data-latest="{{ pr_latest }}" data-cname="{{ pr_cname }}" data-name="{{ pr_sp[1] }}">
+            <th scope="row" class="pr-conf">
+              <span class="pr-acr">{{ pr_s.acronym }}</span>
+              {%- if pr_s.ieee %} <span class="pr-ieee is-{{ pr_s.ieee.role }}">{% case pr_s.ieee.role %}{% when 'organizer' %}IEEE organized{% when 'co_organizer' %}IEEE co-organized{% else %}IEEE co-sponsored{% endcase %}</span>{% endif %}
+              <span class="pr-cname">{{ pr_s.name }}</span>
+              {%- if pr_s.ieee %}
+              <a class="pr-ieee-src" href="{{ pr_s.ieee.url }}" rel="noopener" target="_blank">{{ pr_s.ieee.text }}&nbsp;<span aria-hidden="true">↗</span></a>
+              {%- endif %}
+            </th>
+            <td class="pr-eds">
+              <ul>
+              {%- for pr_e in pr_se %}
+                {%- assign pr_en = 0 %}{% assign pr_dd = "" %}{% assign pr_off = false -%}
+                {%- for pr_p in pr_e.completed %}{% assign pr_en = pr_en | plus: pr_p[1] %}{% capture pr_dd %}{{ pr_dd }}{{ pr_p[0] }}:{{ pr_p[1] }} {% endcapture %}{% if pr_p[0] != pr_e.edition %}{% assign pr_off = true %}{% endif %}{% endfor %}
+                <li data-ed="{{ pr_e.edition }}" data-geo="{{ pr_e.geo }}" data-done="{{ pr_dd | strip }}">
+                  {%- if pr_e.link %}<a class="pr-ed" href="{{ pr_e.link }}" rel="noopener" target="_blank" title="{{ pr_s.acronym }} {{ pr_e.edition }}: conference site or public record">{{ pr_e.edition }}<span aria-hidden="true">&nbsp;↗</span></a>{% else %}<span class="pr-ed">{{ pr_e.edition }}</span>{% endif %}
+                  <span class="pr-ed-c"><b class="pr-ed-n">{{ pr_en }}</b> review{% if pr_en != 1 %}s{% endif %}</span>
+                  {%- if pr_off %}<small class="pr-ed-done">completed {% for pr_p in pr_e.completed %}{{ pr_p[0] }}{% if pr_e.completed.size > 1 %} ({{ pr_p[1] }}){% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</small>{% endif %}
+                  {%- if pr_e.proceedings %}<a class="pr-proc" href="{{ pr_e.proceedings.url }}" rel="noopener" target="_blank" title="{{ pr_e.proceedings.ref }}">IEEE proceedings<span aria-hidden="true">&nbsp;↗</span></a>{% endif %}
+                </li>
+              {%- endfor %}
+              </ul>
+            </td>
+            <td class="pr-loc">
+              {%- for pr_code in pr_scodes %}{% assign pr_cn = site.data.geo[pr_code].n %}{% assign pr_cut = ", " | append: pr_cn %}
+              {%- assign pr_cities = "" %}{% for pr_e in pr_se %}{% if pr_e.geo == pr_code %}{% assign pr_city = pr_e.where | remove: pr_cut %}{% unless pr_cities contains pr_city %}{% if pr_cities != "" %}{% assign pr_cities = pr_cities | append: " · " %}{% endif %}{% assign pr_cities = pr_cities | append: pr_city %}{% endunless %}{% endif %}{% endfor %}
+              <span class="pr-cty">{{ pr_cn }}<small>{{ pr_cities }}</small></span>
+              {%- endfor %}
+            </td>
+            <td class="pr-num"><span class="pr-n">{{ pr_sp[3] }}</span></td>
+          </tr>
+        {%- endfor %}
+        </tbody>
+      </table>
+    </div>
+    <button type="button" class="pr-more" aria-controls="pr-table" aria-expanded="false" data-more="Show all {{ pr_series_n }} conference series" data-less="Show the top {{ pr_top }} only" hidden>Show all {{ pr_series_n }} conference series</button>
+    <ul class="pr-key" aria-label="IEEE relationship key">
+      <li><span class="pr-ieee is-organizer">IEEE organized</span> The conference of an IEEE unit, which organizes or sponsors it ({{ pr_ieee_org.size }} series).</li>
+      <li><span class="pr-ieee is-co_organizer">IEEE co-organized</span> Another institution's conference, organized together with an IEEE unit ({{ pr_ieee_coorg.size }} series).</li>
+      <li><span class="pr-ieee is-co_sponsor">IEEE co-sponsored</span> An IEEE unit co-sponsors it, as the organizer states it ({{ pr_ieee_co.size }} series).</li>
+      <li><span class="pr-proc">IEEE proceedings</span> That edition's proceedings are published by IEEE ({{ pr_proc.size }} editions).</li>
+    </ul>
+    <p class="pr-note">Each IEEE relationship links to the page that states it. Edition years link to the conference site or a public record of that edition.</p>
+  </section>
+
+  {%- comment -%} 4 · Open preprint reviews {%- endcomment %}
+  {%- if pr_open > 0 %}
+  {%- assign pr_oi = pr_recs | where: "type", "individual" -%}
+  {%- assign pr_oc = pr_recs | where: "type", "collaborative" -%}
+  {%- assign pr_oiw = pr_oi | map: "work" | uniq -%}
+  {%- assign pr_ocw = pr_oc | map: "work" | uniq %}
+  <section class="pr-panel pr-open" aria-labelledby="pr-open-h">
+    <h4 id="pr-open-h" class="pr-panel-h">Open preprint reviews · {{ pr_R.open_reviews.platform }} <a href="{{ pr_R.open_reviews.profile }}" rel="noopener" target="_blank">Public reviewer profile&nbsp;<span aria-hidden="true">↗</span></a></h4>
+    <p class="pr-open-sum"><span><b>{{ pr_open }}</b> completed review records</span><span><b>{{ pr_open_works }}</b> unique preprints</span></p>
+    <div class="pr-open-cols">
+      {%- if pr_oi.size > 0 %}
+      <div class="pr-open-col">
+        <h5>Individual reviews <span>{{ pr_oi.size }} record{% if pr_oi.size != 1 %}s{% endif %} · {{ pr_oiw.size }} preprint{% if pr_oiw.size != 1 %}s{% endif %}</span></h5>
+        <ul>
+          {%- for pr_r in pr_oi %}
+          <li class="pf-searchable"><a href="{{ pr_r.url }}" rel="noopener" target="_blank">{{ pr_r.title }}&nbsp;<span aria-hidden="true">↗</span></a><span class="pr-date">{{ pr_r.date | date: "%b %-d, %Y" }}</span></li>
+          {%- endfor %}
+        </ul>
+      </div>
+      {%- endif %}
+      {%- if pr_oc.size > 0 %}
+      <div class="pr-open-col">
+        <h5>Collaborative live reviews <span>{{ pr_oc.size }} record{% if pr_oc.size != 1 %}s{% endif %} · {{ pr_ocw.size }} preprint{% if pr_ocw.size != 1 %}s{% endif %}</span></h5>
+        <ul>
+          {%- for pr_r in pr_oc %}
+          <li class="pf-searchable"><a href="{{ pr_r.url }}" rel="noopener" target="_blank">{{ pr_r.title }}&nbsp;<span aria-hidden="true">↗</span></a><span class="pr-date">{{ pr_r.date | date: "%b %-d, %Y" }}</span></li>
+          {%- endfor %}
+        </ul>
+      </div>
+      {%- endif %}
+    </div>
+    <p class="pr-note">Each review is published with its own DOI. Counted only when the published review lists him as an author; live-review discussions without author credit are not counted.</p>
+  </section>
+  {%- endif %}
+
+  {%- comment -%} 5 · Method {%- endcomment %}
+  <details class="pf-evidence pr-method" id="pr-method">
+    <summary>How these numbers are calculated</summary>
+    <dl class="pr-method-list">
+      <dt>What counts as a completed review</dt>
+      <dd>One submitted review of one manuscript, confirmed by the conference's review system, a reviewer certificate, an organizer's written statement or a public review record. Invitations, assigned papers without a submitted review, reviewer-pool sign-ups and technical program committee appointments are not counted; committee service is listed with the judging roles above.</dd>
+      <dt>Duplicate evidence</dt>
+      <dd>A confirmation and a certificate for the same review count once, and repeated confirmations of an edited review count once. A second review of the same manuscript counts only when it was a separate assignment or was published as a separate record. Where an organizer's statement lists more reviews than the confirmations on file, the organizer's figure is used; a certificate without a number counts as one.</dd>
+      <dt>Review records and unique works</dt>
+      <dd>Each conference review covers a different manuscript. On {{ pr_R.open_reviews.platform }}, {{ pr_open }} credited reports cover {{ pr_open_works }} preprints, so the {{ pr_total }} review records correspond to {{ pr_works }} unique reviewed works.</dd>
+      <dt>Conference series and editions</dt>
+      <dd>A series is the recurring conference, such as IEEE PuneCon; an edition is one year's meeting, such as PuneCon 2025 or PuneCon 2026. The {{ pr_conf }} conference reviews span {{ pr_series_n }} series and {{ pr_editions_n }} editions.</dd>
+      <dt>Edition year and completion year</dt>
+      <dd>Reviews are dated by the year they were submitted. Program committees review a year ahead of some meetings, so a 2026 or 2027 edition can appear under the previous year{% if pr_early > 0 %} ({{ pr_early }} reviews){% endif %}.</dd>
+      <dt>Conference paper reviews and open preprint reviews</dt>
+      <dd>Conference paper reviews are confidential evaluations of submissions for a conference's program. Open preprint reviews are signed, public reviews of preprints, published on {{ pr_R.open_reviews.platform }} with a DOI.</dd>
+      <dt>Coverage and confidentiality</dt>
+      <dd>The inventory counts only reviews whose completion is documented, so it is not exhaustive: reviews without a confirmation on file are left out. Titles, authors and content of the reviewed manuscripts are confidential and are not published. Inventory last reconciled on {{ pr_R.as_of | date: "%B %-d, %Y" }}.</dd>
+    </dl>
+  </details>
+</div>

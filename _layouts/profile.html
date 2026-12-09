@@ -159,11 +159,14 @@
     {%- assign pub_conf_x = pub_conf_pub | where: "publisher", "IEEE" -%}
     {%- assign pub_conf_other = pub_conf_pub.size | minus: pub_conf_x.size -%}
     {%- assign pub_conf_pres = pub_conf | where: "status", "presented" -%}
+    {%- comment -%} Peer-review figures (pr_*), computed once from `peer_review` and reused by the
+        metric strip, overview tile, timeline, map and the Peer Review dashboard. {%- endcomment -%}
+    {%- include peer-review-metrics.html -%}
 
     <!-- ══ Research metrics ══ -->
     <section class="pf-metrics" aria-label="Research metrics">
       {%- for m in P.metrics.items %}
-      <div class="pf-metric"><span class="pf-metric-v">{% if m.stat %}{{ P.stats[m.stat] }}{% elsif m.calc == 'conference_papers' %}{{ pub_conf_x.size }} + {{ pub_conf_pres.size }}{% else %}{{ m.value }}{% endif %}</span><span class="pf-metric-l">{{ m.label }}</span></div>
+      <div class="pf-metric"><span class="pf-metric-v">{% if m.stat %}{{ P.stats[m.stat] }}{% elsif m.calc == 'conference_papers' %}{{ pub_conf_x.size }} + {{ pub_conf_pres.size }}{% elsif m.calc == 'peer_reviews' %}{{ pr_total }}{% else %}{{ m.value }}{% endif %}</span><span class="pf-metric-l">{{ m.label }}</span></div>
       {%- endfor %}
     </section>
 
@@ -231,7 +234,7 @@
           {%- if s.blurb %}<span class="pf-ov-blurb">{{ s.blurb }}</span>{% endif %}
           <span class="pf-ov-foot">
             <span class="pf-ov-count">{{ n }} <small>{{ s.unit | default: 'items' }}</small></span>
-            {%- if s.key == 'judging' %}<span class="pf-ov-extra">{{ P.stats.judging_appointments }} appointments · {{ P.stats.peer_reviews }} peer reviews</span>{% endif %}
+            {%- if s.key == 'judging' %}<span class="pf-ov-extra">{{ P.stats.judging_appointments }} appointments · {{ pr_total }} peer reviews</span>{% endif %}
             {%- if s.key == 'publications' %}<span class="pf-ov-extra">{{ pub_conf_x.size }} in IEEE Xplore · {{ pub_conf_pres.size }} presented</span>{% endif %}
           </span>
         </a>
@@ -284,7 +287,7 @@
         <div><span>{{ grand }}</span><small>Dated milestones</small></div>
         <div><span>{{ active }}</span><small>Active years</small></div>
         <div><span>{{ P.judging.size }}</span><small>Judging programs</small></div>
-        <div><span>{{ P.peer_review.total }}</span><small>Peer reviews</small></div>
+        <div><span>{{ pr_total }}</span><small>Peer reviews</small></div>
       </div>
 
       <!-- Activity by year, stacked by category -->
@@ -322,7 +325,7 @@
       <h3 class="pf-h3">Career progression</h3>
       <ol class="pf-phases">
         {%- for ph in P.career_phases %}
-        <li><span class="pf-phase-span">{{ ph.span }}</span><strong>{{ ph.label }}</strong><span>{{ ph.summary }}</span></li>
+        <li><span class="pf-phase-span">{{ ph.span }}</span><strong>{{ ph.label }}</strong><span>{{ ph.summary | replace: "[peer_reviews]", pr_total }}</span></li>
         {%- endfor %}
       </ol>
 
@@ -344,8 +347,11 @@
               <span class="pf-tl-bar" aria-hidden="true"><span style="width:{{ c | times: 100 | divided_by: peak }}%"></span></span>
               <span class="pf-tl-c">{{ c }}</span>
             </div>
+            {%- comment -%} Reviews completed this year, from the peer-review metrics (used below and by
+                the [peer_reviews] placeholder in acclaim_years). {%- endcomment -%}
+            {%- assign pr_ty = 0 -%}{%- for pr_yr in pr_year_rows -%}{%- assign pr_yp = pr_yr | split: "|" -%}{%- assign pr_y0 = pr_yp[0] | plus: 0 -%}{%- if pr_y0 == y %}{% assign pr_ty = pr_yp[3] %}{% endif -%}{%- endfor -%}
             {%- assign line = P.acclaim_years[y] -%}
-            {%- if line %}<p class="pf-tl-line">{{ line }}</p>{% endif %}
+            {%- if line %}<p class="pf-tl-line">{{ line | replace: "[peer_reviews]", pr_ty }}</p>{% endif %}
             <ul class="pf-tl-list">
               {%- for g in page.tl_groups -%}
                 {%- for src in g.sources -%}
@@ -356,7 +362,7 @@
                   {%- endfor -%}
                 {%- endfor -%}
                 {%- if g.key == 'judging' and pr.size > 0 %}
-                  <li data-g="judging" data-y="{{ y }}"><a href="#judging"><span class="pf-chip g-judging">{{ g.label }}</span> <strong>Peer reviewer · {{ pr.size }} venues</strong> <em>· {{ pr | map: "name" | join: ", " }}</em> <small>{{ P.peer_review.total }} documented reviews</small></a></li>
+                  <li data-g="judging" data-y="{{ y }}"><a href="#judging"><span class="pf-chip g-judging">{{ g.label }}</span> <strong>Peer reviewer · {{ pr.size }} venues</strong> <em>· {{ pr | map: "name" | join: ", " }}</em> <small>{{ pr_ty }} reviews completed in {{ y }}</small></a></li>
                 {%- endif -%}
               {%- endfor %}
             </ul>
@@ -450,21 +456,7 @@
       {%- endif %}
 
       {%- if s.key == 'judging' %}
-      <div class="pf-review" data-cat="judging">
-        <div class="pf-review-head">
-          <h3 class="pf-h3">Peer review</h3>
-          <span class="pf-review-total">{{ P.peer_review.total }} <small>reviews · {{ P.peer_review.venues.size }} venues</small></span>
-        </div>
-        <p class="pf-card-sum">{{ P.peer_review.summary }}</p>
-        <table class="pf-table">
-          <thead><tr><th scope="col">Venue</th><th scope="col">Organization</th><th scope="col">Location</th><th scope="col">Reviews</th></tr></thead>
-          <tbody>
-            {%- for v in P.peer_review.venues %}
-            <tr><td>{{ v.name }}</td><td>{{ v.org }}</td><td class="pf-loc">{{ v.where }}</td><td>{% if v.papers %}{{ v.papers }}{% else %}{{ v.note }}{% endif %}</td></tr>
-            {%- endfor %}
-          </tbody>
-        </table>
-      </div>
+      {% include profile-peer-review.html %}
       {%- endif %}
 
       {%- comment -%} Organizers' and editors' thanks for this section (bottom, so the main items lead). {%- endcomment -%}
@@ -486,7 +478,7 @@
       <div class="pf-tl-stats">
         <div><span>{{ mp_cn }}</span><small>Countries</small></div>
         <div><span>{{ mp_pcn }}</span><small>Peer-review countries</small></div>
-        <div><span>{{ P.stats.peer_venues }}</span><small>Conferences reviewed for</small></div>
+        <div><span>{{ pr_editions_n }}</span><small>Conference editions reviewed</small></div>
         <div><span>{{ mp_n }}</span><small>Mapped records</small></div>
       </div>
 
@@ -668,7 +660,7 @@
       var bar = document.querySelector('.pf-filter');
       var q = document.getElementById('pf-q');
       var out = bar.querySelector('.pf-filter-count');
-      var cards = Array.prototype.slice.call(document.querySelectorAll('.pf-section:not(#timeline) .pf-card, .pf-table tbody tr'));
+      var cards = Array.prototype.slice.call(document.querySelectorAll('.pf-section:not(#timeline) .pf-card, .pf-section:not(#timeline) .pf-searchable'));
       bar.hidden = false;
       q.addEventListener('input', function () {
         var t = q.value.trim().toLowerCase(), shown = 0;
@@ -679,7 +671,7 @@
           if (hit) shown++;
         });
         document.querySelectorAll('.pf-section:not(#timeline)').forEach(function (sec) {
-          var any = Array.prototype.some.call(sec.querySelectorAll('.pf-card, .pf-table tbody tr'), function (c) { return c.style.display !== 'none'; });
+          var any = Array.prototype.some.call(sec.querySelectorAll('.pf-card, .pf-searchable'), function (c) { return c.style.display !== 'none'; });
           sec.style.display = any ? '' : 'none';
         });
         out.textContent = t ? shown + ' match' + (shown === 1 ? '' : 'es') : '';
@@ -765,6 +757,7 @@
   </script>
   <script src="{{ '/assets/js/theme.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
   <script src="{{ '/assets/js/section-nav.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
+  <script src="{{ '/assets/js/peer-review.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
   {%- if page.map %}
   <script src="{{ '/assets/js/profile-map.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
   {%- endif %}

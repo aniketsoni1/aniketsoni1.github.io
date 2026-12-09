@@ -1,0 +1,162 @@
+{%- comment -%}
+  Peer-review metrics for /profile/, computed from site.data.profile.peer_review.
+  Included once near the top of _layouts/profile.html. `assign` inside an
+  include writes to the page scope, so the metric strip, overview tile,
+  dashboard, timeline and map all reuse these figures (prefix pr_):
+
+    pr_conf          completed conference paper reviews
+    pr_open          publicly credited open preprint reviews (records)
+    pr_open_works    distinct preprints behind those records
+    pr_open_multi    open records that share a preprint with another record
+    pr_open_multi_w  preprints with more than one record
+    pr_total         pr_conf + pr_open: the headline figure
+    pr_works         unique reviewed works (each conference review is one manuscript)
+    pr_series_n      conference series with completed reviews
+    pr_editions_n    conference editions with completed reviews
+    pr_country_n     countries where those conferences took place
+    pr_early         conference reviews completed in a year before their edition
+    pr_years         completion years, ascending (strings)
+    pr_year_rows     "year|conference|open|total" for each completion year
+    pr_year_peak     largest yearly total (chart scale)
+    pr_ed_years      edition years, newest first (strings)
+    pr_geo_rows      "sortkey|country|code|count", most reviews first, ties A-Z
+    pr_geo_max       largest country count (chart scale)
+    pr_series_rows   "sortkey|name|id|count", most reviews first, ties A-Z
+
+  Integrity check. The Timeline and the map still read legacy fields on the
+  venue rows (name, papers, year) and the PREreview summary row. They are
+  cross-checked here against `completed`, `series` and `open_reviews` on every
+  build; any mismatch stops the build, and the missing-include error names the
+  problem (for example "...check-failed-ieee-punecon-2025-papers-6-completed-5").
+  So the figures can never silently diverge.
+{%- endcomment -%}
+{%- assign pr_R = site.data.profile.peer_review -%}
+{%- assign pr_eds = pr_R.venues | where_exp: "pr_v", "pr_v.series" -%}
+{%- assign pr_recs = pr_R.open_reviews.records -%}
+{%- assign pr_err = "" -%}
+
+{%- comment -%} Conference editions {%- endcomment -%}
+{%- assign pr_conf = 0 -%}{%- assign pr_early = 0 -%}
+{%- assign pr_ys = "" -%}{%- assign pr_cs = "" -%}{%- assign pr_ss = "" -%}{%- assign pr_es = "" -%}
+{%- for pr_e in pr_eds -%}
+  {%- assign pr_n = 0 -%}{%- assign pr_ky = "" -%}
+  {%- for pr_p in pr_e.completed -%}
+    {%- assign pr_n = pr_n | plus: pr_p[1] -%}
+    {%- assign pr_ys = pr_ys | append: pr_p[0] | append: "," -%}
+    {%- assign pr_ky = pr_ky | append: pr_p[0] | append: "," -%}
+    {%- if pr_p[0] < pr_e.edition %}{% assign pr_early = pr_early | plus: pr_p[1] %}{% endif -%}
+  {%- endfor -%}
+  {%- assign pr_conf = pr_conf | plus: pr_n -%}
+  {%- assign pr_cs = pr_cs | append: pr_e.geo | append: "," -%}
+  {%- assign pr_ss = pr_ss | append: pr_e.series | append: "," -%}
+  {%- assign pr_es = pr_es | append: pr_e.edition | append: "," -%}
+  {%- comment -%} Cross-checks for this row {%- endcomment -%}
+  {%- assign pr_label = pr_e.name | default: pr_e.series -%}
+  {%- if pr_n < 1 %}{% assign pr_err = pr_err | append: pr_label | append: " has no completed reviews; " %}{% endif -%}
+  {%- if pr_e.papers != pr_n -%}
+    {%- capture pr_msg %}{{ pr_label }} papers {{ pr_e.papers }} completed {{ pr_n }}; {% endcapture -%}{%- assign pr_err = pr_err | append: pr_msg -%}
+  {%- endif -%}
+  {%- assign pr_ly = pr_e.year | join: "," | split: "," | sort | join: "," -%}
+  {%- assign pr_kk = pr_ky | split: "," | sort | join: "," -%}
+  {%- if pr_ly != pr_kk -%}
+    {%- capture pr_msg %}{{ pr_label }} year {{ pr_ly }} completed years {{ pr_kk }}; {% endcapture -%}{%- assign pr_err = pr_err | append: pr_msg -%}
+  {%- endif -%}
+  {%- assign pr_ed_s = pr_e.edition | append: "" -%}
+  {%- unless pr_e.name contains pr_ed_s %}{% assign pr_err = pr_err | append: pr_label | append: " name lacks edition year; " %}{% endunless -%}
+  {%- assign pr_sx = pr_R.series | where: "id", pr_e.series | first -%}
+  {%- unless pr_sx %}{% assign pr_err = pr_err | append: pr_label | append: " unknown series " | append: pr_e.series | append: "; " %}{% endunless -%}
+  {%- unless site.data.geo[pr_e.geo] %}{% assign pr_err = pr_err | append: pr_label | append: " unknown country code; " %}{% endunless -%}
+{%- endfor -%}
+{%- assign pr_editions_n = pr_eds.size -%}
+{%- assign pr_sids = pr_ss | split: "," | uniq -%}
+{%- assign pr_series_n = pr_sids.size -%}
+{%- assign pr_codes = pr_cs | split: "," | uniq -%}
+{%- assign pr_country_n = pr_codes.size -%}
+{%- assign pr_ed_years = pr_es | split: "," | uniq | sort | reverse -%}
+{%- comment -%} Every series is used, and ids are unique {%- endcomment -%}
+{%- for pr_s in pr_R.series -%}
+  {%- assign pr_hit = pr_eds | where: "series", pr_s.id -%}
+  {%- if pr_hit.size == 0 %}{% assign pr_err = pr_err | append: "series " | append: pr_s.id | append: " has no editions; " %}{% endif -%}
+{%- endfor -%}
+{%- assign pr_ids = pr_R.series | map: "id" | uniq -%}
+{%- if pr_ids.size != pr_R.series.size %}{% assign pr_err = pr_err | append: "duplicate series ids; " %}{% endif -%}
+
+{%- comment -%} Open preprint reviews {%- endcomment -%}
+{%- assign pr_open = pr_recs.size -%}
+{%- assign pr_wids = pr_recs | map: "work" | uniq -%}
+{%- assign pr_open_works = pr_wids.size -%}
+{%- assign pr_open_multi = 0 -%}{%- assign pr_open_multi_w = 0 -%}
+{%- for pr_w in pr_wids -%}
+  {%- assign pr_wr = pr_recs | where: "work", pr_w -%}
+  {%- if pr_wr.size > 1 %}{% assign pr_open_multi = pr_open_multi | plus: pr_wr.size %}{% assign pr_open_multi_w = pr_open_multi_w | plus: 1 %}{% endif -%}
+{%- endfor -%}
+{%- assign pr_oys = "" -%}
+{%- for pr_r in pr_recs -%}{%- assign pr_oy = pr_r.date | slice: 0, 4 -%}{%- assign pr_oys = pr_oys | append: pr_oy | append: "," -%}{%- endfor -%}
+{%- comment -%} The legacy PREreview row must agree with the records {%- endcomment -%}
+{%- assign pr_orow = pr_R.venues | where_exp: "pr_v", "pr_v.open" | first -%}
+{%- if pr_open > 0 -%}
+  {%- if pr_orow == nil -%}{%- assign pr_err = pr_err | append: "open reviews have no PREreview summary row; " -%}
+  {%- else -%}
+    {%- if pr_orow.papers != pr_open -%}
+      {%- capture pr_msg %}PREreview row papers {{ pr_orow.papers }} records {{ pr_open }}; {% endcapture -%}{%- assign pr_err = pr_err | append: pr_msg -%}
+    {%- endif -%}
+    {%- assign pr_ly = pr_orow.year | join: "," | split: "," | sort | join: "," -%}
+    {%- assign pr_kk = pr_oys | split: "," | uniq | sort | join: "," -%}
+    {%- if pr_ly != pr_kk -%}
+      {%- capture pr_msg %}PREreview row year {{ pr_ly }} record years {{ pr_kk }}; {% endcapture -%}{%- assign pr_err = pr_err | append: pr_msg -%}
+    {%- endif -%}
+  {%- endif -%}
+{%- endif -%}
+
+{%- assign pr_total = pr_conf | plus: pr_open -%}
+{%- assign pr_works = pr_conf | plus: pr_open_works -%}
+
+{%- comment -%} By completion year {%- endcomment -%}
+{%- assign pr_ysall = pr_ys | append: pr_oys -%}
+{%- assign pr_years = pr_ysall | split: "," | uniq | sort -%}
+{%- assign pr_year_rows = "" | split: "" -%}{%- assign pr_year_peak = 0 -%}
+{%- for pr_y in pr_years -%}
+  {%- assign pr_yi = pr_y | plus: 0 -%}
+  {%- assign pr_c = 0 -%}
+  {%- for pr_e in pr_eds -%}{%- assign pr_v = pr_e.completed[pr_yi] -%}{%- if pr_v %}{% assign pr_c = pr_c | plus: pr_v %}{% endif -%}{%- endfor -%}
+  {%- assign pr_o = 0 -%}
+  {%- for pr_r in pr_recs -%}{%- assign pr_oy = pr_r.date | slice: 0, 4 -%}{%- if pr_oy == pr_y %}{% assign pr_o = pr_o | plus: 1 %}{% endif -%}{%- endfor -%}
+  {%- assign pr_t = pr_c | plus: pr_o -%}
+  {%- if pr_t > pr_year_peak %}{% assign pr_year_peak = pr_t %}{% endif -%}
+  {%- capture pr_row %}{{ pr_y }}|{{ pr_c }}|{{ pr_o }}|{{ pr_t }}{% endcapture -%}
+  {%- assign pr_year_rows = pr_year_rows | push: pr_row -%}
+{%- endfor -%}
+
+{%- comment -%} By host country {%- endcomment -%}
+{%- assign pr_geo_rows = "" | split: "" -%}
+{%- for pr_code in pr_codes -%}
+  {%- assign pr_g = pr_eds | where: "geo", pr_code -%}
+  {%- assign pr_gn = 0 -%}
+  {%- for pr_e in pr_g -%}{%- for pr_p in pr_e.completed -%}{%- assign pr_gn = pr_gn | plus: pr_p[1] -%}{%- endfor -%}{%- endfor -%}
+  {%- assign pr_key = 100000 | minus: pr_gn -%}
+  {%- capture pr_row %}{{ pr_key }}|{{ site.data.geo[pr_code].n }}|{{ pr_code }}|{{ pr_gn }}{% endcapture -%}
+  {%- assign pr_geo_rows = pr_geo_rows | push: pr_row -%}
+{%- endfor -%}
+{%- assign pr_geo_rows = pr_geo_rows | sort -%}
+{%- assign pr_geo_first = pr_geo_rows | first | split: "|" -%}
+{%- assign pr_geo_max = pr_geo_first[3] | plus: 0 -%}
+
+{%- comment -%} Series, most reviews first (ties A-Z, ignoring the "IEEE" prefix) {%- endcomment -%}
+{%- assign pr_series_rows = "" | split: "" -%}
+{%- for pr_sid in pr_sids -%}
+  {%- assign pr_se = pr_eds | where: "series", pr_sid -%}
+  {%- assign pr_sn = 0 -%}
+  {%- for pr_e in pr_se -%}{%- for pr_p in pr_e.completed -%}{%- assign pr_sn = pr_sn | plus: pr_p[1] -%}{%- endfor -%}{%- endfor -%}
+  {%- assign pr_sx = pr_R.series | where: "id", pr_sid | first -%}
+  {%- assign pr_key = 100000 | minus: pr_sn -%}
+  {%- assign pr_sname = pr_sx.acronym | remove_first: "IEEE " | downcase -%}
+  {%- capture pr_row %}{{ pr_key }}|{{ pr_sname }}|{{ pr_sid }}|{{ pr_sn }}{% endcapture -%}
+  {%- assign pr_series_rows = pr_series_rows | push: pr_row -%}
+{%- endfor -%}
+{%- assign pr_series_rows = pr_series_rows | sort -%}
+
+{%- comment -%} Stop the build on any inconsistency (see the note at the top). {%- endcomment -%}
+{%- if pr_err != "" -%}
+  {%- assign pr_fail = "peer-review-data-check-failed--" | append: pr_err | slugify | truncate: 160, "" | append: ".html" -%}
+  {%- include {{ pr_fail }} -%}
+{%- endif -%}

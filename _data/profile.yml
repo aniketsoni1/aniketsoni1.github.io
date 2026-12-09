@@ -58,7 +58,7 @@ person:
     - { label: "VS Marketplace", url: "https://marketplace.visualstudio.com/publishers/AniketSoni" }
     - { label: "Wikidata", url: "https://www.wikidata.org/wiki/Q134969255" }
     - { label: "Open Library", url: "https://openlibrary.org/authors/OL16440533A/Aniket_Abhishek_Soni" }
-    - { label: "IEEE Xplore", url: "https://authorprofile.ieee.org/author/956510466179511" }
+    - { label: "IEEE Xplore", url: "https://ieeexplore.ieee.org/author/956510466179511" }
 
 # ── Shared numbers ────────────────────────────────────────────────────
 # Single source of truth for every count shown on the homepage AND the
@@ -69,8 +69,10 @@ stats:
   h_scholar: "4"
   h_rg: "5"
   papers: "7"                  # peer-reviewed conference papers listed on the site
-  peer_reviews: "70"           # completed reviews, each backed by a completion record or certificate
-  peer_venues: "25"            # conference editions reviewed for (PREreview listed separately)
+  # Homepage only until Phase 7. /profile/ computes its peer-review figures
+  # from the `peer_review` records below (73 completed reviews as of Dec 2026).
+  peer_reviews: "70"           # homepage figure, not yet moved onto `peer_review`
+  peer_venues: "25"            # homepage figure, not yet moved onto `peer_review`
   books: "1"
   interviews: "2"             # published interviews about Aniket
   bylines: "4"                # expert articles authored by Aniket
@@ -86,7 +88,8 @@ metrics:
     # Computed from `publications`: published in IEEE Xplore + presented. Profile
     # only; `stats.papers` above still feeds the homepage until that phase.
     - { calc: conference_papers, label: "Conference papers · IEEE Xplore + presented" }
-    - { stat: peer_reviews, label: "Peer reviews completed" }
+    # Computed from `peer_review` (conference paper reviews + open preprint reviews).
+    - { calc: peer_reviews, label: "Completed peer reviews" }
     - { value: "1 + 1", label: "Book · Wiley chapter (forthcoming)" }
     - { value: "1 + 1", label: "US patent application · UK design" }
 
@@ -216,38 +219,162 @@ judging:
     summary: "Judged the Hosted by MLH digital hackathons Web3Apps, All In Open Source and AI Hackfest after MLH approved his judge application (Nov 2023), SummerCodeX 2025, hosted by Hacks at FIU on Devpost, and MONEY TALKS 2 (Oct 17, 2026), an in-person AI x Finance hackathon in New York City organized by Block Convey, where he scored finalist demos across the Money Intelligence, Money Operations and Trust & Risk tracks."
     significance: "MLH is the official student hackathon league, supporting 200+ hackathons worldwide each year. MONEY TALKS 2 drew 450+ applicants; Block Convey's CEO, Arun Prasad, personally invited him to the judging panel and publicly thanked the judges by name after the event."
 
+# ── Peer Review Activities (shown inside Judging) ────────────────────
+#  Single source of truth for every peer-review figure on /profile/: the
+#  metric strip, the overview tile, the Peer Review dashboard, the Timeline
+#  and the map all compute their numbers from this block through
+#  _includes/peer-review-metrics.html. No total is typed anywhere else.
+#  (The homepage still shows stats.peer_reviews until Phase 7.)
+#
+#  Privacy: aggregate counts only. Manuscript titles, IDs, author names and
+#  review content stay in the private reconciliation workbook, never here.
+#
+#  What counts: one submitted review of one manuscript, backed by a review-
+#  system confirmation, a reviewer certificate, an organizer's statement or a
+#  public review record. Invitations, assignments and program committee
+#  appointments are never counted (committee service is listed under Judging).
+#  Organizers' thanks for peer review live in `appreciation` (cat: judging).
 peer_review:
-  total: "70"
-  summary: "70 individually documented reviews for 25 international conferences in 2025 and 2026, most of them IEEE-sponsored or IEEE technically co-sponsored. Each review is confirmed by a review-completion record or a reviewer certificate. Also three open preprint reviews through PREreview."
-  # Organizers' thanks for peer review live in `appreciation` (cat: judging).
-  # `year` = year the reviews were completed (feeds the Achievement Timeline).
+  as_of: "2026-12-09"   # date the inventory was last reconciled (shown on the page)
+
+  # One entry per recurring conference (a series has one or more editions).
+  #   ieee.role   organizer     the conference is an IEEE unit's own (the unit organizes or sponsors it)
+  #               co_organizer  another institution's conference, organized together with an IEEE unit
+  #               co_sponsor    an IEEE unit co-sponsors it (technical co-sponsorship or co-sponsorship)
+  #   ieee.text   the relationship in the organizer's own terms
+  #   ieee.url    the public page that states it
+  #  IEEE-published proceedings are recorded per edition (`proceedings` on the
+  #  venue rows), so organizing, co-sponsoring and publishing stay distinct.
+  #  Series without `ieee` get no IEEE badge.
+  series:
+    - { id: agreta,  acronym: "IEEE AGRETA",  name: "IEEE International Conference on Agrosystem Engineering, Technology & Applications" }
+    - { id: cicn,    acronym: "IEEE CICN",    name: "IEEE International Conference on Computational Intelligence and Communication Networks" }
+    - { id: csnt,    acronym: "IEEE CSNT",    name: "IEEE International Conference on Communication Systems and Network Technologies" }
+    - { id: educon,  acronym: "IEEE EDUCON",  name: "IEEE Global Engineering Education Conference",
+        ieee: { role: organizer, text: "Flagship conference of the IEEE Education Society", url: "https://2026.ieee-educon.org/" } }
+    - { id: etncc,   acronym: "ETNCC",        name: "International Conference on Emerging Trends in Networks and Computer Communications",
+        ieee: { role: co_sponsor, text: "Co-sponsored by the IEEE South Africa Section", url: "https://etncc.nust.na/" } }
+    - { id: fire,    acronym: "FIRE",         name: "Forum for Information Retrieval Evaluation (shared-task track)" }
+    - { id: i5cps,   acronym: "I5CPS",        name: "International Conference on Computing, Communication, Control and Cyber-Physical Systems",
+        ieee: { role: co_sponsor, text: "Technically co-sponsored by the IEEE Madras Section", url: "https://sites.google.com/view/i5cps-2026/about" } }
+    - { id: iatmsi,  acronym: "IEEE IATMSI",  name: "IEEE International Conference on Interdisciplinary Approaches in Technology and Management for Social Innovation",
+        ieee: { role: co_organizer, text: "Organized by ABV-IIITM Gwalior in association with the IEEE Madhya Pradesh Section", url: "https://ieeeiatmsi.iiitm.ac.in/" } }
+    - { id: ic3it,   acronym: "IEEE IC3IT",   name: "International Conference on Communication, Computer and Information Technology" }
+    - { id: iceteg,  acronym: "ICETEG",       name: "International Conference on Emerging Technologies in Electronics and Green Energy" }
+    - { id: icoabcd, acronym: "ICoABCD",      name: "International Conference on Artificial Intelligence, Blockchain, Cloud Computing and Data Analytics" }
+    - { id: icomms,  acronym: "ICoMMS",       name: "International Conference on Man-Machine Systems" }
+    - { id: ictmod,  acronym: "IEEE ICTMOD",  name: "IEEE International Conference on Technology Management, Operations and Decisions",
+        ieee: { role: co_organizer, text: "Co-organized by CIEMS and IEEE TEMS (Technology and Engineering Management Society)", url: "https://ictmod-conference.com/" } }
+    - { id: indicon, acronym: "IEEE INDICON", name: "IEEE India Council International Conference",
+        ieee: { role: organizer, text: "Flagship conference of the IEEE India Council", url: "https://ieeeindiacouncil.org/ieee-india-council-international-conference-indicon-2026/" } }
+    - { id: iswta,   acronym: "IEEE ISWTA",   name: "IEEE Symposium on Wireless Technology & Applications" }
+    - { id: maestro, acronym: "MAESTRO",      name: "International Conference on Microwave, Antenna and Engineering System Technologies Research Outlook" }
+    - { id: mpcon,   acronym: "IEEE MPCON",   name: "IEEE Madhya Pradesh Section Conference",
+        ieee: { role: organizer, text: "Annual conference of the IEEE Madhya Pradesh Section", url: "https://mpcon.in/" } }
+    - { id: nmitcon, acronym: "IEEE NMITCON", name: "International Conference on Networks, Multimedia and Information Technology",
+        ieee: { role: co_sponsor, text: "Technical co-sponsor: IEEE Bangalore Section", url: "https://nitte.edu.in/nmit/nmitcon/" } }
+    - { id: punecon, acronym: "IEEE PuneCon", name: "IEEE Pune Section International Conference",
+        ieee: { role: organizer, text: "Organized by the IEEE Pune Section", url: "https://punecon.ieeepunesection.org/" } }
+    - { id: rcaai,   acronym: "RCAAI",        name: "International Conference on Robotics, Control, Automation and Artificial Intelligence" }
+    - { id: ssitcon, acronym: "SSITCON",      name: "International Conference on Software, Systems and Information Technology" }
+    - { id: syscon,  acronym: "IEEE SysCon",  name: "IEEE International Systems Conference",
+        ieee: { role: organizer, text: "Flagship conference of the IEEE Systems Council", url: "https://2026.ieeesyscon.org/" } }
+
+  # One row per conference edition (plus one PREreview row, see below).
+  #   series      id from `series` above
+  #   edition     the conference's own year (can be later than the review)
+  #   completed   completed reviews, keyed by the YEAR THE REVIEWS WERE SUBMITTED
+  #   geo         country where the conference took place (ISO code)
+  #   link        official site, or a public record of that edition
+  #   proceedings { url, ref } when that edition's proceedings are published by IEEE
+  #
+  #  LEGACY FIELDS (remove in Phase 6, once the Timeline and map read `completed`):
+  #   name, org, where, papers, year. The Achievement Timeline and the map still
+  #   read these. The build cross-checks them on every run: `papers` must equal
+  #   the sum of `completed`, `year` must list exactly the `completed` years, and
+  #   `name` must contain the edition year; any mismatch stops the build.
   venues:
-    - { name: "IEEE INDICON 2026", org: "23rd IEEE India Council International Conference · IEEE Madras Section", where: "Chennai, India", papers: 4, year: 2026, geo: IN }
-    - { name: "IEEE PuneCon 2026", org: "IEEE Pune Section International Conference · DES Pune University", where: "Pune, India", papers: 4, year: 2026, geo: IN }
-    - { name: "IEEE CSNT 2027", org: "16th IEEE Intl. Conf. on Communication Systems and Network Technologies", where: "Gwalior / Khajuraho, India", papers: 1, year: 2026, geo: IN }
-    - { name: "IEEE ICTMOD 2026", org: "8th IEEE Intl. Conf. on Technology Management, Operations and Decisions", where: "Paris, France", papers: 1, year: 2026, geo: FR }
-    - { name: "MAESTRO 2026", org: "Intl. Conf. on Microwave, Antenna and Engineering Systems Technologies Research Outlook · Universiti Teknologi MARA (virtual)", where: "Shah Alam, Malaysia", papers: 1, year: 2026, geo: MY }
-    - { name: "ETNCC 2026", org: "IEEE-sponsored Intl. Conf. on Emerging Trends in Networks and Computer Communications", where: "Windhoek, Namibia", papers: 1, year: 2026, geo: NA }
-    - { name: "IEEE CICN 2026", org: "18th IEEE Intl. Conf. on Computational Intelligence and Communication Networks · Philippine Women's University", where: "Manila, Philippines", papers: 1, year: 2026, geo: PH }
-    - { name: "IEEE IATMSI 2026", org: "4th IEEE Intl. Conf. on Interdisciplinary Approaches in Technology and Management for Social Innovation · ABV-IIITM", where: "Gwalior, India", papers: 2, year: 2026, geo: IN }
-    - { name: "I5CPS 2026", org: "Intl. Conf. on Computing, Communication, Control and Cyber-Physical Systems · NIT Puducherry · IEEE Madras Section co-sponsored", where: "Karaikal, India", papers: 2, year: 2026, geo: IN }
-    - { name: "IEEE MPCON 2026", org: "IEEE Madhya Pradesh Section Conference · RJIT, BSF Academy", where: "Gwalior, India", papers: 2, year: 2026, geo: IN }
-    - { name: "IEEE SysCon 2026", org: "IEEE International Systems Conference", where: "Halifax, Canada", papers: 5, year: [2025, 2026], geo: CA }
-    - { name: "IEEE EDUCON 2026", org: "IEEE Global Engineering Education Conference", where: "Cairo, Egypt", papers: 1, year: 2025, geo: EG }
-    - { name: "AGRETA 2025", org: "IEEE Intl. Conf. on Agrosystem Engineering, Technology and Applications", where: "Shah Alam, Malaysia", papers: 9, year: 2025, geo: MY }
-    - { name: "ICETEG 2025", org: "Intl. Conf. on Emerging Technologies in Electronics and Green Energy · JSS Science and Technology University", where: "Mysuru, India", papers: 6, year: 2025, geo: IN }
-    - { name: "RCAAI 2025", org: "Intl. Conf. on Robotics, Control, Automation and Artificial Intelligence · Manipal Institute of Technology, MAHE", where: "Manipal, India", papers: 5, year: 2025, geo: IN }
-    - { name: "IEEE PuneCon 2025", org: "IEEE Pune Section International Conference · Savitribai Phule Pune University", where: "Pune, India", papers: 5, year: 2025, geo: IN }
-    - { name: "IEEE ICTMOD 2025", org: "7th IEEE Intl. Conf. on Technology Management, Operations and Decisions", where: "Glasgow, United Kingdom", papers: 4, year: 2025, geo: GB }
-    - { name: "IEEE CICN 2025", org: "17th IEEE Intl. Conf. on Computational Intelligence and Communication Networks", where: "Goa, India", papers: 3, year: 2025, geo: IN }
-    - { name: "ICoMMS 2025", org: "9th Intl. Conf. on Man-Machine Systems · Universiti Malaysia Perlis", where: "Malacca, Malaysia", papers: 3, year: 2025, geo: MY }
-    - { name: "IEEE NMITCON 2025", org: "3rd IEEE Intl. Conf. on Networks, Multimedia and Information Technology · NMIT", where: "Bengaluru, India", papers: 2, year: 2025, geo: IN }
-    - { name: "ICoABCD 2025", org: "3rd Intl. Conf. on Artificial Intelligence, Blockchain, Cloud Computing and Data Analytics", where: "Lombok, Indonesia", papers: 2, year: 2025, geo: ID }
-    - { name: "IEEE ISWTA 2025", org: "9th IEEE Symposium on Wireless Technology and Applications", where: "Penang, Malaysia", papers: 2, year: 2025, geo: MY }
-    - { name: "SSITCON 2025", org: "2nd Intl. Conf. on Software, Systems and Information Technology", where: "Tumakuru, India", papers: 1, year: 2025, geo: IN }
-    - { name: "FIRE 2025", org: "Forum for Information Retrieval Evaluation · shared-task track · IIT (BHU)", where: "Varanasi, India", papers: 1, year: 2025, geo: IN }
-    - { name: "IEEE IC3IT 2025", org: "IEEE Intl. Conf. on Communication, Computer and Information Technology · Mysuru Royal Institute of Technology", where: "Mandya, India", papers: 1, year: 2025, geo: IN }
-    - { name: "PREreview", org: "Open community preprint reviews (one structured, one collaborative) · biomedical and clinical machine learning", where: "Online", note: "3 open reviews", year: 2025, open: true, geo: WW }
+    - { series: indicon, edition: 2026, completed: { 2026: 4 }, link: "https://ieeeindiacouncil.org/ieee-india-council-international-conference-indicon-2026/",
+        name: "IEEE INDICON 2026", org: "23rd IEEE India Council International Conference · IEEE Madras Section", where: "Chennai, India", papers: 4, year: 2026, geo: IN }
+    - { series: punecon, edition: 2026, completed: { 2026: 4 }, link: "https://punecon.ieeepunesection.org/",
+        name: "IEEE PuneCon 2026", org: "IEEE Pune Section International Conference · DES Pune University", where: "Pune, India", papers: 4, year: 2026, geo: IN }
+    - { series: csnt, edition: 2027, completed: { 2026: 1 },
+        name: "IEEE CSNT 2027", org: "16th IEEE Intl. Conf. on Communication Systems and Network Technologies", where: "Gwalior / Khajuraho, India", papers: 1, year: 2026, geo: IN }
+    - { series: ictmod, edition: 2026, completed: { 2026: 1 }, link: "https://ictmod-conference.com/",
+        name: "IEEE ICTMOD 2026", org: "8th IEEE Intl. Conf. on Technology Management, Operations and Decisions", where: "Paris, France", papers: 1, year: 2026, geo: FR }
+    - { series: maestro, edition: 2026, completed: { 2026: 1 }, link: "https://sites.google.com/view/maestro2026/home",
+        name: "MAESTRO 2026", org: "Intl. Conf. on Microwave, Antenna and Engineering Systems Technologies Research Outlook · Universiti Teknologi MARA (virtual)", where: "Shah Alam, Malaysia (virtual)", papers: 1, year: 2026, geo: MY }
+    - { series: etncc, edition: 2026, completed: { 2026: 1 }, link: "https://etncc.nust.na/",
+        name: "ETNCC 2026", org: "IEEE-sponsored Intl. Conf. on Emerging Trends in Networks and Computer Communications", where: "Windhoek, Namibia", papers: 1, year: 2026, geo: NA }
+    - { series: cicn, edition: 2026, completed: { 2026: 1 },
+        name: "IEEE CICN 2026", org: "18th IEEE Intl. Conf. on Computational Intelligence and Communication Networks · Philippine Women's University", where: "Manila, Philippines", papers: 1, year: 2026, geo: PH }
+    - { series: iatmsi, edition: 2026, completed: { 2026: 2 }, link: "https://ieeeiatmsi.iiitm.ac.in/",
+        name: "IEEE IATMSI 2026", org: "4th IEEE Intl. Conf. on Interdisciplinary Approaches in Technology and Management for Social Innovation · ABV-IIITM", where: "Gwalior, India", papers: 2, year: 2026, geo: IN }
+    - { series: i5cps, edition: 2026, completed: { 2026: 2 }, link: "https://sites.google.com/view/i5cps-2026/about",
+        proceedings: { url: "https://www.proceedings.com/85044.html", ref: "IEEE catalog number CFP263AV-POD" },
+        name: "I5CPS 2026", org: "Intl. Conf. on Computing, Communication, Control and Cyber-Physical Systems · NIT Puducherry · IEEE Madras Section co-sponsored", where: "Karaikal, India", papers: 2, year: 2026, geo: IN }
+    - { series: mpcon, edition: 2026, completed: { 2026: 2 }, link: "https://rjit.ac.in/mpcon2026.php",
+        proceedings: { url: "https://www.proceedings.com/86110.html", ref: "IEEE catalog number CFP260K0-POD" },
+        name: "IEEE MPCON 2026", org: "IEEE Madhya Pradesh Section Conference · RJIT, BSF Academy", where: "Gwalior, India", papers: 2, year: 2026, geo: IN }
+    - { series: syscon, edition: 2026, completed: { 2025: 3, 2026: 2 }, link: "https://2026.ieeesyscon.org/",
+        proceedings: { url: "https://www.proceedings.com/86094.html", ref: "IEEE catalog number CFP26SYT-POD" },
+        name: "IEEE SysCon 2026", org: "IEEE International Systems Conference", where: "Halifax, Canada", papers: 5, year: [2025, 2026], geo: CA }
+    - { series: educon, edition: 2026, completed: { 2025: 1 }, link: "https://2026.ieee-educon.org/",
+        proceedings: { url: "https://www.proceedings.com/86464.html", ref: "IEEE catalog number CFP26EDU-POD" },
+        name: "IEEE EDUCON 2026", org: "IEEE Global Engineering Education Conference", where: "Cairo, Egypt", papers: 1, year: 2025, geo: EG }
+    - { series: agreta, edition: 2025, completed: { 2025: 9 },
+        proceedings: { url: "https://www.proceedings.com/85915.html", ref: "IEEE catalog number CFP25DQ6-POD" },
+        name: "AGRETA 2025", org: "IEEE Intl. Conf. on Agrosystem Engineering, Technology and Applications", where: "Shah Alam, Malaysia", papers: 9, year: 2025, geo: MY }
+    - { series: iceteg, edition: 2025, completed: { 2025: 6 },
+        proceedings: { url: "https://www.proceedings.com/85811.html", ref: "IEEE catalog number CFP250W1-POD" },
+        name: "ICETEG 2025", org: "Intl. Conf. on Emerging Technologies in Electronics and Green Energy · JSS Science and Technology University", where: "Mysuru, India", papers: 6, year: 2025, geo: IN }
+    - { series: rcaai, edition: 2025, completed: { 2025: 5 }, link: "https://conference.manipal.edu/RCAAI2025/",
+        name: "RCAAI 2025", org: "Intl. Conf. on Robotics, Control, Automation and Artificial Intelligence · Manipal Institute of Technology, MAHE", where: "Manipal, India", papers: 5, year: 2025, geo: IN }
+    - { series: punecon, edition: 2025, completed: { 2025: 5 },
+        proceedings: { url: "https://www.proceedings.com/84276.html", ref: "IEEE catalog number CFP25Q45-POD" },
+        name: "IEEE PuneCon 2025", org: "IEEE Pune Section International Conference · Savitribai Phule Pune University", where: "Pune, India", papers: 5, year: 2025, geo: IN }
+    - { series: ictmod, edition: 2025, completed: { 2025: 4 }, link: "https://r6.ieee.org/scv-tems/ieee-ictmod-2025/",
+        proceedings: { url: "https://ieeexplore.ieee.org/xpl/conhome/11371757/proceeding", ref: "IEEE Xplore" },
+        name: "IEEE ICTMOD 2025", org: "7th IEEE Intl. Conf. on Technology Management, Operations and Decisions", where: "Glasgow, United Kingdom", papers: 4, year: 2025, geo: GB }
+    - { series: cicn, edition: 2025, completed: { 2025: 3 },
+        proceedings: { url: "https://www.proceedings.com/84376.html", ref: "IEEE catalog number CFP2527L-POD" },
+        name: "IEEE CICN 2025", org: "17th IEEE Intl. Conf. on Computational Intelligence and Communication Networks", where: "Goa, India", papers: 3, year: 2025, geo: IN }
+    - { series: icomms, edition: 2025, completed: { 2025: 3 }, link: "https://sites.google.com/unimap.edu.my/icomms2025",
+        proceedings: { url: "https://ieeexplore.ieee.org/xpl/conhome/11200170/proceeding", ref: "IEEE Xplore" },
+        name: "ICoMMS 2025", org: "9th Intl. Conf. on Man-Machine Systems · Universiti Malaysia Perlis", where: "Malacca, Malaysia", papers: 3, year: 2025, geo: MY }
+    - { series: nmitcon, edition: 2025, completed: { 2025: 2 }, link: "https://nitte.edu.in/nmit/nmitcon/",
+        proceedings: { url: "https://ieeexplore.ieee.org/xpl/conhome/1851010/all-proceedings", ref: "IEEE Xplore (NMITCON proceedings series)" },
+        name: "IEEE NMITCON 2025", org: "3rd IEEE Intl. Conf. on Networks, Multimedia and Information Technology · NMIT", where: "Bengaluru, India", papers: 2, year: 2025, geo: IN }
+    - { series: icoabcd, edition: 2025, completed: { 2025: 2 },
+        proceedings: { url: "https://www.proceedings.com/85827.html", ref: "IEEE catalog number CFP25UK0-POD" },
+        name: "ICoABCD 2025", org: "3rd Intl. Conf. on Artificial Intelligence, Blockchain, Cloud Computing and Data Analytics", where: "Lombok, Indonesia", papers: 2, year: 2025, geo: ID }
+    - { series: iswta, edition: 2025, completed: { 2025: 2 },
+        proceedings: { url: "https://www.proceedings.com/84014.html", ref: "IEEE catalog number CFP2597P-POD" },
+        name: "IEEE ISWTA 2025", org: "9th IEEE Symposium on Wireless Technology and Applications", where: "Penang, Malaysia", papers: 2, year: 2025, geo: MY }
+    - { series: ssitcon, edition: 2025, completed: { 2025: 1 },
+        proceedings: { url: "https://www.proceedings.com/83928.html", ref: "IEEE catalog number CFP25VE8-POD" },
+        name: "SSITCON 2025", org: "2nd Intl. Conf. on Software, Systems and Information Technology", where: "Tumakuru, India", papers: 1, year: 2025, geo: IN }
+    - { series: fire, edition: 2025, completed: { 2025: 1 }, link: "https://fire.irsi.org.in/fire/2025/home",
+        name: "FIRE 2025", org: "Forum for Information Retrieval Evaluation · shared-task track · IIT (BHU)", where: "Varanasi, India", papers: 1, year: 2025, geo: IN }
+    - { series: ic3it, edition: 2025, completed: { 2025: 1 },
+        proceedings: { url: "https://www.proceedings.com/83929.html", ref: "IEEE catalog number CFP25Q28-POD" },
+        name: "IEEE IC3IT 2025", org: "IEEE Intl. Conf. on Communication, Computer and Information Technology · Mysuru Royal Institute of Technology", where: "Mandya, India", papers: 1, year: 2025, geo: IN }
+    # LEGACY row for the Timeline and map only: the open preprint reviews below,
+    # summarized as one "venue". The build checks `papers` against the number of
+    # `open_reviews.records` and `year` against their dates.
+    - { name: "PREreview", org: "Open preprint reviews: two structured reviews of one preprint and two collaborative live reviews", where: "Online", papers: 4, year: 2025, open: true, geo: WW }
+
+  # Publicly credited open reviews of preprints (each published with a DOI).
+  # `work` groups reviews of the same preprint: a plain label, not an identifier.
+  # Counted only when the published review lists him as an author.
+  open_reviews:
+    platform: "PREreview"
+    profile: "https://prereview.org/profiles/0009-0001-6312-2967"
+    records:
+      - { type: individual,    date: "2025-03-24", work: p1, title: "Structured review of a preprint on epileptic seizure prediction", url: "https://prereview.org/reviews/15079237" }
+      - { type: individual,    date: "2025-03-28", work: p1, title: "Second structured review of the same preprint, published separately", url: "https://prereview.org/reviews/15102348" }
+      - { type: collaborative, date: "2025-04-29", work: p2, title: "Live review of a preprint on machine learning for clinical speech classification, hosted by PREreview and JMIR Publications", url: "https://prereview.org/reviews/15304661" }
+      - { type: collaborative, date: "2025-06-03", work: p3, title: "Live review of a preprint on predictive modelling of lower-limb kinematics, hosted by PREreview and JMIR Publications", url: "https://prereview.org/reviews/15586283" }
 
 # ── Appreciation: organizers', chairs' and editors' own words ───────
 # Quoted verbatim from certificates, letters and emails on file. Each quote
@@ -956,9 +1083,11 @@ career:
   - { title: "Architect, healthcare claims-integrity ML platform", org: "Cognizant Technology Solutions", date: "Apr 2026", year: 2026 }
 
 # One-line summary per year, shown at the top of each year on the timeline.
+# [peer_reviews] is filled in at build time with that year's completed peer
+# reviews, computed from `peer_review` (so the figure is never typed here).
 acclaim_years:
-  2026: "Patent application published and cited by 22 patent documents, UK design granted, Technical Press book, IEEE CIACON paper, ITAI 2026 Best Paper Award, MIT $100K Accelerate and Launch rounds, 72nd Neal Awards, I-COM jury and Anthem Awards judge, MONEY TALKS 2 hackathon judge, Business Intelligence Group 2027 Advisory Board, two IEEE program committees, 21 peer reviews so far, two interviews and four expert bylines."
-  2025: "Elevated to IEEE Senior Member, US patent application filed, Rising Stars 30, MIT $100K judge, IEEE Senior Member application review panelist, SAU alumni mentor, 49 peer reviews for 15 conferences and five peer-reviewed conference papers."
+  2026: "Patent application published and cited by 22 patent documents, UK design granted, Technical Press book, IEEE CIACON paper, ITAI 2026 Best Paper Award, MIT $100K Accelerate and Launch rounds, 72nd Neal Awards, I-COM jury and Anthem Awards judge, MONEY TALKS 2 hackathon judge, Business Intelligence Group 2027 Advisory Board, two IEEE program committees, [peer_reviews] peer reviews so far, two interviews and four expert bylines."
+  2025: "Elevated to IEEE Senior Member, US patent application filed, Rising Stars 30, MIT $100K judge, IEEE Senior Member application review panelist, SAU alumni mentor, [peer_reviews] completed peer reviews and five peer-reviewed conference papers."
   2024: "AFCEA 40 Under Forty, judge at the 70th Jesse H. Neal Awards and MIT $100K Pitch, MLH hackathon judging, UN Summit of the Future, and promotion."
   2023: "Invited talk at Google DevFest Bronx, Globee Awards judge, Google Cloud and Databricks certifications, and mentorship recognition."
   2022: "Cheers Award from Cognizant."
@@ -966,8 +1095,9 @@ acclaim_years:
   2020: "M.S. in Computer Science conferred; began climate research analyzing 150 million weather data points."
 
 # Career progression phases (rendered above the year list).
+# [peer_reviews] is filled in at build time with the total completed peer reviews.
 career_phases:
   - { span: "2013 - 2018", label: "Foundations", summary: "Telecom internship, engineering degree and early software and data roles in India." }
   - { span: "2018 - 2021", label: "Graduate research", summary: "M.S. in Computer Science, university service, and applied climate and NLP analytics in New York." }
   - { span: "2021 - 2024", label: "Enterprise builder", summary: "Enterprise data platforms for regulated financial services at 10M+ records per day; first awards and judging roles." }
-  - { span: "2025 - 2026", label: "Field-wide recognition", summary: "IEEE Senior Member, book and conference papers, patent filing, international judging, 70 peer reviews and program committees, interviews and expert bylines." }
+  - { span: "2025 - 2026", label: "Field-wide recognition", summary: "IEEE Senior Member, book and conference papers, patent filing, international judging, [peer_reviews] peer reviews and program committees, interviews and expert bylines." }
