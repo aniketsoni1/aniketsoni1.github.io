@@ -69,10 +69,8 @@ stats:
   h_scholar: "4"
   h_rg: "5"
   papers: "7"                  # peer-reviewed conference papers listed on the site
-  # Homepage only until Phase 7. /profile/ computes its peer-review figures
-  # from the `peer_review` records below (73 completed reviews as of Dec 2026).
-  peer_reviews: "70"           # homepage figure, not yet moved onto `peer_review`
-  peer_venues: "25"            # homepage figure, not yet moved onto `peer_review`
+  # Peer-review figures are not typed here: the homepage and /profile/ both
+  # compute them from the `peer_review` records below.
   books: "1"
   interviews: "2"             # published interviews about Aniket
   bylines: "4"                # expert articles authored by Aniket
@@ -224,7 +222,7 @@ judging:
 #  metric strip, the overview tile, the Peer Review dashboard, the Timeline
 #  and the map all compute their numbers from this block through
 #  _includes/peer-review-metrics.html. No total is typed anywhere else.
-#  (The homepage still shows stats.peer_reviews until Phase 7.)
+#  The homepage computes its peer-review figures from this block too.
 #
 #  Privacy: aggregate counts only. Manuscript titles, IDs, author names and
 #  review content stay in the private reconciliation workbook, never here.
@@ -235,7 +233,7 @@ judging:
 #  appointments are never counted (committee service is listed under Judging).
 #  Organizers' thanks for peer review live in `appreciation` (cat: judging).
 peer_review:
-  as_of: "2026-12-09"   # date the inventory was last reconciled (shown on the page)
+  as_of: "2026-12-10"   # date the inventory was last reconciled (shown on the page)
 
   # One entry per recurring conference (a series has one or more editions).
   #   ieee.role   organizer     the conference is an IEEE unit's own (the unit organizes or sponsors it)
@@ -249,6 +247,7 @@ peer_review:
   series:
     - { id: agreta,  acronym: "IEEE AGRETA",  name: "IEEE International Conference on Agrosystem Engineering, Technology & Applications" }
     - { id: cicn,    acronym: "IEEE CICN",    name: "IEEE International Conference on Computational Intelligence and Communication Networks" }
+    - { id: csae,    acronym: "CSAE",         name: "International Conference on Computer Science and Application Engineering" }
     - { id: csnt,    acronym: "IEEE CSNT",    name: "IEEE International Conference on Communication Systems and Network Technologies" }
     - { id: educon,  acronym: "IEEE EDUCON",  name: "IEEE Global Engineering Education Conference",
         ieee: { role: organizer, text: "Flagship conference of the IEEE Education Society", url: "https://2026.ieee-educon.org/" } }
@@ -262,6 +261,8 @@ peer_review:
     - { id: ic3it,   acronym: "IEEE IC3IT",   name: "International Conference on Communication, Computer and Information Technology" }
     - { id: iceteg,  acronym: "ICETEG",       name: "International Conference on Emerging Technologies in Electronics and Green Energy" }
     - { id: icoabcd, acronym: "ICoABCD",      name: "International Conference on Artificial Intelligence, Blockchain, Cloud Computing and Data Analytics" }
+    - { id: icoac,   acronym: "ICoAC",        name: "International Conference on Advanced Computing",
+        ieee: { role: co_sponsor, text: "Technically co-sponsored by the IEEE Madras Section", url: "https://www.icoac.mitindia.edu/" } }
     - { id: icomms,  acronym: "ICoMMS",       name: "International Conference on Man-Machine Systems" }
     - { id: ictmod,  acronym: "IEEE ICTMOD",  name: "IEEE International Conference on Technology Management, Operations and Decisions",
         ieee: { role: co_organizer, text: "Co-organized by CIEMS and IEEE TEMS (Technology and Engineering Management Society)", url: "https://ictmod-conference.com/" } }
@@ -298,8 +299,14 @@ peer_review:
         name: "IEEE INDICON 2026", org: "23rd IEEE India Council International Conference · IEEE Madras Section", where: "Chennai, India", papers: 4, year: 2026, geo: IN }
     - { series: punecon, edition: 2026, completed: { 2026: 4 }, link: "https://punecon.ieeepunesection.org/",
         name: "IEEE PuneCon 2026", org: "IEEE Pune Section International Conference · DES Pune University", where: "Pune, India", papers: 4, year: 2026, geo: IN }
-    - { series: csnt, edition: 2027, completed: { 2026: 1 },
-        name: "IEEE CSNT 2027", org: "16th IEEE Intl. Conf. on Communication Systems and Network Technologies", where: "Gwalior / Khajuraho, India", papers: 1, year: 2026, geo: IN }
+    - { series: icoac, edition: 2026, completed: { 2026: 3 }, link: "https://www.icoac.mitindia.edu/",
+        name: "ICoAC 2026", org: "13th Intl. Conf. on Advanced Computing · MIT Campus, Anna University", where: "Chennai, India", papers: 3, year: 2026, geo: IN }
+    - { series: iatmsi, edition: 2027, completed: { 2026: 2 }, link: "https://ieeeiatmsi.iiitm.ac.in/",
+        name: "IEEE IATMSI 2027", org: "5th IEEE Intl. Conf. on Interdisciplinary Approaches in Technology and Management for Social Innovation · ABV-IIITM", where: "Gwalior, India", papers: 2, year: 2026, geo: IN }
+    - { series: csnt, edition: 2027, completed: { 2026: 2 },
+        name: "IEEE CSNT 2027", org: "16th IEEE Intl. Conf. on Communication Systems and Network Technologies", where: "Gwalior / Khajuraho, India", papers: 2, year: 2026, geo: IN }
+    - { series: csae, edition: 2026, completed: { 2026: 1 },
+        name: "CSAE 2026", org: "International Conference on Computer Science and Application Engineering (held online)", where: "Online (China)", papers: 1, year: 2026, geo: CN }
     - { series: ictmod, edition: 2026, completed: { 2026: 1 }, link: "https://ictmod-conference.com/",
         name: "IEEE ICTMOD 2026", org: "8th IEEE Intl. Conf. on Technology Management, Operations and Decisions", where: "Paris, France", papers: 1, year: 2026, geo: FR }
     - { series: maestro, edition: 2026, completed: { 2026: 1 }, link: "https://sites.google.com/view/maestro2026/home",
