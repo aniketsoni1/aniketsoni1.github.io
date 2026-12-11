@@ -162,6 +162,9 @@
     {%- comment -%} Peer-review figures (pr_*), computed once from `peer_review` and reused by the
         metric strip, overview tile, timeline, map and the Peer Review dashboard. {%- endcomment -%}
     {%- include peer-review-metrics.html -%}
+    {%- comment -%} Judging figures (jm_*), computed once from `judging` and reused by the overview tile,
+        the timeline stats and the Expert Judging dashboard. {%- endcomment -%}
+    {%- include judging-metrics.html -%}
 
     <!-- ══ Research metrics ══ -->
     <section class="pf-metrics" aria-label="Research metrics">
@@ -224,7 +227,7 @@
         {%- if s.key == 'credentials' -%}
           {%- assign n = P.education.size | plus: P.certifications.size -%}
         {%- elsif s.key == 'judging' -%}
-          {%- assign n = P.judging.size -%}
+          {%- assign n = jm_done -%}
         {%- else -%}
           {%- assign n = P[s.key].size -%}
         {%- endif %}
@@ -234,7 +237,7 @@
           {%- if s.blurb %}<span class="pf-ov-blurb">{{ s.blurb }}</span>{% endif %}
           <span class="pf-ov-foot">
             <span class="pf-ov-count">{{ n }} <small>{{ s.unit | default: 'items' }}</small></span>
-            {%- if s.key == 'judging' %}<span class="pf-ov-extra">{{ P.stats.judging_appointments }} appointments · {{ pr_total }} peer reviews</span>{% endif %}
+            {%- if s.key == 'judging' %}<span class="pf-ov-extra">{{ jm_orgs_n }} organizations · {{ pr_total }} peer reviews</span>{% endif %}
             {%- if s.key == 'publications' %}<span class="pf-ov-extra">{{ pub_conf_x.size }} in IEEE Xplore · {{ pub_conf_pres.size }} presented</span>{% endif %}
           </span>
         </a>
@@ -286,7 +289,7 @@
       <div class="pf-tl-stats">
         <div><span>{{ grand }}</span><small>Dated milestones</small></div>
         <div><span>{{ active }}</span><small>Active years</small></div>
-        <div><span>{{ P.judging.size }}</span><small>Judging programs</small></div>
+        <div><span>{{ jm_done }}</span><small>Judging engagements</small></div>
         <div><span>{{ pr_total }}</span><small>Peer reviews</small></div>
       </div>
 
@@ -358,6 +361,7 @@
                   {%- assign hits = P[src] | where: "year", y -%}
                   {%- for it in hits %}
                   {%- assign note = it.year_notes[y] -%}
+                  {%- if it.rows -%}{%- assign rdone = it.rows | where: "year", y | where: "status", "completed" | map: "name" -%}{%- if rdone.size > 0 %}{% assign note = rdone | join: ", " %}{% endif -%}{%- endif -%}
                   <li data-g="{{ g.key }}" data-y="{{ y }}"><a href="#{{ g.anchor }}"><span class="pf-chip g-{{ g.key }}">{{ g.label }}</span> <strong>{{ it.title }}</strong>{% if it.org %} <em>· {{ it.org }}</em>{% endif %}{% if note %} <small>{{ note }}</small>{% elsif it.date %} <small>{{ it.date }}</small>{% endif %}</a></li>
                   {%- endfor -%}
                 {%- endfor -%}
@@ -442,6 +446,9 @@
         <h3 class="pf-h3">Affiliations <span>{{ aff.size }}</span></h3>
         <div class="pf-grid">{% for it in aff %}{% include profile-item.html item=it cat=s.key %}{% endfor %}</div>
         {%- endif %}
+
+      {%- elsif s.key == 'judging' %}
+        {% include profile-judging.html %}
 
       {%- elsif s.key == 'credentials' %}
         <h3 class="pf-h3">Education <span>{{ P.education.size }}</span></h3>

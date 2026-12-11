@@ -5,18 +5,29 @@
   or evidence links - the page never shows empty "TBD" placeholders.
   Optional: `id` (anchor for cross-links), `authors` (published order, bold =
   `me: true` via profile-authors.html) and `related` (internal cross-links).
+  Organization records (Phase 3 judging) may also carry:
+    `rows`        one per edition, round, panel or appointment: name, meta, status
+                  (completed | active | upcoming | accepted), optional label, evals,
+                  link and link_label. Status is always written out, never color only.
+    `evals_label` with rows that carry `evals`: one computed figure, e.g. "26 documented
+                  ... across [n] rounds" ([n] = rows with a documented count).
+    `repeat`      one line on repeat appointments.
+    `logo`        { src, alt, width, height } for an authorized logo file (optional).
+  For records with `rows`, verification links are shown openly under the card.
+  Optional param `hl` sets the card heading level (default 3; 4 under a sub-heading).
 {%- endcomment -%}
-{%- assign it = include.item -%}
-<article class="pf-card" data-cat="{{ include.cat }}"{% if it.id %} id="{{ it.id }}"{% endif %}>
+{%- assign it = include.item -%}{%- assign it_hl = include.hl | default: 3 -%}
+<article class="pf-card{% if it.rows %} pf-org{% endif %}" data-cat="{{ include.cat }}"{% if it.id %} id="{{ it.id }}"{% endif %}>
   <div class="pf-card-top">
     {%- if it.kind %}<span class="pf-chip">{{ it.kind }}</span>{% endif -%}
     {%- if it.date %}<span class="pf-date">{{ it.date }}</span>{% endif -%}
   </div>
-  <h3 class="pf-card-title">{{ it.title }}</h3>
+  {%- if it.logo %}<img class="pf-logo" src="{{ it.logo.src | relative_url }}" alt="{{ it.logo.alt }}" width="{{ it.logo.width }}" height="{{ it.logo.height }}" loading="lazy" decoding="async">{% endif %}
+  <h{{ it_hl }} class="pf-card-title">{{ it.title }}</h{{ it_hl }}>
   {%- if it.org or it.role or it.location %}
   <p class="pf-card-org">
     {%- if it.org %}<span>{{ it.org }}</span>{% endif -%}
-    {%- if it.role %}<span class="pf-sep">·</span><span>{{ it.role }}</span>{% endif -%}
+    {%- if it.role %}{% if it.org %}<span class="pf-sep">·</span>{% endif %}<span>{{ it.role }}</span>{% endif -%}
     {%- if it.location %}<span class="pf-sep">·</span><span>{{ it.location }}</span>{% endif -%}
   </p>
   {%- endif %}
@@ -24,11 +35,35 @@
   <p class="pf-authors">{% include profile-authors.html authors=it.authors %}</p>
   {%- endif %}
   {%- if it.summary %}<p class="pf-card-sum">{{ it.summary }}</p>{% endif %}
+  {%- if it.rows and it.evals_label %}
+    {%- assign it_ev = 0 -%}{%- assign it_evn = 0 -%}
+    {%- for r in it.rows %}{% if r.evals and r.status == "completed" %}{% assign it_ev = it_ev | plus: r.evals %}{% assign it_evn = it_evn | plus: 1 %}{% endif %}{% endfor -%}
+    {%- if it_ev > 0 %}
+    {%- assign it_nw = "zero,one,two,three,four,five,six,seven,eight,nine" | split: "," -%}
+    {%- if it_evn < 10 %}{% assign it_evw = it_nw[it_evn] %}{% else %}{% assign it_evw = it_evn | append: "" %}{% endif %}
+  <p class="pf-figure"><b>{{ it_ev }}</b> <span>{{ it.evals_label | replace: "[n]", it_evw }}</span></p>
+    {%- endif %}
+  {%- endif %}
+  {%- if it.rows %}
+  <ul class="pf-rows">
+    {%- for r in it.rows %}
+    <li class="pf-row pf-row--{{ r.status }}">
+      <span class="pf-row-main"><span class="pf-row-name">{{ r.name }}</span>{% if r.meta %}<span class="pf-row-meta">{{ r.meta }}</span>{% endif %}</span>
+      <span class="pf-row-side">
+        <span class="pf-status pf-status--{{ r.status }}">{% if r.label %}{{ r.label }}{% else %}{{ r.status | capitalize }}{% endif %}</span>
+        {%- if r.evals %}<span class="pf-count">{{ r.evals }} evaluations</span>{% endif -%}
+        {%- if r.link %}<a class="pf-row-link" href="{{ r.link }}" rel="noopener" target="_blank">{{ r.link_label | default: "Source" }}<span class="pf-visually-hidden"> for {{ r.name }}</span><span aria-hidden="true"> ↗</span></a>{% endif -%}
+      </span>
+    </li>
+    {%- endfor %}
+  </ul>
+  {%- endif %}
   {%- if it.highlights %}
   <ul class="pf-highlights">
     {%- for h in it.highlights %}<li>{{ h }}</li>{% endfor %}
   </ul>
   {%- endif %}
+  {%- if it.repeat %}<p class="pf-repeat"><span class="pf-repeat-l">Repeat engagement</span> {{ it.repeat }}</p>{% endif %}
   {%- if it.related %}
   <ul class="pf-xrefs">
     {%- for r in it.related %}
@@ -36,11 +71,18 @@
     {%- endfor %}
   </ul>
   {%- endif %}
-  {%- if it.significance or it.evidence %}
+  {%- if it.rows and it.evidence %}
+  <ul class="pf-links pf-links--open" aria-label="Public verification">
+    {%- for e in it.evidence %}
+    <li><a href="{{ e.url }}" rel="noopener" target="_blank">{{ e.label }}<span aria-hidden="true"> ↗</span></a></li>
+    {%- endfor %}
+  </ul>
+  {%- endif %}
+  {%- if it.significance or it.evidence and it.rows == nil %}
   <details class="pf-evidence">
     <summary>Evidence &amp; significance</summary>
     {%- if it.significance %}<p class="pf-sig">{{ it.significance }}</p>{% endif %}
-    {%- if it.evidence %}
+    {%- if it.evidence and it.rows == nil %}
     <ul class="pf-links">
       {%- for e in it.evidence %}
       {%- assign first = e.url | slice: 0 -%}

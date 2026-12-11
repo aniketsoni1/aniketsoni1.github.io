@@ -37,9 +37,9 @@ person:
     regulated industries. Co-author of a book on AI-enabled cloud operations,
     contributing author to a forthcoming Wiley-Scrivener volume and author of peer-reviewed
     conference papers, named inventor on a published US patent application and a granted UK
-    registered design, Senior Member of IEEE, and an invited judge and peer
-    reviewer for international technology awards, startup competitions and
-    IEEE conferences.
+    registered design, Senior Member of IEEE, an invited judge for
+    international technology awards and startup competitions, and a peer
+    reviewer for IEEE-affiliated and other international conferences.
   expertise:
     - Enterprise Data Engineering
     - Data Pipelines & ETL/ELT
@@ -74,7 +74,7 @@ stats:
   books: "1"
   interviews: "2"             # published interviews about Aniket
   bylines: "4"                # expert articles authored by Aniket
-  judging_appointments: "30"  # MIT 4 rounds, Neal 3, I-COM, Anthem, BIG 10 editions, Globee 2, hackathons 5, program committees 3, IEEE Senior Member review panel 1
+  # Judging figures are not typed here: they are computed from the `judging` records.
 
 # Profile metric strip (values come from `stats` above).
 metrics:
@@ -121,101 +121,190 @@ awards:
     kind: "Industry award"
     significance: "AFCEA International is a nonprofit professional association serving the defense, intelligence and information-technology communities."
 
-# ── 02 · Judging the Work of Others ──────────────────────────────────
+# ── 02 · Expert Judging & Professional Evaluation ─────────────────────
+#  Phase 3 (Dec 2026): one record per organization, one row per edition, round,
+#  panel or appointment. Every judging figure on the homepage and /profile/
+#  (completed engagements, categories, organizations, organizations with repeat
+#  engagements, active and upcoming judging, committee appointments, years) is
+#  computed from these rows by _includes/judging-metrics.html. No total is typed
+#  anywhere, and the build stops if a record is inconsistent.
+#    area     award      competition and award judging (counted)
+#             credential professional credential evaluation (counted)
+#             committee  program committee service (listed, never counted)
+#    org_id   one id per organization (a body running several programs shares one)
+#    short    name used in the homepage sentence
+#    rows     status: completed | active | upcoming | accepted
+#             year:   year the work was completed (accepted, for committees)
+#             evals:  documented evaluation count, only where documented
+#             label:  optional display label for the status
+#    year     must list exactly the years of the completed rows (checked at build)
+#    geo      country for the map (organizer's country; WW = online / worldwide).
+#             Committee appointments are not mapped: they are not judging.
+#  Public, verified information only. Invitations without participation,
+#  unverified activity, advisory roles and private evidence stay out of this file.
 judging:
-  - title: "Judge - four rounds across two competition cycles"
-    org: "MIT $100K Entrepreneurship Competition"
-    geo: US
-    location: "Massachusetts Institute of Technology, Cambridge, MA"
-    date: "Oct 2024 - Apr 2026"
-    year: [2024, 2025, 2026]
-    year_notes:
-      2024: "Pitch 2024 online preliminaries judged (Oct 8-21, 2024)"
-      2025: "Pitch 2025 judged (Oct 21-30, 2025)"
-      2026: "Accelerate (Feb 2026) and Launch (Apr 2026) rounds judged"
+  - id: j-mit100k
+    org_id: mit100k
+    area: award
     kind: "Startup competition"
-    summary: "Judge for the Pitch preliminaries in 2024 and 2025, and for the Accelerate prototyping round (Feb 2026) and the Launch business-plan round (Apr 2026), covering every phase of the 2025-26 competition."
-    significance: "The MIT $100K is MIT's flagship annual entrepreneurship competition. In 2024 the online judges' evaluations selected the 15 teams that pitched live in the finals on the MIT campus; Launch finalists compete for a $100,000 grand prize."
-  - title: "Distinguished Judge - three consecutive editions"
-    org: "Jesse H. Neal Awards, Software & Information Industry Association (SIIA)"
-    geo: US
-    date: "2024, 2025, 2026 · invited back for 2027"
-    year: [2024, 2025, 2026]
-    year_notes:
-      2024: "70th Jesse H. Neal Awards"
-      2025: "71st Jesse H. Neal Awards; judge bio published in the program guide"
-      2026: "72nd Jesse H. Neal Awards, both judging stages incl. Stage 2 team deliberations; personally invited back for the 73rd"
-    kind: "Media awards"
-    summary: "Judged editorial excellence in specialized business media for the 70th (2024), 71st (2025) and 72nd (2026) editions, including the second-stage team deliberations in 2026. Personally invited back by SIIA Media to judge the 73rd awards (2027)."
-    significance: "The Neal Awards are widely described as the \"Pulitzer Prizes of business media.\" Certificates of Appreciation signed by Chris Mohr, President of SIIA. SIIA Media wrote: \"Your insights and industry knowledge are what make this competition the most elite recognition program in business journalism\" (Jameson Scarsella, Media Division Manager, 2026), and earlier thanked him for \"your attention to detail and your impeccable judging insights\" (2025)."
-    evidence: [ { label: "72nd Neal Awards judge certificate (hosted by SIIA)", url: "https://nealawards.siia.net/wp-content/uploads/2026/03/Neal_72_Judge_96.pdf" } ]
-  - title: "Jury Member"
-    org: "I-COM Data Creativity Awards"
-    geo: WW
-    date: "2026"
-    year: 2026
-    kind: "Industry awards"
-    summary: "Served on the official jury evaluating creative and effective uses of data and AI in marketing, including the final round: three days of finalist presentations and jury discussions (May 19-21, 2026) followed by final scoring."
-    significance: "The jury includes senior technology and marketing leaders from organizations such as Accenture Song, Samsung Electronics America, The Walt Disney Company, Publicis Groupe and Amazon Web Services."
-    evidence: [ { label: "Data Creativity Awards jury (archived Jun 29, 2026)", url: "https://web.archive.org/web/20260629212405/https://www.i-com.org/awards/data-creativity/jury" } ]
-  - title: "Judge - 6th Annual Anthem Awards"
-    org: "International Academy of Digital Arts and Sciences (IADAS)"
-    geo: US
-    date: "2026"
-    year: 2026
-    kind: "Impact awards"
-    summary: "Scored entries for the 6th Annual Anthem Awards, which recognize purpose-driven and social-impact work by organizations and individuals."
-    significance: "The Anthem Awards are presented by the International Academy of Digital Arts and Sciences, the organization behind the Webby Awards. The jury's scores determined the season's Finalists, which IADAS announced as \"selected by you and your fellow jurors\" (Denise Gilley, Academy Director, IADAS, Oct 13, 2026)."
-  - title: "Technical Program Committee member"
-    org: "IEEE CICN 2027 · IEEE CSNT 2027 · BDAA 2025"
-    geo: [IN, AT]
-    date: "2025 - 2026"
-    year: [2025, 2026]
-    year_notes:
-      2025: "International Program Committee, BDAA 2025 (Innsbruck, Austria)"
-      2026: "Technical program committees of IEEE CSNT 2027 (Jun) and IEEE CICN 2027 (Oct)"
-    kind: "Program committee"
-    summary: "Serves on the technical program committees of the 19th IEEE International Conference on Computational Intelligence and Communication Networks (CICN 2027) and the 16th IEEE International Conference on Communication Systems and Network Technologies (CSNT 2027), and served on the International Program Committee of the Conference on Big Data Analytics & Applications (BDAA 2025, Innsbruck, Austria)."
-  - title: "Panelist - IEEE Senior Member Application Review Panel"
-    org: "IEEE Admission and Advancement Committee"
-    geo: US
-    date: "Nov 23, 2025"
-    year: 2025
-    kind: "Credential review panel"
-    summary: "Served on an IEEE Senior Member application review panel, assessing applicants' professional experience and significant performance to decide elevation to the Senior Member grade."
-    significance: "Only about 10% of IEEE's nearly half a million members hold the Senior Member grade. Thank-you letter from Howard Wolfman, Chair, IEEE Admission and Advancement Committee, for \"reviewing a large number of Senior Member applications\" and being \"instrumental in making possible the elevation of deserving IEEE Members to Senior Member status.\""
-  - title: "Judge - eight award programs, ten editions · 2027 Advisory Board"
-    org: "Business Intelligence Group"
-    geo: US
-    date: "2025 - 2026 · Advisory Board 2027"
-    year: [2025, 2026]
-    year_notes:
-      2025: "Sammy Sales & Marketing Awards; Sustainability Awards"
-      2026: "BIG Innovation, AI Excellence, Fortress Cybersecurity, We Love Tech, Sales & Marketing Excellence, Sustainability, Stratus Cloud Computing and Herizon Awards; named to the 2027 Advisory Board (Sep 2026)"
-    kind: "Industry awards"
-    summary: "Scored nominations for the Sammy Sales & Marketing Awards (2025, 2026), Sustainability Awards (2025, 2026), BIG Innovation Awards, AI Excellence Awards, Fortress Cybersecurity Awards, Evan Kirstel's We Love Tech Awards, Stratus Awards for Cloud Computing and Herizon Awards (2026). Named to BIG's 2027 Advisory Board, contributing to the September 2026 Advisory Board sessions that reviewed how its award programs should work ahead of the 2027 season."
-    significance: "Selection confirmed in a letter dated July 3, 2025 from Russ Fordyce, CEO and Founder, citing a \"comprehensive review of qualifications, accomplishments, and contributions to the field.\" In September 2026 Russ Fordyce thanked the Advisory Board for helping \"think about how our award programs should work\" and issued the 2027 Advisory Board badge."
-  - title: "Judge - Business and Artificial Intelligence categories"
-    org: "Globee Awards"
-    geo: US
-    date: "2023, 2025"
-    year: [2023, 2025]
-    year_notes:
-      2023: "Business category (Aug 31, 2023)"
-      2025: "Artificial Intelligence category (May 6, 2025)"
-    kind: "Industry awards"
-    summary: "Judged the Business category (Aug 31, 2023) and the Artificial Intelligence category (May 6, 2025)."
-    significance: "Judging certificates are verifiable through the Accredible credential wallet."
-  - title: "Hackathon Judge - five events"
-    org: "Major League Hacking (MLH) · Hacks at FIU · Block Convey"
+    short: "the MIT $100K Entrepreneurship Competition"
+    title: "MIT $100K Entrepreneurship Competition"
+    org: "Massachusetts Institute of Technology"
+    role: "Startup competition judge, online"
+    location: "Cambridge, MA"
     geo: US
     date: "2024 - 2026"
     year: [2024, 2025, 2026]
-    year_notes:
-      2026: "MONEY TALKS 2, AI x Finance Hackathon, New York City (Oct 17, 2026)"
+    summary: "Online judge for MIT's student-run entrepreneurship competition, scoring startup submissions in its Pitch, Accelerate and Launch contests."
+    rows:
+      - { name: "Pitch 2024", meta: "2024-25 cycle · online preliminary round · Oct 8-21, 2024", year: 2024, status: completed }
+      - { name: "Pitch 2025", meta: "2025-26 cycle · Oct 21-30, 2025", year: 2025, status: completed, evals: 7 }
+      - { name: "Accelerate 2026", meta: "2025-26 cycle · prototyping round · Jan - Feb 2026", year: 2026, status: completed, evals: 5 }
+      - { name: "Launch", meta: "2025-26 cycle · business-plan round · judged Mar 11 - Apr 14, 2026", year: 2026, status: completed, evals: 14 }
+    evals_label: "documented startup evaluations across [n] rounds of the 2025-26 competition cycle"
+    highlights:
+      - "Pitch: scored online pitch submissions; in 2024 the online judges' scores selected the 15 teams that pitched in the finals"
+      - "Accelerate and Launch: reviewed prototype applications and business-plan submissions"
+    repeat: "Four rounds across two consecutive competition cycles."
+    evidence: [ { label: "MIT $100K Entrepreneurship Competition", url: "https://www.mit100k.org/" } ]
+
+  - id: j-neal
+    org_id: siia
+    area: award
+    kind: "Media awards"
+    short: "the Jesse H. Neal Awards"
+    title: "Jesse H. Neal Awards"
+    org: "Software & Information Industry Association (SIIA)"
+    role: "Judge"
+    geo: US
+    date: "2024 - 2026 · 2027 upcoming"
+    year: [2024, 2025, 2026]
+    summary: "Judged editorial excellence in specialized business media for SIIA's annual awards."
+    rows:
+      - { name: "70th Jesse H. Neal Awards", meta: "2024 · Stage 1 scoring and final-round team judging", year: 2024, status: completed }
+      - { name: "71st Jesse H. Neal Awards", meta: "2025 · Stage 1 scoring and Stage 2 team judging", year: 2025, status: completed }
+      - { name: "72nd Jesse H. Neal Awards", meta: "2026 · Stage 1 scoring and Stage 2 team deliberations", year: 2026, status: completed }
+      - { name: "73rd Jesse H. Neal Awards", meta: "2027 · invitation accepted Oct 2026", year: 2027, status: upcoming }
+    repeat: "Personally re-invited by SIIA for the 72nd and 73rd editions."
+    evidence: [ { label: "72nd Neal Awards judge certificate (hosted by SIIA)", url: "https://nealawards.siia.net/wp-content/uploads/2026/03/Neal_72_Judge_96.pdf" } ]
+
+  - id: j-iadas
+    org_id: iadas
+    area: award
+    kind: "Digital and impact awards"
+    short: "the Anthem Awards"
+    title: "Anthem Awards · Webby Awards"
+    org: "International Academy of Digital Arts and Sciences (IADAS)"
+    role: "Judge, IADAS Associate Member"
+    geo: US
+    date: "2026"
+    year: [2026]
+    summary: "Judging for two programs run by IADAS: the Anthem Awards for purpose-driven and social-impact work, and the Webby Awards for excellence on the internet."
+    rows:
+      - { name: "6th Annual Anthem Awards", meta: "2026 · scored entries; the jury's scores determined the finalists", year: 2026, status: completed }
+      - { name: "31st Annual Webby Awards", meta: "judging Nov 30 - Dec 20, 2026", year: 2026, status: active, label: "In progress" }
+
+  - id: j-icom
+    org_id: icom
+    area: award
+    kind: "Industry awards"
+    short: "the I-COM Data Creativity Awards"
+    title: "I-COM Data Creativity Awards"
+    org: "I-COM Global"
+    role: "Jury member"
+    geo: WW
+    date: "2026"
+    year: [2026]
+    summary: "Jury member for awards recognizing creative and effective uses of data and AI in marketing."
+    rows:
+      - { name: "Data Creativity Awards 2026", meta: "online scoring Mar - Apr 2026 · finalist presentations and jury discussions May 19-21, 2026", year: 2026, status: completed }
+    evidence: [ { label: "Data Creativity Awards jury (archived Jun 29, 2026)", url: "https://web.archive.org/web/20260629212405/https://www.i-com.org/awards/data-creativity/jury" } ]
+
+  - id: j-big
+    org_id: big
+    area: award
+    kind: "Industry awards"
+    short: "Business Intelligence Group award programs"
+    title: "Business Intelligence Group Awards"
+    org: "Business Intelligence Group"
+    role: "Judge"
+    geo: US
+    date: "2025 - 2026"
+    year: [2025, 2026]
+    summary: "Scored nominations for Business Intelligence Group award programs."
+    rows:
+      - { name: "Sales and Marketing Excellence Awards (The Sammy)", meta: "2025", year: 2025, status: completed }
+      - { name: "Excellence in Customer Service Awards", meta: "2026 · named on the published judging panel", year: 2026, status: completed, link: "https://judges.bintelligence.com/programs/customer-service/2026", link_label: "Judging panel" }
+
+  - id: j-mlh
+    org_id: mlh
+    area: award
     kind: "Hackathons"
-    summary: "Judged the Hosted by MLH digital hackathons Web3Apps, All In Open Source and AI Hackfest after MLH approved his judge application (Nov 2023), SummerCodeX 2025, hosted by Hacks at FIU on Devpost, and MONEY TALKS 2 (Oct 17, 2026), an in-person AI x Finance hackathon in New York City organized by Block Convey, where he scored finalist demos across the Money Intelligence, Money Operations and Trust & Risk tracks."
-    significance: "MLH is the official student hackathon league, supporting 200+ hackathons worldwide each year. MONEY TALKS 2 drew 450+ applicants; Block Convey's CEO, Arun Prasad, personally invited him to the judging panel and publicly thanked the judges by name after the event."
+    short: "Major League Hacking hackathons"
+    title: "Major League Hacking (MLH)"
+    role: "Hackathon judge, online"
+    geo: US
+    date: "2024"
+    year: [2024]
+    summary: "Judged MLH-hosted digital hackathons after MLH approved his judge application in November 2023."
+    rows:
+      - { name: "Web3Apps", meta: "Feb 18, 2024 · online", year: 2024, status: completed }
+      - { name: "All In Open Source", meta: "Mar 10, 2024 · online", year: 2024, status: completed }
+    highlights:
+      - "Reviewed the technical projects teams submitted over the hackathon weekend"
+      - "Evaluated each project against MLH's judging criteria"
+
+  - id: j-moneytalks
+    org_id: blockconvey
+    area: award
+    kind: "Hackathon"
+    short: "Block Convey's MONEY TALKS 2 hackathon"
+    title: "MONEY TALKS 2"
+    org: "Block Convey"
+    role: "Hackathon judge"
+    location: "New York, NY · in person"
+    geo: US
+    date: "Oct 17, 2026"
+    year: [2026]
+    summary: "One-day AI and financial technology hackathon in which teams built and demonstrated AI products for finance."
+    rows:
+      - { name: "Finalist demo and judging session", meta: "Oct 17, 2026 · New York City", year: 2026, status: completed }
+    highlights:
+      - "Judged the live demos presented by finalist teams"
+      - "Organizer's judging rubric: uniqueness, technical execution, design and PRISM proofs"
+
+  - id: j-ieee-sm
+    org_id: ieee
+    area: credential
+    kind: "Credential evaluation"
+    short: "IEEE"
+    title: "IEEE Senior Member Application Review Panels"
+    org: "IEEE Admission and Advancement Committee"
+    role: "Panelist, application reviewer"
+    geo: US
+    date: "2025 - 2026"
+    year: [2025, 2026]
+    summary: "Reviewed applications for elevation to the IEEE Senior Member grade against IEEE's published requirements."
+    rows:
+      - { name: "Senior Member application review panel", meta: "Nov 23, 2025 · in person, New York", year: 2025, status: completed }
+      - { name: "Senior Member application virtual review panel", meta: "Nov 14, 2026 · virtual", year: 2026, status: completed }
+    repeat: "Invited back for the November 2026 panel."
+    evidence: [ { label: "IEEE Senior Member requirements", url: "https://www.ieee.org/membership/senior/senior-requirements.html" } ]
+
+  - id: j-committees
+    org_id: committees
+    area: committee
+    kind: "Program committees"
+    title: "Technical Program Committee service"
+    role: "Program committee member"
+    date: "2025 - 2027 editions"
+    year: [2025]
+    summary: "Program committee appointments for conferences. Listed separately: they are not counted as judging engagements or as peer reviews."
+    rows:
+      - { name: "IEEE EDUCON 2027", meta: "TPC member · accepted Dec 2026", year: 2026, status: accepted }
+      - { name: "IEEE CICN 2027", meta: "TPC reviewer · accepted Oct 2026", year: 2026, status: accepted }
+      - { name: "IEEE CSNT 2027", meta: "TPC reviewer · accepted Jun 2026", year: 2026, status: accepted }
+      - { name: "BDAA 2025", meta: "International Program Committee · Innsbruck, Austria · Nov 25-27, 2025", year: 2025, status: completed, label: "Completed term" }
 
 # ── Peer Review Activities (shown inside Judging) ────────────────────
 #  Single source of truth for every peer-review figure on /profile/: the
@@ -1093,10 +1182,10 @@ career:
 # [peer_reviews] is filled in at build time with that year's completed peer
 # reviews, computed from `peer_review` (so the figure is never typed here).
 acclaim_years:
-  2026: "Patent application published and cited by 22 patent documents, UK design granted, Technical Press book, IEEE CIACON paper, ITAI 2026 Best Paper Award, MIT $100K Accelerate and Launch rounds, 72nd Neal Awards, I-COM jury and Anthem Awards judge, MONEY TALKS 2 hackathon judge, Business Intelligence Group 2027 Advisory Board, two IEEE program committees, [peer_reviews] peer reviews so far, two interviews and four expert bylines."
+  2026: "Patent application published and cited by 22 patent documents, UK design granted, Technical Press book, IEEE CIACON paper, ITAI 2026 Best Paper Award, MIT $100K Accelerate and Launch rounds, 72nd Neal Awards, I-COM jury and Anthem Awards judge, MONEY TALKS 2 hackathon judge, a second IEEE Senior Member application review panel, accepted program committee appointments for three IEEE 2027 conferences, [peer_reviews] peer reviews so far, two interviews and four expert bylines."
   2025: "Elevated to IEEE Senior Member, US patent application filed, Rising Stars 30, MIT $100K judge, IEEE Senior Member application review panelist, SAU alumni mentor, [peer_reviews] completed peer reviews and five peer-reviewed conference papers."
   2024: "AFCEA 40 Under Forty, judge at the 70th Jesse H. Neal Awards and MIT $100K Pitch, MLH hackathon judging, UN Summit of the Future, and promotion."
-  2023: "Invited talk at Google DevFest Bronx, Globee Awards judge, Google Cloud and Databricks certifications, and mentorship recognition."
+  2023: "Invited talk at Google DevFest Bronx, Google Cloud and Databricks certifications, and mentorship recognition."
   2022: "Cheers Award from Cognizant."
   2021: "Joined Cognizant in New York; climate research identifying 151 global IoT sites concluded."
   2020: "M.S. in Computer Science conferred; began climate research analyzing 150 million weather data points."

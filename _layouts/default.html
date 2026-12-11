@@ -3,8 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <!-- Theme: light by default; saved mode + accent applied before first paint
-     (assets/js/theme.js builds the picker). Same keys on every page. -->
-<script>(function(){var r=document.documentElement,t='light',a='teal';try{t=localStorage.getItem('theme')||'light';a=localStorage.getItem('accent-'+t)||'teal';}catch(e){}if(t==='light'){r.setAttribute('data-theme','light');}r.setAttribute('data-accent',a);})();</script>
+     (assets/js/theme.js builds the picker). Same keys on every page.
+     The `js` class lets scroll-reveal hide content only when scripts run. -->
+<script>(function(){var r=document.documentElement,t='light',a='teal';r.classList.add('js');try{t=localStorage.getItem('theme')||'light';a=localStorage.getItem('accent-'+t)||'teal';}catch(e){}if(t==='light'){r.setAttribute('data-theme','light');}r.setAttribute('data-accent',a);})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 
@@ -56,7 +57,7 @@
       "additionalName": "Abhishek",
       "familyName": "Soni",
       "jobTitle": "Senior Data Engineer",
-      "description": "Senior Data Engineer with 7+ years of experience designing enterprise-scale ETL pipelines, AI-powered analytics systems, and cloud-native data infrastructure at Cognizant Technology Solutions. Co-author of a book on AI-enabled cloud operations and author of peer-reviewed conference papers in AI, data engineering and distributed systems, with {{ site.data.profile.stats.citations_scholar }} citations on Google Scholar. Speaker; judge for the MIT $100K, SIIA Neal Awards, I-COM Data Creativity Awards and Anthem Awards; peer reviewer and program committee member for IEEE conferences; and recipient of the AFCEA 40 Under Forty Award (2024) and Channel Co. Computing Rising Stars 30 (2025). Senior Member of IEEE (SMIEEE). Mentor to engineers across three continents.",
+      "description": "Senior Data Engineer with 7+ years of experience designing enterprise-scale ETL pipelines, AI-powered analytics systems, and cloud-native data infrastructure at Cognizant Technology Solutions. Co-author of a book on AI-enabled cloud operations and author of peer-reviewed conference papers in AI, data engineering and distributed systems, with {{ site.data.profile.stats.citations_scholar }} citations on Google Scholar. Speaker; judge for the MIT $100K, SIIA Neal Awards, I-COM Data Creativity Awards and Anthem Awards; peer reviewer for IEEE-affiliated and other international conferences; and recipient of the AFCEA 40 Under Forty Award (2024) and Channel Co. Computing Rising Stars 30 (2025). Senior Member of IEEE (SMIEEE). Mentor to engineers across three continents.",
       "url": "https://aniketsoni.com",
       "image": {
         "@type": "ImageObject",
@@ -1143,8 +1144,8 @@ footer{
 /* ═══════════════════════════════════════════
    SCROLL REVEAL
 ═══════════════════════════════════════════ */
-.reveal{opacity:0;transform:translateY(20px);transition:opacity 0.7s ease,transform 0.7s ease}
-.reveal.in{opacity:1;transform:translateY(0)}
+.js .reveal{opacity:0;transform:translateY(20px);transition:opacity 0.7s ease,transform 0.7s ease}
+.js .reveal.in{opacity:1;transform:translateY(0)}
 .reveal-stagger .reveal{transition-delay:calc(var(--i,0)*80ms)}
 
 /* ═══════════════════════════════════════════
@@ -1188,9 +1189,12 @@ footer{
   .current-item{font-size:0.75rem}
 }
 
-/* ═══ PAGE-WIDE SCROLL FADE REVEAL ═══ */
-.reveal{opacity:0;transform:translateY(22px);transition:opacity 0.6s ease,transform 0.6s ease}
-.reveal.in{opacity:1;transform:translateY(0)}
+/* ═══ PAGE-WIDE SCROLL FADE REVEAL ═══
+   Content is hidden for the fade only when scripts run (`js` class, set in <head>),
+   so it stays readable without JavaScript, and appears at once with reduced motion. */
+.js .reveal{opacity:0;transform:translateY(22px);transition:opacity 0.6s ease,transform 0.6s ease}
+.js .reveal.in{opacity:1;transform:translateY(0)}
+@media (prefers-reduced-motion: reduce){.js .reveal{opacity:1;transform:none;transition:none}}
 /* Stagger children when parent has reveal-stagger */
 .reveal-stagger .reveal{transition-delay:calc(var(--i,0)*0.08s)}
 
@@ -1565,6 +1569,45 @@ body,nav,.bento,.exp-card,.proj-card,.press-card,.award-tile,.role-card,.edu-car
 @media(max-width:860px){.judging-grid{grid-template-columns:1fr}}
 @media(max-width:1024px){.judging-grid{grid-template-columns:1fr 1fr}}
 
+/* ═══ EXPERT JUDGING & PROFESSIONAL EVALUATION (Recognition) ═══
+   Organization cards generated from site.data.profile.judging, the same records and
+   computed figures as /profile/#judging. Two balanced columns from 861px, one below.
+   Secondary text in this block is scoped to WCAG AA contrast (the site-wide --muted
+   token measures 3.36:1 dark and 4.25:1 light on cards and is left unchanged here). */
+.jg-wrap{--muted:#8d8d8d}
+[data-theme="light"] .jg-wrap{--muted:#626262}
+[data-theme="light"] .jg-wrap .judging-type{color:color-mix(in srgb,var(--blue) 82%,#000)}
+.jg-summary{list-style:none;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1px;background:var(--border);border:1px solid var(--border);border-radius:6px;overflow:hidden;margin-bottom:0.7rem}
+.jg-summary li{background:var(--card-bg);padding:0.9rem 1rem;display:flex;flex-direction:column;gap:0.3rem}
+.jg-summary b{font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:2rem;line-height:1;color:var(--lime)}
+.jg-summary span{font-family:'JetBrains Mono',monospace;font-size:0.6rem;letter-spacing:0.08em;text-transform:uppercase;color:var(--muted);line-height:1.45}
+.jg-note{font-size:0.78rem;color:var(--muted);line-height:1.6;margin-bottom:1rem}
+.jg-note a,.jg-more{color:var(--lime);text-decoration:none;border-bottom:1px solid var(--lime-line)}
+.jg-note a:hover,.jg-more:hover{border-bottom-color:var(--lime)}
+.jg-wrap a:focus-visible{outline:2px solid var(--lime);outline-offset:2px;border-radius:2px}
+.judging-grid.jg-judging{grid-template-columns:repeat(2,minmax(0,1fr))}
+.jg-card{display:flex;flex-direction:column;gap:0.35rem}
+.jg-top{display:flex;justify-content:space-between;align-items:baseline;gap:0.8rem}
+.jg-top .judging-type{margin-bottom:0}
+.jg-date{font-family:'JetBrains Mono',monospace;font-size:0.6rem;letter-spacing:0.06em;color:var(--muted);text-align:right}
+.jg-card .judging-name{font-size:0.95rem;margin-bottom:0}
+.jg-rows{list-style:none;margin:0.35rem 0 0.4rem;border-top:1px solid var(--border)}
+.jg-rows li{display:flex;justify-content:space-between;align-items:baseline;gap:0.8rem;padding:0.42rem 0;border-bottom:1px solid var(--border);font-size:0.8rem;line-height:1.4;color:var(--text)}
+.jg-st{flex-shrink:0;font-family:'JetBrains Mono',monospace;font-size:0.56rem;letter-spacing:0.08em;text-transform:uppercase;white-space:nowrap;padding:0.12rem 0.4rem;border:1px solid var(--border2);border-radius:3px;color:var(--text)}
+.jg-st--completed{color:var(--lime);border-color:var(--lime-line);background:var(--lime-low)}
+.jg-st--active{border-style:dashed}
+.jg-st--upcoming,.jg-st--accepted{border-style:dotted}
+.jg-more{align-self:flex-start;margin-top:auto;font-size:0.74rem}
+.jg-wide{grid-column:1/-1}
+.jg-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media(max-width:860px){
+  .judging-grid.jg-judging{grid-template-columns:minmax(0,1fr)}
+  .jg-summary{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .jg-summary li:first-child{grid-column:1/-1}
+}
+@media(max-width:420px){.jg-rows li{flex-wrap:wrap;gap:0.3rem 0.8rem}}
+@media print{.judging-grid.jg-judging{grid-template-columns:1fr 1fr}.jg-card{break-inside:avoid}}
+
 /* ═══ CURRENTLY WORKING ON BENTO ═══ */
 .bento-current{
   grid-column:1/3;
@@ -1723,8 +1766,10 @@ footer{border-top:1px solid var(--border);padding:2.5rem 3rem;background:var(--s
 .gh-loading{display:flex;align-items:center;gap:0.8rem;font-family:'JetBrains Mono',monospace;font-size:0.72rem;color:var(--muted);grid-column:1/-1;padding:2rem 0}
 .gh-spinner{width:16px;height:16px;border:2px solid var(--border2);border-top-color:var(--lime);border-radius:50%;animation:spin 0.8s linear infinite;flex-shrink:0}
 @keyframes spin{to{transform:rotate(360deg)}}
-@media(max-width:860px){.gh-grid{grid-template-columns:1fr}}
-@media(max-width:1024px){.gh-grid{grid-template-columns:1fr 1fr}}
+/* Narrow-screen rule after the tablet rule so it wins; minmax(0,...) lets long repo
+   names truncate instead of widening the page (horizontal scroll at 375px). */
+@media(max-width:1024px){.gh-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:860px){.gh-grid{grid-template-columns:minmax(0,1fr)}}
 
 /* ═══ FEATURE 3 - LOGO MARQUEE ═══ */
 .marquee-section{border-top:1px solid var(--border);border-bottom:1px solid var(--border);overflow:hidden;background:var(--surface)}
@@ -1862,6 +1907,8 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
 <body>
 {%- comment -%} Peer-review figures (pr_*) computed from site.data.profile.peer_review, same source as /profile/. {%- endcomment -%}
 {%- include peer-review-metrics.html -%}
+{%- comment -%} Judging figures (jm_*) computed from site.data.profile.judging, same source as /profile/. {%- endcomment -%}
+{%- include judging-metrics.html -%}
 
 <!-- ── CURSOR (desktop only, hidden on touch via CSS) ── -->
 <div id="cursor" aria-hidden="true"></div>
@@ -1996,20 +2043,20 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
         <span class="ticker-item"><strong>AFCEA</strong>40 Under Forty 2024</span>
         <span class="ticker-item"><strong>Rising Stars 30</strong>Channel Co. 2025</span>
         <span class="ticker-item"><strong>Speaker</strong>Google DevFest Bronx 2023</span>
-        <span class="ticker-item"><strong>Judge</strong>MIT 100k Pitch, Accelerate &amp; Launch</span>
+        <span class="ticker-item"><strong>Judge</strong>MIT $100K Pitch, Accelerate &amp; Launch</span>
         <span class="ticker-item"><strong>Judge</strong>SIIA Neal Awards 2024-26</span>
         <span class="ticker-item"><strong>Book</strong>Technical Press 2026</span>
-        <span class="ticker-item"><strong>Judge</strong>MLH Hackathons 2024-25</span>
+        <span class="ticker-item"><strong>Judge</strong>MLH Hackathons 2024</span>
         <span class="ticker-item"><strong>Interview</strong>The AI Journal · Feb 2026</span>
         <span class="ticker-item"><strong>Published</strong>MedCity News · Jun 2026</span>
         <span class="ticker-item"><strong>Citations</strong>{{ site.data.profile.stats.citations_scholar }} on Google Scholar</span>
         <span class="ticker-item"><strong>AFCEA</strong>40 Under Forty 2024</span>
         <span class="ticker-item"><strong>Rising Stars 30</strong>Channel Co. 2025</span>
         <span class="ticker-item"><strong>Speaker</strong>Google DevFest Bronx 2023</span>
-        <span class="ticker-item"><strong>Judge</strong>MIT 100k Pitch, Accelerate &amp; Launch</span>
+        <span class="ticker-item"><strong>Judge</strong>MIT $100K Pitch, Accelerate &amp; Launch</span>
         <span class="ticker-item"><strong>Judge</strong>SIIA Neal Awards 2024-26</span>
         <span class="ticker-item"><strong>Book</strong>Technical Press 2026</span>
-        <span class="ticker-item"><strong>Judge</strong>MLH Hackathons 2024-25</span>
+        <span class="ticker-item"><strong>Judge</strong>MLH Hackathons 2024</span>
         <span class="ticker-item"><strong>Interview</strong>The AI Journal · Feb 2026</span>
         <span class="ticker-item"><strong>Published</strong>MedCity News · Jun 2026</span>
         <span class="ticker-item"><strong>Citations</strong>{{ site.data.profile.stats.citations_scholar }} on Google Scholar</span>
@@ -2023,14 +2070,14 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
   <div class="marquee-track">
     <div class="mq-item"><span>📰</span><div><div class="mq-name">The AI Journal</div><div class="mq-sub">Interview · Feb 2026</div></div></div>
     <div class="mq-item"><span>🏆</span><div><div class="mq-name">AFCEA</div><div class="mq-sub">40 Under Forty · 2024</div></div></div>
-    <div class="mq-item"><span>🎓</span><div><div class="mq-name">MIT 100k Pitch</div><div class="mq-sub">Competition Judge</div></div></div>
-    <div class="mq-item"><span>🎓</span><div><div class="mq-name">MIT 100k Accelerate</div><div class="mq-sub">Competition Judge</div></div></div>
-    <div class="mq-item"><span>🎓</span><div><div class="mq-name">MIT 100k Launch</div><div class="mq-sub">Competition Judge</div></div></div>
+    <div class="mq-item"><span>🎓</span><div><div class="mq-name">MIT $100K Pitch</div><div class="mq-sub">Competition Judge</div></div></div>
+    <div class="mq-item"><span>🎓</span><div><div class="mq-name">MIT $100K Accelerate</div><div class="mq-sub">Competition Judge</div></div></div>
+    <div class="mq-item"><span>🎓</span><div><div class="mq-name">MIT $100K Launch</div><div class="mq-sub">Competition Judge</div></div></div>
     <div class="mq-item"><span>📡</span><div><div class="mq-name">IEEE</div><div class="mq-sub">Senior Member · SMIEEE</div></div></div>
     <div class="mq-item"><span>⭐</span><div><div class="mq-name">Rising Stars 30</div><div class="mq-sub">Channel Co. · 2025</div></div></div>
     <div class="mq-item"><span>🖥️</span><div><div class="mq-name">All Tech Magazine</div><div class="mq-sub">Interview · 2026</div></div></div>
     <div class="mq-item"><span>🏥</span><div><div class="mq-name">MedCity News</div><div class="mq-sub">Expert Byline · Jun 2026</div></div></div>
-    <div class="mq-item"><span>⚡</span><div><div class="mq-name">MLH Hackathons</div><div class="mq-sub">Judge · 2024-25</div></div></div>
+    <div class="mq-item"><span>⚡</span><div><div class="mq-name">MLH Hackathons</div><div class="mq-sub">Judge · 2024</div></div></div>
     <div class="mq-item"><span>📊</span><div><div class="mq-name">SIIA Neal Awards</div><div class="mq-sub">Judge · 2024-26</div></div></div>
     <div class="mq-item"><span>🌍</span><div><div class="mq-name">APM Digest</div><div class="mq-sub">Expert Byline · May 2026</div></div></div>
     <div class="mq-item"><span>🐳</span><div><div class="mq-name">DZone</div><div class="mq-sub">Expert Byline · Aug 2026</div></div></div>
@@ -2039,14 +2086,14 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
     <!-- duplicate set for seamless loop -->
     <div class="mq-item"><span>📰</span><div><div class="mq-name">The AI Journal</div><div class="mq-sub">Interview · Feb 2026</div></div></div>
     <div class="mq-item"><span>🏆</span><div><div class="mq-name">AFCEA</div><div class="mq-sub">40 Under Forty · 2024</div></div></div>
-    <div class="mq-item"><span>🎓</span><div><div class="mq-name">MIT 100k Pitch</div><div class="mq-sub">Competition Judge</div></div></div>
-    <div class="mq-item"><span>🎓</span><div><div class="mq-name">MIT 100k Accelerate</div><div class="mq-sub">Competition Judge</div></div></div>
-    <div class="mq-item"><span>🎓</span><div><div class="mq-name">MIT 100k Launch</div><div class="mq-sub">Competition Judge</div></div></div>
+    <div class="mq-item"><span>🎓</span><div><div class="mq-name">MIT $100K Pitch</div><div class="mq-sub">Competition Judge</div></div></div>
+    <div class="mq-item"><span>🎓</span><div><div class="mq-name">MIT $100K Accelerate</div><div class="mq-sub">Competition Judge</div></div></div>
+    <div class="mq-item"><span>🎓</span><div><div class="mq-name">MIT $100K Launch</div><div class="mq-sub">Competition Judge</div></div></div>
     <div class="mq-item"><span>📡</span><div><div class="mq-name">IEEE</div><div class="mq-sub">Senior Member · SMIEEE</div></div></div>
     <div class="mq-item"><span>⭐</span><div><div class="mq-name">Rising Stars 30</div><div class="mq-sub">Channel Co. · 2025</div></div></div>
     <div class="mq-item"><span>🖥️</span><div><div class="mq-name">All Tech Magazine</div><div class="mq-sub">Interview · 2026</div></div></div>
     <div class="mq-item"><span>🏥</span><div><div class="mq-name">MedCity News</div><div class="mq-sub">Expert Byline · Jun 2026</div></div></div>
-    <div class="mq-item"><span>⚡</span><div><div class="mq-name">MLH Hackathons</div><div class="mq-sub">Judge · 2024-25</div></div></div>
+    <div class="mq-item"><span>⚡</span><div><div class="mq-name">MLH Hackathons</div><div class="mq-sub">Judge · 2024</div></div></div>
     <div class="mq-item"><span>📊</span><div><div class="mq-name">SIIA Neal Awards</div><div class="mq-sub">Judge · 2024-26</div></div></div>
     <div class="mq-item"><span>🌍</span><div><div class="mq-name">APM Digest</div><div class="mq-sub">Expert Byline · May 2026</div></div></div>
     <div class="mq-item"><span>🐳</span><div><div class="mq-name">DZone</div><div class="mq-sub">Expert Byline · Aug 2026</div></div></div>
@@ -2063,7 +2110,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
   <div class="impact-stat"><span class="impact-num">{{ site.data.profile.stats.citations_scholar }}</span><span class="impact-label">Citations (Scholar)</span></div>
   <div class="impact-stat"><span class="impact-num">{{ site.data.profile.stats.h_scholar }}</span><span class="impact-label">h-index</span></div>
   <div class="impact-stat"><span class="impact-num">{{ site.data.profile.stats.interviews }} + {{ site.data.profile.stats.bylines }}</span><span class="impact-label">Interviews + Bylines</span></div>
-  <div class="impact-stat"><span class="impact-num">{{ site.data.profile.stats.judging_appointments }}</span><span class="impact-label">Judging Appointments</span></div>
+  <div class="impact-stat"><span class="impact-num">{{ jm_done }}</span><span class="impact-label">Judging &amp; Evaluation</span></div>
   <div class="impact-stat"><span class="impact-num">150M+</span><span class="impact-label">Climate Data Points</span></div>
 </div>
 
@@ -2077,7 +2124,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
         <p>Aniket Abhishek Soni is a <strong>Senior Data Engineer</strong> based in New York with over seven years of experience designing enterprise-scale data infrastructure, AI-powered analytics systems, and cloud-native pipelines. At Cognizant Technology Solutions, he has architected solutions processing over 10 million records per day across regulated industries - building the kind of reliable, auditable, and high-performance data foundations that make AI strategies viable in the real world.</p>
         <p>Beyond his engineering role, Aniket is an active <strong>researcher and published author</strong>. His work includes {{ site.data.profile.stats.papers }} peer-reviewed conference papers across AI, data engineering, distributed systems and cybersecurity, a co-authored book with Technical Press, a forthcoming book chapter with Wiley-Scrivener, and a published US patent application. His research has been cited {{ site.data.profile.stats.citations_scholar }} times on Google Scholar and is indexed on ORCiD and ResearchGate. He has presented at international conferences across Scotland, Bahrain, and online venues, contributing findings that bridge academic rigor with practical engineering impact.</p>
         <p>Aniket also brings a distinctive lens through his work with <strong>climate technology</strong>. As a Research Analyst at Climate Change Xplorers, he analyzed over 150 million global data points to identify optimal locations for IoT weather station deployment - a project that combined geospatial modeling, machine learning, and big data integration in service of global climate action.</p>
-        <p>Recognized internationally for sustained contributions to the technology community, Aniket serves as a <strong>judge, peer reviewer, speaker, and mentor</strong>. He has judged the MIT $100K, the SIIA Neal Awards, the I-COM Data Creativity Awards, the Anthem Awards, Business Intelligence Group and Globee programs, and Major League Hacking events, served on an IEEE Senior Member application review panel, and has completed {{ pr_total }} peer reviews for {{ pr_editions_n }} conference editions and PREreview - roles that place him among the small group of professionals called upon to assess the work of their peers. He mentors emerging engineers across three continents through FEA India, ENGin Ukraine, Southern Arkansas University's Career AIM program, and TopMate.io.</p>
+        {% assign pr_nw = "zero,one,two,three,four,five,six,seven,eight,nine" | split: "," %}<p>Recognized internationally for sustained contributions to the technology community, Aniket serves as a <strong>judge, peer reviewer, speaker, and mentor</strong>. He has completed {{ jm_award }} competition and award judging engagements for {% if jm_award_orgs_n < 10 %}{{ pr_nw[jm_award_orgs_n] }}{% else %}{{ jm_award_orgs_n }}{% endif %} organizations, judging {{ jm_award_short | array_to_sentence_string }}. He has also served on {% if jm_cred < 10 %}{{ pr_nw[jm_cred] }}{% else %}{{ jm_cred }}{% endif %} IEEE Senior Member application review panel{% if jm_cred != 1 %}s{% endif %} and has completed {{ pr_total }} peer reviews, including {{ pr_conf }} conference paper reviews across {{ pr_editions_n }} conference editions and {% if pr_open < 10 %}{{ pr_nw[pr_open] }}{% else %}{{ pr_open }}{% endif %} open preprint reviews through PREreview. He mentors emerging engineers across three continents through FEA India, ENGin Ukraine, Southern Arkansas University's Career AIM program, and TopMate.io.</p>
       </div>
       <div class="about-sidebar">
         <div class="about-photos-new" style="position:relative">
@@ -2848,37 +2895,71 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
     {%- endfor %}
     {%- endif %}
 
-    <!-- Judging, peer review, editorial and ambassador roles -->
-    <div class="sec-eyebrow" style="margin-bottom:1rem;margin-top:2rem">Expert Judging &amp; Peer Selection</div>
-    <div class="judging-grid reveal">
-      {%- for j in P.judging %}
-      {%- case j.kind -%}
-        {%- when "Startup competition" -%}{%- assign jt = "Competition Judge" -%}
-        {%- when "Hackathons" -%}{%- assign jt = "Hackathon Judge" -%}
-        {%- when "Program committee" -%}{%- assign jt = "Program Committee" -%}
-        {%- when "Credential review panel" -%}{%- assign jt = "Review Panel" -%}
-        {%- else -%}{%- assign jt = "Industry Awards Judge" -%}
-      {%- endcase %}
-      <div class="judging-card">
-        <div class="judging-type">{{ jt }}</div>
-        <div class="judging-name">{{ j.org }}{% if j.date %} ({{ j.date }}){% endif %}</div>
-        <div class="judging-context">{{ j.summary }}</div>
-      </div>
+    <!-- Expert judging and professional evaluation. Generated from site.data.profile.judging
+         and peer_review: the same records and computed figures as /profile/#judging.
+         Order: competition and award judging, IEEE credential evaluation, program
+         committees (listed, not counted), peer review, then ambassador roles. -->
+    {%- assign jg_url = '/profile/' | relative_url -%}
+    {%- assign jg_n = 0 -%}{%- for j in P.judging %}{% unless j.area == "committee" %}{% assign jg_n = jg_n | plus: 1 %}{% endunless %}{% endfor -%}
+    {%- assign jg_comm = P.judging | where: "area", "committee" -%}
+    {%- assign jg_left = jg_n | plus: jg_comm.size | plus: 1 | modulo: 2 %}
+    <div class="jg-wrap">
+    <div class="sec-eyebrow" style="margin-bottom:1rem;margin-top:2rem">Expert Judging &amp; Professional Evaluation</div>
+    <ul class="jg-summary" aria-label="Judging and evaluation summary">
+      <li><b>{{ jm_done }}</b><span>Completed engagements</span></li>
+      <li><b>{{ jm_award }}</b><span>Competition and award judging</span></li>
+      <li><b>{{ jm_cred }}</b><span>IEEE credential evaluation panels</span></li>
+      <li><b>{{ jm_orgs_n }}</b><span>Organizations</span></li>
+      <li><b>{{ jm_repeat_n }}</b><span>Organizations with repeat engagements</span></li>
+    </ul>
+    {%- assign jg_parts = "" | split: "" -%}
+    {%- if jm_active > 0 %}{% capture jg_x %}{{ jm_active }} judging assignment{% if jm_active != 1 %}s{% endif %} in progress{% endcapture %}{% assign jg_parts = jg_parts | push: jg_x %}{% endif -%}
+    {%- if jm_upcoming > 0 %}{% capture jg_x %}{{ jm_upcoming }} upcoming edition{% if jm_upcoming != 1 %}s{% endif %}{% endcapture %}{% assign jg_parts = jg_parts | push: jg_x %}{% endif -%}
+    {%- if jm_comm > 0 %}{% capture jg_x %}{{ jm_comm }} program committee appointment{% if jm_comm != 1 %}s{% endif %}{% endcapture %}{% assign jg_parts = jg_parts | push: jg_x %}{% endif %}
+    <p class="jg-note">Counts include completed engagements only.{% if jg_parts.size > 0 %} Also shown below, not counted: {{ jg_parts | array_to_sentence_string }}.{% endif %} <a href="{{ jg_url }}#judging">Full record with editions and sources <span aria-hidden="true">→</span></a></p>
+    <div class="judging-grid jg-judging reveal">
+      {%- for j in P.judging %}{% unless j.area == "committee" %}
+      <article class="judging-card jg-card">
+        <div class="jg-top"><span class="judging-type">{{ j.kind }}</span>{% if j.date %}<span class="jg-date">{{ j.date }}</span>{% endif %}</div>
+        <h3 class="judging-name">{{ j.title }}</h3>
+        <p class="judging-context">{% if j.org %}{{ j.org }} · {% endif %}{{ j.role }}</p>
+        <ul class="jg-rows">
+          {%- for r in j.rows %}
+          <li><span>{{ r.name }}</span><span class="jg-st jg-st--{{ r.status }}">{% if r.label %}{{ r.label }}{% else %}{{ r.status | capitalize }}{% endif %}</span></li>
+          {%- endfor %}
+        </ul>
+        <a class="jg-more" href="{{ jg_url }}#{{ j.id }}">Details<span class="jg-sr"> on {{ j.title }}</span> <span aria-hidden="true">→</span></a>
+      </article>
+      {%- endunless %}{% endfor %}
+      {%- for c in jg_comm %}
+      <article class="judging-card jg-card">
+        <div class="jg-top"><span class="judging-type">{{ c.kind }}</span>{% if c.date %}<span class="jg-date">{{ c.date }}</span>{% endif %}</div>
+        <h3 class="judging-name">{{ c.title }}</h3>
+        <p class="judging-context">{{ c.summary }}</p>
+        <ul class="jg-rows">
+          {%- for r in c.rows %}
+          <li><span>{{ r.name }}</span><span class="jg-st jg-st--{{ r.status }}">{% if r.label %}{{ r.label }}{% else %}{{ r.status | capitalize }}{% endif %}</span></li>
+          {%- endfor %}
+        </ul>
+        <a class="jg-more" href="{{ jg_url }}#{{ c.id }}">Details<span class="jg-sr"> on {{ c.title }}</span> <span aria-hidden="true">→</span></a>
+      </article>
       {%- endfor %}
-      <div class="judging-card">
-        <div class="judging-type">Peer Reviewer</div>
+      <article class="judging-card jg-card{% if jg_left == 1 %} jg-wide{% endif %}">
         {%- assign pr_y0 = pr_years | first -%}{%- assign pr_y1 = pr_years | last %}
-        <div class="judging-name">{{ pr_total }} Peer Reviews · {{ pr_editions_n }} Conference Editions</div>
-        <div class="judging-context">{{ pr_conf }} reviews completed in {{ pr_y0 }}{% if pr_y1 != pr_y0 %}-{{ pr_y1 }}{% endif %} for {{ pr_editions_n }} conference editions ({{ pr_series_n }} conference series in {{ pr_country_n }} countries), including IEEE SysCon, IEEE EDUCON, IEEE CICN, IEEE ICTMOD and IEEE PuneCon - evaluating submitted research for technical rigor and contribution. Also {{ pr_open }} credited open preprint reviews of {{ pr_open_works }} preprints through PREreview.</div>
-      </div>
+        <div class="jg-top"><span class="judging-type">Peer Reviewer</span><span class="jg-date">{{ pr_y0 }}{% if pr_y1 != pr_y0 %} - {{ pr_y1 }}{% endif %}</span></div>
+        <h3 class="judging-name">{{ pr_total }} Peer Reviews · {{ pr_editions_n }} Conference Editions</h3>
+        <p class="judging-context">{{ pr_conf }} reviews completed in {{ pr_y0 }}{% if pr_y1 != pr_y0 %}-{{ pr_y1 }}{% endif %} for {{ pr_editions_n }} editions of IEEE-affiliated and other international conferences ({{ pr_series_n }} conference series in {{ pr_country_n }} countries), among them IEEE SysCon, IEEE EDUCON, IEEE CICN, IEEE ICTMOD and IEEE PuneCon - evaluating submitted research for technical rigor and contribution. Also {{ pr_open }} credited open preprint reviews of {{ pr_open_works }} preprints through PREreview.</p>
+        <a class="jg-more" href="{{ jg_url }}#peer-review">Peer review record <span aria-hidden="true">→</span></a>
+      </article>
       {%- assign amb = P.community | where: "kind", "Ambassador" %}
       {%- if amb.size > 0 %}
-      <div class="judging-card">
+      <div class="judging-card jg-wide">
         <div class="judging-type">Ambassador</div>
         <div class="judging-name">{% for x in amb %}{{ x.title }} ({{ x.org }}){% unless forloop.last %} · {% endunless %}{% endfor %}</div>
         <div class="judging-context">{% for x in amb %}{% if x.significance %}{{ x.significance }} {% elsif x.summary %}{{ x.summary }} {% endif %}{% endfor %}</div>
       </div>
       {%- endif %}
+    </div>
     </div>
 
     <!-- Professional Memberships -->

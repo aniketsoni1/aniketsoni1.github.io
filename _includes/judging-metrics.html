@@ -1,0 +1,77 @@
+{%- comment -%}
+  Judging figures (jm_*), computed once from site.data.profile.judging and used by the
+  homepage and /profile/. One record per organization; one row per edition, round,
+  panel or appointment.
+
+  Counting rules
+  - Completed engagement: a row with status "completed" in an "award" or "credential" record.
+  - Committee records ("committee") are listed but never counted, and neither are rows
+    that are active, upcoming or accepted.
+  - Organizations: records with at least one completed engagement (org_id is unique).
+  - Organizations with repeat engagements: records with two or more completed engagements.
+
+  The build stops on: an unknown area or status, a record whose `year` differs from the
+  years of its completed rows, a completed row without a year, or a duplicated org_id.
+{%- endcomment -%}
+{%- assign jm_R = site.data.profile.judging -%}
+{%- assign jm_award = 0 -%}{%- assign jm_cred = 0 -%}{%- assign jm_active = 0 -%}{%- assign jm_upcoming = 0 -%}
+{%- assign jm_comm = 0 -%}{%- assign jm_comm_done = 0 -%}{%- assign jm_comm_acc = 0 -%}
+{%- assign jm_orgs_n = 0 -%}{%- assign jm_award_orgs_n = 0 -%}{%- assign jm_repeat_n = 0 -%}
+{%- assign jm_ys = "" -%}{%- assign jm_ids = "," -%}{%- assign jm_err = "" -%}
+{%- assign jm_award_short = "" | split: "" -%}{%- assign jm_active_rows = "" | split: "" -%}{%- assign jm_upcoming_rows = "" | split: "" -%}
+{%- for jm_it in jm_R -%}
+  {%- unless jm_it.area == "award" or jm_it.area == "credential" or jm_it.area == "committee" -%}
+    {%- assign jm_err = jm_err | append: jm_it.id | append: " unknown area; " -%}
+  {%- endunless -%}
+  {%- assign jm_n = 0 -%}{%- assign jm_ky = "" -%}
+  {%- for jm_r in jm_it.rows -%}
+    {%- if jm_r.status == "completed" -%}
+      {%- unless jm_r.year %}{% assign jm_err = jm_err | append: jm_it.id | append: " completed row without year; " %}{% endunless -%}
+      {%- assign jm_ky = jm_ky | append: jm_r.year | append: "," -%}
+      {%- if jm_it.area == "committee" -%}
+        {%- assign jm_comm_done = jm_comm_done | plus: 1 -%}
+      {%- else -%}
+        {%- assign jm_n = jm_n | plus: 1 -%}{%- assign jm_ys = jm_ys | append: jm_r.year | append: "," -%}
+        {%- if jm_it.area == "credential" %}{% assign jm_cred = jm_cred | plus: 1 %}{% else %}{% assign jm_award = jm_award | plus: 1 %}{% endif -%}
+      {%- endif -%}
+    {%- elsif jm_r.status == "active" -%}
+      {%- assign jm_active = jm_active | plus: 1 -%}
+      {%- capture jm_x %}{{ jm_r.name }}{% endcapture %}{%- assign jm_active_rows = jm_active_rows | push: jm_x -%}
+    {%- elsif jm_r.status == "upcoming" -%}
+      {%- assign jm_upcoming = jm_upcoming | plus: 1 -%}
+      {%- capture jm_x %}{{ jm_r.name }}{% endcapture %}{%- assign jm_upcoming_rows = jm_upcoming_rows | push: jm_x -%}
+    {%- elsif jm_r.status == "accepted" -%}
+      {%- assign jm_comm_acc = jm_comm_acc | plus: 1 -%}
+    {%- else -%}
+      {%- assign jm_err = jm_err | append: jm_it.id | append: " unknown status; " -%}
+    {%- endif -%}
+  {%- endfor -%}
+  {%- if jm_it.area == "committee" %}{% assign jm_comm = jm_comm | plus: jm_it.rows.size %}{% endif -%}
+  {%- if jm_n > 0 -%}
+    {%- assign jm_orgs_n = jm_orgs_n | plus: 1 -%}
+    {%- if jm_n > 1 %}{% assign jm_repeat_n = jm_repeat_n | plus: 1 %}{% endif -%}
+    {%- if jm_it.area == "award" %}{% assign jm_award_orgs_n = jm_award_orgs_n | plus: 1 %}{% assign jm_award_short = jm_award_short | push: jm_it.short %}{% endif -%}
+  {%- endif -%}
+  {%- assign jm_ly = jm_it.year | join: "," | split: "," | sort | join: "," -%}
+  {%- assign jm_kk = jm_ky | split: "," | uniq | sort | join: "," -%}
+  {%- if jm_ly != jm_kk %}{% capture jm_m %}{{ jm_it.id }} year {{ jm_ly }} vs completed rows {{ jm_kk }}; {% endcapture %}{% assign jm_err = jm_err | append: jm_m %}{% endif -%}
+  {%- unless jm_it.area == "committee" -%}
+    {%- capture jm_idc %},{{ jm_it.org_id }},{% endcapture -%}
+    {%- if jm_ids contains jm_idc %}{% assign jm_err = jm_err | append: "duplicate org_id " | append: jm_it.org_id | append: "; " %}{% endif -%}
+    {%- assign jm_ids = jm_ids | append: jm_it.org_id | append: "," -%}
+  {%- endunless -%}
+{%- endfor -%}
+{%- assign jm_done = jm_award | plus: jm_cred -%}
+{%- comment -%} Completed engagements by year ("year|count", oldest first). {%- endcomment -%}
+{%- assign jm_yl = jm_ys | split: "," -%}
+{%- assign jm_years = jm_yl | uniq | sort -%}
+{%- assign jm_year_rows = "" | split: "" -%}{%- assign jm_year_peak = 0 -%}
+{%- for jm_y in jm_years -%}
+  {%- assign jm_c = 0 -%}{%- for jm_v in jm_yl -%}{%- if jm_v == jm_y %}{% assign jm_c = jm_c | plus: 1 %}{% endif -%}{%- endfor -%}
+  {%- if jm_c > jm_year_peak %}{% assign jm_year_peak = jm_c %}{% endif -%}
+  {%- capture jm_row %}{{ jm_y }}|{{ jm_c }}{% endcapture %}{%- assign jm_year_rows = jm_year_rows | push: jm_row -%}
+{%- endfor -%}
+{%- if jm_err != "" -%}
+  {%- assign jm_fail = "judging-data-check-failed--" | append: jm_err | slugify | truncate: 160, "" | append: ".html" -%}
+  {%- include {{ jm_fail }} -%}
+{%- endif -%}

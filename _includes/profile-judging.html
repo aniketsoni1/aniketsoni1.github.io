@@ -1,0 +1,64 @@
+{%- comment -%}
+  Expert Judging & Professional Evaluation (Phase 3), shown at the top of the Judging
+  section on /profile/, before the Peer Review dashboard. Every figure comes from
+  _includes/judging-metrics.html (jm_*), computed from site.data.profile.judging.
+  Areas: A competition and award judging, B professional credential evaluation,
+  C program committee service (listed, never counted). D, scholarly peer review,
+  is the Peer Review dashboard that follows this include.
+{%- endcomment -%}
+{%- assign jd_award = site.data.profile.judging | where: "area", "award" -%}
+{%- assign jd_cred = site.data.profile.judging | where: "area", "credential" -%}
+{%- assign jd_comm = site.data.profile.judging | where: "area", "committee" -%}
+{%- assign jd_y0 = jm_years | first -%}{%- assign jd_y1 = jm_years | last -%}
+<div class="jd-dash" id="judging-summary">
+  <div class="pr-summary jd-summary">
+    <div class="pr-stat pr-stat--lead">
+      <span class="pr-stat-v">{{ jm_done }}</span>
+      <span class="pr-stat-l">Completed judging and evaluation engagements</span>
+      <span class="pr-stat-sub"><b>{{ jm_award }}</b> competition and award judging <span class="pr-plus" aria-hidden="true">+</span> <b>{{ jm_cred }}</b> IEEE credential evaluation panels</span>
+    </div>
+    <div class="pr-stat"><span class="pr-stat-v">{{ jm_orgs_n }}</span><span class="pr-stat-l">Organizations</span><span class="pr-stat-note">With at least one completed engagement</span></div>
+    <div class="pr-stat"><span class="pr-stat-v">{{ jm_repeat_n }}</span><span class="pr-stat-l">Organizations with repeat engagements</span><span class="pr-stat-note">Two or more completed engagements</span></div>
+    <div class="pr-stat"><span class="pr-stat-v">{{ jm_years.size }}</span><span class="pr-stat-l">Years with completed engagements</span><span class="pr-stat-note">{{ jd_y0 }} - {{ jd_y1 }}</span></div>
+  </div>
+
+  <div class="pr-grid2 jd-grid2">
+    <figure class="pr-panel">
+      <figcaption class="pr-panel-h">Completed engagements by year</figcaption>
+      <ul class="pr-years-list">
+        {%- for jd_row in jm_year_rows %}{% assign jd_yp = jd_row | split: "|" %}{% assign jd_c = jd_yp[1] | plus: 0 %}
+        <li>
+          <span class="pr-y">{{ jd_yp[0] }}</span>
+          <span class="pr-ytrack" aria-hidden="true"><span class="pr-seg pr-seg-conf" style="width:{{ jd_c | times: 100.0 | divided_by: jm_year_peak | round: 2 }}%"><span>{{ jd_c }}</span></span></span>
+          <span class="pr-yt"><b>{{ jd_c }}</b><small>completed</small></span>
+        </li>
+        {%- endfor %}
+      </ul>
+      <p class="pr-note">Counted by the year the judging or panel was completed.</p>
+    </figure>
+    <figure class="pr-panel">
+      <figcaption class="pr-panel-h">Listed separately, not counted above</figcaption>
+      <ul class="jd-also">
+        {%- if jm_active > 0 %}<li><b>{{ jm_active }}</b> <span>judging assignment{% if jm_active != 1 %}s{% endif %} in progress: {{ jm_active_rows | join: "; " }}</span></li>{% endif %}
+        {%- if jm_upcoming > 0 %}<li><b>{{ jm_upcoming }}</b> <span>upcoming edition: {{ jm_upcoming_rows | join: "; " }}</span></li>{% endif %}
+        {%- if jm_comm > 0 %}<li><b>{{ jm_comm }}</b> <span>program committee appointment{% if jm_comm != 1 %}s{% endif %}: {{ jm_comm_acc }} accepted for 2027 editions, {{ jm_comm_done }} completed term</span></li>{% endif %}
+      </ul>
+      <p class="pr-note">Completed engagements require a completion record such as a certificate, an organizer's thank-you, a published judging panel or the organizer's public acknowledgement. Invitations alone are not listed.</p>
+    </figure>
+  </div>
+</div>
+
+<h3 class="pf-h3 jd-h" id="judging-awards">Competition and award judging <span>{{ jm_award_orgs_n }} organizations · {{ jm_award }} engagements</span></h3>
+<div class="jd-cols">
+  {%- for it in jd_award %}{% include profile-item.html item=it cat="judging" hl=4 %}{% endfor %}
+</div>
+
+<h3 class="pf-h3 jd-h" id="judging-credentials">Professional credential evaluation <span>{{ jm_cred }} panels</span></h3>
+<div class="pf-grid pf-grid-wide jd-wide">
+  {%- for it in jd_cred %}{% include profile-item.html item=it cat="judging" hl=4 %}{% endfor %}
+</div>
+
+<h3 class="pf-h3 jd-h" id="judging-committees">Technical Program Committee service <span>{{ jm_comm }} appointments · not counted</span></h3>
+<div class="pf-grid pf-grid-wide jd-wide">
+  {%- for it in jd_comm %}{% include profile-item.html item=it cat="judging" hl=4 %}{% endfor %}
+</div>
