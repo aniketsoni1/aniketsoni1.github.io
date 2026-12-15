@@ -1,0 +1,33 @@
+{
+  "post_date": "2026-12-15",
+  "stages": [
+    {
+      "stage": "news",
+      "ok": true,
+      "kept": 43,
+      "dropped": 2,
+      "errors": [],
+      "warnings": [
+        "dropped news item: 1 error(s)",
+        "dropped news item: 1 error(s)"
+      ]
+    },
+    {
+      "stage": "events",
+      "ok": true,
+      "kept": 2,
+      "dropped": 0,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "stage": "history",
+      "ok": true,
+      "kept": 1,
+      "dropped": 0,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "ok": true
+}
