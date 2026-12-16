@@ -139,7 +139,10 @@ awards:
 #             label:  optional display label for the status
 #    year     must list exactly the years of the completed rows (checked at build)
 #    geo      country for the map (organizer's country; WW = online / worldwide).
-#             Committee appointments are not mapped: they are not judging.
+#             Committee records carry no record-level geo, so the judging map leaves
+#             them out (they are not judging). Their documented countries are kept
+#             on the rows (row-level geo, read by nothing yet) for a later
+#             professional-service map layer. Hosts still to be verified: no geo.
 #  Public, verified information only. Invitations without participation,
 #  unverified activity, advisory roles and private evidence stay out of this file.
 judging:
@@ -157,15 +160,15 @@ judging:
     year: [2024, 2025, 2026]
     summary: "Online judge for MIT's student-run entrepreneurship competition, scoring startup submissions in its Pitch, Accelerate and Launch contests."
     rows:
-      - { name: "Pitch 2024", meta: "2024-25 cycle · online preliminary round · Oct 8-21, 2024", year: 2024, status: completed }
-      - { name: "Pitch 2025", meta: "2025-26 cycle · Oct 21-30, 2025", year: 2025, status: completed, evals: 7 }
-      - { name: "Accelerate 2026", meta: "2025-26 cycle · prototyping round · Jan - Feb 2026", year: 2026, status: completed, evals: 5 }
-      - { name: "Launch", meta: "2025-26 cycle · business-plan round · judged Mar 11 - Apr 14, 2026", year: 2026, status: completed, evals: 14 }
-    evals_label: "documented startup evaluations across [n] rounds of the 2025-26 competition cycle"
+      - { name: "Pitch 2024", meta: "online preliminary round · Oct 8-21, 2024", year: 2024, status: completed }
+      - { name: "Pitch 2025", meta: "Oct 21-30, 2025", year: 2025, status: completed, evals: 7 }
+      - { name: "Accelerate 2026", meta: "prototyping round · Jan - Feb 2026", year: 2026, status: completed, evals: 5 }
+      - { name: "Launch", meta: "business-plan round · judged Mar 11 - Apr 14, 2026", year: 2026, status: completed, evals: 14 }
+    evals_label: "documented startup evaluations across [n] competition rounds"
     highlights:
       - "Pitch: scored online pitch submissions; in 2024 the online judges' scores selected the 15 teams that pitched in the finals"
       - "Accelerate and Launch: reviewed prototype applications and business-plan submissions"
-    repeat: "Four rounds across two consecutive competition cycles."
+    repeat: "Four rounds judged between October 2024 and April 2026."
     evidence: [ { label: "MIT $100K Entrepreneurship Competition", url: "https://www.mit100k.org/" } ]
 
   - id: j-neal
@@ -303,8 +306,8 @@ judging:
     rows:
       - { name: "IEEE EDUCON 2027", meta: "TPC member · accepted Dec 2026", year: 2026, status: accepted }
       - { name: "IEEE CICN 2027", meta: "TPC reviewer · accepted Oct 2026", year: 2026, status: accepted }
-      - { name: "IEEE CSNT 2027", meta: "TPC reviewer · accepted Jun 2026", year: 2026, status: accepted }
-      - { name: "BDAA 2025", meta: "International Program Committee · Innsbruck, Austria · Nov 25-27, 2025", year: 2025, status: completed, label: "Completed term" }
+      - { name: "IEEE CSNT 2027", meta: "TPC reviewer · accepted Jun 2026", year: 2026, status: accepted, geo: IN }
+      - { name: "BDAA 2025", meta: "International Program Committee · Innsbruck, Austria · Nov 25-27, 2025", year: 2025, status: completed, label: "Completed term", geo: AT }
 
 # ── Peer Review Activities (shown inside Judging) ────────────────────
 #  Single source of truth for every peer-review figure on /profile/: the
