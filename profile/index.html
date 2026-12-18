@@ -21,10 +21,13 @@ sections:
     lede: "Professional awards with their documented selection process, followed by honoree lists. Each links to an official source."
   - key: community
     num: "03"
-    title: "Community Leadership & Mentorship"
+    title: "Community & Mentorship"
     unit: "roles"
     blurb: "Ambassador, mentorship and service roles"
-    lede: "Ambassador roles, mentorship and service to the technology community."
+    lede: "Ambassador and program roles, followed by volunteer service and mentorship."
+    groups:
+      - { key: ambassador, title: "Ambassador and program roles" }
+      - { key: service, title: "Volunteer service and mentorship", compact: true }
   - key: credentials
     num: "04"
     title: "Education & Certifications"
@@ -59,8 +62,12 @@ sections:
     num: "09"
     title: "Professional Memberships"
     unit: "memberships"
-    blurb: "Elevated grades, fellowships and honor societies"
-    lede: "Selective grades and fellowships, followed by professional affiliations."
+    blurb: "Membership grade, honor society and professional associations"
+    lede: "The IEEE Senior Member grade, an honor society and an academy, then professional associations. Each shows its documented dates; status appears where it is documented."
+    groups:
+      - { key: grade, title: "Advanced professional grade", wide: true }
+      - { key: honor, title: "Honor society and academy" }
+      - { key: association, title: "Professional associations", compact: true }
   - key: publications
     num: "10"
     title: "Scholarly Authorship"
@@ -113,5 +120,5 @@ tl_groups:
   - { key: research,   label: "Research",         sources: [publications],                       anchor: publications }
   - { key: innovation, label: "Innovation",       sources: [contributions],                      anchor: contributions }
   - { key: media,      label: "Media",            sources: [media],                              anchor: media }
-  - { key: leadership, label: "Leadership",       sources: [memberships, speaking, community],   anchor: community }
+  - { key: leadership, label: "Memberships & community", sources: [memberships, speaking, community], anchor: community }
 ---

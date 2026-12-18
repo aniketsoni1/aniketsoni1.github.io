@@ -130,43 +130,7 @@
         }
       ],
       "award": [{% assign ld_aw = site.data.profile.awards | where: "category", "professional" %}{% for a in ld_aw %}{{ a.title | append: ' (' | append: a.year | append: ')' | jsonify }}{% unless forloop.last %}, {% endunless %}{% endfor %}],
-      "memberOf": [
-        {
-          "@type": "Organization",
-          "name": "Institute of Electrical and Electronics Engineers (IEEE)",
-          "description": "Senior Member (SMIEEE)"
-        },
-        {
-          "@type": "Organization",
-          "name": "Computer Society of India (CSI)",
-          "description": "Life Member"
-        },
-        {
-          "@type": "Organization",
-          "name": "American Association for the Advancement of Science (AAAS)"
-        },
-        {
-          "@type": "Organization",
-          "name": "Google Developer Group New York"
-        },
-        {
-          "@type": "Organization",
-          "name": "Sigma Xi"
-        },
-        {
-          "@type": "Organization",
-          "name": "Upsilon Pi Epsilon (UPE)"
-        },
-        {
-          "@type": "Organization",
-          "name": "International Academy of Digital Arts and Sciences (IADAS)",
-          "description": "Associate Member, Webby Awards Jury"
-        },
-        {
-          "@type": "Organization",
-          "name": "United States PostgreSQL Association (PgUS)"
-        }
-      ],
+      "memberOf": {% include jsonld-memberof.html %},
       "knowsAbout": [
         "Data Engineering",
         "ETL Pipelines",
@@ -2122,7 +2086,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
         <p>Aniket Abhishek Soni is a <strong>Senior Data Engineer</strong> based in New York with over seven years of experience designing enterprise-scale data infrastructure, AI-powered analytics systems, and cloud-native pipelines. At Cognizant Technology Solutions, he has architected solutions processing over 10 million records per day across regulated industries - building the kind of reliable, auditable, and high-performance data foundations that make AI strategies viable in the real world.</p>
         <p>Beyond his engineering role, Aniket is an active <strong>researcher and published author</strong>. His work includes {{ hp_conf_pub.size }} published peer-reviewed conference paper{% if hp_conf_pub.size != 1 %}s{% endif %} across AI, data engineering, distributed systems and cybersecurity, {% if hp_conf_pres.size > 0 %}{{ hp_conf_pres.size }} further conference paper{% if hp_conf_pres.size != 1 %}s{% endif %} presented with proceedings not yet published, {% endif %}a co-authored book with Technical Press, a forthcoming book chapter with Wiley-Scrivener, and a published US patent application. His research has been cited {{ site.data.profile.stats.citations_scholar }} times on Google Scholar and is indexed on ORCiD and ResearchGate. He has presented at international conferences across Scotland, Bahrain, and online venues, contributing findings that bridge academic rigor with practical engineering impact.</p>
         <p>Aniket also brings a distinctive lens through his work with <strong>climate technology</strong>. As a Research Analyst at Climate Change Xplorers, he analyzed over 150 million global data points to identify optimal locations for IoT weather station deployment - a project that combined geospatial modeling, machine learning, and big data integration in service of global climate action.</p>
-        {% assign pr_nw = "zero,one,two,three,four,five,six,seven,eight,nine" | split: "," %}<p>Recognized internationally for sustained contributions to the technology community, Aniket serves as a <strong>judge, peer reviewer, speaker, and mentor</strong>. He has completed {{ jm_award }} competition and award judging engagements for {% if jm_award_orgs_n < 10 %}{{ pr_nw[jm_award_orgs_n] }}{% else %}{{ jm_award_orgs_n }}{% endif %} organizations, judging {{ jm_award_short | array_to_sentence_string }}. He has also served on {% if jm_cred < 10 %}{{ pr_nw[jm_cred] }}{% else %}{{ jm_cred }}{% endif %} IEEE Senior Member application review panel{% if jm_cred != 1 %}s{% endif %} and has completed {{ pr_total }} peer reviews, including {{ pr_conf }} conference paper reviews across {{ pr_editions_n }} conference editions and {% if pr_open < 10 %}{{ pr_nw[pr_open] }}{% else %}{{ pr_open }}{% endif %} open preprint reviews through PREreview. He mentors emerging engineers across three continents through FEA India, ENGin Ukraine, Southern Arkansas University's Career AIM program, and TopMate.io.</p>
+        {% assign pr_nw = "zero,one,two,three,four,five,six,seven,eight,nine" | split: "," %}<p>Aniket serves the technology community as a <strong>judge, peer reviewer, speaker and mentor</strong>. He has completed {{ jm_award }} competition and award judging engagements for {% if jm_award_orgs_n < 10 %}{{ pr_nw[jm_award_orgs_n] }}{% else %}{{ jm_award_orgs_n }}{% endif %} organizations, judging {{ jm_award_short | array_to_sentence_string }}. He has also served on {% if jm_cred < 10 %}{{ pr_nw[jm_cred] }}{% else %}{{ jm_cred }}{% endif %} IEEE Senior Member application review panel{% if jm_cred != 1 %}s{% endif %} and has completed {{ pr_total }} peer reviews, including {{ pr_conf }} conference paper reviews across {{ pr_editions_n }} conference editions and {% if pr_open < 10 %}{{ pr_nw[pr_open] }}{% else %}{{ pr_open }}{% endif %} open preprint reviews through PREreview. He has mentored students and early-career engineers through Freedom Employability Academy (India), ENGin (Ukraine), Southern Arkansas University's Career AIM program and TopMate.</p>
       </div>
       <div class="about-sidebar">
         <div class="about-photos-new" style="position:relative">

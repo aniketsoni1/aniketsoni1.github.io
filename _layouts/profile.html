@@ -70,7 +70,7 @@
         "knowsAbout": {{ me.expertise | jsonify }},
         "sameAs": [{% for p in me.profiles %}{{ p.url | jsonify }}{% unless forloop.last %},{% endunless %}{% endfor %}],
         "award": [{% assign ld_aw = P.awards | where: "category", "professional" %}{% for a in ld_aw %}{{ a.title | append: ' - ' | append: a.org | append: ' (' | append: a.date | append: ')' | jsonify }}{% unless forloop.last %},{% endunless %}{% endfor %}],
-        "memberOf": [{% for m in P.memberships %}{ "@type": "OrganizationRole", "roleName": {{ m.title | jsonify }}, "memberOf": { "@type": "Organization", "name": {{ m.org | jsonify }} } }{% unless forloop.last %},{% endunless %}{% endfor %}],
+        "memberOf": {% include jsonld-memberof.html %},
         "alumniOf": [{% for e in P.education %}{ "@type": "CollegeOrUniversity", "name": {{ e.org | jsonify }} }{% unless forloop.last %},{% endunless %}{% endfor %}],
         "hasCredential": [
           {% for e in P.education %}{ "@type": "EducationalOccupationalCredential", "name": {{ e.title | jsonify }}, "credentialCategory": "degree", "recognizedBy": { "@type": "CollegeOrUniversity", "name": {{ e.org | jsonify }} } },{% endfor %}
@@ -239,6 +239,12 @@
           {%- assign aw_lead = P.awards | where: "category", "professional" | first %}
           <span class="pf-ov-foot pf-ov-foot--text">
             {%- if aw_lead %}<span class="pf-ov-extra">{{ aw_lead.title }} · {{ aw_lead.year }}</span>{% endif %}
+          </span>
+          {%- elsif s.key == 'memberships' %}
+          {%- comment -%} No combined membership count (it would mix a grade, an honor society, an academy and associations). {%- endcomment -%}
+          {%- assign mb_lead = P.memberships | where: "group", "grade" | first %}
+          <span class="pf-ov-foot pf-ov-foot--text">
+            {%- if mb_lead %}<span class="pf-ov-extra">{{ mb_lead.org }} {{ mb_lead.title }} · {{ mb_lead.year }}</span>{% endif %}
           </span>
           {%- else %}
           <span class="pf-ov-foot">
@@ -444,15 +450,26 @@
           {%- endif %}
         {%- endfor %}
 
-      {%- elsif s.key == 'memberships' %}
-        {%- assign aff = P.memberships | where: "tier", "affiliation" -%}
-        {%- assign sel_n = P.memberships.size | minus: aff.size %}
-        <h3 class="pf-h3">Selective grades &amp; fellowships <span>{{ sel_n }}</span></h3>
-        <div class="pf-grid">{% for it in P.memberships %}{% unless it.tier == 'affiliation' %}{% include profile-item.html item=it cat=s.key %}{% endunless %}{% endfor %}</div>
-        {%- if aff.size > 0 %}
-        <h3 class="pf-h3">Affiliations <span>{{ aff.size }}</span></h3>
-        <div class="pf-grid">{% for it in aff %}{% include profile-item.html item=it cat=s.key %}{% endfor %}</div>
-        {%- endif %}
+      {%- elsif s.groups %}
+        {%- comment -%} Phase 4B grouped sections (memberships, community): headings and order come from
+            the section's `groups` in profile/index.html; `compact` groups render one card of rows.
+            No combined counts. Build check: every record must name a listed group, so nothing
+            can silently disappear from the page. {%- endcomment -%}
+        {%- assign g_keys = "|" -%}{%- for g in s.groups %}{% assign g_keys = g_keys | append: g.key | append: "|" %}{% endfor -%}
+        {%- assign g_err = "" -%}
+        {%- for it in P[s.key] %}{% assign g_k = "|" | append: it.group | append: "|" %}{% unless g_keys contains g_k %}{% assign g_err = g_err | append: it.title | append: " " %}{% endunless %}{% endfor -%}
+        {%- if g_err != "" %}{% assign g_fail = "profile-group-check-failed--" | append: s.key | append: "--" | append: g_err | slugify | truncate: 120, "" | append: ".html" %}{% include {{ g_fail }} %}{% endif -%}
+        {%- for g in s.groups %}
+          {%- assign g_items = P[s.key] | where: "group", g.key -%}
+          {%- if g_items.size > 0 %}
+        <h3 class="pf-h3">{{ g.title }}</h3>
+            {%- if g.compact %}
+        {% include profile-rows.html items=g_items cat=s.key %}
+            {%- else %}
+        <div class="pf-grid{% if g.wide %} pf-grid-wide{% endif %}">{% for it in g_items %}{% include profile-item.html item=it cat=s.key hl=4 open=true %}{% endfor %}</div>
+            {%- endif %}
+          {%- endif %}
+        {%- endfor %}
 
       {%- elsif s.key == 'contributions' %}
         {%- comment -%} VS Code extensions (records with `marketplace_id`) are grouped in one block at the
@@ -719,7 +736,7 @@
         cards.forEach(function (c) {
           var hit = !t || c.textContent.toLowerCase().indexOf(t) !== -1;
           c.style.display = hit ? '' : 'none';
-          if (hit) shown++;
+          if (hit && !c.querySelector('.pf-searchable')) shown++;
         });
         document.querySelectorAll('.pf-section:not(#timeline)').forEach(function (sec) {
           var any = Array.prototype.some.call(sec.querySelectorAll('.pf-card, .pf-searchable'), function (c) { return c.style.display !== 'none'; });

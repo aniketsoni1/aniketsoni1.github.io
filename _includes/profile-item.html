@@ -19,6 +19,8 @@
   records with `rows`; used by Awards & Recognition).
   Award records (Phase 4A) may also carry `selection`: the organizer's documented
   nomination and selection process, listed under a "Selection" label.
+  Membership records (Phase 4B) reuse it for the organization's general requirements,
+  with their own `selection_label` (general rules, kept apart from the individual facts).
 {%- endcomment -%}
 {%- assign it = include.item -%}{%- assign it_hl = include.hl | default: 3 -%}
 {%- assign it_open = false -%}{%- if it.rows or include.open %}{% assign it_open = true %}{% endif -%}
@@ -69,7 +71,7 @@
   </ul>
   {%- endif %}
   {%- if it.selection %}
-  <p class="pf-list-l"{% if it.id %} id="{{ it.id }}-sel"{% endif %}>Selection</p>
+  <p class="pf-list-l"{% if it.id %} id="{{ it.id }}-sel"{% endif %}>{{ it.selection_label | default: "Selection" }}</p>
   <ul class="pf-highlights pf-selection"{% if it.id %} aria-labelledby="{{ it.id }}-sel"{% endif %}>
     {%- for x in it.selection %}<li>{{ x }}</li>{% endfor %}
   </ul>
