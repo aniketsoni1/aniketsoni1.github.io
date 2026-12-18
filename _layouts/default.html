@@ -57,7 +57,7 @@
       "additionalName": "Abhishek",
       "familyName": "Soni",
       "jobTitle": "Senior Data Engineer",
-      "description": "Senior Data Engineer with 7+ years of experience designing enterprise-scale ETL pipelines, AI-powered analytics systems, and cloud-native data infrastructure at Cognizant Technology Solutions. Co-author of a book on AI-enabled cloud operations and author of peer-reviewed conference papers in AI, data engineering and distributed systems, with {{ site.data.profile.stats.citations_scholar }} citations on Google Scholar. Speaker; judge for the MIT $100K, SIIA Neal Awards, I-COM Data Creativity Awards and Anthem Awards; peer reviewer for IEEE-affiliated and other international conferences; and recipient of the AFCEA 40 Under Forty Award (2024) and Channel Co. Computing Rising Stars 30 (2025). Senior Member of IEEE (SMIEEE). Mentor to engineers across three continents.",
+      "description": "Senior Data Engineer with 7+ years of experience designing enterprise-scale ETL pipelines, AI-powered analytics systems, and cloud-native data infrastructure at Cognizant Technology Solutions. Co-author of a book on AI-enabled cloud operations and author of peer-reviewed conference papers in AI, data engineering and distributed systems, with {{ site.data.profile.stats.citations_scholar }} citations on Google Scholar. Speaker; judge for the MIT $100K, SIIA Neal Awards, I-COM Data Creativity Awards and Anthem Awards; peer reviewer for IEEE-affiliated and other international conferences; and recipient of the AFCEA 40 Under Forty Award (2024). Senior Member of IEEE (SMIEEE). Mentor to engineers across three continents.",
       "url": "https://aniketsoni.com",
       "image": {
         "@type": "ImageObject",
@@ -129,48 +129,8 @@
           }
         }
       ],
-      "award": [
-        "Best Paper Award, ITAI 2026, Lasell University (2026)",
-        "The Channel Co. Computing Rising Stars 30 (2025)",
-        "AFCEA 40 Under Forty Award (2024)"
-      ],
-      "memberOf": [
-        {
-          "@type": "Organization",
-          "name": "Institute of Electrical and Electronics Engineers (IEEE)",
-          "description": "Senior Member (SMIEEE)"
-        },
-        {
-          "@type": "Organization",
-          "name": "Computer Society of India (CSI)",
-          "description": "Life Member"
-        },
-        {
-          "@type": "Organization",
-          "name": "American Association for the Advancement of Science (AAAS)"
-        },
-        {
-          "@type": "Organization",
-          "name": "Google Developer Group New York"
-        },
-        {
-          "@type": "Organization",
-          "name": "Sigma Xi"
-        },
-        {
-          "@type": "Organization",
-          "name": "Upsilon Pi Epsilon (UPE)"
-        },
-        {
-          "@type": "Organization",
-          "name": "International Academy of Digital Arts and Sciences (IADAS)",
-          "description": "Associate Member, Webby Awards Jury"
-        },
-        {
-          "@type": "Organization",
-          "name": "United States PostgreSQL Association (PgUS)"
-        }
-      ],
+      "award": [{% assign ld_aw = site.data.profile.awards | where: "category", "professional" %}{% for a in ld_aw %}{{ a.title | append: ' (' | append: a.year | append: ')' | jsonify }}{% unless forloop.last %}, {% endunless %}{% endfor %}],
+      "memberOf": {% include jsonld-memberof.html %},
       "knowsAbout": [
         "Data Engineering",
         "ETL Pipelines",
@@ -201,8 +161,7 @@
         "https://www.researchgate.net/profile/Aniket-Abhishek-Soni",
         "https://www.semanticscholar.org/author/Aniket-Abhishek-Soni/2352272973",
         "https://www.lens.org/lens/search/scholar/list?q=author.orcid:0009-0001-6312-2967",
-        "https://medium.com/@aniketsoni1",
-        "https://openlibrary.org/authors/OL16440533A/Aniket_Abhishek_Soni"
+        "https://medium.com/@aniketsoni1"
       ]
     },
     {
@@ -234,11 +193,11 @@
       "name": "AI-Enabled Serverless Engineering for Autonomous Cloud Operations",
       "author": [
         {
-          "@id": "https://aniketsoni.com/#person"
-        },
-        {
           "@type": "Person",
           "name": "Milan Parikh"
+        },
+        {
+          "@id": "https://aniketsoni.com/#person"
         }
       ],
       "publisher": {
@@ -268,9 +227,11 @@
     {
       "@type": "ScholarlyArticle",
       "name": "Detection of Advance Malware Threats using Hybrid Deep Learning Model and Image Analysis",
-      "author": {
-        "@id": "https://aniketsoni.com/#person"
-      },
+      "author": [
+        { "@type": "Person", "name": "Sanjeev Kumar" },
+        { "@type": "Person", "name": "Amit Singh" },
+        { "@id": "https://aniketsoni.com/#person" }
+      ],
       "datePublished": "2025-08",
       "url": "https://doi.org/10.1109/IC366947.2025.11290509",
       "publisher": {
@@ -1986,10 +1947,15 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
         <span class="status-text">Current Role</span>
         <span class="status-val">Sr. Data Engineer @ Cognizant</span>
       </div>
+      {%- comment -%} Conference papers by status, from site.data.profile.publications (also used by
+          the impact strip and the About text below). {%- endcomment -%}
+      {%- assign hp_conf = site.data.profile.publications | where: "kind", "Conference" -%}
+      {%- assign hp_conf_pub = hp_conf | where: "status", "published" -%}
+      {%- assign hp_conf_pres = hp_conf | where: "status", "presented" %}
       <div class="status-row">
         <div class="status-dot" aria-hidden="true"></div>
         <span class="status-text">Published Papers</span>
-        <span class="status-val">{{ site.data.profile.stats.papers }} peer-reviewed (conference)</span>
+        <span class="status-val">{{ hp_conf_pub.size }} peer-reviewed (conference)</span>
       </div>
       <div class="status-row">
         <div class="status-dot" aria-hidden="true"></div>
@@ -2041,7 +2007,6 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
     <div class="bento bento-ticker" aria-label="Highlights ticker" aria-hidden="true">
       <div class="ticker-inner">
         <span class="ticker-item"><strong>AFCEA</strong>40 Under Forty 2024</span>
-        <span class="ticker-item"><strong>Rising Stars 30</strong>Channel Co. 2025</span>
         <span class="ticker-item"><strong>Speaker</strong>Google DevFest Bronx 2023</span>
         <span class="ticker-item"><strong>Judge</strong>MIT $100K Pitch, Accelerate &amp; Launch</span>
         <span class="ticker-item"><strong>Judge</strong>SIIA Neal Awards 2024-26</span>
@@ -2051,7 +2016,6 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
         <span class="ticker-item"><strong>Published</strong>MedCity News · Jun 2026</span>
         <span class="ticker-item"><strong>Citations</strong>{{ site.data.profile.stats.citations_scholar }} on Google Scholar</span>
         <span class="ticker-item"><strong>AFCEA</strong>40 Under Forty 2024</span>
-        <span class="ticker-item"><strong>Rising Stars 30</strong>Channel Co. 2025</span>
         <span class="ticker-item"><strong>Speaker</strong>Google DevFest Bronx 2023</span>
         <span class="ticker-item"><strong>Judge</strong>MIT $100K Pitch, Accelerate &amp; Launch</span>
         <span class="ticker-item"><strong>Judge</strong>SIIA Neal Awards 2024-26</span>
@@ -2074,7 +2038,6 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
     <div class="mq-item"><span>🎓</span><div><div class="mq-name">MIT $100K Accelerate</div><div class="mq-sub">Competition Judge</div></div></div>
     <div class="mq-item"><span>🎓</span><div><div class="mq-name">MIT $100K Launch</div><div class="mq-sub">Competition Judge</div></div></div>
     <div class="mq-item"><span>📡</span><div><div class="mq-name">IEEE</div><div class="mq-sub">Senior Member · SMIEEE</div></div></div>
-    <div class="mq-item"><span>⭐</span><div><div class="mq-name">Rising Stars 30</div><div class="mq-sub">Channel Co. · 2025</div></div></div>
     <div class="mq-item"><span>🖥️</span><div><div class="mq-name">All Tech Magazine</div><div class="mq-sub">Interview · 2026</div></div></div>
     <div class="mq-item"><span>🏥</span><div><div class="mq-name">MedCity News</div><div class="mq-sub">Expert Byline · Jun 2026</div></div></div>
     <div class="mq-item"><span>⚡</span><div><div class="mq-name">MLH Hackathons</div><div class="mq-sub">Judge · 2024</div></div></div>
@@ -2090,7 +2053,6 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
     <div class="mq-item"><span>🎓</span><div><div class="mq-name">MIT $100K Accelerate</div><div class="mq-sub">Competition Judge</div></div></div>
     <div class="mq-item"><span>🎓</span><div><div class="mq-name">MIT $100K Launch</div><div class="mq-sub">Competition Judge</div></div></div>
     <div class="mq-item"><span>📡</span><div><div class="mq-name">IEEE</div><div class="mq-sub">Senior Member · SMIEEE</div></div></div>
-    <div class="mq-item"><span>⭐</span><div><div class="mq-name">Rising Stars 30</div><div class="mq-sub">Channel Co. · 2025</div></div></div>
     <div class="mq-item"><span>🖥️</span><div><div class="mq-name">All Tech Magazine</div><div class="mq-sub">Interview · 2026</div></div></div>
     <div class="mq-item"><span>🏥</span><div><div class="mq-name">MedCity News</div><div class="mq-sub">Expert Byline · Jun 2026</div></div></div>
     <div class="mq-item"><span>⚡</span><div><div class="mq-name">MLH Hackathons</div><div class="mq-sub">Judge · 2024</div></div></div>
@@ -2106,7 +2068,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
 <div class="impact-strip" aria-label="Key impact metrics">
   <div class="impact-stat"><span class="impact-num" data-counter="7">0</span><span class="impact-label">Years Experience</span></div>
   <div class="impact-stat"><span class="impact-num">10M+</span><span class="impact-label">Records / Day</span></div>
-  <div class="impact-stat"><span class="impact-num">{{ site.data.profile.stats.papers }}</span><span class="impact-label">Peer-reviewed Papers</span></div>
+  <div class="impact-stat"><span class="impact-num">{{ hp_conf_pub.size }}</span><span class="impact-label">Peer-reviewed Papers</span></div>
   <div class="impact-stat"><span class="impact-num">{{ site.data.profile.stats.citations_scholar }}</span><span class="impact-label">Citations (Scholar)</span></div>
   <div class="impact-stat"><span class="impact-num">{{ site.data.profile.stats.h_scholar }}</span><span class="impact-label">h-index</span></div>
   <div class="impact-stat"><span class="impact-num">{{ site.data.profile.stats.interviews }} + {{ site.data.profile.stats.bylines }}</span><span class="impact-label">Interviews + Bylines</span></div>
@@ -2122,9 +2084,9 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
     <div class="about-grid reveal">
       <div class="about-text">
         <p>Aniket Abhishek Soni is a <strong>Senior Data Engineer</strong> based in New York with over seven years of experience designing enterprise-scale data infrastructure, AI-powered analytics systems, and cloud-native pipelines. At Cognizant Technology Solutions, he has architected solutions processing over 10 million records per day across regulated industries - building the kind of reliable, auditable, and high-performance data foundations that make AI strategies viable in the real world.</p>
-        <p>Beyond his engineering role, Aniket is an active <strong>researcher and published author</strong>. His work includes {{ site.data.profile.stats.papers }} peer-reviewed conference papers across AI, data engineering, distributed systems and cybersecurity, a co-authored book with Technical Press, a forthcoming book chapter with Wiley-Scrivener, and a published US patent application. His research has been cited {{ site.data.profile.stats.citations_scholar }} times on Google Scholar and is indexed on ORCiD and ResearchGate. He has presented at international conferences across Scotland, Bahrain, and online venues, contributing findings that bridge academic rigor with practical engineering impact.</p>
+        <p>Beyond his engineering role, Aniket is an active <strong>researcher and published author</strong>. His work includes {{ hp_conf_pub.size }} published peer-reviewed conference paper{% if hp_conf_pub.size != 1 %}s{% endif %} across AI, data engineering, distributed systems and cybersecurity, {% if hp_conf_pres.size > 0 %}{{ hp_conf_pres.size }} further conference paper{% if hp_conf_pres.size != 1 %}s{% endif %} presented with proceedings not yet published, {% endif %}a co-authored book with Technical Press, a forthcoming book chapter with Wiley-Scrivener, and a published US patent application. His research has been cited {{ site.data.profile.stats.citations_scholar }} times on Google Scholar and is indexed on ORCiD and ResearchGate. He has presented at international conferences across Scotland, Bahrain, and online venues, contributing findings that bridge academic rigor with practical engineering impact.</p>
         <p>Aniket also brings a distinctive lens through his work with <strong>climate technology</strong>. As a Research Analyst at Climate Change Xplorers, he analyzed over 150 million global data points to identify optimal locations for IoT weather station deployment - a project that combined geospatial modeling, machine learning, and big data integration in service of global climate action.</p>
-        {% assign pr_nw = "zero,one,two,three,four,five,six,seven,eight,nine" | split: "," %}<p>Recognized internationally for sustained contributions to the technology community, Aniket serves as a <strong>judge, peer reviewer, speaker, and mentor</strong>. He has completed {{ jm_award }} competition and award judging engagements for {% if jm_award_orgs_n < 10 %}{{ pr_nw[jm_award_orgs_n] }}{% else %}{{ jm_award_orgs_n }}{% endif %} organizations, judging {{ jm_award_short | array_to_sentence_string }}. He has also served on {% if jm_cred < 10 %}{{ pr_nw[jm_cred] }}{% else %}{{ jm_cred }}{% endif %} IEEE Senior Member application review panel{% if jm_cred != 1 %}s{% endif %} and has completed {{ pr_total }} peer reviews, including {{ pr_conf }} conference paper reviews across {{ pr_editions_n }} conference editions and {% if pr_open < 10 %}{{ pr_nw[pr_open] }}{% else %}{{ pr_open }}{% endif %} open preprint reviews through PREreview. He mentors emerging engineers across three continents through FEA India, ENGin Ukraine, Southern Arkansas University's Career AIM program, and TopMate.io.</p>
+        {% assign pr_nw = "zero,one,two,three,four,five,six,seven,eight,nine" | split: "," %}<p>Aniket serves the technology community as a <strong>judge, peer reviewer, speaker and mentor</strong>. He has completed {{ jm_award }} competition and award judging engagements for {% if jm_award_orgs_n < 10 %}{{ pr_nw[jm_award_orgs_n] }}{% else %}{{ jm_award_orgs_n }}{% endif %} organizations, judging {{ jm_award_short | array_to_sentence_string }}. He has also served on {% if jm_cred < 10 %}{{ pr_nw[jm_cred] }}{% else %}{{ jm_cred }}{% endif %} IEEE Senior Member application review panel{% if jm_cred != 1 %}s{% endif %} and has completed {{ pr_total }} peer reviews, including {{ pr_conf }} conference paper reviews across {{ pr_editions_n }} conference editions and {% if pr_open < 10 %}{{ pr_nw[pr_open] }}{% else %}{{ pr_open }}{% endif %} open preprint reviews through PREreview. He has mentored students and early-career engineers through Freedom Employability Academy (India), ENGin (Ukraine), Southern Arkansas University's Career AIM program and TopMate.</p>
       </div>
       <div class="about-sidebar">
         <div class="about-photos-new" style="position:relative">
@@ -2465,7 +2427,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
     <div class="sec-eyebrow">Academic Output</div>
     <h2 class="sec-title">Research & Publications</h2>
     <div class="books-container reveal">
-      <div class="books-container-label">Published Book &amp; Chapter</div>
+      <div class="books-container-label">Published Book</div>
 
       <a href="https://thetechnicalpress.com/home/details/78" target="_blank" rel="noopener noreferrer" class="book-highlight purple-book">
         <div class="book-cover-img">
@@ -2504,7 +2466,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
     {%- endif %}
     <div class="pub-filter-wrap" role="group" aria-label="Filter publications by type">
       <button class="pub-filter-btn active" data-filter="all">All</button>
-      <button class="pub-filter-btn" data-filter="book">Books</button>
+      <button class="pub-filter-btn" data-filter="book">Books &amp; chapters</button>
       <button class="pub-filter-btn" data-filter="conf">Conference</button>
       <button class="pub-filter-btn" data-filter="arxiv">arXiv</button>
     </div>
@@ -2529,7 +2491,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
             <td><span class="pub-doi">ISBN ↗</span></td>
           </tr>
           <tr class="pub-row" style="cursor:default">
-            <td><span class="pub-badge book">Book</span></td>
+            <td><span class="pub-badge book">Chapter</span></td>
             <td>
               <div class="pub-title">Building Organizational Intelligence Using Digital Twins and Generative AI (Chapter)</div>
               <div class="pub-venue">Wiley-Scrivener Publishing · Forthcoming</div>
@@ -2550,7 +2512,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
             <td><span class="pub-badge conf">Conf.</span></td>
             <td>
               <div class="pub-title">Big Data Workload Profiling for Energy-Aware Cloud Resource Management</div>
-              <div class="pub-venue">DASET 2026 · Scotland</div>
+              <div class="pub-venue">DASET 2026 · Scotland · presented, proceedings not yet published</div>
             </td>
             <td class="pub-year">Jan 2026</td>
             <td><span class="pub-doi">arXiv:2601.11935 ↗</span></td>
@@ -2873,7 +2835,8 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
 
     <!-- Awards -->
     <div class="awards-bento reveal reveal-stagger" aria-label="Professional awards">
-      {%- for a in P.awards %}
+      {%- assign hp_awards = P.awards | where: "home", true %}
+      {%- for a in hp_awards %}
       <div class="award-tile reveal" style="--i:{{ forloop.index0 }}">
         <div class="award-yr">{{ a.year }}</div>
         <div class="award-n">{{ a.title }}</div>

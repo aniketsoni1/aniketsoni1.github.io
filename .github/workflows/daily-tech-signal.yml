@@ -260,10 +260,20 @@ jobs:
           name: gold-hero
           path: assets/img/signal
 
+      # Refresh the Visual Studio Marketplace installation figures shown on
+      # /profile/ (standard library only, one public request, no secrets). The
+      # script rewrites only _data/marketplace.json, and only when every
+      # extension validated and a figure changed; problems become workflow
+      # warnings, so this optional step never blocks or alters the post.
+      - name: Refresh VS Code Marketplace figures (never blocks publishing)
+        continue-on-error: true
+        timeout-minutes: 4
+        run: python3 scripts/update_marketplace_stats.py
+
       - name: Commit and Push Verified Signal
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "site(signal): automated daily tech signal"
-          file_pattern: "_posts/*.md data/runs/**/*.json assets/img/signal/*"
+          file_pattern: "_posts/*.md data/runs/**/*.json assets/img/signal/* _data/marketplace.json"
           commit_user_name: "daily-tech-signal-bot"
           commit_user_email: "actions@github.com"

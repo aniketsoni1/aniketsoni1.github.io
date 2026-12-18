@@ -57,7 +57,6 @@ person:
     - { label: "GitHub", url: "https://github.com/aniketsoni1" }
     - { label: "VS Marketplace", url: "https://marketplace.visualstudio.com/publishers/AniketSoni" }
     - { label: "Wikidata", url: "https://www.wikidata.org/wiki/Q134969255" }
-    - { label: "Open Library", url: "https://openlibrary.org/authors/OL16440533A/Aniket_Abhishek_Soni" }
     - { label: "IEEE Xplore", url: "https://ieeexplore.ieee.org/author/956510466179511" }
 
 # ── Shared numbers ────────────────────────────────────────────────────
@@ -68,10 +67,10 @@ stats:
   citations_rg: "138+"         # ResearchGate (secondary)
   h_scholar: "4"
   h_rg: "5"
-  papers: "7"                  # peer-reviewed conference papers listed on the site
+  # Publication counts are not typed here: the homepage and /profile/ both
+  # compute them from the `publications` records below.
   # Peer-review figures are not typed here: the homepage and /profile/ both
   # compute them from the `peer_review` records below.
-  books: "1"
   interviews: "2"             # published interviews about Aniket
   bylines: "4"                # expert articles authored by Aniket
   # Judging figures are not typed here: they are computed from the `judging` records.
@@ -83,43 +82,60 @@ metrics:
     - { stat: citations_scholar, label: "Citations (Google Scholar)" }
     - { stat: h_scholar, label: "h-index (Google Scholar)" }
     - { stat: citations_rg, label: "Citations (ResearchGate)" }
-    # Computed from `publications`: published in IEEE Xplore + presented. Profile
-    # only; `stats.papers` above still feeds the homepage until that phase.
+    # Computed from `publications`: published in IEEE Xplore + presented. The
+    # homepage computes its published-paper figure from the same records.
     - { calc: conference_papers, label: "Conference papers · IEEE Xplore + presented" }
     # Computed from `peer_review` (conference paper reviews + open preprint reviews).
     - { calc: peer_reviews, label: "Completed peer reviews" }
     - { value: "1 + 1", label: "Book · Wiley chapter (forthcoming)" }
     - { value: "1 + 1", label: "US patent application · UK design" }
 
-# ── 01 · Awards & Honors ─────────────────────────────────────────────
+# ── 01 · Awards & Recognition ────────────────────────────────────────
+#  Phase 4A (Dec 2026). Only verified records belong here, each with an
+#  official public source. An item still waiting for its primary source is
+#  added once that source is on file; it is never kept here as a hidden entry.
+#    category    professional  - leads the section; homepage tile when `home: true`;
+#                                listed in the structured data
+#                honoree_list  - profile section and timeline only
+#    selection   the nomination and selection process as published by the organizer
+#    highlights  verified facts about this recognition
+#    geo         the awarding organization's country, not travel; left out for
+#                records that should not be mapped
+#  Every record needs one of the two categories or the build stops.
 awards:
-  - title: "Best Paper Award - Computer Vision"
-    org: "2nd International Conference on Information Technology and Artificial Intelligence (ITAI 2026), Lasell University, Newton, MA"
-    org_short: "ITAI 2026 · Lasell University"
-    geo: US
-    date: "Mar 2026"
-    year: 2026
-    kind: "Research award"
-    significance: "The paper \"Metaheuristic-Enabled AI Modernization for Performance and Resource Efficiency\" (with Rakesh Kumar Mali and Milan Parikh) was selected for the Best Paper in the Computer Vision category at ITAI 2026, held March 21-22, 2026. Certificate signed by Prof. Varshitha Manjunath, Lasell University, and Prof. Sandeep Kumar, CHRIST University."
-    # Cross-reference with the paper in Scholarly Authorship (both entries link to each other).
-    id: award-itai-2026
-    related:
-      - { label: "The awarded paper (presented at ITAI 2026)", href: "#pub-itai-2026" }
-  - title: "Rising Stars 30"
-    org: "Computing, The Channel Company"
-    org_short: "The Channel Co. Computing"
-    geo: US
-    date: "2025"
-    year: 2025
-    kind: "Industry award"
-  - title: "40 Under Forty"
-    org: "AFCEA International (Armed Forces Communications and Electronics Association)"
+  - id: award-afcea-2024
+    category: professional
+    kind: "Professional award"
+    title: "AFCEA 40 Under Forty Award"
+    org: "AFCEA International"
     org_short: "AFCEA"
-    geo: US
+    role: "Presented June 24, 2024"
+    location: "TechNet Cyber, Baltimore"
     date: "2024"
     year: 2024
-    kind: "Industry award"
-    significance: "AFCEA International is a nonprofit professional association serving the defense, intelligence and information-technology communities."
+    geo: US
+    home: true
+    summary: "AFCEA International's annual award for 40 professionals aged 40 or under, recognizing significant technical contributions made using information technology."
+    highlights:
+      - "Listed among the 2024 honorees on AFCEA International's award-winners page (New York Founders Chapter)"
+    selection:
+      - "Nominations checked for eligibility by AFCEA's Emerging Leader Advisory Council"
+      - "Final selection by an Executive Selection Board through a merit-based review of nominations submitted worldwide"
+      - "Eligibility: AFCEA member at nomination, aged 40 or under, not a previous winner"
+    evidence:
+      - { label: "AFCEA International 2024 Award Winners", url: "https://www.afcea.org/afcea-international-2024-award-winners" }
+      - { label: "40 Under Forty criteria", url: "https://www.afcea.org/afcea-international-awards-program" }
+  - id: award-computing-rs30-2025
+    category: honoree_list
+    kind: "Honoree list"
+    title: "Computing Rising Stars 30"
+    org: "Computing (published by The Channel Company)"
+    date: "Sep 2025"
+    year: 2025
+    summary: "Named to Computing's Rising Stars 30 for 2025, with an honoree profile published by Computing."
+    evidence:
+      - { label: "Honoree profile", url: "https://www.computing.co.uk/profile/2025/rising-stars-2025/aniket-abhishek-soni" }
+      - { label: "Rising Stars 30 (2025)", url: "https://www.computing.co.uk/rising-stars-2025" }
 
 # ── 02 · Expert Judging & Professional Evaluation ─────────────────────
 #  Phase 3 (Dec 2026): one record per organization, one row per edition, round,
@@ -508,8 +524,6 @@ appreciation:
   - { cat: judging, topic: "Peer review", date: "Aug 2025", by: "Organizing Committee, IEEE NMITCON 2025", text: "The event might not be successful without your contribution to the reviewing process." }
   - { cat: judging, topic: "Peer review", date: "Aug 2025", by: "Chair, ICoMMS 2025, Universiti Malaysia Perlis", text: "We sincerely appreciate your support and contribution to the success of this event." }
   - { cat: judging, topic: "Peer review", date: "Jun 2025", by: "Grace Park, PREreview", text: "Your work on the major concerns paragraph is much appreciated." }
-  # Awards
-  - { cat: awards, featured: true, topic: "AFCEA 40 Under Forty", date: "May 2024", by: "Veronica Snell, Emerging Leaders Coordinator, AFCEA International", text: "It was a really hard decision for the judges since we received so many incredible nominations." }
   # Media
   - { cat: media, featured: true, topic: "DZone", date: "Aug 2026", by: "The DZone Team, on the article's homepage feature", text: "Thank you for submitting such an informative piece, and we hope to see more of your content!" }
   # Community
@@ -517,51 +531,74 @@ appreciation:
   - { cat: community, featured: true, topic: "Topmate", date: "Aug 2026", by: "Dinesh, Topmate", text: "thanks for what you did here, and I mean that plainly. ... twenty months is a long time to keep a calendar open for strangers." }
 
 # ── 03 · Professional Memberships ────────────────────────────────────
+# Phase 4B: each record carries `group` (headings and order: profile/index.html
+# sections -> memberships -> groups). Only documented memberships appear here,
+# with their exact grade and dates. Status is shown only where a record
+# documents it. Withheld or unsupported affiliations are kept privately and
+# stay out of this file, the homepage and the structured data.
 memberships:
-  - title: "Senior Member"
+  - id: m-ieee
+    group: grade
+    title: "Senior Member"
     org: "IEEE"
-    date: "Elevated Apr 2025"
+    date: "Elevated Apr 21, 2025"
     year: 2025
-    kind: "Elevated grade"
-    summary: "Elevated to the IEEE Senior Member grade (SMIEEE); also a member of the IEEE Computer Society and IEEE Young Professionals."
-    significance: "In the elevation letter (Apr 19, 2025), IEEE President Kathleen A. Kramer noted that only about 10% of IEEE's nearly half a million members hold this grade, which requires extensive experience and documented achievements of significance."
+    kind: "Membership grade"
+    summary: "IEEE's Senior Member grade, granted on application after review by IEEE's Admission and Advancement Committee. Elevated to the grade on April 21, 2025."
+    selection_label: "IEEE's requirements for the grade (Bylaw I-104.3)"
+    selection:
+      - "An engineer, scientist, educator, technical executive or originator in an IEEE-designated field"
+      - "At least ten years of professional practice, of which education can count for up to five"
+      - "Significant performance over at least five of those years"
+      - "References from three current IEEE Senior Members, Fellows or Honorary Members"
+    rows:
+      - { name: "Senior Member grade", meta: "since April 21, 2025 · membership renewed for 2027", status: active, label: "Current" }
+      - { name: "IEEE Computer Society", meta: "society member since March 2025", status: active, label: "Current" }
+      - { name: "IEEE Young Professionals", meta: "affinity group", status: active, label: "Current" }
+    related:
+      - { href: "#j-ieee-sm", label: "IEEE Senior Member application review panels, in Expert Judging" }
     evidence:
       - { label: "IEEE Senior Member grade", url: "https://www.ieee.org/membership/senior/index.html" }
-  - title: "At-Large Member"
+      - { label: "Requirements for the grade", url: "https://www.ieee.org/membership/senior/senior-requirements.html" }
+  - id: m-upe
+    group: honor
+    title: "At-large member"
     org: "Upsilon Pi Epsilon (UPE)"
-    date: "Apr 2026"
+    date: "Admitted Apr 2026"
     year: 2026
     kind: "Honor society"
-    summary: "Application reviewed on transcripts, resume and statement of intent; approved by the Executive Director of UPE."
-    significance: "UPE is the international honor society for the computing and information disciplines."
-  - title: "Associate Member · Webby Awards Jury"
+    summary: "International honor society for the computing and information disciplines. The UPE Executive Council approved the at-large membership application on April 7, 2026."
+    selection_label: "At-large admission (UPE rules)"
+    selection:
+      - "Decided by the UPE Executive Council on the applicant's overall professional qualifications and accomplishments in computing"
+      - "Application with all university transcripts, a detailed résumé and a statement of reasons for seeking membership"
+    evidence:
+      - { label: "UPE membership requirements", url: "https://upe.acm.org/membership/" }
+  - id: m-iadas
+    group: honor
+    title: "Associate Member"
     org: "International Academy of Digital Arts and Sciences (IADAS)"
-    date: "Sep 2026"
+    date: "Admitted Sep 2026"
     year: 2026
     kind: "Academy"
-    summary: "Admitted to the Academy and its jury for the Webby Awards and Anthem Awards; judged the 6th Annual Anthem Awards in the first season of membership."
-  - title: "Member"
+    summary: "Admitted to the Academy and its jury for the Webby Awards and Anthem Awards."
+    related:
+      - { href: "#j-iadas", label: "Anthem Awards judging, in Expert Judging" }
+  - group: association
+    title: "Member"
     org: "United States PostgreSQL Association (PgUS)"
     tier: affiliation
-    date: "Mar 2026"
+    date: "Joined Mar 2026"
     year: 2026
     kind: "Professional association"
-  - title: "Affiliate Circle"
-    org: "Sigma Xi, The Scientific Research Honor Society"
-    tier: affiliation
-    kind: "Research society"
-  - title: "Member"
-    org: "American Association for the Advancement of Science (AAAS)"
-    tier: affiliation
-    kind: "Scientific society"
-  - title: "Life Member"
+    row_meta: "Member · joined March 2026"
+  - group: association
+    title: "Individual member"
     org: "Computer Society of India (CSI)"
     tier: affiliation
-    kind: "Society"
-  - title: "Member"
-    org: "Google Developer Group (GDG) New York"
-    tier: affiliation
-    kind: "Community"
+    date: "Admitted Jul 2024"
+    kind: "Professional society"
+    row_meta: "Individual member · admitted July 2024"
 
 # ── 04 · Media Coverage & Expert Commentary ──────────────────────────
 media:
@@ -647,31 +684,49 @@ contributions:
     year: 2026
     summary: "UK Registered Design No. 6510795, registered Mar 6, 2026 and granted Mar 17, 2026 (Locarno class 14-03, telecommunications equipment)."
     significance: "Certificate signed by Adam Williams, Comptroller-General of Patents, Designs and Trade Marks."
+  # VS Code extensions: records with `marketplace_id` are shown together in the
+  # "VS Code extensions" block with Visual Studio Marketplace figures from
+  # _data/marketplace.json (refreshed by scripts/update_marketplace_stats.py).
   - title: "Pipeline Failure Agent"
-    kind: "Open-source tool"
+    kind: "VS Code extension"
+    marketplace_id: "AniketSoni.pipeline-failure-agent-vscode"
     date: "Jul 2026"
     year: 2026
-    summary: "A deterministic-first agent that investigates failed data pipelines, jobs and queries. It isolates the earliest meaningful failure from cascading noise, compares the failed run against a healthy baseline, and correlates root causes across Databricks, Snowflake, dbt, GitHub, MongoDB and Jira into a ranked report where every finding is labeled by evidence strength. One TypeScript core powers both a CLI and a VS Code extension."
+    summary: "Investigates failed data pipelines, jobs and queries inside VS Code and produces a ranked root-cause report. One TypeScript core powers both the extension and a CLI."
+    highlights:
+      - "Isolates the earliest meaningful failure and compares the failed run against a healthy baseline"
+      - "Correlates root causes across Databricks, Snowflake, dbt, GitHub, MongoDB and Jira, labeling every finding by evidence strength"
+      - "Runs locally with secret and PII redaction; AI is optional and off by default"
     evidence:
-      - { label: "VS Marketplace", url: "https://marketplace.visualstudio.com/items?itemName=AniketSoni.pipeline-failure-agent-vscode" }
+      - { label: "Visual Studio Marketplace", url: "https://marketplace.visualstudio.com/items?itemName=AniketSoni.pipeline-failure-agent-vscode" }
       - { label: "Source on GitHub", url: "https://github.com/aniketsoni1/pipeline-failure-agent" }
       - { label: "Project page", url: "/extensions/pipeline-failure-agent/" }
-  - title: "Code Trio - Compare, Beautify, Spellcheck"
-    kind: "Open-source tool"
+  - title: "Code Trio - Compare Beautify Spellcheck"
+    kind: "VS Code extension"
+    marketplace_id: "AniketSoni.code-trio-compare-beautify-spellcheck"
     date: "Jul 2026"
     year: 2026
-    summary: "Four offline developer tools in one extension: word- and character-level diff, a three-way merge that reads git's conflict stages directly, a code-aware spell checker and a multi-language beautifier. No network calls and no telemetry."
+    summary: "Four offline developer tools in one extension: compare, three-way merge, code-aware spell check and beautify."
+    highlights:
+      - "Word- and character-level diff, and a three-way merge that reads git's conflict stages directly"
+      - "Code-aware spell checker that splits camelCase and snake_case and skips URLs, hashes and UUIDs"
+      - "Bundles Prettier and uses installed formatters such as Ruff, gofmt and rustfmt; no network calls and no telemetry"
     evidence:
-      - { label: "VS Marketplace", url: "https://marketplace.visualstudio.com/items?itemName=AniketSoni.code-trio-compare-beautify-spellcheck" }
+      - { label: "Visual Studio Marketplace", url: "https://marketplace.visualstudio.com/items?itemName=AniketSoni.code-trio-compare-beautify-spellcheck" }
       - { label: "Source on GitHub", url: "https://github.com/aniketsoni1/code-trio-compare-beautify-spellcheck" }
       - { label: "Project page", url: "/extensions/code-trio/" }
   - title: "DocForge - Document Generator"
-    kind: "Open-source tool"
+    kind: "VS Code extension"
+    marketplace_id: "AniketSoni.docforge-vscode"
     date: "Jul 2026"
     year: 2026
-    summary: "Turns a prompt into a polished Markdown or HTML document through a transparent generator ladder (VS Code Language Model API, a compatible AI extension, a user's own key, or built-in templates), with an offline path that never hard-fails."
+    summary: "Turns a prompt into a Markdown or HTML document using the AI already available in VS Code, with an offline template path that never hard-fails."
+    highlights:
+      - "Transparent generator ladder: VS Code Language Model API, a compatible extension, the user's own key, then built-in templates"
+      - "Sanitized, themed HTML preview under a strict Content Security Policy"
+      - "Respects Workspace Trust; no telemetry"
     evidence:
-      - { label: "VS Marketplace", url: "https://marketplace.visualstudio.com/items?itemName=AniketSoni.docforge-vscode" }
+      - { label: "Visual Studio Marketplace", url: "https://marketplace.visualstudio.com/items?itemName=AniketSoni.docforge-vscode" }
       - { label: "Source on GitHub", url: "https://github.com/aniketsoni1/doc-forge" }
       - { label: "Project page", url: "/extensions/docforge/" }
   - title: "The Daily Tech Signal"
@@ -800,10 +855,7 @@ publications:
       - { name: "Rakesh Kumar Mali" }
       - { name: "Aniket Abhishek Soni", me: true }
       - { name: "Milan Parikh" }
-    authors_note: "as listed on the conference's Best Paper certificate"
     note: "Presented at the conference. Proceedings not yet published."
-    related:
-      - { label: "Best Paper Award - Computer Vision", href: "#award-itai-2026" }
   - id: pub-daset-2026
     title: "Big Data Workload Profiling for Energy-Aware Cloud Resource Management"
     kind: "Conference"
@@ -1055,22 +1107,28 @@ speaking:
     location: "Bahrain"
     date: "Dec 1-2, 2025"
 
-# ── 09 · Leadership in the Community ─────────────────────────────────
+# ── 09 · Community & Mentorship ──────────────────────────────────────
+# Phase 4B: `group` = ambassador (cards) or service (compact rows; `row_name`,
+# `row_meta`, optional `status` completed | active with `status_label`).
 community:
+  - title: "IEEE Day Ambassador"
+    org: "IEEE"
+    date: "Aug 2025"
+    year: 2025
+    kind: "Ambassador"
+    group: ambassador
+    role: "Completed"
+    summary: "Appointed by the IEEE Day 2025 chair to represent IEEE Day, celebrated worldwide on October 7, 2025."
+    geo: WW
   - title: "#SpecSquad Ambassador"
     org: "AnitaB.org - Grace Hopper Celebration"
     geo: US
     date: "Aug 2025"
     year: 2025
     kind: "Ambassador"
-    significance: "One of 100 ambassadors selected from approximately 1,000 applicants. The Grace Hopper Celebration is the world's largest gathering of women in computing."
-  - title: "IEEE Day Ambassador"
-    org: "IEEE"
-    date: "Aug 2025"
-    year: 2025
-    kind: "Ambassador"
-    summary: "Appointed by the IEEE Day 2025 chairperson to represent IEEE Day globally on October 7, 2025."
-    geo: WW
+    group: ambassador
+    role: "Completed"
+    summary: "Ambassador for the Grace Hopper Celebration 2025."
   - title: "IEEEXtreme 19.0 Proctor"
     org: "IEEE"
     date: "Oct 25, 2025"
@@ -1078,28 +1136,41 @@ community:
     kind: "Volunteer"
     summary: "Guided and oversaw competing teams at the 24-hour global programming competition."
     geo: WW
-    significance: "IEEEXtreme 19.0 hosted 19,000+ participants. Certificate of Appreciation signed by Kathleen A. Kramer, 2025 IEEE President."
-  - title: "Success Champion"
+    group: service
+    row_name: "IEEEXtreme 19.0 - proctor"
+    row_meta: "IEEE · Oct 25, 2025 · guided competing teams · certificate of appreciation from the 2025 IEEE President"
+    status: completed
+  - title: "Success Champion track"
     org: "Atlassian Champions Program"
     geo: WW
     date: "Jan 2026"
     year: 2026
-    kind: "Champion"
-    summary: "Welcomed into the Success Champion track, a select group recognized for driving adoption, governance and user training for Atlassian solutions within their organizations."
+    kind: "Program"
+    group: ambassador
+    role: "Participant"
+    summary: "A program for practitioners who lead adoption, governance and user training for Atlassian tools in their organizations."
   - title: "Mentor"
     org: "Freedom Employability Academy (FEA)"
     geo: IN
     date: "2023"
     year: 2023
     kind: "Mentorship"
-    summary: "Mentors disadvantaged youth on careers in technology. Two Certificates of Appreciation (May 10 and Aug 26, 2023) signed by FEA's CEO and program leadership."
-  - title: "Volunteer · 100+ hours"
+    summary: "Mentored disadvantaged youth on careers in technology. Two Certificates of Appreciation (May 10 and Aug 26, 2023) signed by FEA's CEO and program leadership."
+    group: service
+    row_name: "Freedom Employability Academy (FEA) - mentor"
+    row_meta: "2023 · mentored young people on careers in technology · two certificates of appreciation"
+    status: completed
+  - title: "Volunteer"
     org: "Cognizant Outreach"
     geo: US
     date: "2023"
     year: 2023
     kind: "Community service"
-    summary: "100+ hours of community service through Cognizant's employee-led social initiatives platform; Certificate of Appreciation from the Global Head of Cognizant Outreach (Aug 12, 2023)."
+    summary: "Community service through Cognizant's employee-led social initiatives platform; Certificate of Appreciation from the Global Head of Cognizant Outreach (Aug 12, 2023)."
+    group: service
+    row_name: "Cognizant Outreach - volunteer"
+    row_meta: "2023 · community service through the employee volunteering platform · certificate of appreciation (Aug 12, 2023)"
+    status: completed
   - title: "Alumni Mentor"
     org: "Southern Arkansas University - Career AIM (Alumni Inspiring Muleriders)"
     geo: US
@@ -1107,15 +1178,25 @@ community:
     year: 2025
     kind: "Mentorship"
     summary: "Selected as an alumni mentor in the SAU Alumni Association's Career AIM program, matched with a current student for the Spring 2025 semester to guide career planning in technology."
+    group: service
+    row_name: "Southern Arkansas University Career AIM - alumni mentor"
+    row_meta: "Spring 2025 · matched with a current student for career planning in technology"
+    status: completed
   - title: "Mentor"
     org: "ENGin Ukraine - Tech & English Learning"
     geo: UA
     kind: "Mentorship"
+    group: service
+    row_name: "ENGin - mentor"
+    row_meta: "Tech and English mentoring for students in Ukraine"
   - title: "Mentor · 29 sessions"
     org: "TopMate.io"
     geo: WW
     kind: "Mentorship"
     summary: "One-on-one career and technical mentoring sessions in data engineering and AI, with 29 sessions booked through the platform."
+    group: service
+    row_name: "TopMate - mentor"
+    row_meta: "One-on-one career and technical mentoring in data engineering and AI · 29 sessions booked through the platform"
   # Pending public announcement (program asked ambassadors not to post yet).
   # Uncomment once Women Techmakers lists the 2026 cohort publicly.
   # - title: "Women Techmakers Ambassador"
@@ -1124,13 +1205,6 @@ community:
   #   year: 2026
   #   kind: "Ambassador"
   #   summary: "Selected for the 2026 Women Techmakers Ambassador cohort after a video application and review."
-  - title: "Attendee - Summit of the Future Action Days"
-    org: "United Nations Headquarters, New York"
-    geo: US
-    date: "Sep 20-21, 2024"
-    year: 2024
-    kind: "Attendance"
-    summary: "Registration approved by the UN Secretariat to attend the Action Days at UN Headquarters, representing Freedom Employability Academy (AAM Foundation India)."
 
 # ── Additional context ───────────────────────────────────────────────
 # Participation that rounds out the overall record. Rendered as a short list
@@ -1146,7 +1220,12 @@ additional_context:
     org: "Most users in an artificial intelligence video lesson"
     date: "Jul 15, 2026"
     kind: "Participation"
-    summary: "Record Holder certificate as one of 14,075 participants in the record achieved by Kanz and Saudi Arabia's Ministry of Human Resources and Social Development."
+    summary: "Guinness World Records certificate as one of 14,075 participants in the record achieved by Kanz and Saudi Arabia's Ministry of Human Resources and Social Development."
+  - title: "Attendee - Summit of the Future Action Days"
+    org: "United Nations Headquarters, New York"
+    date: "Sep 20-21, 2024"
+    kind: "Attendance"
+    summary: "Registration approved by the UN Secretariat to attend the Action Days at UN Headquarters, representing Freedom Employability Academy (AAM Foundation India)."
 
 # ── 10 · Credentials ─────────────────────────────────────────────────
 education:
@@ -1177,7 +1256,6 @@ career:
   - { title: "Software Engineer Intern", org: "Converseon.AI, New York", date: "Jul - Sep 2020", year: 2020 }
   - { title: "Research Analyst & Data Scientist (volunteer)", org: "Climate Change Xplorers", date: "Sep 2020 - Mar 2021", year: 2020 }
   - { title: "Joined Cognizant Technology Solutions", org: "New York - enterprise data platforms for regulated financial services", date: "Mar 2021", year: 2021 }
-  - { title: "Cheers Award (employer recognition)", org: "Cognizant Technology Solutions", date: "Dec 2022", year: 2022 }
   - { title: "Promoted to Senior Associate - Projects (serving as Senior Data Engineer)", org: "Cognizant Technology Solutions", date: "Nov 1, 2024", year: 2024 }
   - { title: "Architect, healthcare claims-integrity ML platform", org: "Cognizant Technology Solutions", date: "Apr 2026", year: 2026 }
 
@@ -1185,11 +1263,10 @@ career:
 # [peer_reviews] is filled in at build time with that year's completed peer
 # reviews, computed from `peer_review` (so the figure is never typed here).
 acclaim_years:
-  2026: "Patent application published and cited by 22 patent documents, UK design granted, Technical Press book, IEEE CIACON paper, ITAI 2026 Best Paper Award, MIT $100K Accelerate and Launch rounds, 72nd Neal Awards, I-COM jury and Anthem Awards judge, MONEY TALKS 2 hackathon judge, a second IEEE Senior Member application review panel, accepted program committee appointments for three IEEE 2027 conferences, [peer_reviews] peer reviews so far, two interviews and four expert bylines."
-  2025: "Elevated to IEEE Senior Member, US patent application filed, Rising Stars 30, MIT $100K judge, IEEE Senior Member application review panelist, SAU alumni mentor, [peer_reviews] completed peer reviews and five peer-reviewed conference papers."
-  2024: "AFCEA 40 Under Forty, judge at the 70th Jesse H. Neal Awards and MIT $100K Pitch, MLH hackathon judging, UN Summit of the Future, and promotion."
+  2026: "Patent application published and cited by 22 patent documents, UK design granted, Technical Press book, IEEE CIACON paper, MIT $100K Accelerate and Launch rounds, 72nd Neal Awards, I-COM jury and Anthem Awards judge, MONEY TALKS 2 hackathon judge, a second IEEE Senior Member application review panel, accepted program committee appointments for three IEEE 2027 conferences, [peer_reviews] peer reviews so far, two interviews and four expert bylines."
+  2025: "Elevated to IEEE Senior Member, US patent application filed, MIT $100K judge, IEEE Senior Member application review panelist, SAU alumni mentor, [peer_reviews] completed peer reviews and five peer-reviewed conference papers."
+  2024: "AFCEA 40 Under Forty, judge at the 70th Jesse H. Neal Awards and MIT $100K Pitch, MLH hackathon judging, and promotion."
   2023: "Invited talk at Google DevFest Bronx, Google Cloud and Databricks certifications, and mentorship recognition."
-  2022: "Cheers Award from Cognizant."
   2021: "Joined Cognizant in New York; climate research identifying 151 global IoT sites concluded."
   2020: "M.S. in Computer Science conferred; began climate research analyzing 150 million weather data points."
 
@@ -1198,5 +1275,5 @@ acclaim_years:
 career_phases:
   - { span: "2013 - 2018", label: "Foundations", summary: "Telecom internship, engineering degree and early software and data roles in India." }
   - { span: "2018 - 2021", label: "Graduate research", summary: "M.S. in Computer Science, university service, and applied climate and NLP analytics in New York." }
-  - { span: "2021 - 2024", label: "Enterprise builder", summary: "Enterprise data platforms for regulated financial services at 10M+ records per day; first awards and judging roles." }
+  - { span: "2021 - 2024", label: "Enterprise builder", summary: "Enterprise data platforms for regulated financial services at 10M+ records per day; the AFCEA 40 Under Forty Award and first judging roles." }
   - { span: "2025 - 2026", label: "Field-wide recognition", summary: "IEEE Senior Member, book and conference papers, patent filing, international judging, [peer_reviews] peer reviews and program committees, interviews and expert bylines." }
