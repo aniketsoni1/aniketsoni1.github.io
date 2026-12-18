@@ -55,9 +55,49 @@ sections:
   - key: contributions
     num: "08"
     title: "Original Contributions"
-    unit: "contributions"
-    blurb: "Patent filings, open-source tools and systems"
-    lede: "Open-source tools, systems and research contributed to the field."
+    blurb: "Research, a published patent application, developer tools and resources"
+    lede: "Research contributions, intellectual property, developer tools and technical resources, presented with documented roles, current status and relevant verification sources."
+    # Phase 5: grouped like Memberships (every record names one of these groups).
+    # `overview` adds group shortcuts with figures computed from the records; `nav` is
+    # the shortcut's second line. `marketplace` places the VS Code extensions block
+    # (Visual Studio Marketplace figures) in its group, `repos` the curated repositories
+    # from _data/repos.yml, `further` a line of links to publication records (their
+    # metadata stays under Scholarly Authorship). `visibility` adds the dated,
+    # single-source figures panel (_data/research_metrics.yml and marketplace.json).
+    overview: true
+    groups:
+      - key: research
+        title: "Featured Research"
+        anchor: ct-research
+        intro: "Research contributions with a public record and a documented role. Bibliographic details stay under Scholarly Authorship; results are those reported by each study."
+        nav: "Speech recognition, retrieval-augmented generation and IoT threat intelligence"
+        further:
+          - { ref: pub-cicn-2025, topic: "reinforcement learning for CI/CD workflows" }
+          - { ref: pub-daset-2026, topic: "energy-aware workload profiling" }
+          - { ref: pub-ciacon-2026, topic: "project-risk analytics" }
+          - { ref: pub-dasa-2025, topic: "AI and data foundations" }
+          - { ref: pub-ic3-2025, topic: "malware detection" }
+          - { ref: pub-itai-2026, topic: "AI modernization" }
+      - key: ip
+        title: "Intellectual Property"
+        anchor: ct-ip
+        wide: true
+        intro: "A published patent application has been made public by the patent office; it is not a granted patent. Stages are shown only where a public record confirms them."
+        nav: "Published application, not a granted patent"
+      - key: tools
+        title: "Developer Tools & Open Source"
+        anchor: ct-tools
+        marketplace: true
+        repos: true
+        intro: "Published VS Code extensions with their Visual Studio Marketplace figures, followed by selected public repositories."
+        nav: "with Marketplace figures, plus selected repositories"
+      - key: resources
+        title: "Datasets & Resources"
+        anchor: ct-resources
+        nav: "plus technical resources"
+    visibility:
+      title: "Research Visibility & Distribution"
+      anchor: ct-vis
   - key: memberships
     num: "09"
     title: "Professional Memberships"
@@ -103,7 +143,7 @@ map:
     - { key: judging,   label: "Judging",           source: judging,       anchor: judging }
     - { key: talks,     label: "Talks",             source: speaking,      anchor: speaking }
     - { key: research,  label: "Research",          source: publications,  anchor: publications }
-    - { key: patents,   label: "Patents & designs", source: contributions, anchor: contributions }
+    - { key: patents,   label: "Patent applications", source: contributions, anchor: contributions }
     - { key: media,     label: "Media",             source: media,         anchor: media }
     - { key: awards,    label: "Awards",            source: awards,        anchor: awards }
     - { key: community, label: "Community",         source: community,     anchor: community }

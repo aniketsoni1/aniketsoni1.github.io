@@ -21,9 +21,16 @@
   nomination and selection process, listed under a "Selection" label.
   Membership records (Phase 4B) reuse it for the organization's general requirements,
   with their own `selection_label` (general rules, kept apart from the individual facts).
+  Original Contributions records (Phase 5) may also carry: `role_note` (shows the role on
+  its own line: role · note), `pub_ref` (publication record id: its authors and a link to
+  it), `steps` (stage list; `done` only where a public record confirms the stage),
+  `status_note`, `facts` ({ k, v } rows), `inventors` (published order) and `details`
+  (expandable). Dataset page views come from _data/research_metrics.yml (`ref` = id).
 {%- endcomment -%}
 {%- assign it = include.item -%}{%- assign it_hl = include.hl | default: 3 -%}
 {%- assign it_open = false -%}{%- if it.rows or include.open %}{% assign it_open = true %}{% endif -%}
+{%- assign it_pub = nil -%}{%- if it.pub_ref %}{% assign it_pub = site.data.profile.publications | where: "id", it.pub_ref | first %}{% unless it_pub %}{% assign it_pf = "profile-pub-ref-not-found--" | append: it.pub_ref | append: ".html" %}{% include {{ it_pf }} %}{% endunless %}{% endif -%}
+{%- assign it_rm = nil -%}{%- if it.id and site.data.research_metrics %}{% assign it_rm = site.data.research_metrics.datasets | where: "ref", it.id | first %}{% endif -%}
 <article class="pf-card{% if it.rows %} pf-org{% endif %}" data-cat="{{ include.cat }}"{% if it.id %} id="{{ it.id }}"{% endif %}>
   <div class="pf-card-top">
     {%- if it.kind %}<span class="pf-chip">{{ it.kind }}</span>{% endif -%}
@@ -31,17 +38,40 @@
   </div>
   {%- if it.logo %}<img class="pf-logo" src="{{ it.logo.src | relative_url }}" alt="{{ it.logo.alt }}" width="{{ it.logo.width }}" height="{{ it.logo.height }}" loading="lazy" decoding="async">{% endif %}
   <h{{ it_hl }} class="pf-card-title">{{ it.title }}</h{{ it_hl }}>
-  {%- if it.org or it.role or it.location %}
+  {%- assign it_role_inline = false -%}{%- if it.role and it.role_note == nil %}{% assign it_role_inline = true %}{% endif %}
+  {%- if it.org or it_role_inline or it.location %}
   <p class="pf-card-org">
     {%- if it.org %}<span>{{ it.org }}</span>{% endif -%}
-    {%- if it.role %}{% if it.org %}<span class="pf-sep">·</span>{% endif %}<span>{{ it.role }}</span>{% endif -%}
+    {%- if it.role and it.role_note == nil %}{% if it.org %}<span class="pf-sep">·</span>{% endif %}<span>{{ it.role }}</span>{% endif -%}
     {%- if it.location %}<span class="pf-sep">·</span><span>{{ it.location }}</span>{% endif -%}
   </p>
   {%- endif %}
+  {%- if it.role_note %}
+  <p class="pf-ct-role"><b>{{ it.role }}</b> · {{ it.role_note }}</p>
+  {%- endif %}
   {%- if it.authors %}
   <p class="pf-authors">{% include profile-authors.html authors=it.authors %}</p>
+  {%- elsif it_pub %}
+  <p class="pf-authors">{% include profile-authors.html authors=it_pub.authors %}</p>
   {%- endif %}
+  {%- if it.steps %}
+  <ol class="pf-steps" aria-label="Stages">
+    {%- for st in it.steps %}
+    <li{% if st.done %} class="done"{% endif %}><b>{{ st.label }}</b>{% if st.done %}<span class="pf-visually-hidden">confirmed: </span>{{ st.date }}{% else %}{{ st.note }}{% endif %}</li>
+    {%- endfor %}
+  </ol>
+  {%- endif %}
+  {%- if it.status_note %}<p class="pf-ct-note">{{ it.status_note }}</p>{% endif %}
   {%- if it.summary %}<p class="pf-card-sum">{{ it.summary }}</p>{% endif %}
+  {%- if it.facts or it_rm %}
+  <dl class="pf-facts">
+    {%- for f in it.facts %}<dt>{{ f.k }}</dt><dd>{{ f.v }}</dd>{% endfor %}
+    {%- if it_rm and it_rm.value and it_rm.as_of %}<dt>Views</dt><dd>{{ it_rm.value }} {{ it_rm.measure }} reported by {{ it_rm.source }} (checked {{ it_rm.as_of | date: "%b %-d, %Y" }}); page views are not downloads.</dd>{% endif %}
+  </dl>
+  {%- endif %}
+  {%- if it.inventors %}
+  <p class="pf-authors"><span class="pf-ct-l">Inventors, as published</span>{% include profile-authors.html authors=it.inventors %}</p>
+  {%- endif %}
   {%- if it.rows and it.evals_label %}
     {%- assign it_ev = 0 -%}{%- assign it_evn = 0 -%}
     {%- for r in it.rows %}{% if r.evals and r.status == "completed" %}{% assign it_ev = it_ev | plus: r.evals %}{% assign it_evn = it_evn | plus: 1 %}{% endif %}{% endfor -%}
@@ -77,8 +107,11 @@
   </ul>
   {%- endif %}
   {%- if it.repeat %}<p class="pf-repeat"><span class="pf-repeat-l">Repeat engagement</span> {{ it.repeat }}</p>{% endif %}
-  {%- if it.related %}
+  {%- if it.related or it_pub %}
   <ul class="pf-xrefs">
+    {%- if it_pub %}
+    <li><a href="#{{ it_pub.id }}">Publication record&nbsp;<span aria-hidden="true">→</span></a></li>
+    {%- endif %}
     {%- for r in it.related %}
     <li><a href="{{ r.href }}">{{ r.label }}&nbsp;<span aria-hidden="true">→</span></a></li>
     {%- endfor %}
@@ -87,9 +120,16 @@
   {%- if it_open and it.evidence %}
   <ul class="pf-links pf-links--open" aria-label="Public verification">
     {%- for e in it.evidence %}
-    <li><a href="{{ e.url }}" rel="noopener" target="_blank">{{ e.label }}<span aria-hidden="true"> ↗</span></a></li>
+    {%- assign first = e.url | slice: 0 %}
+    <li><a href="{% if first == '/' %}{{ e.url | relative_url }}{% else %}{{ e.url }}{% endif %}"{% unless first == '/' %} rel="noopener" target="_blank"{% endunless %}>{{ e.label }}{% if first == '/' %}<span aria-hidden="true"> →</span>{% else %}<span aria-hidden="true"> ↗</span>{% endif %}</a></li>
     {%- endfor %}
   </ul>
+  {%- endif %}
+  {%- if it.details %}
+  <details class="pf-evidence pf-more">
+    <summary>Details</summary>
+    <p class="pf-sig">{{ it.details }}</p>
+  </details>
   {%- endif %}
   {%- if it.significance or it.evidence and it_open == false %}
   <details class="pf-evidence">

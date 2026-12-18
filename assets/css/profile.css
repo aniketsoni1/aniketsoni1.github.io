@@ -804,3 +804,71 @@ body:not(.pf-searching) .pr-table tr.is-out { display: none; }
    uses the higher-contrast muted tone already used by the VS Code extension block. */
 #memberships, #community { --muted: #8d8d8d; }
 [data-theme="light"] #memberships, [data-theme="light"] #community { --muted: #626262; }
+
+/* Phase 5: Original Contributions - grouped section components. Secondary text uses the
+   higher-contrast muted tone of the Phase 4 blocks. */
+#contributions { --muted: #8d8d8d; }
+[data-theme="light"] #contributions { --muted: #626262; }
+#contributions .pf-h3[id] { scroll-margin-top: 9.5rem; }
+.pf-ct-nav { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: .6rem; margin: .4rem 0 .6rem; padding: 0; }
+.pf-ct-nav a { display: flex; flex-direction: column; gap: .25rem; height: 100%; box-sizing: border-box; padding: .8rem .9rem; border: 1px solid var(--border);
+  border-radius: 8px; background: var(--card-bg); color: var(--text); text-decoration: none; transition: border-color .2s; }
+.pf-ct-nav a:hover { border-color: var(--lime-line); }
+.pf-ct-nav a:focus-visible { outline: 2px solid var(--lime); outline-offset: 2px; }
+.pf-ct-nav .k { font-family: 'JetBrains Mono', monospace; font-size: .58rem; letter-spacing: .12em; text-transform: uppercase; color: var(--lime); }
+.pf-ct-nav .v { font-size: .92rem; font-weight: 600; line-height: 1.35; }
+.pf-ct-nav .s { font-size: .78rem; line-height: 1.45; color: var(--muted); }
+.pf-ct-read { font-size: .8rem; color: var(--muted); max-width: 78ch; margin: .3rem 0 0; line-height: 1.55; }
+.pf-ct-intro { font-size: .86rem; color: var(--muted); max-width: 76ch; margin: -.25rem 0 1rem; line-height: 1.55; }
+.pf-ct-role { font-size: .84rem; line-height: 1.45; color: var(--muted); margin: 0; }
+.pf-ct-role b { color: var(--text); font-weight: 600; }
+.pf-ct-l { font-family: 'JetBrains Mono', monospace; font-size: .58rem; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin-right: .5rem; }
+.pf-ct-note { font-size: .78rem; line-height: 1.5; color: var(--muted); margin: 0; }
+.pf-facts { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: .4rem .9rem; margin: .15rem 0 0; font-size: .88rem; line-height: 1.5; }
+.pf-facts dt { font-family: 'JetBrains Mono', monospace; font-size: .58rem; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); padding-top: .25rem; }
+.pf-facts dd { margin: 0; }
+.pf-related { font-size: .8rem; line-height: 1.55; color: var(--muted); margin: .9rem 0 0; max-width: 90ch; }
+.pf-ct-intro a, .pf-related a { color: var(--lime); text-decoration: none; border-bottom: 1px solid var(--lime-line); }
+.pf-steps { list-style: none; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); margin: .4rem 0 .1rem; padding: 0; }
+.pf-steps li { position: relative; padding: 1.3rem .4rem 0 0; font-size: .74rem; line-height: 1.35; color: var(--muted); }
+.pf-steps li::before { content: ''; position: absolute; top: .28rem; left: 0; width: .58rem; height: .58rem; border-radius: 50%;
+  border: 2px solid var(--muted); background: var(--card-bg); z-index: 1; }
+.pf-steps li::after { content: ''; position: absolute; top: .6rem; left: .7rem; right: .1rem; height: 1px; background: var(--border); }
+.pf-steps li:last-child::after { display: none; }
+.pf-steps li.done { color: var(--text); }
+.pf-steps li.done::before { background: var(--lime); border-color: var(--lime); }
+.pf-steps li.done::after { background: var(--lime); height: 2px; }
+.pf-steps b { display: block; font-weight: 600; font-size: .78rem; }
+.pf-vis { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem; }
+.pf-vis-col { border: 1px solid var(--border); border-radius: 8px; background: var(--card-bg); padding: 1rem 1.1rem; }
+.pf-vis-col h4 { font-family: 'JetBrains Mono', monospace; font-size: .62rem; letter-spacing: .12em; text-transform: uppercase; color: var(--lime); margin: 0 0 .7rem; font-weight: 500; }
+.pf-vis-list { list-style: none; margin: 0; padding: 0; display: grid; gap: .8rem; }
+.pf-vis-list li { display: grid; grid-template-columns: 4.2rem minmax(0, 1fr); gap: .1rem .8rem; align-items: baseline; }
+.pf-vis-list b { font-family: 'Bebas Neue', sans-serif; font-size: 2.1rem; line-height: 1; font-weight: 400; color: var(--lime); grid-row: span 2; }
+.pf-vis-l { font-size: .86rem; line-height: 1.35; }
+.pf-vis-list small { font-size: .74rem; line-height: 1.45; color: var(--muted); }
+.pf-vis-list a { color: var(--lime); text-decoration: none; border-bottom: 1px solid var(--lime-line); }
+.pf-note { font-size: .78rem; color: var(--muted); max-width: 80ch; margin: .8rem 0 0; line-height: 1.55; }
+.pf-lic { font-family: 'JetBrains Mono', monospace; font-size: .56rem; letter-spacing: .1em; text-transform: uppercase; line-height: 1.4; padding: .12rem .45rem;
+  border-radius: 3px; border: 1px solid var(--lime-line); color: var(--lime); white-space: nowrap; }
+.pf-lic--none { color: var(--muted); border-color: var(--muted); border-style: dashed; }
+.pf-row-name a { color: inherit; text-decoration: none; border-bottom: 1px solid var(--lime-line); }
+.pf-row-name a:hover, .pf-row-name a:focus-visible { border-color: var(--lime); }
+.pf-row-meta a { color: var(--lime); text-decoration: none; }
+.pf-row-sum { font-size: .84rem; line-height: 1.5; color: var(--text); opacity: .9; }
+#contributions a:focus-visible { outline: 2px solid var(--lime); outline-offset: 2px; border-radius: 2px; }
+@media (max-width: 640px) {
+  .pf-ct-nav { grid-template-columns: 1fr 1fr; }
+  .pf-ct-nav a { padding: .65rem .7rem; }
+  .pf-ct-nav .s { display: none; }
+  .pf-facts { grid-template-columns: 1fr; gap: .05rem; }
+  .pf-facts dd { margin-bottom: .5rem; }
+  .pf-steps { grid-template-columns: 1fr; }
+  .pf-steps li { padding: 0 0 .75rem 1.4rem; }
+  .pf-steps li::before { top: .18rem; }
+  .pf-steps li::after { top: .95rem; left: .33rem; right: auto; width: 1px; height: calc(100% - .6rem); }
+  .pf-steps li.done::after { width: 2px; left: .3rem; height: calc(100% - .6rem); }
+}
+.pf-searching .pf-ct-nav, .pf-searching .pf-ct-read, .pf-searching .pf-ct-intro, .pf-searching .pf-related,
+.pf-searching .pf-vis, .pf-searching .pf-vis-note, .pf-searching .pf-repos-note, .pf-searching #ct-vis { display: none; }
+@media print { .pf-ct-nav, .pf-ct-read { display: none; } .pf-vis { grid-template-columns: 1fr 1fr; } }

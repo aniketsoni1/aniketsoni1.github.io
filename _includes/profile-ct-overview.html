@@ -1,0 +1,21 @@
+{%- comment -%}
+  Original Contributions (Phase 5): one shortcut per group, with figures computed from
+  the records (ct_* in _layouts/profile.html). No combined contribution count or score.
+  Param: sec (the section config from profile/index.html).
+{%- endcomment -%}
+{%- assign ov_other = ct_resources.size | minus: ct_datasets.size -%}
+        <ul class="pf-ct-nav" aria-label="{{ include.sec.title }}: groups">
+          {%- for g in include.sec.groups %}
+          <li><a href="#{{ g.anchor }}"><span class="k">{{ g.title }}</span>
+            {%- if g.key == 'research' %}<span class="v">{{ ct_research.size }} research contribution{% if ct_research.size != 1 %}s{% endif %}</span>
+            {%- elsif g.key == 'ip' %}<span class="v">{{ ct_patents.size }} published US patent application{% if ct_patents.size != 1 %}s{% endif %}</span>
+            {%- elsif g.key == 'tools' %}<span class="v">{{ ct_ext.size }} VS Code extension{% if ct_ext.size != 1 %}s{% endif %}</span>
+            {%- elsif g.key == 'resources' %}<span class="v">{{ ct_datasets.size }} research dataset{% if ct_datasets.size != 1 %}s{% endif %}</span>
+            {%- endif %}
+            {%- if g.key == 'resources' %}<span class="s">plus {{ ov_other }} technical resource{% if ov_other != 1 %}s{% endif %}</span>{% elsif g.nav %}<span class="s">{{ g.nav }}</span>{% endif %}</a></li>
+          {%- endfor %}
+          {%- if include.sec.visibility %}
+          <li><a href="#{{ include.sec.visibility.anchor }}"><span class="k">{{ include.sec.visibility.title }}</span><span class="v">Dated, single-source figures</span><span class="s">Never combined into one number</span></a></li>
+          {%- endif %}
+        </ul>
+        <p class="pf-ct-read">Citations, installations and page views measure visibility and distribution. They are not counts of users and do not show that others adopted the work.</p>
