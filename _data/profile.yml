@@ -57,7 +57,6 @@ person:
     - { label: "GitHub", url: "https://github.com/aniketsoni1" }
     - { label: "VS Marketplace", url: "https://marketplace.visualstudio.com/publishers/AniketSoni" }
     - { label: "Wikidata", url: "https://www.wikidata.org/wiki/Q134969255" }
-    - { label: "Open Library", url: "https://openlibrary.org/authors/OL16440533A/Aniket_Abhishek_Soni" }
     - { label: "IEEE Xplore", url: "https://ieeexplore.ieee.org/author/956510466179511" }
 
 # ── Shared numbers ────────────────────────────────────────────────────
@@ -68,10 +67,10 @@ stats:
   citations_rg: "138+"         # ResearchGate (secondary)
   h_scholar: "4"
   h_rg: "5"
-  papers: "7"                  # peer-reviewed conference papers listed on the site
+  # Publication counts are not typed here: the homepage and /profile/ both
+  # compute them from the `publications` records below.
   # Peer-review figures are not typed here: the homepage and /profile/ both
   # compute them from the `peer_review` records below.
-  books: "1"
   interviews: "2"             # published interviews about Aniket
   bylines: "4"                # expert articles authored by Aniket
   # Judging figures are not typed here: they are computed from the `judging` records.
@@ -83,8 +82,8 @@ metrics:
     - { stat: citations_scholar, label: "Citations (Google Scholar)" }
     - { stat: h_scholar, label: "h-index (Google Scholar)" }
     - { stat: citations_rg, label: "Citations (ResearchGate)" }
-    # Computed from `publications`: published in IEEE Xplore + presented. Profile
-    # only; `stats.papers` above still feeds the homepage until that phase.
+    # Computed from `publications`: published in IEEE Xplore + presented. The
+    # homepage computes its published-paper figure from the same records.
     - { calc: conference_papers, label: "Conference papers · IEEE Xplore + presented" }
     # Computed from `peer_review` (conference paper reviews + open preprint reviews).
     - { calc: peer_reviews, label: "Completed peer reviews" }

@@ -84,7 +84,7 @@
       {
         "@type": "ItemList",
         "@id": {{ canonical | append: '#works' | jsonify }},
-        "name": "Books and scholarly publications by {{ me.name }}",
+        "name": "Scholarly publications by {{ me.name }}",
         "itemListElement": [
           {% for w in works %}{%- assign doi = w.evidence | where: "type", "doi" | first -%}{
             "@type": "ListItem", "position": {{ forloop.index }},
