@@ -760,6 +760,11 @@ body:not(.pf-searching) .pr-table tr.is-out { display: none; }
 
 .pf-searching .jd-dash, .pf-searching .jd-h { display: none; }
 
+/* Awards & Recognition (Phase 4A): labelled selection list, overview card without a count. */
+.pf-list-l { font-family: 'JetBrains Mono', monospace; font-size: .6rem; letter-spacing: .12em; text-transform: uppercase; color: var(--lime); margin: .35rem 0 -.1rem; }
+.pf-ov-foot--text { justify-content: flex-end; }
+.pf-searching .aw-h { display: none; }
+
 @media (max-width: 900px) {
   .jd-cols { columns: 1; }
 }

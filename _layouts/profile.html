@@ -69,7 +69,7 @@
         "homeLocation": { "@type": "Place", "name": {{ me.location | jsonify }} },
         "knowsAbout": {{ me.expertise | jsonify }},
         "sameAs": [{% for p in me.profiles %}{{ p.url | jsonify }}{% unless forloop.last %},{% endunless %}{% endfor %}],
-        "award": [{% for a in P.awards %}{{ a.title | append: ' - ' | append: a.org | append: ' (' | append: a.date | append: ')' | jsonify }}{% unless forloop.last %},{% endunless %}{% endfor %}],
+        "award": [{% assign ld_aw = P.awards | where: "category", "professional" %}{% for a in ld_aw %}{{ a.title | append: ' - ' | append: a.org | append: ' (' | append: a.date | append: ')' | jsonify }}{% unless forloop.last %},{% endunless %}{% endfor %}],
         "memberOf": [{% for m in P.memberships %}{ "@type": "OrganizationRole", "roleName": {{ m.title | jsonify }}, "memberOf": { "@type": "Organization", "name": {{ m.org | jsonify }} } }{% unless forloop.last %},{% endunless %}{% endfor %}],
         "alumniOf": [{% for e in P.education %}{ "@type": "CollegeOrUniversity", "name": {{ e.org | jsonify }} }{% unless forloop.last %},{% endunless %}{% endfor %}],
         "hasCredential": [
@@ -235,11 +235,18 @@
           <span class="pf-ov-num">{{ s.num }}</span>
           <span class="pf-ov-title">{{ s.title }}</span>
           {%- if s.blurb %}<span class="pf-ov-blurb">{{ s.blurb }}</span>{% endif %}
+          {%- if s.key == 'awards' %}
+          {%- assign aw_lead = P.awards | where: "category", "professional" | first %}
+          <span class="pf-ov-foot pf-ov-foot--text">
+            {%- if aw_lead %}<span class="pf-ov-extra">{{ aw_lead.title }} · {{ aw_lead.year }}</span>{% endif %}
+          </span>
+          {%- else %}
           <span class="pf-ov-foot">
             <span class="pf-ov-count">{{ n }} <small>{{ s.unit | default: 'items' }}</small></span>
             {%- if s.key == 'judging' %}<span class="pf-ov-extra">{{ jm_orgs_n }} organizations · {{ pr_total }} peer reviews</span>{% endif %}
             {%- if s.key == 'publications' %}<span class="pf-ov-extra">{{ pub_conf_x.size }} in IEEE Xplore · {{ pub_conf_pres.size }} presented</span>{% endif %}
           </span>
+          {%- endif %}
         </a>
         {%- endfor %}
         {%- if page.map %}
@@ -455,6 +462,27 @@
         <div class="pf-grid">{% for it in P.education %}{% include profile-item.html item=it cat=s.key %}{% endfor %}</div>
         <h3 class="pf-h3">Certifications <span>{{ P.certifications.size }}</span></h3>
         <div class="pf-grid">{% for it in P.certifications %}{% include profile-item.html item=it cat=s.key %}{% endfor %}</div>
+
+      {%- elsif s.key == 'awards' %}
+        {%- comment -%} Phase 4A: professional awards first (full-width cards with the documented
+            selection process), then honoree lists. No award counts or metric tiles. A record
+            without one of the two categories would silently disappear, so it stops the build. {%- endcomment -%}
+        {%- assign aw_pro = P.awards | where: "category", "professional" -%}
+        {%- assign aw_hon = P.awards | where: "category", "honoree_list" -%}
+        {%- assign aw_n = aw_pro.size | plus: aw_hon.size -%}
+        {%- if aw_n != P.awards.size %}{% include awards-data-check-failed--every-award-needs-category-professional-or-honoree-list.html %}{% endif -%}
+        {%- if aw_pro.size > 0 %}
+        <h3 class="pf-h3 aw-h">Professional award{% if aw_pro.size != 1 %}s{% endif %}</h3>
+        <div class="pf-grid pf-grid-wide">
+          {%- for it in aw_pro %}{% include profile-item.html item=it cat=s.key hl=4 open=true %}{% endfor %}
+        </div>
+        {%- endif %}
+        {%- if aw_hon.size > 0 %}
+        <h3 class="pf-h3 aw-h">Honoree list{% if aw_hon.size != 1 %}s{% endif %}</h3>
+        <div class="pf-grid">
+          {%- for it in aw_hon %}{% include profile-item.html item=it cat=s.key hl=4 open=true %}{% endfor %}
+        </div>
+        {%- endif %}
 
       {%- else %}
         <div class="pf-grid{% if s.key == 'roles' %} pf-grid-wide{% endif %}">

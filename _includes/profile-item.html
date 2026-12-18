@@ -15,8 +15,13 @@
     `logo`        { src, alt, width, height } for an authorized logo file (optional).
   For records with `rows`, verification links are shown openly under the card.
   Optional param `hl` sets the card heading level (default 3; 4 under a sub-heading).
+  Optional param `open` shows verification links openly under the card (always on for
+  records with `rows`; used by Awards & Recognition).
+  Award records (Phase 4A) may also carry `selection`: the organizer's documented
+  nomination and selection process, listed under a "Selection" label.
 {%- endcomment -%}
 {%- assign it = include.item -%}{%- assign it_hl = include.hl | default: 3 -%}
+{%- assign it_open = false -%}{%- if it.rows or include.open %}{% assign it_open = true %}{% endif -%}
 <article class="pf-card{% if it.rows %} pf-org{% endif %}" data-cat="{{ include.cat }}"{% if it.id %} id="{{ it.id }}"{% endif %}>
   <div class="pf-card-top">
     {%- if it.kind %}<span class="pf-chip">{{ it.kind }}</span>{% endif -%}
@@ -63,6 +68,12 @@
     {%- for h in it.highlights %}<li>{{ h }}</li>{% endfor %}
   </ul>
   {%- endif %}
+  {%- if it.selection %}
+  <p class="pf-list-l"{% if it.id %} id="{{ it.id }}-sel"{% endif %}>Selection</p>
+  <ul class="pf-highlights pf-selection"{% if it.id %} aria-labelledby="{{ it.id }}-sel"{% endif %}>
+    {%- for x in it.selection %}<li>{{ x }}</li>{% endfor %}
+  </ul>
+  {%- endif %}
   {%- if it.repeat %}<p class="pf-repeat"><span class="pf-repeat-l">Repeat engagement</span> {{ it.repeat }}</p>{% endif %}
   {%- if it.related %}
   <ul class="pf-xrefs">
@@ -71,18 +82,18 @@
     {%- endfor %}
   </ul>
   {%- endif %}
-  {%- if it.rows and it.evidence %}
+  {%- if it_open and it.evidence %}
   <ul class="pf-links pf-links--open" aria-label="Public verification">
     {%- for e in it.evidence %}
     <li><a href="{{ e.url }}" rel="noopener" target="_blank">{{ e.label }}<span aria-hidden="true"> ↗</span></a></li>
     {%- endfor %}
   </ul>
   {%- endif %}
-  {%- if it.significance or it.evidence and it.rows == nil %}
+  {%- if it.significance or it.evidence and it_open == false %}
   <details class="pf-evidence">
     <summary>Evidence &amp; significance</summary>
     {%- if it.significance %}<p class="pf-sig">{{ it.significance }}</p>{% endif %}
-    {%- if it.evidence and it.rows == nil %}
+    {%- if it.evidence and it_open == false %}
     <ul class="pf-links">
       {%- for e in it.evidence %}
       {%- assign first = e.url | slice: 0 -%}

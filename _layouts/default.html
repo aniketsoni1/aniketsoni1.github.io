@@ -57,7 +57,7 @@
       "additionalName": "Abhishek",
       "familyName": "Soni",
       "jobTitle": "Senior Data Engineer",
-      "description": "Senior Data Engineer with 7+ years of experience designing enterprise-scale ETL pipelines, AI-powered analytics systems, and cloud-native data infrastructure at Cognizant Technology Solutions. Co-author of a book on AI-enabled cloud operations and author of peer-reviewed conference papers in AI, data engineering and distributed systems, with {{ site.data.profile.stats.citations_scholar }} citations on Google Scholar. Speaker; judge for the MIT $100K, SIIA Neal Awards, I-COM Data Creativity Awards and Anthem Awards; peer reviewer for IEEE-affiliated and other international conferences; and recipient of the AFCEA 40 Under Forty Award (2024) and Channel Co. Computing Rising Stars 30 (2025). Senior Member of IEEE (SMIEEE). Mentor to engineers across three continents.",
+      "description": "Senior Data Engineer with 7+ years of experience designing enterprise-scale ETL pipelines, AI-powered analytics systems, and cloud-native data infrastructure at Cognizant Technology Solutions. Co-author of a book on AI-enabled cloud operations and author of peer-reviewed conference papers in AI, data engineering and distributed systems, with {{ site.data.profile.stats.citations_scholar }} citations on Google Scholar. Speaker; judge for the MIT $100K, SIIA Neal Awards, I-COM Data Creativity Awards and Anthem Awards; peer reviewer for IEEE-affiliated and other international conferences; and recipient of the AFCEA 40 Under Forty Award (2024). Senior Member of IEEE (SMIEEE). Mentor to engineers across three continents.",
       "url": "https://aniketsoni.com",
       "image": {
         "@type": "ImageObject",
@@ -129,11 +129,7 @@
           }
         }
       ],
-      "award": [
-        "Best Paper Award, ITAI 2026, Lasell University (2026)",
-        "The Channel Co. Computing Rising Stars 30 (2025)",
-        "AFCEA 40 Under Forty Award (2024)"
-      ],
+      "award": [{% assign ld_aw = site.data.profile.awards | where: "category", "professional" %}{% for a in ld_aw %}{{ a.title | append: ' (' | append: a.year | append: ')' | jsonify }}{% unless forloop.last %}, {% endunless %}{% endfor %}],
       "memberOf": [
         {
           "@type": "Organization",
@@ -2041,7 +2037,6 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
     <div class="bento bento-ticker" aria-label="Highlights ticker" aria-hidden="true">
       <div class="ticker-inner">
         <span class="ticker-item"><strong>AFCEA</strong>40 Under Forty 2024</span>
-        <span class="ticker-item"><strong>Rising Stars 30</strong>Channel Co. 2025</span>
         <span class="ticker-item"><strong>Speaker</strong>Google DevFest Bronx 2023</span>
         <span class="ticker-item"><strong>Judge</strong>MIT $100K Pitch, Accelerate &amp; Launch</span>
         <span class="ticker-item"><strong>Judge</strong>SIIA Neal Awards 2024-26</span>
@@ -2051,7 +2046,6 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
         <span class="ticker-item"><strong>Published</strong>MedCity News · Jun 2026</span>
         <span class="ticker-item"><strong>Citations</strong>{{ site.data.profile.stats.citations_scholar }} on Google Scholar</span>
         <span class="ticker-item"><strong>AFCEA</strong>40 Under Forty 2024</span>
-        <span class="ticker-item"><strong>Rising Stars 30</strong>Channel Co. 2025</span>
         <span class="ticker-item"><strong>Speaker</strong>Google DevFest Bronx 2023</span>
         <span class="ticker-item"><strong>Judge</strong>MIT $100K Pitch, Accelerate &amp; Launch</span>
         <span class="ticker-item"><strong>Judge</strong>SIIA Neal Awards 2024-26</span>
@@ -2074,7 +2068,6 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
     <div class="mq-item"><span>🎓</span><div><div class="mq-name">MIT $100K Accelerate</div><div class="mq-sub">Competition Judge</div></div></div>
     <div class="mq-item"><span>🎓</span><div><div class="mq-name">MIT $100K Launch</div><div class="mq-sub">Competition Judge</div></div></div>
     <div class="mq-item"><span>📡</span><div><div class="mq-name">IEEE</div><div class="mq-sub">Senior Member · SMIEEE</div></div></div>
-    <div class="mq-item"><span>⭐</span><div><div class="mq-name">Rising Stars 30</div><div class="mq-sub">Channel Co. · 2025</div></div></div>
     <div class="mq-item"><span>🖥️</span><div><div class="mq-name">All Tech Magazine</div><div class="mq-sub">Interview · 2026</div></div></div>
     <div class="mq-item"><span>🏥</span><div><div class="mq-name">MedCity News</div><div class="mq-sub">Expert Byline · Jun 2026</div></div></div>
     <div class="mq-item"><span>⚡</span><div><div class="mq-name">MLH Hackathons</div><div class="mq-sub">Judge · 2024</div></div></div>
@@ -2090,7 +2083,6 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
     <div class="mq-item"><span>🎓</span><div><div class="mq-name">MIT $100K Accelerate</div><div class="mq-sub">Competition Judge</div></div></div>
     <div class="mq-item"><span>🎓</span><div><div class="mq-name">MIT $100K Launch</div><div class="mq-sub">Competition Judge</div></div></div>
     <div class="mq-item"><span>📡</span><div><div class="mq-name">IEEE</div><div class="mq-sub">Senior Member · SMIEEE</div></div></div>
-    <div class="mq-item"><span>⭐</span><div><div class="mq-name">Rising Stars 30</div><div class="mq-sub">Channel Co. · 2025</div></div></div>
     <div class="mq-item"><span>🖥️</span><div><div class="mq-name">All Tech Magazine</div><div class="mq-sub">Interview · 2026</div></div></div>
     <div class="mq-item"><span>🏥</span><div><div class="mq-name">MedCity News</div><div class="mq-sub">Expert Byline · Jun 2026</div></div></div>
     <div class="mq-item"><span>⚡</span><div><div class="mq-name">MLH Hackathons</div><div class="mq-sub">Judge · 2024</div></div></div>
@@ -2873,7 +2865,8 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
 
     <!-- Awards -->
     <div class="awards-bento reveal reveal-stagger" aria-label="Professional awards">
-      {%- for a in P.awards %}
+      {%- assign hp_awards = P.awards | where: "home", true %}
+      {%- for a in hp_awards %}
       <div class="award-tile reveal" style="--i:{{ forloop.index0 }}">
         <div class="award-yr">{{ a.year }}</div>
         <div class="award-n">{{ a.title }}</div>
