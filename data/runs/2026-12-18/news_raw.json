@@ -1,0 +1,818 @@
+{
+  "generated_at": "2026-12-18T18:12:53.799317+00:00",
+  "post_date": "2026-12-18",
+  "sources_checked": 48,
+  "candidates": 45,
+  "items": [
+    {
+      "title": "Istio PQC Update",
+      "summary": "Discussion regarding the recent NSA advisory on post-quantum cryptography and its implications for Istio. The Istio Product Security Working Group (PSWG), Steering Committee and Technical Oversight Committee would like to acknowledge and discuss the recent NSA...",
+      "source_name": "CNCF",
+      "source_url": "https://www.cncf.io/blog/2026/12/18/istio-pqc-update/",
+      "published_at": "2026-12-18T12:30:00+00:00",
+      "category": "open_source_foundations",
+      "tags": [
+        "Security",
+        "Open Source Foundations"
+      ],
+      "confidence_score": 0.89,
+      "importance_score": 0.8762,
+      "source_type": "official_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.cncf.io/?p=179146"
+    },
+    {
+      "title": "Gemini Helium",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "published_at": "2026-12-18T16:33:12+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.678,
+      "importance_score": 0.8631,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-50953587"
+    },
+    {
+      "title": "Anthropic's Rattle Language",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://github.com/anthropics/rattle",
+      "published_at": "2026-12-18T16:15:01+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.666,
+      "importance_score": 0.8618,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-50953345"
+    },
+    {
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "published_at": "2026-12-18T16:04:39+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.6545,
+      "importance_score": 0.8611,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-50953208"
+    },
+    {
+      "title": "How we built Intelligent UI in ChatGPT",
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "source_name": "OpenAI",
+      "source_url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "published_at": "2026-12-18T08:00:00+00:00",
+      "category": "ai_model_companies",
+      "tags": [
+        "Ai Model Companies"
+      ],
+      "confidence_score": 0.99,
+      "importance_score": 0.8575,
+      "source_type": "official_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://openai.com/index/how-we-built-intelligent-ui"
+    },
+    {
+      "title": "Contabo got pwned. How bad is it? They'd like to know too",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://chalmovsky.com/posts/contabo",
+      "published_at": "2026-12-18T14:10:45+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.656,
+      "importance_score": 0.8532,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-50951711"
+    },
+    {
+      "title": "Long Live Anna's Archive",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://murugappan.com/long-live-annas-archive/",
+      "published_at": "2026-12-18T13:33:32+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.7,
+      "importance_score": 0.8506,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-50951237"
+    },
+    {
+      "title": "The irony behind Anna's Archive shutdown",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://carette.xyz/posts/money_vs_justice/",
+      "published_at": "2026-12-18T12:27:33+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.664,
+      "importance_score": 0.846,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-50950493"
+    },
+    {
+      "title": "Ask HN: Should HN have its own /meet page?",
+      "summary": "meet.hn creator here. With meet.hn trending again (https://news.ycombinator.com/item?id=50947153), I'd like to discuss adding /meet to HN itself again. When I reached out to dang back in September 2024, he said that he was \"open to the idea long-term\". This was important to me then and it's even…",
+      "source_name": "Hacker News",
+      "source_url": "https://news.ycombinator.com/item?id=50950472",
+      "published_at": "2026-12-18T12:25:18+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.6565,
+      "importance_score": 0.8459,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-50950472"
+    },
+    {
+      "title": "IP address retention by ISPs approved in Germany",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+      "published_at": "2026-12-18T11:30:32+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.7,
+      "importance_score": 0.8421,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-50950000"
+    },
+    {
+      "title": "Build in the cloud, ship behind the air gap: Cloud-speed DevX with GDC Sandbox",
+      "summary": "",
+      "source_name": "Google Cloud Blog",
+      "source_url": "https://cloud.google.com/blog/topics/hybrid-cloud/develop-for-behind-the-air-gap-with-gdc-sandbox/",
+      "published_at": "2026-12-18T18:12:31.529350+00:00",
+      "category": "cloud_providers",
+      "tags": [
+        "Cloud",
+        "Cloud Providers"
+      ],
+      "confidence_score": 0.92,
+      "importance_score": 0.84,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://cloud.google.com/blog/topics/hybrid-cloud/develop-for-behind-the-air-gap-with-gdc-sandbox/"
+    },
+    {
+      "title": "Code behind the air gap, ship at cloud speed: High-side DevX with Google Antigravity on Google Distributed Cloud",
+      "summary": "",
+      "source_name": "Google Cloud Blog",
+      "source_url": "https://cloud.google.com/blog/topics/hybrid-cloud/high-side-devx-with-antigravity-on-google-distributed-cloud/",
+      "published_at": "2026-12-18T18:12:31.529490+00:00",
+      "category": "cloud_providers",
+      "tags": [
+        "Cloud",
+        "Cloud Providers"
+      ],
+      "confidence_score": 0.92,
+      "importance_score": 0.84,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://cloud.google.com/blog/topics/hybrid-cloud/high-side-devx-with-antigravity-on-google-distributed-cloud/"
+    },
+    {
+      "title": "What we shipped on Docker Hub in 2026",
+      "summary": "Docker Hub is the world's largest container registry, serving more than 20 billion pulls a month. It is the default upstream source for teams building with containers, including those running production environments from their own registries. In 2026, coding agents got really good at building software. They can now make many of the decisions developers...",
+      "source_name": "Docker Blog",
+      "source_url": "https://www.docker.com/blog/what-we-shipped-on-docker-hub-in-2026/",
+      "published_at": "2026-12-18T17:00:00+00:00",
+      "category": "developer_platforms",
+      "tags": [
+        "AI Agents",
+        "Containers",
+        "Developer Platforms"
+      ],
+      "confidence_score": 0.87,
+      "importance_score": 0.835,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.docker.com/?p=96883"
+    },
+    {
+      "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+      "summary": "An optimization in vLLM, SGLang, or NVIDIA TensorRT-LLM can help the same GPUs generate more tokens per second. How much of that gain reaches users depends on...",
+      "source_name": "NVIDIA Developer Blog",
+      "source_url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
+      "published_at": "2026-12-18T17:00:00+00:00",
+      "category": "mlops",
+      "tags": [
+        "LLMs",
+        "GPUs",
+        "Mlops"
+      ],
+      "confidence_score": 0.89,
+      "importance_score": 0.835,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://developer.nvidia.com/blog/?p=126653"
+    },
+    {
+      "title": "The year in Google Cloud - 2026",
+      "summary": "In a year that moved as fast as 2026, it is easy to forget what shipped last quarter, let alone back in January. To help you catch up, we’re recapping the top product launches, technical deep dives, thought leadership and customer stories that resonated most with our readers each month. Alongside our biggest product announcements, the year was defined by practical engineering guides, infrastructure breakthroughs, security playbooks and real-world customer builds across…",
+      "source_name": "Google Cloud Blog",
+      "source_url": "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026/",
+      "published_at": "2026-12-18T17:00:00+00:00",
+      "category": "cloud_providers",
+      "tags": [
+        "Cloud",
+        "Google Cloud",
+        "Security",
+        "Cloud Providers"
+      ],
+      "confidence_score": 0.94,
+      "importance_score": 0.835,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026/"
+    },
+    {
+      "title": "88+ top gen AI how-to guides for enterprise",
+      "summary": "The best way to learn AI is by building. From finding quick ways to deploy open models to building complex, multi-agentic systems, it’s easy to feel overwhelmed by the sheer volume of resources out there. To that end, we've compiled a living, curated collection of our 88+ favorite how-to guides for Google Cloud. This collection is split into six areas: Generative media: Nano Banana 3, Veo 3.1, Gemini Omni 1.2 Flash, Lyria 3 Pro, and Gemini 3.1 Flash TTS. AI agents, ADK, MCP…",
+      "source_name": "Google Cloud Blog",
+      "source_url": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
+      "published_at": "2026-12-18T17:00:00+00:00",
+      "category": "cloud_providers",
+      "tags": [
+        "AI",
+        "GenAI",
+        "AI Agents",
+        "Cloud",
+        "Google Cloud",
+        "AI Models",
+        "Cloud Providers"
+      ],
+      "confidence_score": 0.94,
+      "importance_score": 0.835,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/"
+    },
+    {
+      "title": "Looker brings governed business metrics to the Data agent in ChatGPT Work",
+      "summary": "Today, we’re introducing the Looker plugin for the Data agent in ChatGPT Work . The plugin connects ChatGPT Work directly to the Looker semantic layer, so your teams can ask business questions in plain language and build interactive charts and dashboards from governed enterprise data. Because Looker compiles every query using LookML , its semantic modeling language, answers stay grounded in consistent metric definitions while enforcing your existing row-level access…",
+      "source_name": "Google Cloud Blog",
+      "source_url": "https://cloud.google.com/blog/products/business-intelligence/looker-governed-metrics-for-the-data-agent-in-chatgpt-work/",
+      "published_at": "2026-12-18T17:00:00+00:00",
+      "category": "cloud_providers",
+      "tags": [
+        "AI Agents",
+        "AI Models",
+        "Cloud Providers"
+      ],
+      "confidence_score": 0.94,
+      "importance_score": 0.835,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://cloud.google.com/blog/products/business-intelligence/looker-governed-metrics-for-the-data-agent-in-chatgpt-work/"
+    },
+    {
+      "title": "How we co-designed and trained the next fully open Olmo on Google Cloud TPUs",
+      "summary": "Google Cloud and the Seattle-based Ai2 ( Allen Institute for AI ) co-designed and trained the next version of Olmo from scratch on Cloud TPUs. Starting before step zero, we ran architecture co-design, custom kernels, 14-trillion-token pretraining with Cloud Pathways, long-context and multimodal mid-training, and supervised fine-tuning (SFT) in open-source MaxText , with reinforcement learning now underway across the open-source TPU stack. This U.S.-based 72.6B-parameter…",
+      "source_name": "Google Cloud Blog",
+      "source_url": "https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus/",
+      "published_at": "2026-12-18T16:30:00+00:00",
+      "category": "cloud_providers",
+      "tags": [
+        "AI",
+        "Cloud",
+        "Google Cloud",
+        "Open Source",
+        "Cloud Providers"
+      ],
+      "confidence_score": 0.94,
+      "importance_score": 0.8329,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus/"
+    },
+    {
+      "title": "Adding custom CodeQL queries to Code Scanning",
+      "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog .",
+      "source_name": "The GitHub Blog",
+      "source_url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+      "published_at": "2026-12-18T16:00:00+00:00",
+      "category": "developer_platforms",
+      "tags": [
+        "Developer Tools",
+        "Developer Platforms"
+      ],
+      "confidence_score": 0.92,
+      "importance_score": 0.8308,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://github.blog/adding-custom-codeql-queries-to-code-scanning"
+    },
+    {
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://hamel.dev/blog/posts/benchmarks/",
+      "published_at": "2026-12-18T08:44:07+00:00",
+      "category": "aggregators",
+      "tags": [
+        "AI",
+        "Hacker News"
+      ],
+      "confidence_score": 0.7,
+      "importance_score": 0.8305,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-50948647"
+    },
+    {
+      "title": "Market beyond your means",
+      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "source_name": "OpenAI",
+      "source_url": "https://openai.com/index/market-beyond-your-means",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "category": "ai_model_companies",
+      "tags": [
+        "Research",
+        "Ai Model Companies"
+      ],
+      "confidence_score": 0.99,
+      "importance_score": 0.8241,
+      "source_type": "official_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://openai.com/index/market-beyond-your-means"
+    },
+    {
+      "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://github.com/jonathanmuller/NoModem",
+      "published_at": "2026-12-18T05:40:48+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.7,
+      "importance_score": 0.8178,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-50947421"
+    },
+    {
+      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://github.com/web-casa/divemakeup",
+      "published_at": "2026-12-18T05:30:04+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Open Source",
+        "Hacker News"
+      ],
+      "confidence_score": 0.666,
+      "importance_score": 0.817,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-50947359"
+    },
+    {
+      "title": "Move Your Emergent App From Vibe-Coded Prototype to Your Own MongoDB Atlas Cluster",
+      "summary": "With Emergent, you can now move a published app to a dedicated MongoDB Atlas cluster in your own Atlas organization without rewriting its data layer, and Emergent copies the data, creates the database user, and sets up network access for you. When you start building on Emergent , the managed MongoDB database is a great default. You describe what you want, the agent writes the app, and Emergent provisions and runs the database for you. You never touch a connection string…",
+      "source_name": "MongoDB Blog",
+      "source_url": "https://www.mongodb.com/company/blog/technical/move-your-emergent-app-from-vibe-coded-prototype-to-your-own-mongodb-atlas-cluster",
+      "published_at": "2026-12-18T12:36:26+00:00",
+      "category": "databases",
+      "tags": [
+        "AI Agents",
+        "Databases"
+      ],
+      "confidence_score": 0.82,
+      "importance_score": 0.8166,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.mongodb.com/company/blog/technical/move-your-emergent-app-from-vibe-coded-prototype-to-your-own-mongodb-atlas-cluster"
+    },
+    {
+      "title": "The Hacker News community in your city",
+      "summary": "Previously: Show HN: Meet.hn – Meet the Hacker News community in your city - https://news.ycombinator.com/item?id=41539125 - Sept 2024 (372 comments)",
+      "source_name": "Hacker News",
+      "source_url": "https://meet.hn",
+      "published_at": "2026-12-18T04:55:30+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.7,
+      "importance_score": 0.8146,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-50947153"
+    },
+    {
+      "title": "My first hardware project in Shenzhen",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
+      "published_at": "2026-12-18T03:26:32+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.673,
+      "importance_score": 0.8084,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-50946561"
+    },
+    {
+      "title": "Global post-election report",
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "source_name": "OpenAI",
+      "source_url": "https://openai.com/index/global-post-election-report",
+      "published_at": "2026-12-17T17:00:00+00:00",
+      "category": "ai_model_companies",
+      "tags": [
+        "AI",
+        "Ai Model Companies"
+      ],
+      "confidence_score": 0.97,
+      "importance_score": 0.795,
+      "source_type": "official_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://openai.com/index/global-post-election-report"
+    },
+    {
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "summary": "EmbeddingGemma for Biomedicine",
+      "source_name": "Google AI (The Keyword)",
+      "source_url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "published_at": "2026-12-17T17:00:00+00:00",
+      "category": "ai_model_companies",
+      "tags": [
+        "Ai Model Companies"
+      ],
+      "confidence_score": 0.92,
+      "importance_score": 0.795,
+      "source_type": "official_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
+    },
+    {
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+      "source_name": "Google AI (The Keyword)",
+      "source_url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "published_at": "2026-12-17T17:00:00+00:00",
+      "category": "ai_model_companies",
+      "tags": [
+        "AI",
+        "Ai Model Companies"
+      ],
+      "confidence_score": 0.92,
+      "importance_score": 0.795,
+      "source_type": "official_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/"
+    },
+    {
+      "title": "How Salesforce AI Got Sellers Ready for 11 New Products in 36 Hours",
+      "summary": "How Salesforce’s Global Field Readiness team replaced training portals with deal-specific agentic micro-learning in Slack—turning a quarter-long rollout into a 36-hour sprint.",
+      "source_name": "Salesforce News",
+      "source_url": "https://www.salesforce.com/news/stories/headless-ai-sales-readiness/",
+      "published_at": "2026-12-17T16:00:00+00:00",
+      "category": "enterprise_technology",
+      "tags": [
+        "AI",
+        "AI Agents",
+        "Enterprise Technology"
+      ],
+      "confidence_score": 0.82,
+      "importance_score": 0.7908,
+      "source_type": "official_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.salesforce.com/?p=98038"
+    },
+    {
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "summary": "",
+      "source_name": "Hugging Face",
+      "source_url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "published_at": "2026-12-18T05:00:13+00:00",
+      "category": "ai_model_companies",
+      "tags": [
+        "GPUs",
+        "Ai Model Companies"
+      ],
+      "confidence_score": 0.9,
+      "importance_score": 0.785,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
+    },
+    {
+      "title": "What artists taught us about creative tools in 2026",
+      "summary": "Scrolling collage of various artistic works",
+      "source_name": "Google AI (The Keyword)",
+      "source_url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "published_at": "2026-12-17T14:00:00+00:00",
+      "category": "ai_model_companies",
+      "tags": [
+        "Ai Model Companies"
+      ],
+      "confidence_score": 0.92,
+      "importance_score": 0.7825,
+      "source_type": "official_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/"
+    },
+    {
+      "title": "Keycloak authentication bypass/account takeover vulnerability",
+      "summary": "https://cert.europa.eu/publications/security-advisories/2026...",
+      "source_name": "Hacker News",
+      "source_url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+      "published_at": "2026-12-17T20:44:55+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Security",
+        "Hacker News"
+      ],
+      "confidence_score": 0.7,
+      "importance_score": 0.7806,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-50942394"
+    },
+    {
+      "title": "Instrumenting Spring Boot 4 with the OpenTelemetry starter and Micrometer",
+      "summary": "Key takeaways Spring Boot’s spring-boot-starter-opentelemetry and the OpenTelemetry community’s opentelemetry-spring-boot-starter configure different instrumentation paths, so choose one before copying dependencies or properties. Use Micrometer Observation for application operations in a Spring-managed observability setup, and use the...",
+      "source_name": "CNCF",
+      "source_url": "https://www.cncf.io/blog/2026/12/17/instrumenting-spring-boot-4-with-the-opentelemetry-starter-and-micrometer/",
+      "published_at": "2026-12-17T12:30:00+00:00",
+      "category": "open_source_foundations",
+      "tags": [
+        "Open Source Foundations"
+      ],
+      "confidence_score": 0.87,
+      "importance_score": 0.7762,
+      "source_type": "official_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.cncf.io/?p=178529"
+    },
+    {
+      "title": "Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop",
+      "summary": "Around 240 allegedly used their clearances for government work, including 180 working for the Pentagon",
+      "source_name": "The Register",
+      "source_url": "https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773",
+      "published_at": "2026-12-18T18:06:04+00:00",
+      "category": "enterprise_technology",
+      "tags": [
+        "Security",
+        "Enterprise Technology"
+      ],
+      "confidence_score": 0.82,
+      "importance_score": 0.7595,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.theregister.com/a/5317773"
+    },
+    {
+      "title": "Dario Amodei told staff Sam Altman wasn't a good guy, former Anthropic researcher says",
+      "summary": "In a sworn declaration, a former Anthropic leader said he worried that distrust of other AI labs lowered Anthropic's safety standards.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/amodei-altman-former-researcher-says-2026-12",
+      "published_at": "2026-12-18T18:04:26+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "AI",
+        "Research",
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7594,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/amodei-altman-former-researcher-says-2026-12"
+    },
+    {
+      "title": "Photos from Luigi Mangione's sentencing show people camped out overnight, demonstrators, and TV crews",
+      "summary": "The scene outside the Manhattan courthouse included press lined up in the chilly December air, demonstrators, and people who camped out overnight.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/luigi-mangione-sentencing-photos-courthouse-demonstrators-2026-12",
+      "published_at": "2026-12-18T17:48:45+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7583,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/luigi-mangione-sentencing-photos-courthouse-demonstrators-2026-12"
+    },
+    {
+      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+      "summary": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually maps an embedded Rust agent into memory,\" Elastic Security Labs researchers Daniel Stepanic and Jia",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+      "published_at": "2026-12-18T17:45:31+00:00",
+      "category": "cybersecurity",
+      "tags": [
+        "AI Agents",
+        "Security",
+        "Research",
+        "Cybersecurity"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7581,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html"
+    },
+    {
+      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+      "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure. The list of exploited vulnerabilities is below - CVE-2026-146888 (CVSS score: 9.0) - A command injection vulnerability in the Audio, Web and",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+      "published_at": "2026-12-18T17:44:35+00:00",
+      "category": "cybersecurity",
+      "tags": [
+        "Security",
+        "Cybersecurity"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.758,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+    },
+    {
+      "title": "Video Friday: All Terrain Quadruped Rocks Arms",
+      "summary": "Your weekly selection of awesome robot videos",
+      "source_name": "IEEE Spectrum",
+      "source_url": "https://spectrum.ieee.org/video-friday-quadruped-robot-arms",
+      "published_at": "2026-12-18T17:30:01+00:00",
+      "category": "research_feeds",
+      "tags": [
+        "Research Feeds"
+      ],
+      "confidence_score": 0.89,
+      "importance_score": 0.757,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://spectrum.ieee.org/video-friday-quadruped-robot-arms"
+    },
+    {
+      "title": "The Top 5 Military Tech Stories of 2026",
+      "summary": "Air, sea, and land drones hold the line in Ukraine—and transform warfare",
+      "source_name": "IEEE Spectrum",
+      "source_url": "https://spectrum.ieee.org/top-military-tech-news-2026",
+      "published_at": "2026-12-18T15:00:02+00:00",
+      "category": "research_feeds",
+      "tags": [
+        "Research Feeds"
+      ],
+      "confidence_score": 0.89,
+      "importance_score": 0.7466,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://spectrum.ieee.org/top-military-tech-news-2026"
+    },
+    {
+      "title": "MongoDB’s 2027 Predictions: The Agentic Era Will Run on Context and Trust",
+      "summary": "How the industry views and uses databases changed dramatically in 2026. Agents now read and write data directly, and handling unpredictable query patterns is a must for any data platform. Permissions, auditability, and guardrails (plus top-notch security, durability, availability, and performance) matter more than ever. Everything we released in 2026, from the latest version of MongoDB, to connections that make it easy for agents to work with live data , was built to help…",
+      "source_name": "MongoDB Blog",
+      "source_url": "https://www.mongodb.com/company/blog/news/2027-predications-agentic-era-will-run-on-context-trust",
+      "published_at": "2026-12-17T19:13:29+00:00",
+      "category": "databases",
+      "tags": [
+        "AI Agents",
+        "Security",
+        "Databases"
+      ],
+      "confidence_score": 0.82,
+      "importance_score": 0.7442,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.mongodb.com/company/blog/news/2027-predications-agentic-era-will-run-on-context-trust"
+    },
+    {
+      "title": "Anthropic Rebrands Procrastination",
+      "summary": "Plus: Microsoft Is Selling Yesterday's AI, AI Is Becoming Alien",
+      "source_name": "AI Secret",
+      "source_url": "https://aisecret.us/anthropic-rebrands-procrastination/",
+      "published_at": "2026-12-18T13:30:00+00:00",
+      "category": "ai_newsletters",
+      "tags": [
+        "AI",
+        "Ai Newsletters"
+      ],
+      "confidence_score": 0.64,
+      "importance_score": 0.7404,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "6b1f2f5559c3015fdb87dd78"
+    },
+    {
+      "title": "Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch",
+      "summary": "Domain-specific workflows need decisions that reflect their own categories and criteria. Financial news, for example, can describe an earnings surprise, a...",
+      "source_name": "NVIDIA Developer Blog",
+      "source_url": "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/",
+      "published_at": "2026-12-17T18:00:00+00:00",
+      "category": "mlops",
+      "tags": [
+        "GPUs",
+        "Mlops"
+      ],
+      "confidence_score": 0.87,
+      "importance_score": 0.7391,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://developer.nvidia.com/blog/?p=126718"
+    },
+    {
+      "title": "Claude uncovers tens of thousands of potential scientific discoveries",
+      "summary": "Claude uncovers tens of thousands of potential scientific discoveries Superhuman AI",
+      "source_name": "Superhuman (Zain Kahn)",
+      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSk9BSnJDci1BQXpxZVlSdlptUGgtQVNqSGdlMGc5WWtObkEwTmRnR3RVZnFBS1EtLU4ta1UycXdiX25PTjhfelRYX3JxcFlUVklURkx1bThyNVJVQm9zRks1azhFMS1pY29tLWMxSFBFc2xKc09LZ1AySjctSTAtdFotdWtaUVBHdVp4WnRhTnpNQ1J5VDFJb2lRS0lCZw?oc=5",
+      "published_at": "2026-12-18T12:47:01+00:00",
+      "category": "ai_newsletters",
+      "tags": [
+        "AI",
+        "Ai Newsletters"
+      ],
+      "confidence_score": 0.64,
+      "importance_score": 0.7374,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "CBMingFBVV95cUxPSk9BSnJDci1BQXpxZVlSdlptUGgtQVNqSGdlMGc5WWtObkEwTmRnR3RVZnFBS1EtLU4ta1UycXdiX25PTjhfelRYX3JxcFlUVklURkx1bThyNVJVQm9zRks1azhFMS1pY29tLWMxSFBFc2xKc09LZ1AySjctSTAtdFotdWtaUVBHdVp4WnRhTnpNQ1J5VDFJb2lRS0lCZw"
+    }
+  ]
+}
