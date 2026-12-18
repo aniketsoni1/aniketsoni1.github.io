@@ -661,31 +661,49 @@ contributions:
     year: 2026
     summary: "UK Registered Design No. 6510795, registered Mar 6, 2026 and granted Mar 17, 2026 (Locarno class 14-03, telecommunications equipment)."
     significance: "Certificate signed by Adam Williams, Comptroller-General of Patents, Designs and Trade Marks."
+  # VS Code extensions: records with `marketplace_id` are shown together in the
+  # "VS Code extensions" block with Visual Studio Marketplace figures from
+  # _data/marketplace.json (refreshed by scripts/update_marketplace_stats.py).
   - title: "Pipeline Failure Agent"
-    kind: "Open-source tool"
+    kind: "VS Code extension"
+    marketplace_id: "AniketSoni.pipeline-failure-agent-vscode"
     date: "Jul 2026"
     year: 2026
-    summary: "A deterministic-first agent that investigates failed data pipelines, jobs and queries. It isolates the earliest meaningful failure from cascading noise, compares the failed run against a healthy baseline, and correlates root causes across Databricks, Snowflake, dbt, GitHub, MongoDB and Jira into a ranked report where every finding is labeled by evidence strength. One TypeScript core powers both a CLI and a VS Code extension."
+    summary: "Investigates failed data pipelines, jobs and queries inside VS Code and produces a ranked root-cause report. One TypeScript core powers both the extension and a CLI."
+    highlights:
+      - "Isolates the earliest meaningful failure and compares the failed run against a healthy baseline"
+      - "Correlates root causes across Databricks, Snowflake, dbt, GitHub, MongoDB and Jira, labeling every finding by evidence strength"
+      - "Runs locally with secret and PII redaction; AI is optional and off by default"
     evidence:
-      - { label: "VS Marketplace", url: "https://marketplace.visualstudio.com/items?itemName=AniketSoni.pipeline-failure-agent-vscode" }
+      - { label: "Visual Studio Marketplace", url: "https://marketplace.visualstudio.com/items?itemName=AniketSoni.pipeline-failure-agent-vscode" }
       - { label: "Source on GitHub", url: "https://github.com/aniketsoni1/pipeline-failure-agent" }
       - { label: "Project page", url: "/extensions/pipeline-failure-agent/" }
-  - title: "Code Trio - Compare, Beautify, Spellcheck"
-    kind: "Open-source tool"
+  - title: "Code Trio - Compare Beautify Spellcheck"
+    kind: "VS Code extension"
+    marketplace_id: "AniketSoni.code-trio-compare-beautify-spellcheck"
     date: "Jul 2026"
     year: 2026
-    summary: "Four offline developer tools in one extension: word- and character-level diff, a three-way merge that reads git's conflict stages directly, a code-aware spell checker and a multi-language beautifier. No network calls and no telemetry."
+    summary: "Four offline developer tools in one extension: compare, three-way merge, code-aware spell check and beautify."
+    highlights:
+      - "Word- and character-level diff, and a three-way merge that reads git's conflict stages directly"
+      - "Code-aware spell checker that splits camelCase and snake_case and skips URLs, hashes and UUIDs"
+      - "Bundles Prettier and uses installed formatters such as Ruff, gofmt and rustfmt; no network calls and no telemetry"
     evidence:
-      - { label: "VS Marketplace", url: "https://marketplace.visualstudio.com/items?itemName=AniketSoni.code-trio-compare-beautify-spellcheck" }
+      - { label: "Visual Studio Marketplace", url: "https://marketplace.visualstudio.com/items?itemName=AniketSoni.code-trio-compare-beautify-spellcheck" }
       - { label: "Source on GitHub", url: "https://github.com/aniketsoni1/code-trio-compare-beautify-spellcheck" }
       - { label: "Project page", url: "/extensions/code-trio/" }
   - title: "DocForge - Document Generator"
-    kind: "Open-source tool"
+    kind: "VS Code extension"
+    marketplace_id: "AniketSoni.docforge-vscode"
     date: "Jul 2026"
     year: 2026
-    summary: "Turns a prompt into a polished Markdown or HTML document through a transparent generator ladder (VS Code Language Model API, a compatible AI extension, a user's own key, or built-in templates), with an offline path that never hard-fails."
+    summary: "Turns a prompt into a Markdown or HTML document using the AI already available in VS Code, with an offline template path that never hard-fails."
+    highlights:
+      - "Transparent generator ladder: VS Code Language Model API, a compatible extension, the user's own key, then built-in templates"
+      - "Sanitized, themed HTML preview under a strict Content Security Policy"
+      - "Respects Workspace Trust; no telemetry"
     evidence:
-      - { label: "VS Marketplace", url: "https://marketplace.visualstudio.com/items?itemName=AniketSoni.docforge-vscode" }
+      - { label: "Visual Studio Marketplace", url: "https://marketplace.visualstudio.com/items?itemName=AniketSoni.docforge-vscode" }
       - { label: "Source on GitHub", url: "https://github.com/aniketsoni1/doc-forge" }
       - { label: "Project page", url: "/extensions/docforge/" }
   - title: "The Daily Tech Signal"

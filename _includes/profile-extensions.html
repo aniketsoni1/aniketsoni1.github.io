@@ -1,0 +1,66 @@
+{%- comment -%}
+  VS Code extensions block inside Original Contributions on /profile/.
+  Cards: contribution records that carry `marketplace_id` (text, highlights, links)
+  joined with _data/marketplace.json (official Visual Studio Marketplace figures,
+  written by scripts/update_marketplace_stats.py). The figures are installation
+  counts as the Marketplace reports them ("installs"), never users.
+  Build checks: every card needs a Marketplace record with a figure, the data file
+  lists exactly these extensions, and its total equals the sum of the cards;
+  any mismatch stops the build with a missing-include error naming the problem.
+  Cards are ordered by installation count (highest first); the date shown is the
+  last time the figures changed (`as_of`, written by the update script).
+{%- endcomment -%}
+{%- assign mk_data = site.data.marketplace -%}
+{%- assign mk_items = P.contributions | where_exp: "c", "c.marketplace_id" -%}
+{%- assign mk_sum = 0 -%}{%- assign mk_err = "" -%}
+{%- for it in mk_items -%}
+  {%- assign mk = mk_data.extensions | where: "id", it.marketplace_id | first -%}
+  {%- if mk == nil or mk.installs == nil -%}
+    {%- assign mk_err = mk_err | append: "no marketplace figure for " | append: it.marketplace_id | append: "; " -%}
+  {%- else -%}
+    {%- assign mk_sum = mk_sum | plus: mk.installs -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- if mk_data.extensions.size != mk_items.size %}{% assign mk_err = mk_err | append: "data file lists " | append: mk_data.extensions.size | append: " extensions, profile shows " | append: mk_items.size | append: "; " %}{% endif -%}
+{%- if mk_sum != mk_data.total_installs %}{% assign mk_err = mk_err | append: "total " | append: mk_data.total_installs | append: " is not the sum " | append: mk_sum | append: "; " %}{% endif -%}
+{%- assign mk_sorted = mk_data.extensions | sort: "installs" | reverse -%}
+{%- if mk_err != "" -%}
+  {%- assign mk_fail = "marketplace-data-check-failed--" | append: mk_err | slugify | truncate: 160, "" | append: ".html" -%}
+  {%- include {{ mk_fail }} -%}
+{%- endif %}
+        <div class="pf-ext" id="vscode-extensions">
+          <h3 class="pf-h3" id="vscode-extensions-h">VS Code extensions</h3>
+          <div class="pf-ext-summary">
+            <p class="pf-figure"><b>{{ mk_items.size }}</b> <span>Published VS Code extensions</span></p>
+            <p class="pf-figure"><b>{{ mk_sum }}</b> <span>Total Marketplace Installations</span></p>
+          </div>
+          <p class="pf-ext-note">Visual Studio Marketplace figures, last updated {{ mk_data.as_of | date: "%b %-d, %Y" }}. Installation counts are not counts of individual users. <a href="{{ mk_data.source_url }}" rel="noopener" target="_blank">Publisher page<span aria-hidden="true"> ↗</span></a></p>
+          <div class="pf-grid">
+            {%- for mk in mk_sorted %}
+            {%- assign it = mk_items | where: "marketplace_id", mk.id | first %}
+            <article class="pf-card pf-ext-card" data-cat="contributions" id="ext-{{ it.marketplace_id | split: '.' | last }}">
+              <div class="pf-card-top"><span class="pf-chip">{{ it.kind | default: "VS Code extension" }}</span><span class="pf-date">Published {{ mk.published | date: "%b %Y" }}</span></div>
+              <div class="pf-ext-head">
+                {%- if mk.icon %}<img class="pf-ext-icon" src="{{ mk.icon }}" alt="" width="40" height="40" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.style.display='none'">{% endif %}
+                <h4 class="pf-card-title">{{ mk.name }}</h4>
+              </div>
+              {%- if it.summary %}<p class="pf-card-sum">{{ it.summary }}</p>{% endif %}
+              <p class="pf-figure"><b>{{ mk.installs }}</b> <span>Marketplace installation{% if mk.installs != 1 %}s{% endif %}</span></p>
+              {%- if it.highlights %}
+              <ul class="pf-highlights">
+                {%- for h in it.highlights %}<li>{{ h }}</li>{% endfor %}
+              </ul>
+              {%- endif %}
+              <p class="pf-ext-meta">Version {{ mk.version }} · updated {{ mk.updated | date: "%b %-d, %Y" }}</p>
+              {%- if it.evidence %}
+              <ul class="pf-links pf-links--open" aria-label="Links for {{ mk.name }}">
+                {%- for e in it.evidence %}
+                {%- assign first = e.url | slice: 0 %}
+                <li><a href="{% if first == '/' %}{{ e.url | relative_url }}{% else %}{{ e.url }}{% endif %}"{% unless first == '/' %} rel="noopener" target="_blank"{% endunless %}>{{ e.label }}{% if first == '/' %}<span aria-hidden="true"> →</span>{% else %}<span aria-hidden="true"> ↗</span>{% endif %}</a></li>
+                {%- endfor %}
+              </ul>
+              {%- endif %}
+            </article>
+            {%- endfor %}
+          </div>
+        </div>

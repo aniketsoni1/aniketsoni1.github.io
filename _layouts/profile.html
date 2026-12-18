@@ -454,6 +454,22 @@
         <div class="pf-grid">{% for it in aff %}{% include profile-item.html item=it cat=s.key %}{% endfor %}</div>
         {%- endif %}
 
+      {%- elsif s.key == 'contributions' %}
+        {%- comment -%} VS Code extensions (records with `marketplace_id`) are grouped in one block at the
+            position of the first of them, with Visual Studio Marketplace figures; the other
+            contributions keep their order and cards. {%- endcomment -%}
+        {%- assign ct_first = -1 -%}
+        {%- for it in P.contributions -%}{%- if it.marketplace_id and ct_first == -1 %}{% assign ct_first = forloop.index0 %}{% endif -%}{%- endfor %}
+        {%- if ct_first == -1 %}
+        <div class="pf-grid">{% for it in P.contributions %}{% include profile-item.html item=it cat=s.key %}{% endfor %}</div>
+        {%- else %}
+        {%- if ct_first > 0 %}
+        <div class="pf-grid">{% for it in P.contributions %}{% if forloop.index0 < ct_first %}{% include profile-item.html item=it cat=s.key %}{% endif %}{% endfor %}</div>
+        {%- endif %}
+        {% include profile-extensions.html %}
+        <div class="pf-grid">{% for it in P.contributions %}{% if forloop.index0 > ct_first and it.marketplace_id == nil %}{% include profile-item.html item=it cat=s.key %}{% endif %}{% endfor %}</div>
+        {%- endif %}
+
       {%- elsif s.key == 'judging' %}
         {% include profile-judging.html %}
 

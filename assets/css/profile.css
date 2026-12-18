@@ -785,3 +785,17 @@ body:not(.pf-searching) .pr-table tr.is-out { display: none; }
   .pf-row-link { white-space: normal; }
   .pf-row-link::after { content: ' (' attr(href) ')'; font-size: 8pt; color: #555; word-break: break-all; }
 }
+
+/* VS Code extensions inside Original Contributions: Visual Studio Marketplace figures (Unit D). */
+.pf-ext { --muted: #8d8d8d; margin: 1.6rem 0; }
+[data-theme="light"] .pf-ext { --muted: #626262; }
+.pf-ext-summary { display: flex; flex-wrap: wrap; gap: .4rem 2.4rem; margin: .3rem 0 .35rem; }
+.pf-ext-summary .pf-figure b { font-size: 2.4rem; }
+.pf-ext-note { font-size: .8rem; line-height: 1.55; color: var(--muted); max-width: 72ch; margin: 0 0 .9rem; }
+.pf-ext-note a { color: var(--lime); text-decoration: none; border-bottom: 1px solid var(--lime-line); }
+.pf-ext-head { display: flex; align-items: center; gap: .7rem; }
+.pf-ext-icon { width: 40px; height: 40px; flex: none; border-radius: 8px; object-fit: contain; }
+.pf-ext-meta { font-family: 'JetBrains Mono', monospace; font-size: .66rem; letter-spacing: .04em; color: var(--muted); }
+.pf-ext a:focus-visible { outline: 2px solid var(--lime); outline-offset: 2px; border-radius: 2px; }
+.pf-searching .pf-ext-summary, .pf-searching .pf-ext-note, .pf-searching .pf-ext > .pf-h3 { display: none; }
+@media print { .pf-ext-icon { display: none; } }

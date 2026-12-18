@@ -1,0 +1,47 @@
+{
+  "_comment": "Visual Studio Marketplace figures for the VS Code extensions on /profile/. Written by scripts/update_marketplace_stats.py: to add an extension, add its id (publisher.name) here and run the script. Do not edit the figures by hand.",
+  "source": "Visual Studio Marketplace",
+  "source_url": "https://marketplace.visualstudio.com/publishers/AniketSoni",
+  "api": "https://marketplace.visualstudio.com/_apis/public/gallery/extensionquery",
+  "metric": "install",
+  "metric_label": "installs",
+  "metric_note": "Marketplace installation counts, not unique or active users.",
+  "as_of": "2026-12-16",
+  "retrieved_at": "2026-12-16T18:18:19Z",
+  "total_installs": 126,
+  "extensions": [
+    {
+      "id": "AniketSoni.pipeline-failure-agent-vscode",
+      "name": "Pipeline Failure Agent",
+      "installs": 62,
+      "version": "0.1.2",
+      "published": "2026-07-18",
+      "updated": "2026-08-03",
+      "url": "https://marketplace.visualstudio.com/items?itemName=AniketSoni.pipeline-failure-agent-vscode",
+      "icon": "https://AniketSoni.gallerycdn.vsassets.io/extensions/aniketsoni/pipeline-failure-agent-vscode/0.1.2/1785773853938/Microsoft.VisualStudio.Services.Icons.Default",
+      "status": "public"
+    },
+    {
+      "id": "AniketSoni.code-trio-compare-beautify-spellcheck",
+      "name": "Code Trio - Compare Beautify Spellcheck",
+      "installs": 56,
+      "version": "0.2.2",
+      "published": "2026-07-19",
+      "updated": "2026-08-03",
+      "url": "https://marketplace.visualstudio.com/items?itemName=AniketSoni.code-trio-compare-beautify-spellcheck",
+      "icon": "https://AniketSoni.gallerycdn.vsassets.io/extensions/aniketsoni/code-trio-compare-beautify-spellcheck/0.2.2/1785773829528/Microsoft.VisualStudio.Services.Icons.Default",
+      "status": "public"
+    },
+    {
+      "id": "AniketSoni.docforge-vscode",
+      "name": "DocForge - Document Generator",
+      "installs": 8,
+      "version": "0.2.1",
+      "published": "2026-07-19",
+      "updated": "2026-08-03",
+      "url": "https://marketplace.visualstudio.com/items?itemName=AniketSoni.docforge-vscode",
+      "icon": "https://AniketSoni.gallerycdn.vsassets.io/extensions/aniketsoni/docforge-vscode/0.2.1/1785773843805/Microsoft.VisualStudio.Services.Icons.Default",
+      "status": "public"
+    }
+  ]
+}
