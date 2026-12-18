@@ -36,8 +36,8 @@ person:
     infrastructure, AI-powered analytics and cloud-native pipelines for
     regulated industries. Co-author of a book on AI-enabled cloud operations,
     contributing author to a forthcoming Wiley-Scrivener volume and author of peer-reviewed
-    conference papers, named inventor on a published US patent application and a granted UK
-    registered design, Senior Member of IEEE, an invited judge for
+    conference papers, named inventor on a published US patent application,
+    Senior Member of IEEE, an invited judge for
     international technology awards and startup competitions, and a peer
     reviewer for IEEE-affiliated and other international conferences.
   expertise:
@@ -47,26 +47,28 @@ person:
     - Cloud-Native & Distributed Systems
     - Data Governance & Quality
     - Geospatial & Climate Analytics
+  # Independent profiles. `hold: true` keeps a link off the site (profile links, structured
+  # data, homepage buttons and footers) until that external profile matches the curated
+  # record (Phase 5, D5-18). To restore a link, delete `hold: true` here and add it back
+  # under `social.links` in _config.yml.
   profiles:
-    - { label: "Google Scholar", url: "https://scholar.google.com/citations?user=Rtn7hFAAAAAJ&hl=en" }
+    - { label: "Google Scholar", url: "https://scholar.google.com/citations?user=Rtn7hFAAAAAJ&hl=en", hold: true }
     - { label: "ORCID", url: "https://orcid.org/0009-0001-6312-2967" }
     - { label: "ResearchGate", url: "https://www.researchgate.net/profile/Aniket-Abhishek-Soni" }
     - { label: "Semantic Scholar", url: "https://www.semanticscholar.org/author/Aniket-Abhishek-Soni/2352272973" }
-    - { label: "The Lens", url: "https://www.lens.org/lens/search/scholar/list?q=author.orcid:0009-0001-6312-2967" }
+    - { label: "The Lens", url: "https://www.lens.org/lens/search/scholar/list?q=author.orcid:0009-0001-6312-2967", hold: true }
     - { label: "LinkedIn", url: "https://www.linkedin.com/in/aniketsoni" }
     - { label: "GitHub", url: "https://github.com/aniketsoni1" }
     - { label: "VS Marketplace", url: "https://marketplace.visualstudio.com/publishers/AniketSoni" }
-    - { label: "Wikidata", url: "https://www.wikidata.org/wiki/Q134969255" }
+    - { label: "Wikidata", url: "https://www.wikidata.org/wiki/Q134969255", hold: true }
     - { label: "IEEE Xplore", url: "https://ieeexplore.ieee.org/author/956510466179511" }
 
 # ── Shared numbers ────────────────────────────────────────────────────
-# Single source of truth for every count shown on the homepage AND the
-# profile. Where sources disagreed, the higher figure was kept. Update here only.
+# Single source of truth for the typed counts shown on the homepage AND the
+# profile. Update here only. Research citation figures are not typed here: a
+# verified, dated figure goes in _data/research_metrics.yml (one source each,
+# never added together); until then none is shown.
 stats:
-  citations_scholar: "116"     # Google Scholar (lead figure everywhere)
-  citations_rg: "138+"         # ResearchGate (secondary)
-  h_scholar: "4"
-  h_rg: "5"
   # Publication counts are not typed here: the homepage and /profile/ both
   # compute them from the `publications` records below.
   # Peer-review figures are not typed here: the homepage and /profile/ both
@@ -75,20 +77,21 @@ stats:
   bylines: "4"                # expert articles authored by Aniket
   # Judging figures are not typed here: they are computed from the `judging` records.
 
-# Profile metric strip (values come from `stats` above).
+# Profile metric strip. `research` items read _data/research_metrics.yml and are
+# shown only once that figure has a value and a verification date.
 metrics:
   as_of: "2026"
   items:
-    - { stat: citations_scholar, label: "Citations (Google Scholar)" }
-    - { stat: h_scholar, label: "h-index (Google Scholar)" }
-    - { stat: citations_rg, label: "Citations (ResearchGate)" }
+    - { research: google_scholar, field: citations, label: "Citations · Google Scholar" }
+    - { research: google_scholar, field: h_index, label: "h-index · Google Scholar" }
     # Computed from `publications`: published in IEEE Xplore + presented. The
     # homepage computes its published-paper figure from the same records.
     - { calc: conference_papers, label: "Conference papers · IEEE Xplore + presented" }
     # Computed from `peer_review` (conference paper reviews + open preprint reviews).
     - { calc: peer_reviews, label: "Completed peer reviews" }
     - { value: "1 + 1", label: "Book · Wiley chapter (forthcoming)" }
-    - { value: "1 + 1", label: "US patent application · UK design" }
+    # Computed from `contributions` (group ip, published patent applications).
+    - { calc: patent_apps, label: "Published US patent application" }
 
 # ── 01 · Awards & Recognition ────────────────────────────────────────
 #  Phase 4A (Dec 2026). Only verified records belong here, each with an
@@ -657,37 +660,115 @@ media:
     significance: "Reviewed and scheduled by the DZone editorial team, then featured on the DZone.com homepage on Aug 26, 2026."
     evidence: [ { label: "Read on DZone", url: "https://dzone.com/articles/containerize-development-with-docker" } ]
 
-# ── 05 · Original Contributions ──────────────────────────────────────
+# ── 08 · Original Contributions ──────────────────────────────────────
+#  Phase 5 (Dec 2026). Records are grouped by `group`; the groups, their order and
+#  headings are configured in profile/index.html, and every record must name a listed
+#  group or the build stops:
+#    research   featured research. Bibliographic data stays in `publications`: `pub_ref`
+#               names the publication record, and the card takes its author list and the
+#               "Publication record" link from it. No `year`: the publication record
+#               already carries the timeline milestone.
+#    ip         intellectual property. Only stages confirmed by an official or public record
+#               carry `done` in `steps`. An item whose attribution or official status is not
+#               verified is not listed until it is verified.
+#    tools      developer tools. Records with `marketplace_id` are shown in the VS Code
+#               extensions block with Visual Studio Marketplace figures from
+#               _data/marketplace.json; curated repositories come from _data/repos.yml.
+#    resources  datasets and technical resources. Dataset page views come from
+#               _data/research_metrics.yml (dated, single source).
+#  Card fields (all optional): role + role_note (documented role), facts ({ k, v } rows),
+#  details (expandable), authors / inventors (published order; `me: true` marks Aniket;
+#  order is not a statement of individual contribution), steps, status_note, evidence,
+#  related (internal links).
 contributions:
-  - title: "Artificial Intelligence-Based Adaptive Big Data Storage and Retrieval Optimization Method and System"
+  # ── Featured Research ──
+  - id: ct-vosk
+    group: research
+    pub_ref: pub-vosk-2025
+    title: "Improving Speech Recognition Accuracy Using Custom Language Models with the Vosk Toolkit"
+    kind: "Preprint · arXiv"
+    date: "Mar 26, 2025"
+    role: "Sole author"
+    role_note: "arXiv preprint, not peer-reviewed"
+    facts:
+      - { k: "Problem", v: "Offline speech recognition loses accuracy on domain-specific vocabulary and on audio recorded in different formats." }
+      - { k: "Approach", v: "A Python transcription pipeline on the open-source Vosk toolkit: WAV, MP3, FLAC or OGG input is converted to 16 kHz mono WAV, transcribed offline by the Kaldi recognizer with either a default or a custom language model, and exported as a DOCX transcript." }
+      - { k: "Reported", v: "In a qualitative evaluation on manually selected English recordings checked against manually written transcripts, the study reports lower word error rates with custom language models than with default models across technical, educational, business and media content." }
+    details: "The study covers single-speaker, pre-recorded English audio, and its comparisons are presented in the paper's figures. It also compares the approach qualitatively with Google Cloud Speech-to-Text, Whisper, DeepSpeech and CMU Sphinx."
+    evidence:
+      - { label: "arXiv:2503.21025", url: "https://arxiv.org/abs/2503.21025" }
+  - id: ct-dct
+    group: research
+    pub_ref: pub-ice2cpt-2025
+    title: "Dynamic Context Tuning for Enhanced Multi-Turn Planning in Retrieval-Augmented Generation Systems"
+    kind: "Conference paper · IEEE ICE2CPT 2025"
+    date: "Oct 29-31, 2025"
+    role: "Co-author"
+    role_note: "4th of 5 authors"
+    facts:
+      - { k: "Problem", v: "Retrieval-augmented generation systems are usually built for single-turn requests with a fixed set of tools, which limits them when user intent, available tools and context change during a conversation." }
+      - { k: "Approach", v: "A framework that extends retrieval-augmented generation to multi-turn dialogue without retraining: an attention-based context cache keeps relevant earlier turns, LoRA-based retrieval selects domain-specific tools, and context compression keeps inputs within the model's context limit." }
+      - { k: "Versions", v: "Published in the IEEE ICE2CPT 2025 proceedings (five authors). An extended four-author preprint, \"Dynamic Context Tuning for Retrieval-Augmented Generation: Enhancing Multi-Turn Planning and Tool Adaptation\", has been on arXiv since June 2025." }
+    evidence:
+      - { label: "IEEE Xplore (DOI)", url: "https://doi.org/10.1109/ICE2CPT66440.2025.11340514" }
+      - { label: "arXiv:2506.11092", url: "https://doi.org/10.48550/arXiv.2506.11092" }
+    related:
+      - { label: "Dataset on IEEE DataPort", href: "#contrib-dct-dataset" }
+  - id: ct-iot
+    group: research
+    pub_ref: pub-aibthings-2025
+    title: "Combining Threat Intelligence with IoT Scanning to Predict Cyber Attacks"
+    kind: "Conference paper · IEEE AIBThings 2025"
+    date: "Sep 2025"
+    role: "Co-author"
+    role_note: "4th of 4 authors"
+    facts:
+      - { k: "Problem", v: "Threat data about malicious actors on the Dark Web is fragmented, while the number of internet-connected IoT devices keeps growing." }
+      - { k: "Approach", v: "A predictive threat-intelligence framework that collects, analyzes and visualizes Dark Web data to identify malicious websites, and relates them to vulnerabilities in IoT devices to assess exploitability." }
+      - { k: "Versions", v: "First posted on arXiv on Nov 26, 2024 as \"Combining Threat Intelligence with IoT Scanning to Predict Cyber Attack\" and revised to version 4 on Jun 3, 2025; published in the IEEE AIBThings 2025 proceedings in September 2025." }
+    evidence:
+      - { label: "IEEE Xplore (DOI)", url: "https://doi.org/10.1109/AIBThings66987.2025.11296194" }
+      - { label: "arXiv:2411.17931", url: "https://doi.org/10.48550/arXiv.2411.17931" }
+  # ── Intellectual Property ──
+  - id: ct-patent
+    group: ip
+    title: "Artificial intelligence-based adaptive big data storage and retrieval optimization method and system thereof"
     kind: "US patent application"
     org: "United States Patent and Trademark Office"
     geo: US
-    role: "Co-inventor"
-    date: "Filed Oct 10, 2025 · Published Feb 5, 2026 · Pending"
+    date: "Published Feb 5, 2026"
     year: [2025, 2026]
-    metric: "Cited by 22 patent documents (The Lens)"
     year_notes:
       2025: "US patent application filed (Oct 10)"
-      2026: "US patent application published by the USPTO (Feb 5)"
-    summary: "Publication No. US 2026/0037537 A1 (Application 19/355,795; IPC G06F 16/25, G06F 16/28). A self-optimizing storage and retrieval system for large distributed data environments that uses deep reinforcement learning and LSTM prediction across tiered DRAM, NVMe and archival storage with graph-based metadata indexing. Simulations showed up to 45% lower average query latency and 60% higher cache hit ratios."
-    significance: "Within eight months of publication, The Lens patent index records the application as cited by 22 patent documents, with 1 non-patent literature citation. Co-inventors: Rashi Nimesh Kumar Dhenia, Milan Parikh, Jubin Abhishek Soni, Naga Lalitha Sree Thatavarthi and Kriday Kallalathil."
+      2026: "US patent application published (Feb 5)"
+    role: "Named inventor"
+    role_note: "one of six named inventors"
+    steps:
+      - { label: "Filed", date: "Oct 10, 2025", done: true }
+      - { label: "Published", date: "Feb 5, 2026", done: true }
+      - { label: "Examination", note: "Not independently verified" }
+      - { label: "Allowance", note: "Not independently verified" }
+      - { label: "Grant", note: "No grant published" }
+    status_note: "Status: published US patent application. Google Patents lists it as pending (checked Dec 18, 2026); examination, allowance and grant are not independently verified."
+    facts:
+      - { k: "Numbers", v: "Application No. 19/355,795 · Publication No. US20260037537A1 · CPC G06F 16/258, G06F 16/282" }
+      - { k: "Describes", v: "A distributed big-data storage and retrieval system in which reinforcement-learning and predictive models adjust data placement, caching, replication and compression across storage nodes and tiers, with graph-based metadata for context-aware retrieval." }
+    inventors:
+      - { name: "Rashi Nimesh Kumar Dhenia" }
+      - { name: "Aniket Abhishek Soni", me: true }
+      - { name: "Milan Parikh" }
+      - { name: "Jubin Abhishek Soni" }
+      - { name: "Naga Lalitha Sree Thatavarthi" }
+      - { name: "Kriday Kallalathil" }
     evidence:
-      - { label: "US 2026/0037537 A1 on Google Patents", url: "https://patents.google.com/patent/US20260037537A1/en" }
-      - { label: "Patent record and citations on The Lens", url: "https://www.lens.org/lens/patent/062-349-299-047-728" }
-  - title: "Dynamic Cost-Optimization Router for Multi-Platform Cloud Integration Systems"
-    kind: "UK registered design"
-    org: "UK Intellectual Property Office"
-    geo: GB
-    role: "Co-proprietor (with Milan Parikh)"
-    date: "Granted Mar 17, 2026"
-    year: 2026
-    summary: "UK Registered Design No. 6510795, registered Mar 6, 2026 and granted Mar 17, 2026 (Locarno class 14-03, telecommunications equipment)."
-    significance: "Certificate signed by Adam Williams, Comptroller-General of Patents, Designs and Trade Marks."
+      - { label: "US20260037537A1 on Google Patents", url: "https://patents.google.com/patent/US20260037537A1/en" }
+      - { label: "USPTO Patent Center: application 19/355,795", url: "https://patentcenter.uspto.gov/applications/19355795" }
+  # ── Developer Tools & Open Source ──
   # VS Code extensions: records with `marketplace_id` are shown together in the
   # "VS Code extensions" block with Visual Studio Marketplace figures from
   # _data/marketplace.json (refreshed by scripts/update_marketplace_stats.py).
   - title: "Pipeline Failure Agent"
+    group: tools
     kind: "VS Code extension"
     marketplace_id: "AniketSoni.pipeline-failure-agent-vscode"
     date: "Jul 2026"
@@ -702,6 +783,7 @@ contributions:
       - { label: "Source on GitHub", url: "https://github.com/aniketsoni1/pipeline-failure-agent" }
       - { label: "Project page", url: "/extensions/pipeline-failure-agent/" }
   - title: "Code Trio - Compare Beautify Spellcheck"
+    group: tools
     kind: "VS Code extension"
     marketplace_id: "AniketSoni.code-trio-compare-beautify-spellcheck"
     date: "Jul 2026"
@@ -716,6 +798,7 @@ contributions:
       - { label: "Source on GitHub", url: "https://github.com/aniketsoni1/code-trio-compare-beautify-spellcheck" }
       - { label: "Project page", url: "/extensions/code-trio/" }
   - title: "DocForge - Document Generator"
+    group: tools
     kind: "VS Code extension"
     marketplace_id: "AniketSoni.docforge-vscode"
     date: "Jul 2026"
@@ -729,46 +812,45 @@ contributions:
       - { label: "Visual Studio Marketplace", url: "https://marketplace.visualstudio.com/items?itemName=AniketSoni.docforge-vscode" }
       - { label: "Source on GitHub", url: "https://github.com/aniketsoni1/doc-forge" }
       - { label: "Project page", url: "/extensions/docforge/" }
-  - title: "The Daily Tech Signal"
-    kind: "Automated publication"
-    date: "Jun 2026 - present"
-    year: 2026
-    summary: "A schema-first medallion pipeline (bronze, silver, gold) that collects, validates, link-checks and publishes a source-reviewed daily technology brief and a weekly analysis column, fully automated on GitHub Actions."
-    evidence: [ { label: "Read The Signal", url: "/blog/" } ]
-  - title: "Data Engineering from Scratch"
-    kind: "Open curriculum"
-    date: "Jul 2026"
-    year: 2026
-    summary: "Open-source, offline-first 20-phase curriculum that builds a data ingester, DuckDB lakehouse, warehouse loads, a declarative data-quality engine, an orchestrator and an SLO monitor from first principles. Every lesson ships runnable code, tests and real datasets."
-  # Primary entry for the dataset (not counted as a publication). Date and
-  # author order as published on IEEE DataPort; `me: true` marks Aniket.
+  # ── Datasets & Resources ──
+  # Dataset authors and date as published on IEEE DataPort (not counted as a publication).
   - id: contrib-dct-dataset
+    group: resources
     title: "Dataset for Dynamic Context Tuning in Retrieval-Augmented Generation"
-    kind: "Open dataset"
+    kind: "Research dataset"
     org: "IEEE DataPort"
     date: "Jun 11, 2025"
     year: 2025
+    role: "Co-author"
+    role_note: "4th of 4 listed authors"
     authors:
       - { name: "Jubin Abhishek Soni" }
       - { name: "Amit Anand" }
       - { name: "Rajesh Kumar Pandey" }
       - { name: "Aniket Abhishek Soni", me: true }
-    summary: "Published research dataset behind the Dynamic Context Tuning work (IEEE ICE2CPT 2025), released for reuse and independent replication."
+    facts:
+      - { k: "Purpose", v: "Evaluation data for the Dynamic Context Tuning research on multi-turn, tool-using retrieval-augmented generation." }
+      - { k: "Format", v: "CSV, JSON, pickle and NPZ files (zipped)." }
+      - { k: "Access", v: "IEEE DataPort lists it as a standard dataset that requires an IEEE DataPort subscription. The dataset page shows a Creative Commons Attribution label together with separate usage instructions; see the page for the current access and licensing terms." }
     evidence: [ { label: "DOI 10.21227/b62f-z190", url: "https://doi.org/10.21227/b62f-z190" } ]
     related:
-      - { label: "Associated paper: Dynamic Context Tuning (IEEE ICE2CPT 2025)", href: "#pub-ice2cpt-2025" }
-  - title: "Offline speech recognition with custom language models"
-    kind: "Research to practice"
-    date: "2024 - 2025"
-    year: 2025
-    summary: "Built an offline speech-to-text tool on the Vosk toolkit and published the accuracy gains from custom language models as a sole-authored research paper."
-    evidence: [ { label: "arXiv:2503.21025", url: "https://arxiv.org/abs/2503.21025" } ]
-  - title: "Global IoT weather-station siting model"
-    kind: "Climate analytics"
-    date: "2020 - 2021"
-    year: 2021
-    summary: "Analyzed 150 million weather data points from NOAA, MADIS, IBM Watson and GeoNames and built statistical and predictive models identifying 151 locations worldwide that need additional IoT weather stations. Geospatial visualizations (GeoPandas, Folium, PostGIS) rendered 70% faster than static maps; open weather data was connected through IPFS and Ocean Protocol, with coverage dashboards on EarthCube's CHORDS API."
-    significance: "Confirmed in a letter from Agbeli Ameko, CEO and Founder of Climate Change Xplorers, and Dr. Keith E. Maull, Southern Arkansas University."
+      - { label: "Associated research: Dynamic Context Tuning", href: "#ct-dct" }
+  - title: "Data Engineering from Scratch"
+    group: resources
+    kind: "Educational resource"
+    date: "Jul 2026"
+    year: 2026
+    role: "Author"
+    role_note: "open curriculum, MIT licence"
+    summary: "Open-source, offline-first 20-phase curriculum that builds a data ingester, DuckDB lakehouse, warehouse loads, a declarative data-quality engine, an orchestrator and an SLO monitor from first principles. Every lesson ships runnable code, tests and real datasets."
+    evidence: [ { label: "Repository on GitHub", url: "https://github.com/aniketsoni1/data-engineering-from-scratch" } ]
+  - title: "The Daily Tech Signal"
+    group: resources
+    kind: "Automated publication"
+    date: "Jun 2026 - present"
+    year: 2026
+    summary: "A schema-first medallion pipeline (bronze, silver, gold) that collects, validates, link-checks and publishes a source-reviewed daily technology brief and a weekly analysis column, fully automated on GitHub Actions."
+    evidence: [ { label: "Read The Signal", url: "/blog/" } ]
 
 # ── 06 · Scholarly Authorship ────────────────────────────────────────
 # Order matters (structured data follows it): books first, then conference
@@ -1015,8 +1097,7 @@ roles:
     org: "Climate Change Xplorers"
     location: "New York, NY"
     date: "Sep 2020 - Mar 2021"
-    summary: "Built the data pipelines and models behind a global IoT weather-station siting study for a climate-science nonprofit as a volunteer, contributing about 20 hours per week: ETL ingesting ~10K records per day from five sources and analysis of 150M+ data points across eight FSI categories."
-    significance: "\"Aniket processed 150 million weather data points to discover 151 locations worldwide that needed IoT station deployment.\" - Agbeli Ameko, CEO and Founder, Climate Change Xplorers"
+    summary: "Built data pipelines and geospatial analyses for a global IoT weather-station siting study at a climate-science nonprofit, as a volunteer: ETL from public weather sources such as NOAA, MADIS and IBM Watson, and analysis to identify candidate locations for additional stations."
 
 # ── Homepage Experience (terminal timeline) ──────────────────────────
 # Rendered by _layouts/default.html. Wrap a metric in [[ ]] to highlight it.
@@ -1044,9 +1125,9 @@ experience:
     role: "Research Analyst & Data Scientist · New York, US · Volunteer"
     industries: ["Climate research"]
     bullets:
-      - "Analyzed [[150M+ data points]] to identify 151 optimal IoT weather station locations globally"
-      - "Built ETL pipelines ingesting [[~10K records/day]] from NOAA, FSI, MADIS, IBM Watson"
-      - "Designed geospatial visualizations boosting rendering performance by [[70%]]"
+      - "Analyzed public weather data to identify candidate locations for additional IoT weather stations"
+      - "Built ETL pipelines ingesting data from NOAA, FSI, MADIS and IBM Watson"
+      - "Designed geospatial visualizations with Folium"
     tags: ["Python", "NOAA/FSI", "Folium", "Geospatial", "Pandas"]
   - id: converseon
     cmd: "load_role --id converseon --year 2020"
@@ -1263,12 +1344,12 @@ career:
 # [peer_reviews] is filled in at build time with that year's completed peer
 # reviews, computed from `peer_review` (so the figure is never typed here).
 acclaim_years:
-  2026: "Patent application published and cited by 22 patent documents, UK design granted, Technical Press book, IEEE CIACON paper, MIT $100K Accelerate and Launch rounds, 72nd Neal Awards, I-COM jury and Anthem Awards judge, MONEY TALKS 2 hackathon judge, a second IEEE Senior Member application review panel, accepted program committee appointments for three IEEE 2027 conferences, [peer_reviews] peer reviews so far, two interviews and four expert bylines."
+  2026: "US patent application published, Technical Press book, IEEE CIACON paper, MIT $100K Accelerate and Launch rounds, 72nd Neal Awards, I-COM jury and Anthem Awards judge, MONEY TALKS 2 hackathon judge, a second IEEE Senior Member application review panel, accepted program committee appointments for three IEEE 2027 conferences, [peer_reviews] peer reviews so far, two interviews and four expert bylines."
   2025: "Elevated to IEEE Senior Member, US patent application filed, MIT $100K judge, IEEE Senior Member application review panelist, SAU alumni mentor, [peer_reviews] completed peer reviews and five peer-reviewed conference papers."
   2024: "AFCEA 40 Under Forty, judge at the 70th Jesse H. Neal Awards and MIT $100K Pitch, MLH hackathon judging, and promotion."
   2023: "Invited talk at Google DevFest Bronx, Google Cloud and Databricks certifications, and mentorship recognition."
-  2021: "Joined Cognizant in New York; climate research identifying 151 global IoT sites concluded."
-  2020: "M.S. in Computer Science conferred; began climate research analyzing 150 million weather data points."
+  2021: "Joined Cognizant in New York; volunteer climate-data analysis with Climate Change Xplorers concluded."
+  2020: "M.S. in Computer Science conferred; began volunteer climate-data analysis with Climate Change Xplorers."
 
 # Career progression phases (rendered above the year list).
 # [peer_reviews] is filled in at build time with the total completed peer reviews.

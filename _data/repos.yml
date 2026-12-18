@@ -1,0 +1,53 @@
+# Curated public repositories (Phase 5). Shown as "Selected repositories" in Original
+# Contributions (Developer Tools & Open Source) and as the repository grid on the
+# homepage. Only original repositories whose ownership, purpose and licence were
+# checked are listed; forks of other projects and coursework exercises are not.
+#   licence     SPDX identifier from the repository's own LICENSE file, or empty when the
+#               repository has none: shown as "Source available" (public code without an
+#               open-source licence), never as open source.
+#   kind_label  what the repository is (developer product, educational resource,
+#               research implementation, personal project, ...).
+#   profile     false when the project already has its own card in Original
+#               Contributions (it is not listed twice).
+#   home        true to show it in the homepage repository grid.
+# The VS Code extension repositories are linked from their extension cards instead.
+# Stars, forks and commit counts are deliberately not shown: they do not measure use.
+repositories:
+  - name: data-engineering-from-scratch
+    title: "Data Engineering from Scratch"
+    url: "https://github.com/aniketsoni1/data-engineering-from-scratch"
+    kind_label: "Educational resource"
+    summary: "Offline-first, 20-phase curriculum that builds a data ingester, a DuckDB lakehouse, warehouse loads, a data-quality engine, an orchestrator and an SLO monitor from first principles."
+    language: "Python"
+    licence: "MIT"
+    created: 2026-07-08
+    profile: false
+    home: true
+  - name: resume-fit-assistant
+    title: "Resume Fit & Rewrite Assistant"
+    url: "https://github.com/aniketsoni1/resume-fit-assistant"
+    demo: "https://resume-fit-assistant.streamlit.app/"
+    kind_label: "Personal project · live demo"
+    summary: "Streamlit app that compares a resume with a job description using the Groq API (Llama 3.3 70B), separating strong, partial and missing skills and suggesting rewrites grounded in the resume."
+    language: "Python"
+    licence:
+    created: 2026-06-21
+    home: false
+  - name: audio-to-text-transcription
+    title: "Audio-to-text transcription script"
+    url: "https://github.com/aniketsoni1/audio-to-text-transcription"
+    kind_label: "Speech-recognition project"
+    summary: "Python script that transcribes audio files offline with the Vosk toolkit and saves the transcript as a Word document."
+    language: "Python"
+    licence: "MIT"
+    created: 2024-08-04
+    home: true
+  - name: vosk-speech-to-text
+    title: "Vosk speech-to-text converter"
+    url: "https://github.com/aniketsoni1/vosk-speech-to-text"
+    kind_label: "Speech-recognition project"
+    summary: "Python script that transcribes WAV audio (mono, 16-bit PCM) offline with Vosk and saves the transcript as a DOCX file, with handling for missing models and unsupported formats."
+    language: "Python"
+    licence: "MIT"
+    created: 2025-03-14
+    home: true

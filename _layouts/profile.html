@@ -1,5 +1,9 @@
 {%- assign P = site.data.profile -%}
 {%- assign me = P.person -%}
+{%- comment -%} Independent profile links: `hold: true` keeps one off the page and out of the
+    structured data until that external profile is fixed (Phase 5, D5-18). {%- endcomment -%}
+{%- assign me_links = me.profiles | where_exp: "p", "p.hold != true" -%}
+{%- assign me_hold = me.profiles | where: "hold", true | map: "label" -%}
 {%- assign canonical = page.url | absolute_url -%}
 <!DOCTYPE html>
 <html lang="en" prefix="og: https://ogp.me/ns#">
@@ -68,7 +72,7 @@
         "worksFor": { "@type": "Organization", "name": {{ me.employer | jsonify }} },
         "homeLocation": { "@type": "Place", "name": {{ me.location | jsonify }} },
         "knowsAbout": {{ me.expertise | jsonify }},
-        "sameAs": [{% for p in me.profiles %}{{ p.url | jsonify }}{% unless forloop.last %},{% endunless %}{% endfor %}],
+        "sameAs": [{% for p in me_links %}{{ p.url | jsonify }}{% unless forloop.last %},{% endunless %}{% endfor %}],
         "award": [{% assign ld_aw = P.awards | where: "category", "professional" %}{% for a in ld_aw %}{{ a.title | append: ' - ' | append: a.org | append: ' (' | append: a.date | append: ')' | jsonify }}{% unless forloop.last %},{% endunless %}{% endfor %}],
         "memberOf": {% include jsonld-memberof.html %},
         "alumniOf": [{% for e in P.education %}{ "@type": "CollegeOrUniversity", "name": {{ e.org | jsonify }} }{% unless forloop.last %},{% endunless %}{% endfor %}],
@@ -145,7 +149,7 @@
         <p class="pf-role">{{ me.title }} · {{ me.location }}</p>
         <p class="pf-summary">{{ me.summary }}</p>
         <ul class="pf-profiles" aria-label="Independent profiles">
-          {%- for p in me.profiles %}
+          {%- for p in me_links %}
           <li><a href="{{ p.url }}" rel="noopener me" target="_blank">{{ p.label }} ↗</a></li>
           {%- endfor %}
         </ul>
@@ -165,11 +169,27 @@
     {%- comment -%} Judging figures (jm_*), computed once from `judging` and reused by the overview tile,
         the timeline stats and the Expert Judging dashboard. {%- endcomment -%}
     {%- include judging-metrics.html -%}
+    {%- comment -%} Original Contributions figures (Phase 5), computed once from `contributions`
+        and reused by the metric strip, the overview tile and the section shortcuts. {%- endcomment -%}
+    {%- assign ct_research = P.contributions | where: "group", "research" -%}
+    {%- assign ct_ip = P.contributions | where: "group", "ip" -%}
+    {%- assign ct_patents = ct_ip | where_exp: "c", "c.kind contains 'patent application'" -%}
+    {%- assign ct_ext = P.contributions | where_exp: "c", "c.marketplace_id" -%}
+    {%- assign ct_resources = P.contributions | where: "group", "resources" -%}
+    {%- assign ct_datasets = ct_resources | where_exp: "c", "c.kind contains 'dataset'" -%}
+    {%- assign RM = site.data.research_metrics -%}
 
     <!-- ══ Research metrics ══ -->
     <section class="pf-metrics" aria-label="Research metrics">
       {%- for m in P.metrics.items %}
-      <div class="pf-metric"><span class="pf-metric-v">{% if m.stat %}{{ P.stats[m.stat] }}{% elsif m.calc == 'conference_papers' %}{{ pub_conf_x.size }} + {{ pub_conf_pres.size }}{% elsif m.calc == 'peer_reviews' %}{{ pr_total }}{% else %}{{ m.value }}{% endif %}</span><span class="pf-metric-l">{{ m.label }}</span></div>
+      {%- if m.research %}
+        {%- assign rm = RM.citations | where: "key", m.research | first -%}
+        {%- if rm and rm[m.field] and rm.as_of %}
+      <div class="pf-metric"><span class="pf-metric-v">{{ rm[m.field] }}</span><span class="pf-metric-l">{{ m.label }} ({{ rm.as_of | date: "%b %Y" }})</span></div>
+        {%- endif %}
+      {%- else %}
+      <div class="pf-metric"><span class="pf-metric-v">{% if m.stat %}{{ P.stats[m.stat] }}{% elsif m.calc == 'conference_papers' %}{{ pub_conf_x.size }} + {{ pub_conf_pres.size }}{% elsif m.calc == 'peer_reviews' %}{{ pr_total }}{% elsif m.calc == 'patent_apps' %}{{ ct_patents.size }}{% else %}{{ m.value }}{% endif %}</span><span class="pf-metric-l">{{ m.label }}</span></div>
+      {%- endif %}
       {%- endfor %}
     </section>
 
@@ -245,6 +265,11 @@
           {%- assign mb_lead = P.memberships | where: "group", "grade" | first %}
           <span class="pf-ov-foot pf-ov-foot--text">
             {%- if mb_lead %}<span class="pf-ov-extra">{{ mb_lead.org }} {{ mb_lead.title }} · {{ mb_lead.year }}</span>{% endif %}
+          </span>
+          {%- elsif s.key == 'contributions' %}
+          {%- comment -%} No combined contribution count: research, patents, software and resources are different things. {%- endcomment %}
+          <span class="pf-ov-foot pf-ov-foot--text">
+            <span class="pf-ov-extra">{{ ct_research.size }} featured research · {{ ct_patents.size }} patent application{% if ct_patents.size != 1 %}s{% endif %} · {{ ct_ext.size }} VS Code extension{% if ct_ext.size != 1 %}s{% endif %}</span>
           </span>
           {%- else %}
           <span class="pf-ov-foot">
@@ -451,40 +476,50 @@
         {%- endfor %}
 
       {%- elsif s.groups %}
-        {%- comment -%} Phase 4B grouped sections (memberships, community): headings and order come from
-            the section's `groups` in profile/index.html; `compact` groups render one card of rows.
-            No combined counts. Build check: every record must name a listed group, so nothing
-            can silently disappear from the page. {%- endcomment -%}
+        {%- comment -%} Grouped sections (Phase 4B memberships and community; Phase 5 Original
+            Contributions): headings and order come from the section's `groups` in
+            profile/index.html; `compact` groups render one card of rows. No combined counts.
+            Build check: every record must name a listed group, so nothing can silently
+            disappear from the page. Optional per group: `anchor` (heading id), `intro`,
+            `marketplace` (the VS Code extensions block; its records are shown there only),
+            `repos` (curated repositories) and `further` (links to publication records).
+            Optional per section: `overview` (group shortcuts) and `visibility` (dated,
+            single-source figures). {%- endcomment -%}
         {%- assign g_keys = "|" -%}{%- for g in s.groups %}{% assign g_keys = g_keys | append: g.key | append: "|" %}{% endfor -%}
         {%- assign g_err = "" -%}
         {%- for it in P[s.key] %}{% assign g_k = "|" | append: it.group | append: "|" %}{% unless g_keys contains g_k %}{% assign g_err = g_err | append: it.title | append: " " %}{% endunless %}{% endfor -%}
         {%- if g_err != "" %}{% assign g_fail = "profile-group-check-failed--" | append: s.key | append: "--" | append: g_err | slugify | truncate: 120, "" | append: ".html" %}{% include {{ g_fail }} %}{% endif -%}
+        {%- if s.overview %}
+        {% include profile-ct-overview.html sec=s %}
+        {%- endif %}
         {%- for g in s.groups %}
           {%- assign g_items = P[s.key] | where: "group", g.key -%}
-          {%- if g_items.size > 0 %}
-        <h3 class="pf-h3">{{ g.title }}</h3>
+          {%- if g.marketplace %}{% assign g_items = g_items | where_exp: "c", "c.marketplace_id == nil" %}{% endif -%}
+          {%- if g_items.size > 0 or g.marketplace or g.repos %}
+        <h3 class="pf-h3"{% if g.anchor %} id="{{ g.anchor }}"{% endif %}>{{ g.title }}</h3>
+            {%- if g.intro %}
+        <p class="pf-ct-intro">{{ g.intro }}</p>
+            {%- endif %}
+            {%- if g.marketplace %}
+        {% include profile-extensions.html %}
+            {%- endif %}
+            {%- if g_items.size > 0 %}
             {%- if g.compact %}
         {% include profile-rows.html items=g_items cat=s.key %}
             {%- else %}
         <div class="pf-grid{% if g.wide %} pf-grid-wide{% endif %}">{% for it in g_items %}{% include profile-item.html item=it cat=s.key hl=4 open=true %}{% endfor %}</div>
             {%- endif %}
+            {%- endif %}
+            {%- if g.repos %}
+        {% include profile-repos.html cat=s.key %}
+            {%- endif %}
+            {%- if g.further %}
+        {% include profile-further.html links=g.further %}
+            {%- endif %}
           {%- endif %}
         {%- endfor %}
-
-      {%- elsif s.key == 'contributions' %}
-        {%- comment -%} VS Code extensions (records with `marketplace_id`) are grouped in one block at the
-            position of the first of them, with Visual Studio Marketplace figures; the other
-            contributions keep their order and cards. {%- endcomment -%}
-        {%- assign ct_first = -1 -%}
-        {%- for it in P.contributions -%}{%- if it.marketplace_id and ct_first == -1 %}{% assign ct_first = forloop.index0 %}{% endif -%}{%- endfor %}
-        {%- if ct_first == -1 %}
-        <div class="pf-grid">{% for it in P.contributions %}{% include profile-item.html item=it cat=s.key %}{% endfor %}</div>
-        {%- else %}
-        {%- if ct_first > 0 %}
-        <div class="pf-grid">{% for it in P.contributions %}{% if forloop.index0 < ct_first %}{% include profile-item.html item=it cat=s.key %}{% endif %}{% endfor %}</div>
-        {%- endif %}
-        {% include profile-extensions.html %}
-        <div class="pf-grid">{% for it in P.contributions %}{% if forloop.index0 > ct_first and it.marketplace_id == nil %}{% include profile-item.html item=it cat=s.key %}{% endif %}{% endfor %}</div>
+        {%- if s.visibility %}
+        {% include profile-visibility.html vis=s.visibility %}
         {%- endif %}
 
       {%- elsif s.key == 'judging' %}
@@ -622,7 +657,7 @@
       <h2 id="pf-verify-h" class="pf-h2">Verify independently</h2>
       <p class="pf-lede">Publications, citations and identity can be confirmed on these third-party records. Items above carry their own evidence links.</p>
       <ul class="pf-profiles">
-        {%- for p in me.profiles %}<li><a href="{{ p.url }}" rel="noopener" target="_blank">{{ p.label }} ↗</a></li>{% endfor %}
+        {%- for p in me_links %}<li><a href="{{ p.url }}" rel="noopener" target="_blank">{{ p.label }} ↗</a></li>{% endfor %}
       </ul>
       <p class="pf-updated">Last updated {{ site.time | date: "%B %-d, %Y" }} · <a href="#" onclick="window.print();return false;">Print / save as PDF</a></p>
     </section>
@@ -638,7 +673,9 @@
         <a href="{{ '/' | absolute_url }}">Portfolio</a>
         <a href="{{ '/blog/' | relative_url }}">The Signal</a>
         <a href="{{ '/extensions/' | relative_url }}">Extensions</a>
+        {%- unless me_hold contains "Google Scholar" %}
         <a href="https://scholar.google.com/citations?user=Rtn7hFAAAAAJ&hl=en" rel="noopener">Google Scholar</a>
+        {%- endunless %}
         <a href="https://orcid.org/0009-0001-6312-2967" rel="noopener">ORCID</a>
       </div>
       <div class="site-footline">

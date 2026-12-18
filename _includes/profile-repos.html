@@ -1,0 +1,22 @@
+{%- comment -%}
+  Curated repositories (Phase 5) from _data/repos.yml, as rows inside Developer Tools &
+  Open Source. Each row is searchable on its own. Licence: the SPDX id from the
+  repository's own LICENSE file; without one the row says "Source available" (public code
+  without an open-source licence). Repositories with `profile: false` already have their
+  own card in this section. Stars, forks and commit counts are not shown. Param: cat.
+{%- endcomment -%}
+{%- assign rp = site.data.repos.repositories | where_exp: "r", "r.profile != false" -%}
+{%- if rp.size > 0 %}
+        <h3 class="pf-h3" id="ct-repos">Selected repositories</h3>
+        <article class="pf-card pf-org pf-compact" data-cat="{{ include.cat }}">
+          <ul class="pf-rows">
+            {%- for r in rp %}
+            <li class="pf-row pf-searchable" id="repo-{{ r.name }}">
+              <span class="pf-row-main"><span class="pf-row-name"><a href="{{ r.url }}" rel="noopener" target="_blank">{{ r.title }}<span aria-hidden="true"> ↗</span></a></span><span class="pf-row-meta">{{ r.name }} · {{ r.kind_label }} · {{ r.language }} · created {{ r.created | date: "%b %Y" }}{% if r.demo %} · <a href="{{ r.demo }}" rel="noopener" target="_blank">live demo<span aria-hidden="true"> ↗</span></a>{% endif %}</span><span class="pf-row-sum">{{ r.summary }}</span></span>
+              <span class="pf-row-side"><span class="pf-lic{% unless r.licence %} pf-lic--none{% endunless %}">{% if r.licence %}{{ r.licence }}{% else %}Source available{% endif %}</span></span>
+            </li>
+            {%- endfor %}
+          </ul>
+        </article>
+        <p class="pf-note pf-repos-note">Original repositories, selected by purpose. "Source available" marks public code without an open-source licence. Forks of other projects and coursework exercises are not listed, and stars and forks are not shown because they do not measure use.</p>
+{%- endif %}

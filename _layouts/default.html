@@ -44,6 +44,11 @@
 <meta name="twitter:description" content="Senior Data Engineer with 7+ years building enterprise-scale data pipelines and AI-powered analytics. Peer-reviewed researcher, book co-author, and judge for the MIT $100K, SIIA Neal Awards, I-COM and Anthem Awards.">
 <meta name="twitter:image" content="https://aniketsoni.com/assets/img/headshot_1.jpeg">
 
+{%- comment -%} Phase 5: research citation figures appear only once a verified, dated figure is in
+    _data/research_metrics.yml; profile links marked `hold: true` in _data/profile.yml stay off the page. {%- endcomment -%}
+{%- assign hp_gs = site.data.research_metrics.citations | where: "key", "google_scholar" | first -%}
+{%- assign hp_gs_ok = false -%}{%- if hp_gs and hp_gs.citations and hp_gs.as_of -%}{%- assign hp_gs_ok = true -%}{%- endif -%}
+{%- assign hp_hold = site.data.profile.person.profiles | where: "hold", true | map: "label" -%}
 <!-- ═══ SCHEMA.ORG JSON-LD - GOOGLE KNOWLEDGE PANEL ═══ -->
 <script type="application/ld+json">
 {
@@ -57,7 +62,7 @@
       "additionalName": "Abhishek",
       "familyName": "Soni",
       "jobTitle": "Senior Data Engineer",
-      "description": "Senior Data Engineer with 7+ years of experience designing enterprise-scale ETL pipelines, AI-powered analytics systems, and cloud-native data infrastructure at Cognizant Technology Solutions. Co-author of a book on AI-enabled cloud operations and author of peer-reviewed conference papers in AI, data engineering and distributed systems, with {{ site.data.profile.stats.citations_scholar }} citations on Google Scholar. Speaker; judge for the MIT $100K, SIIA Neal Awards, I-COM Data Creativity Awards and Anthem Awards; peer reviewer for IEEE-affiliated and other international conferences; and recipient of the AFCEA 40 Under Forty Award (2024). Senior Member of IEEE (SMIEEE). Mentor to engineers across three continents.",
+      "description": "Senior Data Engineer with 7+ years of experience designing enterprise-scale ETL pipelines, AI-powered analytics systems, and cloud-native data infrastructure at Cognizant Technology Solutions. Co-author of a book on AI-enabled cloud operations and author of peer-reviewed conference papers in AI, data engineering and distributed systems{% if hp_gs_ok %}, with {{ hp_gs.citations }} citations on Google Scholar{% endif %}. Speaker; judge for the MIT $100K, SIIA Neal Awards, I-COM Data Creativity Awards and Anthem Awards; peer reviewer for IEEE-affiliated and other international conferences; and recipient of the AFCEA 40 Under Forty Award (2024). Senior Member of IEEE (SMIEEE). Mentor to engineers across three continents.",
       "url": "https://aniketsoni.com",
       "image": {
         "@type": "ImageObject",
@@ -153,14 +158,14 @@
         "AI/ML Integration"
       ],
       "sameAs": [
-        "https://www.wikidata.org/wiki/Q134969255",
+        {% unless hp_hold contains "Wikidata" %}"https://www.wikidata.org/wiki/Q134969255",{% endunless %}
         "https://www.linkedin.com/in/aniketsoni",
         "https://github.com/aniketsoni1",
-        "https://scholar.google.com/citations?user=Rtn7hFAAAAAJ&hl=en",
+        {% unless hp_hold contains "Google Scholar" %}"https://scholar.google.com/citations?user=Rtn7hFAAAAAJ&hl=en",{% endunless %}
         "https://orcid.org/0009-0001-6312-2967",
         "https://www.researchgate.net/profile/Aniket-Abhishek-Soni",
         "https://www.semanticscholar.org/author/Aniket-Abhishek-Soni/2352272973",
-        "https://www.lens.org/lens/search/scholar/list?q=author.orcid:0009-0001-6312-2967",
+        {% unless hp_hold contains "The Lens" %}"https://www.lens.org/lens/search/scholar/list?q=author.orcid:0009-0001-6312-2967",{% endunless %}
         "https://medium.com/@aniketsoni1"
       ]
     },
@@ -248,7 +253,6 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://cdnjs.cloudflare.com">
-<link rel="dns-prefetch" href="https://api.github.com">
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
 <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
 <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
@@ -1547,6 +1551,8 @@ body,nav,.bento,.exp-card,.proj-card,.press-card,.award-tile,.role-card,.edu-car
 .jg-note a:hover,.jg-more:hover{border-bottom-color:var(--lime)}
 .jg-wrap a:focus-visible{outline:2px solid var(--lime);outline-offset:2px;border-radius:2px}
 .judging-grid.jg-judging{grid-template-columns:repeat(2,minmax(0,1fr))}
+.judging-grid.jg-ip{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:860px){.judging-grid.jg-ip{grid-template-columns:minmax(0,1fr)}}
 .jg-card{display:flex;flex-direction:column;gap:0.35rem}
 .jg-top{display:flex;justify-content:space-between;align-items:baseline;gap:0.8rem}
 .jg-top .judging-type{margin-bottom:0}
@@ -1710,6 +1716,8 @@ footer{border-top:1px solid var(--border);padding:2.5rem 3rem;background:var(--s
 .gh-card{background:var(--card-bg);border:1px solid var(--border);border-radius:6px;padding:1.3rem;transition:all 0.25s;cursor:pointer;position:relative}
 .gh-card:hover{border-color:var(--lime-line);transform:translateY(-3px)}
 .gh-card:focus-visible{outline:2px solid var(--lime);outline-offset:2px}
+.gh-card--static{cursor:default}
+.gh-card--static:hover{transform:none}
 .gh-links{display:flex;gap:1rem;flex-wrap:wrap;margin-top:0.85rem;padding-top:0.7rem;border-top:1px solid var(--border)}
 .gh-live-link{font-family:'JetBrains Mono',monospace;font-size:0.6rem;letter-spacing:0.07em;text-transform:uppercase;color:var(--lime);text-decoration:none;display:inline-flex;align-items:center;gap:0.3rem;border-bottom:1px solid var(--lime-line);padding-bottom:2px;transition:border-color 0.2s;position:relative;z-index:2}
 .gh-live-link:hover{border-color:var(--lime)}
@@ -1920,7 +1928,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
     </p>
 
     <p class="hero-bio">
-      Senior Data Engineer with 7+ years building enterprise-scale ETL pipelines, AI-driven analytics platforms, and cloud-native infrastructure at Cognizant. Researcher with peer-reviewed conference papers in AI and data engineering - and co-author of a book on AI-enabled cloud operations. Beyond engineering, Aniket mentors aspiring technologists, contributes to climate tech through geospatial modeling, and is recognized as a speaker, judge, and thought leader at global AI and data events.
+      Senior Data Engineer with 7+ years building enterprise-scale ETL pipelines, AI-driven analytics platforms, and cloud-native infrastructure at Cognizant. Researcher with peer-reviewed conference papers in AI and data engineering - and co-author of a book on AI-enabled cloud operations. Beyond engineering, Aniket mentors aspiring technologists, has contributed volunteer geospatial analysis to climate research, and is recognized as a speaker, judge, and thought leader at global AI and data events.
     </p>
 
     <div class="hero-cta">
@@ -1930,9 +1938,11 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
       <a href="https://github.com/aniketsoni1" target="_blank" rel="noopener noreferrer" class="btn-outline">
         <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.72-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 2.9-.39c.98 0 1.97.13 2.9.39 2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.26 5.66.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .31.21.67.8.55A10.52 10.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>GitHub
       </a>
+      {%- unless hp_hold contains "Google Scholar" %}
       <a href="https://scholar.google.com/citations?user=Rtn7hFAAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" class="btn-outline">
         <img src="https://aniketsoni.com/assets/img/Google_Scholar_logo.png" alt="" class="btn-icon" aria-hidden="true">Scholar
       </a>
+      {%- endunless %}
       <a href="https://www.researchgate.net/profile/Aniket-Abhishek-Soni" target="_blank" rel="noopener noreferrer" class="btn-outline">
         <img src="https://aniketsoni.com/assets/img/ResearchGate_logo.png" alt="" class="btn-icon" aria-hidden="true">ResearchGate
       </a>
@@ -1957,11 +1967,13 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
         <span class="status-text">Published Papers</span>
         <span class="status-val">{{ hp_conf_pub.size }} peer-reviewed (conference)</span>
       </div>
+      {%- if hp_gs_ok %}
       <div class="status-row">
         <div class="status-dot" aria-hidden="true"></div>
         <span class="status-text">Citations</span>
-        <span class="status-val">{{ site.data.profile.stats.citations_scholar }} (Google Scholar)</span>
+        <span class="status-val">{{ hp_gs.citations }} (Google Scholar, {{ hp_gs.as_of | date: "%b %Y" }})</span>
       </div>
+      {%- endif %}
     </div>
 
     <!-- Stats -->
@@ -1999,7 +2011,9 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
       <div class="current-items">
         <div class="current-item">New: AI-Enabled Serverless Engineering - Technical Press, 2026 (co-authored)</div>
         <div class="current-item">Book chapter - Wiley-Scrivener, Digital Twins &amp; GenAI (forthcoming)</div>
-        <div class="current-item">{{ site.data.profile.stats.citations_scholar }} citations · h-index {{ site.data.profile.stats.h_scholar }} (Google Scholar)</div>
+        {%- if hp_gs_ok %}
+        <div class="current-item">{{ hp_gs.citations }} citations{% if hp_gs.h_index %} · h-index {{ hp_gs.h_index }}{% endif %} (Google Scholar, {{ hp_gs.as_of | date: "%b %Y" }})</div>
+        {%- endif %}
       </div>
     </div>
 
@@ -2014,7 +2028,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
         <span class="ticker-item"><strong>Judge</strong>MLH Hackathons 2024</span>
         <span class="ticker-item"><strong>Interview</strong>The AI Journal · Feb 2026</span>
         <span class="ticker-item"><strong>Published</strong>MedCity News · Jun 2026</span>
-        <span class="ticker-item"><strong>Citations</strong>{{ site.data.profile.stats.citations_scholar }} on Google Scholar</span>
+        {%- if hp_gs_ok %}<span class="ticker-item"><strong>Citations</strong>{{ hp_gs.citations }} on Google Scholar</span>{% endif %}
         <span class="ticker-item"><strong>AFCEA</strong>40 Under Forty 2024</span>
         <span class="ticker-item"><strong>Speaker</strong>Google DevFest Bronx 2023</span>
         <span class="ticker-item"><strong>Judge</strong>MIT $100K Pitch, Accelerate &amp; Launch</span>
@@ -2023,7 +2037,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
         <span class="ticker-item"><strong>Judge</strong>MLH Hackathons 2024</span>
         <span class="ticker-item"><strong>Interview</strong>The AI Journal · Feb 2026</span>
         <span class="ticker-item"><strong>Published</strong>MedCity News · Jun 2026</span>
-        <span class="ticker-item"><strong>Citations</strong>{{ site.data.profile.stats.citations_scholar }} on Google Scholar</span>
+        {%- if hp_gs_ok %}<span class="ticker-item"><strong>Citations</strong>{{ hp_gs.citations }} on Google Scholar</span>{% endif %}
       </div>
     </div>
   </div>
@@ -2069,11 +2083,12 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
   <div class="impact-stat"><span class="impact-num" data-counter="7">0</span><span class="impact-label">Years Experience</span></div>
   <div class="impact-stat"><span class="impact-num">10M+</span><span class="impact-label">Records / Day</span></div>
   <div class="impact-stat"><span class="impact-num">{{ hp_conf_pub.size }}</span><span class="impact-label">Peer-reviewed Papers</span></div>
-  <div class="impact-stat"><span class="impact-num">{{ site.data.profile.stats.citations_scholar }}</span><span class="impact-label">Citations (Scholar)</span></div>
-  <div class="impact-stat"><span class="impact-num">{{ site.data.profile.stats.h_scholar }}</span><span class="impact-label">h-index</span></div>
+  {%- if hp_gs_ok %}
+  <div class="impact-stat"><span class="impact-num">{{ hp_gs.citations }}</span><span class="impact-label">Citations (Scholar)</span></div>
+  {%- if hp_gs.h_index %}<div class="impact-stat"><span class="impact-num">{{ hp_gs.h_index }}</span><span class="impact-label">h-index</span></div>{% endif %}
+  {%- endif %}
   <div class="impact-stat"><span class="impact-num">{{ site.data.profile.stats.interviews }} + {{ site.data.profile.stats.bylines }}</span><span class="impact-label">Interviews + Bylines</span></div>
   <div class="impact-stat"><span class="impact-num">{{ jm_done }}</span><span class="impact-label">Judging &amp; Evaluation</span></div>
-  <div class="impact-stat"><span class="impact-num">150M+</span><span class="impact-label">Climate Data Points</span></div>
 </div>
 
 <!-- ════════════════════ ABOUT ════════════════════ -->
@@ -2084,8 +2099,8 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
     <div class="about-grid reveal">
       <div class="about-text">
         <p>Aniket Abhishek Soni is a <strong>Senior Data Engineer</strong> based in New York with over seven years of experience designing enterprise-scale data infrastructure, AI-powered analytics systems, and cloud-native pipelines. At Cognizant Technology Solutions, he has architected solutions processing over 10 million records per day across regulated industries - building the kind of reliable, auditable, and high-performance data foundations that make AI strategies viable in the real world.</p>
-        <p>Beyond his engineering role, Aniket is an active <strong>researcher and published author</strong>. His work includes {{ hp_conf_pub.size }} published peer-reviewed conference paper{% if hp_conf_pub.size != 1 %}s{% endif %} across AI, data engineering, distributed systems and cybersecurity, {% if hp_conf_pres.size > 0 %}{{ hp_conf_pres.size }} further conference paper{% if hp_conf_pres.size != 1 %}s{% endif %} presented with proceedings not yet published, {% endif %}a co-authored book with Technical Press, a forthcoming book chapter with Wiley-Scrivener, and a published US patent application. His research has been cited {{ site.data.profile.stats.citations_scholar }} times on Google Scholar and is indexed on ORCiD and ResearchGate. He has presented at international conferences across Scotland, Bahrain, and online venues, contributing findings that bridge academic rigor with practical engineering impact.</p>
-        <p>Aniket also brings a distinctive lens through his work with <strong>climate technology</strong>. As a Research Analyst at Climate Change Xplorers, he analyzed over 150 million global data points to identify optimal locations for IoT weather station deployment - a project that combined geospatial modeling, machine learning, and big data integration in service of global climate action.</p>
+        <p>Beyond his engineering role, Aniket is an active <strong>researcher and published author</strong>. His work includes {{ hp_conf_pub.size }} published peer-reviewed conference paper{% if hp_conf_pub.size != 1 %}s{% endif %} across AI, data engineering, distributed systems and cybersecurity, {% if hp_conf_pres.size > 0 %}{{ hp_conf_pres.size }} further conference paper{% if hp_conf_pres.size != 1 %}s{% endif %} presented with proceedings not yet published, {% endif %}a co-authored book with Technical Press, a forthcoming book chapter with Wiley-Scrivener, and a published US patent application.{% if hp_gs_ok %} His research has been cited {{ hp_gs.citations }} times on Google Scholar (as of {{ hp_gs.as_of | date: "%B %Y" }}).{% endif %} His publications are listed on ORCID and ResearchGate. He has presented at international conferences in Scotland, Bahrain and online.</p>
+        <p>Aniket has also worked on <strong>climate technology</strong>: as a volunteer research analyst at Climate Change Xplorers (2020 - 2021), he analyzed public weather data with geospatial methods to identify candidate locations for additional IoT weather stations.</p>
         {% assign pr_nw = "zero,one,two,three,four,five,six,seven,eight,nine" | split: "," %}<p>Aniket serves the technology community as a <strong>judge, peer reviewer, speaker and mentor</strong>. He has completed {{ jm_award }} competition and award judging engagements for {% if jm_award_orgs_n < 10 %}{{ pr_nw[jm_award_orgs_n] }}{% else %}{{ jm_award_orgs_n }}{% endif %} organizations, judging {{ jm_award_short | array_to_sentence_string }}. He has also served on {% if jm_cred < 10 %}{{ pr_nw[jm_cred] }}{% else %}{{ jm_cred }}{% endif %} IEEE Senior Member application review panel{% if jm_cred != 1 %}s{% endif %} and has completed {{ pr_total }} peer reviews, including {{ pr_conf }} conference paper reviews across {{ pr_editions_n }} conference editions and {% if pr_open < 10 %}{{ pr_nw[pr_open] }}{% else %}{{ pr_open }}{% endif %} open preprint reviews through PREreview. He has mentored students and early-career engineers through Freedom Employability Academy (India), ENGin (Ukraine), Southern Arkansas University's Career AIM program and TopMate.</p>
       </div>
       <div class="about-sidebar">
@@ -2134,12 +2149,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
         </div>
         <div class="climate-callout">
           <div class="climate-callout-label">🌍 Climate Research</div>
-          <p>Geospatial modeling of global weather station deployment using NOAA, FSI, MADIS, and IBM Watson data - supporting climate action through data-driven infrastructure decisions.</p>
-          <div class="climate-stat">
-            <span class="c-stat">150M+ data points</span>
-            <span class="c-stat">151 locations</span>
-            <span class="c-stat">8 FSI categories</span>
-          </div>
+          <p>Volunteer geospatial analysis of weather-station coverage using NOAA, FSI, MADIS and IBM Watson data (Climate Change Xplorers, 2020 - 2021).</p>
         </div>
         <div class="expertise-card">
           <div class="expertise-card-label">Certifications</div>
@@ -2282,10 +2292,30 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
   <div class="section-inner">
     <div class="sec-eyebrow">Portfolio</div>
     <h2 class="sec-title">Selected Projects</h2>
-    <div class="gh-live-strip"><span class="gh-live-dot"></span>Live from github.com/aniketsoni1</div>
-    <div class="gh-grid reveal" id="ghGrid">
-      <div class="gh-loading"><div class="gh-spinner"></div>Fetching repositories...</div>
+    {%- comment -%} Curated repositories from _data/repos.yml (Phase 5): chosen by purpose, not by the
+        latest commit, so automated article commits never decide what is shown. No stars or forks. {%- endcomment -%}
+    {%- assign hp_repos = site.data.repos.repositories | where: "home", true %}
+    {%- if hp_repos.size > 0 %}
+    <div class="gh-live-strip">Selected repositories · github.com/aniketsoni1</div>
+    <div class="gh-grid reveal">
+      {%- for r in hp_repos %}
+      <article class="gh-card gh-card--static">
+        <div class="gh-head">
+          <span class="gh-repo-icon" aria-hidden="true">📦</span>
+          <a class="gh-repo-name" href="{{ r.url }}" target="_blank" rel="noopener noreferrer">{{ r.name }}</a>
+          <span class="gh-badge">{% if r.licence %}{{ r.licence }}{% else %}Source available{% endif %}</span>
+        </div>
+        <div class="gh-desc">{{ r.summary }}</div>
+        <div class="gh-foot">
+          {%- if r.language %}<span class="gh-lang"><span class="gh-lang-dot" style="background:{% case r.language %}{% when 'Python' %}#3572A5{% when 'TypeScript' %}#2b7489{% when 'JavaScript' %}#f1e05a{% else %}#888{% endcase %}"></span>{{ r.language }}</span>{% endif %}
+          <span class="gh-stat">{{ r.kind_label }}</span>
+          <span class="gh-updated">Created {{ r.created | date: "%b %Y" }}</span>
+        </div>
+        {%- if r.demo %}<div class="gh-links"><a class="gh-live-link" href="{{ r.demo }}" target="_blank" rel="noopener noreferrer">Live Demo ↗</a></div>{% endif %}
+      </article>
+      {%- endfor %}
     </div>
+    {%- endif %}
     <div class="proj-group-label reveal">Published VS Code Extensions</div>
     <div class="projects-masonry projects-masonry--ext reveal">
 
@@ -2358,26 +2388,27 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
         <div class="proj-num" aria-hidden="true">02</div>
         <div class="proj-cat">ML · Generative AI · Audio</div>
         <h3 class="proj-title">Music Mood App</h3>
-        <p class="proj-desc">Built for Google AI's Music Mood App Competition. Developed a full ML pipeline using generative AI for mood-based music classification - achieving 85% accuracy, a 30% improvement over baseline. Designed an interactive UI that boosted user engagement by 40%.</p>
+        <p class="proj-desc">Web app built for the Gemini API Developer Competition: it detects a user's mood from text with the Google Gemini API, then suggests a music style and songs, with voice interaction and selectable themes. Flask backend.</p>
         <div class="proj-stats">
-          <span class="proj-stat">85% ML Accuracy</span>
-          <span class="proj-stat">+40% Engagement</span>
+          <span class="proj-stat">Gemini API</span>
+          <span class="proj-stat">Flask</span>
         </div>
-        <div class="proj-year">Aug 2024 · Google AI Competition</div>
+        <a href="https://github.com/aniketsoni1/music-mood-app" target="_blank" rel="noopener noreferrer" class="proj-link">GitHub ↗</a>
+        <div class="proj-year">Aug 2024 · Competition entry</div>
       </article>
 
       <article class="proj-card">
         <div class="proj-num" aria-hidden="true">03</div>
         <div class="proj-cat">NLP · Speech · Python</div>
         <h3 class="proj-title">Offline Speech-to-Text (Vosk)</h3>
-        <p class="proj-desc">High-accuracy offline transcription tool using Vosk + Python. Integrated KaldiRecognizer with pre-trained models, automated audio-to-text export as DOCX - eliminating 100% of manual transcription effort. Basis for an arXiv-published paper.</p>
+        <p class="proj-desc">Offline transcription with Vosk and Python: audio is recognized by the Kaldi recognizer with a pre-trained or custom language model and exported as a DOCX transcript. Related research: a sole-authored arXiv preprint on custom language models with Vosk.</p>
         <div class="proj-stats">
-          <span class="proj-stat">100% Manual Effort Saved</span>
           <span class="proj-stat">Offline-First</span>
+          <span class="proj-stat">DOCX Export</span>
         </div>
         <a href="https://arxiv.org/abs/2503.21025" target="_blank" rel="noopener noreferrer" class="proj-link">View Paper ↗</a>
         <a href="https://github.com/aniketsoni1" target="_blank" rel="noopener noreferrer" class="proj-link">GitHub ↗</a>
-        <div class="proj-year">May 2024 · arXiv:2503.21025</div>
+        <div class="proj-year">2024 - 2025 · arXiv:2503.21025</div>
       </article>
 
       <article class="proj-card">
@@ -2404,8 +2435,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
         <div class="proj-num" aria-hidden="true">06</div>
         <div class="proj-cat">NLP · Twitter API · ML</div>
         <h3 class="proj-title">Twitter Sentiment Analysis</h3>
-        <p class="proj-desc">Live tweet ingestion via Twitter API → PostgreSQL → Scikit-learn Naive Bayes model. Achieved greater than 80% AUC across positive, negative, and neutral classes with manually annotated training data.</p>
-        <div class="proj-stats"><span class="proj-stat">&gt;80% AUC</span></div>
+        <p class="proj-desc">Live tweet ingestion via the Twitter API into PostgreSQL, with a scikit-learn Naive Bayes classifier for positive, negative and neutral sentiment trained on manually annotated data.</p>
         <div class="proj-year">Apr 2020</div>
       </article>
 
@@ -2447,19 +2477,17 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
         </div>
       </a>
     </div>
-    {%- comment -%} Patents & registered designs - from _data/profile.yml (contributions). {%- endcomment -%}
-    {%- assign ip = "" | split: "" -%}
-    {%- for c in site.data.profile.contributions -%}
-      {%- if c.kind contains "patent" or c.kind contains "design" -%}{%- assign ip = ip | push: c -%}{%- endif -%}
-    {%- endfor %}
+    {%- comment -%} Intellectual property - the `ip` group of contributions in _data/profile.yml (Phase 5).
+        Only confirmed stages are listed; an unverified item is not in the data at all. {%- endcomment -%}
+    {%- assign ip = site.data.profile.contributions | where: "group", "ip" -%}
     {%- if ip.size > 0 %}
-    <div class="pub-ip-label" style="font-family:'JetBrains Mono',monospace;font-size:0.6rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--muted);margin:2.2rem 0 1rem">Patents &amp; Registered Designs</div>
-    <div class="judging-grid" style="margin-bottom:2.5rem">
+    <div class="pub-ip-label" style="font-family:'JetBrains Mono',monospace;font-size:0.6rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--muted);margin:2.2rem 0 1rem">Intellectual Property</div>
+    <div class="judging-grid jg-ip" style="margin-bottom:2.5rem">
       {%- for c in ip %}
       <div class="judging-card">
-        <div class="judging-type">{{ c.kind }} · {{ c.role }}</div>
+        <div class="judging-type">{{ c.kind }} · {{ c.role }}{% if c.role_note %} ({{ c.role_note }}){% endif %}</div>
         <div class="judging-name">{% if c.evidence %}<a href="{{ c.evidence[0].url }}" target="_blank" rel="noopener noreferrer" style="color:inherit">{{ c.title }} ↗</a>{% else %}{{ c.title }}{% endif %}</div>
-        <div class="judging-context">{{ c.org }} · {{ c.date }}{% if c.metric %}<br><strong style="color:var(--lime)">{{ c.metric }}</strong>{% endif %}</div>
+        <div class="judging-context">{% for st in c.steps %}{% if st.done %}{% if forloop.first == false %} · {% endif %}{{ st.label }} {{ st.date }}{% endif %}{% endfor %} · not a granted patent</div>
       </div>
       {%- endfor %}
     </div>
@@ -2585,11 +2613,15 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
     </div>
     <div style="margin-top:1.5rem;font-family:'JetBrains Mono',monospace;font-size:0.65rem;color:var(--muted)">
       → Full list on
+      {%- unless hp_hold contains "Google Scholar" %}
       <a href="https://scholar.google.com/citations?user=Rtn7hFAAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" style="color:var(--lime);text-decoration:none">Google Scholar</a> ·
+      {%- endunless %}
       <a href="https://orcid.org/0009-0001-6312-2967" target="_blank" rel="noopener noreferrer" style="color:var(--lime);text-decoration:none">ORCiD</a> ·
       <a href="https://www.researchgate.net/profile/Aniket-Abhishek-Soni" target="_blank" rel="noopener noreferrer" style="color:var(--lime);text-decoration:none">ResearchGate</a> ·
-      <a href="https://www.semanticscholar.org/author/Aniket-Abhishek-Soni/2352272973" target="_blank" rel="noopener noreferrer" style="color:var(--lime);text-decoration:none">Semantic Scholar</a> ·
+      <a href="https://www.semanticscholar.org/author/Aniket-Abhishek-Soni/2352272973" target="_blank" rel="noopener noreferrer" style="color:var(--lime);text-decoration:none">Semantic Scholar</a>
+      {%- unless hp_hold contains "The Lens" %} ·
       <a href="https://www.lens.org/lens/search/scholar/list?q=author.orcid:0009-0001-6312-2967" target="_blank" rel="noopener noreferrer" style="color:var(--lime);text-decoration:none">The Lens</a>
+      {%- endunless %}
     </div>
   </div>
 </section>
@@ -3051,9 +3083,11 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
         <a href="https://github.com/aniketsoni1" target="_blank" rel="noopener noreferrer" class="footer-icon" aria-label="GitHub">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" role="img" aria-label="GitHub"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.72-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 2.9-.39c.98 0 1.97.13 2.9.39 2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.26 5.66.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .31.21.67.8.55A10.52 10.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
         </a>
+        {%- unless hp_hold contains "Google Scholar" %}
         <a href="https://scholar.google.com/citations?user=Rtn7hFAAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" class="footer-icon" aria-label="Google Scholar">
           <img src="https://aniketsoni.com/assets/img/Google_Scholar_logo.png" alt="Google Scholar">
         </a>
+        {%- endunless %}
         <a href="https://orcid.org/0009-0001-6312-2967" target="_blank" rel="noopener noreferrer" class="footer-icon" aria-label="ORCiD">
           <img src="https://aniketsoni.com/assets/img/ORCID_iD.png" alt="ORCiD">
         </a>
@@ -3150,57 +3184,6 @@ if (hasGSAP) gsap.registerPlugin(ScrollTrigger);
       onEnterBack: () => activateStage(i),
     });
   });
-})();
-
-// ── FEATURE 2: LIVE GITHUB REPOS ──
-(function() {
-  const grid = document.getElementById('ghGrid');
-  if (!grid) return;
-  const langColors = {
-    Python:'#3572A5',JavaScript:'#f1e05a',TypeScript:'#2b7489',
-    'Jupyter Notebook':'#DA5B0B','C++':'#f34b7d',Java:'#b07219',
-    Shell:'#89e051',Go:'#00ADD8',HTML:'#e34c26',CSS:'#563d7c',
-    'C':'#555555'
-  };
-  // Known live deployments for repos whose GitHub "homepage" field may be unset.
-  // (Tip: setting the repo's website/homepage on GitHub also surfaces a link here automatically.)
-  const liveMap = {
-    'resume-fit-assistant':'https://resume-fit-assistant.streamlit.app/'
-  };
-  fetch('https://api.github.com/users/aniketsoni1/repos?sort=updated&per_page=9')
-    .then(r => { if (!r.ok) throw new Error(); return r.json(); })
-    .then(repos => {
-      const filtered = repos.filter(r => !r.fork && r.name !== 'aniketsoni1').slice(0, 6);
-      if (!filtered.length) throw new Error();
-      grid.innerHTML = filtered.map(repo => {
-        const live = liveMap[repo.name] || (repo.homepage && repo.homepage.trim() ? repo.homepage.trim() : '');
-        return `
-        <div class="gh-card" data-url="${repo.html_url}" role="link" tabindex="0" aria-label="Open ${repo.name} on GitHub">
-          <div class="gh-head">
-            <span class="gh-repo-icon">📦</span>
-            <a class="gh-repo-name" href="${repo.html_url}" target="_blank" rel="noopener noreferrer">${repo.name}</a>
-            <span class="gh-badge">${repo.private ? 'private' : 'public'}</span>
-          </div>
-          <div class="gh-desc">${repo.description || 'No description provided.'}</div>
-          <div class="gh-foot">
-            ${repo.language ? `<span class="gh-lang"><span class="gh-lang-dot" style="background:${langColors[repo.language]||'#888'}"></span>${repo.language}</span>` : ''}
-            ${repo.stargazers_count > 0 ? `<span class="gh-stat">★ ${repo.stargazers_count}</span>` : ''}
-            ${repo.forks_count > 0 ? `<span class="gh-stat">⑂ ${repo.forks_count}</span>` : ''}
-            <span class="gh-updated">Updated ${new Date(repo.updated_at).toLocaleDateString('en-US',{month:'short',year:'numeric'})}</span>
-          </div>
-          ${live ? `<div class="gh-links"><a class="gh-live-link" href="${live}" target="_blank" rel="noopener noreferrer">Live Demo ↗</a></div>` : ''}
-        </div>`;
-      }).join('');
-      // Whole card is clickable → opens the repo; inner links keep their own targets.
-      grid.querySelectorAll('.gh-card').forEach(card => {
-        const open = () => window.open(card.dataset.url, '_blank', 'noopener,noreferrer');
-        card.addEventListener('click', e => { if (!e.target.closest('a')) open(); });
-        card.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } });
-      });
-    })
-    .catch(() => {
-      grid.innerHTML = '<div class="gh-loading" style="color:var(--muted)">Could not load repositories - <a href="https://github.com/aniketsoni1" target="_blank" rel="noopener noreferrer" style="color:var(--lime)">view on GitHub ↗</a></div>';
-    });
 })();
 
 // ── CURATED PROJECT CARDS - whole card clickable to its primary link ──

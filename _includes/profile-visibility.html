@@ -1,0 +1,30 @@
+{%- comment -%}
+  Research Visibility & Distribution (Phase 5). Each figure comes from one named source
+  with the date it was checked; figures are never added together. Research figures come
+  from _data/research_metrics.yml and appear only with a value and an `as_of` date;
+  Visual Studio Marketplace figures are computed from _data/marketplace.json (the same
+  data as the VS Code extensions block, not a copy). Param: vis ({ title, anchor }).
+{%- endcomment -%}
+{%- assign vis_mk = site.data.marketplace -%}
+{%- assign vis_sum = 0 -%}{%- for e in vis_mk.extensions %}{% assign vis_sum = vis_sum | plus: e.installs %}{% endfor -%}
+        <h3 class="pf-h3" id="{{ include.vis.anchor }}">{{ include.vis.title }}</h3>
+        <div class="pf-vis">
+          <div class="pf-vis-col">
+            <h4>Research visibility</h4>
+            <ul class="pf-vis-list">
+              {%- for c in site.data.research_metrics.citations %}{% if c.citations and c.as_of %}
+              <li><b>{{ c.citations }}</b><span class="pf-vis-l">Citations · {{ c.source }}</span><small>{% if c.h_index %}h-index {{ c.h_index }} · {% endif %}checked {{ c.as_of | date: "%b %-d, %Y" }}</small></li>
+              {%- endif %}{% endfor %}
+              {%- for d in site.data.research_metrics.datasets %}{% if d.value and d.as_of %}
+              <li><b>{{ d.value }}</b><span class="pf-vis-l">Dataset {{ d.measure }} · {{ d.source }}</span><small>checked {{ d.as_of | date: "%b %-d, %Y" }} · page views, not downloads{% if d.ref %} · <a href="#{{ d.ref }}">dataset</a>{% endif %}</small></li>
+              {%- endif %}{% endfor %}
+            </ul>
+          </div>
+          <div class="pf-vis-col">
+            <h4>Software distribution</h4>
+            <ul class="pf-vis-list">
+              <li><b>{{ vis_sum }}</b><span class="pf-vis-l">Visual Studio Marketplace installations</span><small>{{ vis_mk.extensions.size }} extension{% if vis_mk.extensions.size != 1 %}s{% endif %} · last updated {{ vis_mk.as_of | date: "%b %-d, %Y" }} · <a href="#vscode-extensions">extensions</a></small></li>
+            </ul>
+          </div>
+        </div>
+        <p class="pf-note pf-vis-note">Each figure comes from one named source on the date shown, and figures are never added together. Installations are not individual users, and citations or page views do not show that the work was used.</p>

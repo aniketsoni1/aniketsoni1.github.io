@@ -1,0 +1,27 @@
+# Research visibility & distribution figures (Phase 5).
+# Rules:
+#  - One named source per figure, with the date it was checked (`as_of`, YYYY-MM-DD).
+#  - A figure is shown only when it has a value and an `as_of` date.
+#  - Figures from different sources are never added together, and citations, views
+#    and installations are never combined into a single number.
+#  - Visual Studio Marketplace figures are not copied here: they are read from
+#    _data/marketplace.json (refreshed by scripts/update_marketplace_stats.py).
+citations:
+  # Google Scholar profile figures. Left empty until verified: fill in `citations`,
+  # `h_index` and `as_of` after checking the profile. The profile metric strip, the
+  # Research Visibility & Distribution panel and the homepage then show them.
+  - key: google_scholar
+    source: "Google Scholar"
+    definition: "Citations to the works listed on the Google Scholar profile, as Google Scholar counts them"
+    citations:
+    h_index:
+    as_of:
+datasets:
+  - key: dataport_views
+    ref: contrib-dct-dataset        # the Datasets & Resources record the figure belongs to
+    source: "IEEE DataPort"
+    url: "https://doi.org/10.21227/b62f-z190"
+    measure: "page views"
+    definition: "Views of the dataset page as reported by IEEE DataPort; not downloads"
+    value: 81
+    as_of: 2026-12-18

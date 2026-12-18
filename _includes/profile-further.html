@@ -1,0 +1,7 @@
+{%- comment -%}
+  One line of links to further research, pointing at the existing publication records
+  (bibliographic data is never repeated here). Param: links ([{ ref, topic }]).
+  Build check: every `ref` must be a publication id.
+{%- endcomment -%}
+{%- for f in include.links %}{% assign fp = site.data.profile.publications | where: "id", f.ref | first %}{% unless fp %}{% assign ff = "profile-further-ref-not-found--" | append: f.ref | append: ".html" %}{% include {{ ff }} %}{% endunless %}{% endfor -%}
+        <p class="pf-related">Further research on {% for f in include.links %}{% assign fp = site.data.profile.publications | where: "id", f.ref | first %}<a href="#{{ f.ref }}" title="{{ fp.title | escape }}">{{ f.topic }}</a>{% if forloop.rindex == 2 %} and {% elsif forloop.last == false %}, {% endif %}{% endfor %} is listed with full details under <a href="#publications">Scholarly Authorship</a>.</p>
