@@ -4,6 +4,8 @@
   Row text: `row_name` (default: org) and `row_meta` (default: title · date).
   `status` (completed | active) with optional `status_label` appears only when a
   record documents it; otherwise the row shows no status at all.
+  Optional (Phase 6B): `row_tag` (format label, e.g. "Self-published") and `row_link`
+  ({ label, url }; a url starting with "/" is an internal link).
   Each row is searchable on its own, so profile search narrows to matching rows.
 {%- endcomment -%}
 <article class="pf-card pf-org pf-compact" data-cat="{{ include.cat }}">
@@ -11,8 +13,12 @@
     {%- for it in include.items %}
     <li class="pf-row pf-searchable{% if it.status %} pf-row--{{ it.status }}{% endif %}"{% if it.id %} id="{{ it.id }}"{% endif %}>
       <span class="pf-row-main"><span class="pf-row-name">{{ it.row_name | default: it.org }}</span><span class="pf-row-meta">{% if it.row_meta %}{{ it.row_meta }}{% else %}{{ it.title }}{% if it.date %} · {{ it.date }}{% endif %}{% endif %}</span></span>
-      {%- if it.status %}
-      <span class="pf-row-side"><span class="pf-status pf-status--{{ it.status }}">{{ it.status_label | default: it.status | capitalize }}</span></span>
+      {%- if it.status or it.row_tag or it.row_link %}
+      <span class="pf-row-side">
+        {%- if it.row_tag %}<span class="pf-status pf-status--tag">{{ it.row_tag }}</span>{% endif -%}
+        {%- if it.status %}<span class="pf-status pf-status--{{ it.status }}">{{ it.status_label | default: it.status | capitalize }}</span>{% endif -%}
+        {%- if it.row_link %}{% assign rl0 = it.row_link.url | slice: 0 %}<a class="pf-row-link" href="{% if rl0 == '/' %}{{ it.row_link.url | relative_url }}{% else %}{{ it.row_link.url }}{% endif %}"{% unless rl0 == '/' %} rel="noopener" target="_blank"{% endunless %}>{{ it.row_link.label }}<span class="pf-visually-hidden"> for {{ it.row_name | default: it.org }}</span><span aria-hidden="true">{% if rl0 == '/' %} →{% else %} ↗{% endif %}</span></a>{% endif -%}
+      </span>
       {%- endif %}
     </li>
     {%- endfor %}
