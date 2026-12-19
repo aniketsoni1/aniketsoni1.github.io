@@ -751,6 +751,10 @@ body:not(.pf-searching) .pr-table tr.is-out { display: none; }
 .pf-status--completed { color: var(--lime); border-color: var(--lime-line); background: var(--lime-low); }
 .pf-status--active { border-style: dashed; }
 .pf-status--upcoming, .pf-status--accepted { border-style: dotted; }
+.pf-status--tag { color: var(--muted); white-space: normal; text-align: right; }
+/* Section 06 (Phase 6B): secondary text at WCAG AA contrast in both themes (as in .jg-wrap). */
+#media { --muted: #8d8d8d; }
+[data-theme="light"] #media { --muted: #626262; }
 .pf-count { font-size: .76rem; color: var(--text); white-space: nowrap; }
 .pf-row-link { font-size: .74rem; color: var(--lime); text-decoration: none; border-bottom: 1px dotted var(--lime-line); white-space: nowrap; }
 .pf-row-link:hover { border-bottom-style: solid; }
@@ -774,6 +778,7 @@ body:not(.pf-searching) .pr-table tr.is-out { display: none; }
 @media (max-width: 520px) {
   .pf-row { grid-template-columns: 1fr; }
   .pf-row-side { flex-direction: row; flex-wrap: wrap; align-items: center; justify-content: flex-start; text-align: left; gap: .5rem; }
+  .pf-status--tag { text-align: left; justify-self: start; }
   .jd-also li { grid-template-columns: 2rem minmax(0, 1fr); }
 }
 @media print {

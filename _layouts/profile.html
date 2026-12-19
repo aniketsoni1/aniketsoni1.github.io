@@ -266,6 +266,12 @@
           <span class="pf-ov-foot pf-ov-foot--text">
             {%- if mb_lead %}<span class="pf-ov-extra">{{ mb_lead.org }} {{ mb_lead.title }} · {{ mb_lead.year }}</span>{% endif %}
           </span>
+          {%- elsif s.key == 'media' %}
+          {%- comment -%} No combined count: interviews, articles and talks are different things. {%- endcomment %}
+          {%- assign md_iv = P.media | where: "group", "interview" -%}{%- assign md_ar = P.media | where: "group", "article" -%}
+          <span class="pf-ov-foot pf-ov-foot--text">
+            <span class="pf-ov-extra">{{ md_iv.size }} interview{% if md_iv.size != 1 %}s{% endif %} · {{ md_ar.size }} article{% if md_ar.size != 1 %}s{% endif %} · {{ P.speaking.size }} talk{% if P.speaking.size != 1 %}s{% endif %}</span>
+          </span>
           {%- elsif s.key == 'contributions' %}
           {%- comment -%} No combined contribution count: research, patents, software and resources are different things. {%- endcomment %}
           <span class="pf-ov-foot pf-ov-foot--text">
@@ -480,7 +486,8 @@
             Contributions): headings and order come from the section's `groups` in
             profile/index.html; `compact` groups render one card of rows. No combined counts.
             Build check: every record must name a listed group, so nothing can silently
-            disappear from the page. Optional per group: `anchor` (heading id), `intro`,
+            disappear from the page. Optional per group: `anchor` (heading id), `source`
+            (records from another list, e.g. talks from `speaking`), `intro`,
             `marketplace` (the VS Code extensions block; its records are shown there only),
             `repos` (curated repositories) and `further` (links to publication records).
             Optional per section: `overview` (group shortcuts) and `visibility` (dated,
@@ -490,10 +497,14 @@
         {%- for it in P[s.key] %}{% assign g_k = "|" | append: it.group | append: "|" %}{% unless g_keys contains g_k %}{% assign g_err = g_err | append: it.title | append: " " %}{% endunless %}{% endfor -%}
         {%- if g_err != "" %}{% assign g_fail = "profile-group-check-failed--" | append: s.key | append: "--" | append: g_err | slugify | truncate: 120, "" | append: ".html" %}{% include {{ g_fail }} %}{% endif -%}
         {%- if s.overview %}
+        {%- if s.key == 'media' %}
+        {% include profile-md-overview.html sec=s %}
+        {%- else %}
         {% include profile-ct-overview.html sec=s %}
         {%- endif %}
+        {%- endif %}
         {%- for g in s.groups %}
-          {%- assign g_items = P[s.key] | where: "group", g.key -%}
+          {%- if g.source %}{% assign g_items = P[g.source] %}{% else %}{% assign g_items = P[s.key] | where: "group", g.key %}{% endif -%}
           {%- if g.marketplace %}{% assign g_items = g_items | where_exp: "c", "c.marketplace_id == nil" %}{% endif -%}
           {%- if g_items.size > 0 or g.marketplace or g.repos %}
         <h3 class="pf-h3"{% if g.anchor %} id="{{ g.anchor }}"{% endif %}>{{ g.title }}</h3>
