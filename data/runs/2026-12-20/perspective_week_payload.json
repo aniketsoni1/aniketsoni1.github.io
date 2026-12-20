@@ -1,0 +1,133 @@
+{
+  "post_date": "2026-12-20",
+  "week_start": "2026-12-14",
+  "week_label": "December 14–20, 2026",
+  "theme": "AI",
+  "related_themes": [
+    "Ai Model Companies",
+    "AI Agents",
+    "Cloud",
+    "AI Models",
+    "Cloud Providers"
+  ],
+  "tag_counts": [
+    {
+      "tag": "AI",
+      "count": 25
+    },
+    {
+      "tag": "Ai Model Companies",
+      "count": 25
+    },
+    {
+      "tag": "AI Agents",
+      "count": 11
+    },
+    {
+      "tag": "Cloud",
+      "count": 10
+    },
+    {
+      "tag": "AI Models",
+      "count": 10
+    },
+    {
+      "tag": "Cloud Providers",
+      "count": 9
+    }
+  ],
+  "stories_reviewed": 73,
+  "runs_used": [
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20"
+  ],
+  "sources_count": 20,
+  "citations": [
+    {
+      "date": "2026-12-15",
+      "title": "How scientists really use AI, according to new data",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "source_name": "Google AI (The Keyword)",
+      "tags": [
+        "AI",
+        "Ai Model Companies"
+      ],
+      "summary": "Google AI published early insights regarding how scientists use artificial intelligence, based on new data.",
+      "why": "Understanding real-world AI adoption patterns in scientific domains helps technical leaders align infrastructure, data pipelines, and toolsets with specialized computational workloads.",
+      "score": 0.8979
+    },
+    {
+      "date": "2026-12-15",
+      "title": "3 things we learned from 60 million AI interactions",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "source_name": "Google AI (The Keyword)",
+      "tags": [
+        "AI",
+        "Ai Model Companies"
+      ],
+      "summary": "Google AI published an overview highlighting insights from 60 million AI interactions, accompanied by the ATLAS v2.0 2026 economic framework.",
+      "why": "Large-scale interaction data and economic frameworks provide operational benchmarks for enterprise technology leaders scaling AI deployments.",
+      "score": 0.8938
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report",
+      "source_name": "OpenAI",
+      "tags": [
+        "AI",
+        "Ai Model Companies"
+      ],
+      "summary": "OpenAI reviewed how ChatGPT assisted voters with reliable information during the 2026 elections. The report details initiatives to protect election systems and prevent the misuse of artificial intelligence.",
+      "why": "This review provides technical and operational insights into deploying reliable AI systems and mitigating misuse during critical large-scale events.",
+      "score": 0.8937
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "source_name": "Google AI (The Keyword)",
+      "tags": [
+        "AI",
+        "Ai Model Companies"
+      ],
+      "summary": "The new Google Finance app is now available on iOS, offering portfolio tracking with real-time data and AI-driven insights.",
+      "why": "The availability of this application expands the reach of real-time financial tracking and AI-powered data processing tools to mobile enterprise environments.",
+      "score": 0.8937
+    },
+    {
+      "date": "2026-12-15",
+      "title": "The platform must account for what its agents do",
+      "url": "https://www.cncf.io/blog/2026/12/15/the-platform-must-account-for-what-its-agents-do/",
+      "source_name": "CNCF",
+      "tags": [
+        "AI",
+        "AI Agents",
+        "Cloud",
+        "AI Models",
+        "Open Source Foundations"
+      ],
+      "summary": "Implementing a Safe Operating Model with cloud-native technologies addresses how platforms must account for the actions of autonomous agents. Bounded autonomy is established as a fundamental property of the agent platform.",
+      "why": "It matters because defining and managing agent boundaries at the platform level is critical for maintaining control and safety in enterprise cloud environments.",
+      "score": 0.8875
+    },
+    {
+      "date": "2026-12-15",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "source_name": "OpenAI",
+      "tags": [
+        "AI",
+        "AI Agents",
+        "Ai Model Companies"
+      ],
+      "summary": "Enterprise AI use more than doubled in 2026 as agents spread across industries, widening the gap between companies. The report highlights how frontier firms work with AI to help organizations prepare for agentic enterprises in 2027.",
+      "why": "The rapid acceleration of enterprise AI adoption and agent deployment highlights the growing operational divide that technical leaders must bridge to remain competitive.",
+      "score": 0.8604
+    }
+  ]
+}
