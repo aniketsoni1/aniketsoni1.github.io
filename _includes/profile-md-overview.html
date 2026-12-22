@@ -1,0 +1,19 @@
+{%- comment -%}
+  Interviews, Articles & Speaking (Phase 6B): one shortcut per group, with counts computed
+  from the records. No combined total and no readership, view or reaction figures.
+  Param: sec (the section config from profile/index.html).
+{%- endcomment -%}
+{%- assign mo_iv = site.data.profile.media | where: "group", "interview" -%}
+{%- assign mo_ar = site.data.profile.media | where: "group", "article" -%}
+{%- assign mo_tk = site.data.profile.speaking -%}
+        <ul class="pf-ct-nav" aria-label="{{ include.sec.title }}: groups">
+          {%- for g in include.sec.groups %}
+          <li><a href="#{{ g.anchor }}"><span class="k">{{ g.title }}</span>
+            {%- if g.key == 'interview' %}<span class="v">{{ mo_iv.size }} written interview{% if mo_iv.size != 1 %}s{% endif %}</span>
+            {%- elsif g.key == 'article' %}<span class="v">{{ mo_ar.size }} contributed article{% if mo_ar.size != 1 %}s{% endif %}</span>
+            {%- elsif g.key == 'talk' %}<span class="v">{{ mo_tk.size }} talk{% if mo_tk.size != 1 %}s{% endif %}</span>
+            {%- elsif g.key == 'self' %}<span class="v">Articles and an automated brief</span>
+            {%- endif %}
+            {%- if g.nav %}<span class="s">{{ g.nav }}</span>{% endif %}</a></li>
+          {%- endfor %}
+        </ul>

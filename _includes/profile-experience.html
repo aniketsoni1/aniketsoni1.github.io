@@ -1,0 +1,35 @@
+<div class="xp-list">
+  {%- for job in site.data.profile.experience %}
+  <article class="pf-card xp-card" id="experience-{{ job.id }}">
+    <header class="xp-header">
+      <div><p class="xp-focus">{{ job.focus | escape }}</p><h3>{{ job.company | escape }}</h3></div>
+      <p class="xp-period">{{ job.period | escape }}{% if job.engagement %}<span>{{ job.engagement | escape }}</span>{% endif %}</p>
+    </header>
+    <p class="xp-role">{% if job.role_label %}<span>{{ job.role_label | escape }}:</span> {% endif %}{{ job.role | escape }}</p>
+    <p class="xp-location">{{ job.location | escape }}</p>
+    <p class="xp-summary">{{ job.summary | escape }}</p>
+    {%- if job.progression %}
+    <ol class="xp-progression{% if job.progression.size == 3 %} xp-progression--three{% endif %}" aria-label="{{ job.company | escape }} appointments">
+      {%- for step in job.progression %}<li><span>{{ step.period | escape }}</span><strong>{{ step.role | escape }}</strong></li>{% endfor %}
+    </ol>
+    {%- endif %}
+    {%- if job.projects %}
+    <h4 class="xp-subhead">Selected engagements</h4>
+    <div class="xp-projects">
+      {%- for project in job.projects %}
+      <details class="xp-project" id="experience-{{ project.id }}"{% if forloop.first %} open{% endif %}>
+        <summary><strong>{{ project.title | escape }}</strong><span>{{ project.period | escape }}</span></summary>
+        <div class="xp-project-body"><p>{{ project.summary | escape }}</p><ul>{% for bullet in project.bullets %}<li>{{ bullet | escape }}</li>{% endfor %}</ul>
+          <ul class="xp-tags" aria-label="Technologies">{% for tag in project.tags %}<li>{{ tag | escape }}</li>{% endfor %}</ul>
+        </div>
+      </details>
+      {%- endfor %}
+    </div>
+    <p class="xp-mentoring">Mentors colleagues on SQL, data modeling and pipeline design.</p>
+    {%- else %}
+    <ul class="xp-responsibilities">{% for bullet in job.bullets %}<li>{{ bullet | escape }}</li>{% endfor %}</ul>
+    <ul class="xp-tags" aria-label="Technologies">{% for tag in job.tags %}<li>{{ tag | escape }}</li>{% endfor %}</ul>
+    {%- endif %}
+  </article>
+  {%- endfor %}
+</div>

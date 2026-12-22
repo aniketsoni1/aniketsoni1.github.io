@@ -3,7 +3,7 @@ layout: profile
 permalink: /profile/
 title: "Professional Profile"
 seo_title: "Aniket Abhishek Soni | Awards, Judging & Publications"
-description: "Aniket Abhishek Soni, Senior Data Engineer and IEEE Senior Member: awards, judging, peer review, publications and media coverage."
+description: "Aniket Abhishek Soni, Senior Data Engineer and IEEE Senior Member: awards, judging, peer review, publications, articles and talks."
 keywords: "Aniket Abhishek Soni, Aniket Soni, Senior Data Engineer, IEEE Senior Member, AFCEA 40 Under Forty, SIIA Neal Awards judge, MIT 100K judge, peer reviewer, data engineering publications, AI-Enabled Serverless Engineering book, New York"
 image: /assets/img/headshot_1.jpeg
 sitemap:
@@ -12,7 +12,8 @@ sitemap:
 
 # Section order and copy. Content for each section lives in _data/profile.yml
 # under the same key. The Achievement Timeline is always first (01); the
-# categories below are kept in alphabetical order by title (02-11).
+# categories below are kept in alphabetical order by title (02-10), and the
+# map closes the page (11).
 sections:
   - key: awards
     num: "02"
@@ -40,18 +41,40 @@ sections:
     unit: "engagements"
     blurb: "Competition and award judging, credential panels and peer review"
     lede: "Competition and award judging, IEEE credential evaluation and program committee service, followed by scholarly peer review. Each organization lists its editions or rounds with their status."
-  - key: roles
-    num: "06"
-    title: "Leading & Critical Roles"
-    unit: "roles"
-    blurb: "Central roles in enterprise data platforms"
-    lede: "Roles where the work was central to the organization's data platforms and research."
   - key: media
+    num: "06"
+    title: "Interviews, Articles & Speaking"
+    blurb: "Written interviews, contributed articles, a talk and self-published writing"
+    lede: "Each item is labelled with its format and Aniket's role. Books and conference papers are listed under Scholarly Authorship."
+    # Phase 6B: grouped like Original Contributions (every `media` record names one of
+    # these groups). A group with `source` takes its records from that list instead
+    # (talks come from `speaking`); `anchor: speaking` keeps the old #speaking link.
+    overview: true
+    groups:
+      - key: interview
+        title: "Interviews"
+        anchor: md-interviews
+        nav: "Question-and-answer format"
+      - key: article
+        title: "Contributed Articles"
+        anchor: md-articles
+        nav: "Trade and developer publications"
+      - key: talk
+        title: "Speaking & Presentations"
+        anchor: speaking
+        source: speaking
+        nav: "DevFest Bronx 2023"
+      - key: self
+        title: "Self-Published Writing"
+        anchor: md-self
+        compact: true
+        nav: "Medium, DEV and The Daily Tech Signal"
+  - key: roles
     num: "07"
-    title: "Media Coverage & Expert Commentary"
-    unit: "pieces"
-    blurb: "Interviews and expert bylines"
-    lede: "Published interviews about the work, and expert bylines authored for professional and trade publications."
+    title: "Professional Experience"
+    unit: "organizations"
+    blurb: "Data engineering, software development and research"
+    lede: "Engineering and research work across financial services, healthcare, climate research and university systems."
   - key: contributions
     num: "08"
     title: "Original Contributions"
@@ -114,12 +137,6 @@ sections:
     unit: "works"
     blurb: "Book, chapter and conference papers"
     lede: "Book, book chapter, conference papers and a preprint, each marked with its publication status and listing the authors in their published order."
-  - key: speaking
-    num: "11"
-    title: "Speaking & Presentations"
-    unit: "talks"
-    blurb: "Invited talks and conference presentations"
-    lede: "Invited talks and conference presentations."
 
 # The Achievement Timeline leads the page (01) and its tile spans two columns
 # in the "At a glance" overview. It lives only here, never on the homepage.
@@ -128,15 +145,15 @@ timeline:
   title: "Achievement Timeline"
   blurb: "Every milestone, year by year, in one view"
 
-# "Around the World" (12): an interactive map of every item tagged with
+# "Around the World" (11): an interactive map of every item tagged with
 # `geo:` in _data/profile.yml (ISO alpha-2 country; WW = worldwide / online,
 # listed without a pin). One pin per country, one colored dot per layer.
 # `viewbox` must match assets/img/world-map.svg (scripts/build_world_map.mjs).
 # Memberships are not mapped: they are not tied to a place.
 map:
-  num: "12"
+  num: "11"
   title: "Around the World"
-  blurb: "Peer review, judging, talks, research and media by country"
+  blurb: "Peer review, judging, talks, research and community by country"
   viewbox: "0 0 960 427"
   groups:
     - { key: peer,      label: "Peer review",       source: peer_review,   anchor: judging }
@@ -144,7 +161,6 @@ map:
     - { key: talks,     label: "Talks",             source: speaking,      anchor: speaking }
     - { key: research,  label: "Research",          source: publications,  anchor: publications }
     - { key: patents,   label: "Patent applications", source: contributions, anchor: contributions }
-    - { key: media,     label: "Media",             source: media,         anchor: media }
     - { key: awards,    label: "Awards",            source: awards,        anchor: awards }
     - { key: community, label: "Community",         source: community,     anchor: community }
 
@@ -159,6 +175,6 @@ tl_groups:
   - { key: judging,    label: "Judging & review", sources: [judging],                            anchor: judging }
   - { key: research,   label: "Research",         sources: [publications],                       anchor: publications }
   - { key: innovation, label: "Innovation",       sources: [contributions],                      anchor: contributions }
-  - { key: media,      label: "Media",            sources: [media],                              anchor: media }
-  - { key: leadership, label: "Memberships & community", sources: [memberships, speaking, community], anchor: community }
+  - { key: media,      label: "Interviews, articles & talks", sources: [media, speaking],         anchor: media }
+  - { key: leadership, label: "Memberships & community", sources: [memberships, community],     anchor: community }
 ---

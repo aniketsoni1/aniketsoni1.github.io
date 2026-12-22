@@ -14,7 +14,7 @@
     light: [
       { key: 'teal',       label: 'Teal',       color: '#007272' },
       { key: 'indigo',     label: 'Indigo',     color: '#3b4ccf' },
-      { key: 'terracotta', label: 'Terracotta', color: '#b4532a' }
+      { key: 'terracotta', label: 'Terracotta', color: '#9c4521' }
     ],
     dark: [
       { key: 'teal',   label: 'Teal',   color: '#009e9e' },
@@ -52,6 +52,7 @@
   var menu = document.createElement('div');
   menu.className = 'theme-menu';
   menu.id = 'theme-menu';
+  menu.hidden = true;
   menu.setAttribute('role', 'dialog');
   menu.setAttribute('aria-label', 'Theme settings');
   menu.innerHTML =
@@ -63,6 +64,7 @@
   btn.setAttribute('aria-controls', 'theme-menu');
 
   function render() {
+    var focusedAccent = menu.contains(document.activeElement) && document.activeElement.getAttribute('data-accent');
     var m = mode(), a = root.getAttribute('data-accent') || 'teal';
     menu.querySelectorAll('[data-mode]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-mode') === m)); });
     var sw = menu.querySelector('.theme-swatches');
@@ -70,9 +72,15 @@
       return '<button type="button" data-accent="' + p.key + '" aria-pressed="' + (p.key === a) + '" style="--sw:' + p.color + '">' +
              '<i aria-hidden="true"></i>' + p.label + '</button>';
     }).join('');
+    // Rebuilding swatches must not send keyboard focus back to the page.
+    if (focusedAccent) {
+      var replacement = sw.querySelector('[data-accent="' + focusedAccent + '"]') || sw.querySelector('[aria-pressed="true"]');
+      if (replacement) replacement.focus({ preventScroll: true });
+    }
   }
 
   function open(show) {
+    menu.hidden = !show;
     menu.classList.toggle('open', show);
     btn.setAttribute('aria-expanded', String(show));
     if (show) { var f = menu.querySelector('[aria-pressed="true"]'); if (f) f.focus({ preventScroll: true }); }
@@ -90,4 +98,5 @@
 
   // Normalise state set by the <head> snippet (also covers first visits).
   apply(mode(), accentFor(mode()));
+  btn.hidden = false;
 })();

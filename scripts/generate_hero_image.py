@@ -10,9 +10,10 @@ matching the repo's "never let one provider's failure kill the run" rule:
      model's image output has NO free tier - it is billed per image at
      ~$0.039 / 1024px image. Small but REAL money (~$1.20/month at daily
      cadence), despite third-party blog posts claiming otherwise.
-     LIFECYCLE NOTE: Google's deprecations table schedules
-     gemini-2.5-flash-image for shutdown on 2026-10-02 (suggested
-     replacement: gemini-3.1-flash-image-preview). The model name therefore
+     LIFECYCLE NOTE (checked 2026-12-20): Google's deprecations table
+     currently lists gemini-2.5-flash-image for shutdown on 2027-03-15.
+     Recheck https://ai.google.dev/gemini-api/docs/deprecations before
+     selecting a replacement. The model name therefore
      lives in the GEMINI_IMAGE_MODEL env var - swapping is a one-line
      workflow change, no code edit.
   2. Hugging Face serverless Inference (black-forest-labs/FLUX.1-schnell)
