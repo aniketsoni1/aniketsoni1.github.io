@@ -17,7 +17,7 @@
     <h4 class="xp-subhead">Selected engagements</h4>
     <div class="xp-projects">
       {%- for project in job.projects %}
-      <details class="xp-project" id="experience-{{ project.id }}"{% if forloop.first %} open{% endif %}>
+      <details class="xp-project" id="experience-{{ project.id }}" open{% if forloop.first %} data-default-open{% endif %}>
         <summary><strong>{{ project.title | escape }}</strong><span>{{ project.period | escape }}</span></summary>
         <div class="xp-project-body"><p>{{ project.summary | escape }}</p><ul>{% for bullet in project.bullets %}<li>{{ bullet | escape }}</li>{% endfor %}</ul>
           <ul class="xp-tags" aria-label="Technologies">{% for tag in project.tags %}<li>{{ tag | escape }}</li>{% endfor %}</ul>

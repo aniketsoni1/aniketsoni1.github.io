@@ -20,7 +20,7 @@
           {%- endif %}{% endfor %}
         </div>
         {%- if nm > 0 %}
-        <details class="pf-more-thanks">
+        <details open class="pf-more-thanks">
           <summary>More appreciation <span>{{ nm }}</span></summary>
           <div class="pf-quotes pf-quotes-sm">
             {%- for q in qs %}{% unless q.featured %}

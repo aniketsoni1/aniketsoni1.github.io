@@ -198,7 +198,7 @@ def test_timeline_counts_consistent():
 
 def test_years_collapsible_and_deep_links_kept():
     html = site_page()
-    opened = re.findall(r'<details class="pf-tl-year" id="tl-(\d{4})" open', html)
+    opened = re.findall(r'<details class="pf-tl-year" id="tl-(\d{4})" open data-default-open', html)
     assert len(opened) == 2
     assert 'id="tl-forthcoming"' in html and 'href="#tl-2026"' in html
     assert 'data-tl="expand"' in html and 'data-tl="collapse"' in html
@@ -277,3 +277,10 @@ def test_annual_summaries_do_not_call_open_reviews_conference_editions():
         assert str(len(conferences)) + ' conference edition' in li.get_text(' ', strip=True)
         if any(v.get('open') for v in venues):
             assert 'open preprint reviews' in li.get_text(' ', strip=True)
+
+
+def test_no_script_disclosures_are_open_for_webkit_printing():
+    from bs4 import BeautifulSoup
+    soup = BeautifulSoup(site_page(), 'html.parser')
+    assert all(d.has_attr('open') for d in soup.select('main details'))
+    assert len(soup.select('.pf-tl-year[data-default-open]')) == 2

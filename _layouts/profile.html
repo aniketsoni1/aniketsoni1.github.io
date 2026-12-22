@@ -110,14 +110,12 @@
     ]
   }
   </script>
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="{{ '/assets/css/blog.css' | relative_url }}?v={{ site.time | date: '%s' }}">
-  <link rel="stylesheet" href="{{ '/assets/css/profile.css' | relative_url }}?v={{ site.time | date: '%s' }}">
-  <link rel="stylesheet" href="{{ '/assets/css/experience.css' | relative_url }}">
-  <link rel="stylesheet" href="{{ '/assets/css/themes.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+<link href="{% include asset-url.html path="/assets/css/fonts.css" %}" rel="stylesheet">
+  <link rel="stylesheet" href="{% include asset-url.html path="/assets/css/blog.css" %}">
+  <link rel="stylesheet" href="{% include asset-url.html path="/assets/css/profile.css" %}">
+  <link rel="stylesheet" href="{% include asset-url.html path="/assets/css/experience.css" %}">
+  <link rel="stylesheet" href="{% include asset-url.html path="/assets/css/themes.css" %}">
   {%- include analytics.html %}
 </head>
 <body class="signal-body pf-body">
@@ -142,7 +140,8 @@
 
     <!-- ══ Hero ══ -->
     <header class="pf-hero">
-      <img class="pf-photo" src="{{ page.image | relative_url }}" alt="{{ me.name }}" width="220" height="220" loading="eager">
+      {% assign profile_photo_name = page.image | split: '/' | last | split: '.' | first %}
+      {% include responsive-portrait.html name=profile_photo_name context="profile" class="pf-photo" alt=me.name loading="eager" %}
       <div class="pf-hero-text">
         <div class="sec-eyebrow"><span class="eyebrow-mark">//</span> Professional profile</div>
         <h1 class="pf-name">{{ me.name }}</h1>
@@ -281,7 +280,7 @@
             </span>
           </span>
           <span class="pf-ov-mini" aria-hidden="true">
-            <img src="{{ '/assets/img/world-map.svg' | relative_url }}" alt="" width="960" height="427" loading="lazy" decoding="async">
+            <img src="{% include asset-url.html path="/assets/img/world-map.svg" %}" alt="" width="960" height="427" loading="lazy" decoding="async">
             <svg viewBox="{{ page.map.viewbox }}" focusable="false">
               {%- for c in mpa_cs %}{% assign gg = site.data.geo[c] %}{% if gg %}<circle cx="{{ gg.x }}" cy="{{ gg.y }}" r="9"/>{% endif %}{% endfor -%}
             </svg>
@@ -380,7 +379,7 @@
           {%- assign pr = P.peer_review.venues | where: "year", y -%}
           {%- assign pr_conferences = pr | where_exp: "v", "v.open != true" -%}
           {%- assign c = yev.size -%}{%- if pr.size > 0 %}{% assign c = c | plus: 1 %}{% endif %}
-          <details class="pf-tl-year" id="tl-{{ y }}"{% if tl_open contains y %} open data-default-open{% endif %}>
+          <details class="pf-tl-year" id="tl-{{ y }}" open{% if tl_open contains y %} data-default-open{% endif %}>
             <summary class="pf-tl-head">
               <span class="pf-tl-y">{{ y }}</span>
               <span class="pf-tl-bar" aria-hidden="true"><span style="width:{{ c | times: 100 | divided_by: peak }}%"></span></span>
@@ -648,7 +647,7 @@
       </div>
 
       <div class="pm-mapwrap" hidden>
-        <div class="pm-map" data-src="{{ '/assets/img/world-map.svg' | relative_url }}" data-vb="{{ page.map.viewbox }}" role="region" aria-label="World map of geographic associations. Use the zoom buttons or the table view; each marker opens a country panel.">
+        <div class="pm-map" data-src="{% include asset-url.html path="/assets/img/world-map.svg" %}" data-vb="{{ page.map.viewbox }}" role="region" aria-label="World map of geographic associations. Use the zoom buttons or the table view; each marker opens a country panel.">
           <div class="pm-canvas" tabindex="0" role="group" aria-label="Interactive world map. Plus and minus zoom; arrow keys pan when zoomed."></div>
           <div class="pm-zoom" role="group" aria-label="Map view controls">
             <button type="button" data-zoom="in" aria-label="Zoom in">+</button>
@@ -774,6 +773,9 @@
 
   <script>
     (function () {
+      // Open server-rendered disclosures remain printable without JavaScript in WebKit.
+      // Enhancement restores the intended compact defaults before routing or search.
+      document.querySelectorAll('main details').forEach(function (d) { d.open = d.hasAttribute('data-default-open'); });
       var nav = document.getElementById('nav');
       var onScroll = function () { nav.classList.toggle('scrolled', window.scrollY > 24); };
       onScroll(); window.addEventListener('scroll', onScroll, { passive: true });
@@ -956,14 +958,14 @@
       });
     })();
   </script>
-  <script src="{{ '/assets/js/navigation.js' | relative_url }}" defer onerror="document.documentElement.classList.remove('nav-enhanced')"></script>
-  <script src="{{ '/assets/js/theme.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
-  <script src="{{ '/assets/js/section-nav.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
-  <script src="{{ '/assets/js/peer-review.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
-  <script src="{{ '/assets/js/experience.js' | relative_url }}" defer></script>
-  <script src="{{ '/assets/js/profile-timeline.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
+  <script src="{% include asset-url.html path="/assets/js/navigation.js" %}" defer onerror="document.documentElement.classList.remove('nav-enhanced')"></script>
+  <script src="{% include asset-url.html path="/assets/js/theme.js" %}" defer></script>
+  <script src="{% include asset-url.html path="/assets/js/section-nav.js" %}" defer></script>
+  <script src="{% include asset-url.html path="/assets/js/peer-review.js" %}" defer></script>
+  <script src="{% include asset-url.html path="/assets/js/experience.js" %}" defer></script>
+  <script src="{% include asset-url.html path="/assets/js/profile-timeline.js" %}" defer></script>
   {%- if page.map %}
-  <script src="{{ '/assets/js/profile-map.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
+  <script src="{% include asset-url.html path="/assets/js/profile-map.js" %}" defer></script>
   {%- endif %}
 </body>
 </html>

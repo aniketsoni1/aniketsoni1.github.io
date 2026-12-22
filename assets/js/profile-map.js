@@ -129,7 +129,11 @@
     Array.from(mkLayer.children).forEach(function (g) { if (!present[g.dataset.c]) { if (g === document.activeElement) canvas.focus({preventScroll:true}); g.remove(); } });
     performance.measure('pm-marker-render', { start: started, end: performance.now() });
   }
-  function svgPoint(evt) { var r = svg.getBoundingClientRect(); return [vb[0] + (evt.clientX - r.left) / r.width * vb[2], vb[1] + (evt.clientY - r.top) / r.height * vb[3]]; }
+  function svgPoint(evt) {
+    var point = svg.createSVGPoint(); point.x = evt.clientX; point.y = evt.clientY;
+    var local = point.matrixTransform(svg.getScreenCTM().inverse());
+    return [local.x, local.y];
+  }
   function setVB(v) {
     var w = Math.min(Math.max(v[2], VB0[2] / 8), VB0[2]), h = w * VB0[3] / VB0[2];
     var x = Math.min(Math.max(v[0], VB0[0]), VB0[0] + VB0[2] - w), y = Math.min(Math.max(v[1], VB0[1]), VB0[1] + VB0[3] - h);
@@ -177,12 +181,32 @@
     panel.querySelector('.pm-panel-b').innerHTML = html;
     panel.hidden = false;
     if (svg) { svg.querySelectorAll('.pm-land path').forEach(function (p) { p.classList.toggle('sel', p.getAttribute('data-c') === c); }); mkLayer.querySelectorAll('.pm-mk').forEach(function (g) { g.classList.toggle('is-sel', g.dataset.c === c); g.setAttribute('aria-expanded', String(g.dataset.c === c)); }); }
-    if (focus) panel.querySelector('.pm-close').focus();
+    if (focus) focusVisible(panel.querySelector('.pm-close'));
+  }
+  // Keep restored focus inside the usable viewport, including short native-zoom
+  // viewports. Explicit instant scrolling avoids a pending smooth focus scroll.
+  function focusVisible(target) {
+    if (!target || !target.isConnected) return;
+    target.focus({preventScroll:true});
+    function align() {
+      if (document.activeElement !== target || !target.isConnected) return;
+      var box = target.querySelector('.pm-hit') || target;
+      var r = box.getBoundingClientRect();
+      var inDialog = dialog.open && dialog.contains(target);
+      var dr = inDialog ? dialog.getBoundingClientRect() : null;
+      var top = inDialog ? dr.top + 8 : document.getElementById('nav').getBoundingClientRect().bottom + 8;
+      var bottom = inDialog ? Math.min(dr.bottom, innerHeight) - 8 : innerHeight - 8;
+      if (r.top < top || r.bottom > bottom) {
+        var desired = top + Math.max(0, (bottom - top - r.height) / 2);
+        (inDialog ? dialog : window).scrollBy({top:r.top - desired, behavior:'instant'});
+      }
+    }
+    align(); requestAnimationFrame(align);
   }
   function closePanel(restore) {
     panel.hidden = true; selC = null; countryMenu.value = ''; hideTip();
     if (svg) { svg.querySelectorAll('.pm-land path.sel').forEach(function (p) { p.classList.remove('sel'); }); mkLayer.querySelectorAll('.pm-mk.is-sel').forEach(function (g) { g.classList.remove('is-sel'); g.setAttribute('aria-expanded', 'false'); }); }
-    if (restore) { var target = lastFocus && document.contains(lastFocus) ? lastFocus : countryMenu; target.focus({preventScroll:true}); }
+    if (restore) focusVisible(lastFocus && document.contains(lastFocus) ? lastFocus : countryMenu);
   }
   panel.querySelector('.pm-close').addEventListener('click', function () { closePanel(true); });
   panel.addEventListener('keydown', function (e) { if (e.key === 'Escape') { e.preventDefault(); e.stopPropagation(); closePanel(true); } });
@@ -208,11 +232,11 @@
     var drag = null, moved = false;
     svg.addEventListener('pointerdown', function (e) {
       if (!panning || e.button !== 0 || e.target.closest('.pm-mk')) return;
-      drag = { x: e.clientX, y: e.clientY, vb: vb.slice() }; moved = false; svg.setPointerCapture(e.pointerId);
+      drag = { x: e.clientX, y: e.clientY, vb: vb.slice(), scale: svg.getScreenCTM().a }; moved = false; svg.setPointerCapture(e.pointerId);
     });
     svg.addEventListener('pointermove', function (e) {
       if (drag) {
-        var r = svg.getBoundingClientRect(), dx = (e.clientX - drag.x) / r.width * drag.vb[2], dy = (e.clientY - drag.y) / r.height * drag.vb[3];
+        var dx = (e.clientX - drag.x) / drag.scale, dy = (e.clientY - drag.y) / drag.scale;
         if (Math.abs(dx) + Math.abs(dy) > 1) moved = true;
         setVB([drag.vb[0] - dx, drag.vb[1] - dy, drag.vb[2], drag.vb[3]]); return;
       }
@@ -235,7 +259,9 @@
       if (mk && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); lastFocus = mk; hideTip(); openPanel(mk.getAttribute('data-c'), true); }
       else if (mk && e.key === 'Escape') { hideTip(); }
     });
-    svg.addEventListener('focusin', function (e) { var mk = e.target.closest('.pm-mk'); if (mk) { var r = mk.getBoundingClientRect(); showTip(mk.getAttribute('data-c'), r.left + r.width / 2, r.top); } });
+    // Keyboard users have the complete marker name and Enter/Space details.
+    // A large hover tooltip can otherwise obscure the focused mobile marker.
+    svg.addEventListener('focusin', hideTip);
     svg.addEventListener('focusout', hideTip);
     svg.addEventListener('wheel', function (e) {
       if (!(e.ctrlKey || e.metaKey)) return; // ordinary scrolling is never captured
@@ -275,7 +301,7 @@
     if (!dialog.open) return;
     dialog.close(); home.after(widget);
     var b = sec.querySelector('[data-zoom="full"]'); b.setAttribute('aria-pressed', 'false'); b.setAttribute('aria-label', 'Expand map');
-    if (restore && fullReturn) fullReturn.focus({preventScroll:true});
+    if (restore && fullReturn) focusVisible(fullReturn);
     requestAnimationFrame(function () { drawMarkers(visible()); });
   }
   dialog.querySelector('.pm-full-close').addEventListener('click', function () { closeFull(true); });
@@ -287,7 +313,13 @@
     if (!panel.hidden) { e.preventDefault(); closePanel(true); }
     else { hideTip(); if (panning) { panning = false; mapEl.classList.remove('is-panning'); sec.querySelector('[data-zoom=pan]').setAttribute('aria-pressed','false'); } }
   });
-  countryMenu.addEventListener('change', function () { if (this.value) { lastFocus = this; openPanel(this.value, true); } else closePanel(false); });
+  countryMenu.addEventListener('change', function () {
+    var country = this.value;
+    if (country) {
+      if (state.view === 'table') { state.view = 'map'; update(); }
+      lastFocus = this; openPanel(country, true);
+    } else closePanel(false);
+  });
   window.addEventListener('hashchange', function () { if (location.hash === '#map') { load(); requestAnimationFrame(function () { drawMarkers(visible()); }); } else if (dialog.open) closeFull(false); });
   if ('ResizeObserver' in window) new ResizeObserver(function () { if (svg && svg.getBoundingClientRect().width) { hideTip(); drawMarkers(visible()); } }).observe(mapEl);
   mapEl.addEventListener('keydown', function (e) {

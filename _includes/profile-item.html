@@ -126,13 +126,13 @@
   </ul>
   {%- endif %}
   {%- if it.details %}
-  <details class="pf-evidence pf-more">
+  <details open class="pf-evidence pf-more">
     <summary>Details</summary>
     <p class="pf-sig">{{ it.details }}</p>
   </details>
   {%- endif %}
   {%- if it.significance or it.evidence and it_open == false %}
-  <details class="pf-evidence">
+  <details open class="pf-evidence">
     <summary>Evidence &amp; significance</summary>
     {%- if it.significance %}<p class="pf-sig">{{ it.significance }}</p>{% endif %}
     {%- if it.evidence and it_open == false %}
