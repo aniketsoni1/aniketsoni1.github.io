@@ -249,10 +249,8 @@
 </script>
 
 {%- include analytics.html %}
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="{% include asset-url.html path="/assets/css/fonts.css" %}" rel="stylesheet">
 
 <style>
 /* ═══════════════════════════════════════════
@@ -1866,8 +1864,8 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
 /* ieee bento without the badge - remove the row flex and just show text */
 .bento-ieee .ieee-desc { font-size:0.78rem; color:var(--muted); line-height:1.6; }
 </style>
-<link rel="stylesheet" href="/assets/css/themes.css?v={{ site.time | date: '%s' }}">
-<link rel="stylesheet" href="{{ '/assets/css/home-print.css' | relative_url }}" media="print">
+<link rel="stylesheet" href="{% include asset-url.html path="/assets/css/themes.css" %}">
+<link rel="stylesheet" href="{% include asset-url.html path="/assets/css/home-print.css" %}" media="print">
 <style>.pub-table a.pub-title{display:block;color:var(--text);text-decoration:underline;text-underline-offset:.18em}</style>
 </head>
 <body class="home-page">
@@ -1907,8 +1905,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
   <div class="hero-left">
 
     <div class="hero-photo-wrap">
-      <img src="{{ '/assets/img/headshot_1.jpeg' | relative_url }}"
-           alt="Aniket Abhishek Soni" loading="eager">
+      {% include responsive-portrait.html name="headshot_1" context="hero" alt="Aniket Abhishek Soni" loading="eager" priority="high" %}
     </div>
 
     <h1 class="hero-name" itemprop="name">
@@ -1927,18 +1924,18 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
 
     <div class="hero-cta">
       <a href="https://www.linkedin.com/in/aniketsoni" target="_blank" rel="noopener noreferrer" class="btn-lime">
-        <img src="{{ '/assets/img/linkedin-icon.png' | relative_url }}" alt="" class="btn-icon" aria-hidden="true">LinkedIn
+        <img src="{% include asset-url.html path="/assets/img/optimized/linkedin-icon.png" %}" alt="" class="btn-icon" aria-hidden="true">LinkedIn
       </a>
       <a href="https://github.com/aniketsoni1" target="_blank" rel="noopener noreferrer" class="btn-outline">
         <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.72-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 2.9-.39c.98 0 1.97.13 2.9.39 2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.26 5.66.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .31.21.67.8.55A10.52 10.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>GitHub
       </a>
       {%- unless hp_hold contains "Google Scholar" %}
       <a href="https://scholar.google.com/citations?user=Rtn7hFAAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" class="btn-outline">
-        <img src="{{ '/assets/img/Google_Scholar_logo.png' | relative_url }}" alt="" class="btn-icon" aria-hidden="true">Scholar
+        <img src="{% include asset-url.html path="/assets/img/optimized/Google_Scholar_logo.png" %}" alt="" class="btn-icon" aria-hidden="true">Scholar
       </a>
       {%- endunless %}
       <a href="https://www.researchgate.net/profile/Aniket-Abhishek-Soni" target="_blank" rel="noopener noreferrer" class="btn-outline">
-        <img src="{{ '/assets/img/ResearchGate_logo.png' | relative_url }}" alt="" class="btn-icon" aria-hidden="true">ResearchGate
+        <img src="{% include asset-url.html path="/assets/img/optimized/ResearchGate_logo.png" %}" alt="" class="btn-icon" aria-hidden="true">ResearchGate
       </a>
     </div>
   </div>
@@ -2095,7 +2092,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
                 <div class="pwin-dot" style="background:#febc2e"></div>
                 <div class="pwin-dot" style="background:#28c840"></div>
               </div>
-              <img class="pwin-img" src="{{ '/assets/img/headshot_1.jpeg' | relative_url }}" alt="Aniket Abhishek Soni" loading="lazy">
+              {% include responsive-portrait.html name="headshot_1" context="gallery" class="pwin-img" alt="Aniket Abhishek Soni" loading="lazy" %}
             </div>
             <div class="photo-win">
               <div class="pwin-bar">
@@ -2103,7 +2100,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
                 <div class="pwin-dot" style="background:#febc2e"></div>
                 <div class="pwin-dot" style="background:#28c840"></div>
               </div>
-              <img class="pwin-img" src="{{ '/assets/img/headshot_2.jpg' | relative_url }}" alt="Aniket Abhishek Soni" loading="lazy">
+              {% include responsive-portrait.html name="headshot_2" context="gallery" class="pwin-img" alt="Aniket Abhishek Soni" loading="lazy" %}
             </div>
             <div class="photo-win">
               <div class="pwin-bar">
@@ -2111,7 +2108,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
                 <div class="pwin-dot" style="background:#febc2e"></div>
                 <div class="pwin-dot" style="background:#28c840"></div>
               </div>
-              <img class="pwin-img" src="{{ '/assets/img/headshot_3.jpg' | relative_url }}" alt="Aniket Abhishek Soni" loading="lazy">
+              {% include responsive-portrait.html name="headshot_3" context="gallery" class="pwin-img" alt="Aniket Abhishek Soni" loading="lazy" %}
             </div>
           </div>
         </div>
@@ -3002,21 +2999,21 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
       <div class="footer-tagline">Senior Data Engineer · Published Researcher · IEEE Senior Member</div>
       <div class="footer-profile-icons">
         <a href="https://www.linkedin.com/in/aniketsoni" target="_blank" rel="noopener noreferrer" class="footer-icon" aria-label="LinkedIn">
-          <img src="{{ '/assets/img/linkedin-icon.png' | relative_url }}" alt="LinkedIn" loading="lazy" decoding="async" width="16" height="16">
+          <img src="{% include asset-url.html path="/assets/img/optimized/linkedin-icon.png" %}" alt="LinkedIn" loading="lazy" decoding="async" width="16" height="16">
         </a>
         <a href="https://github.com/aniketsoni1" target="_blank" rel="noopener noreferrer" class="footer-icon" aria-label="GitHub">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" role="img" aria-label="GitHub"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.72-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 2.9-.39c.98 0 1.97.13 2.9.39 2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.26 5.66.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .31.21.67.8.55A10.52 10.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
         </a>
         {%- unless hp_hold contains "Google Scholar" %}
         <a href="https://scholar.google.com/citations?user=Rtn7hFAAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" class="footer-icon" aria-label="Google Scholar">
-          <img src="{{ '/assets/img/Google_Scholar_logo.png' | relative_url }}" alt="Google Scholar" loading="lazy" decoding="async" width="16" height="16">
+          <img src="{% include asset-url.html path="/assets/img/optimized/Google_Scholar_logo.png" %}" alt="Google Scholar" loading="lazy" decoding="async" width="16" height="16">
         </a>
         {%- endunless %}
         <a href="https://orcid.org/0009-0001-6312-2967" target="_blank" rel="noopener noreferrer" class="footer-icon" aria-label="ORCiD">
-          <img src="{{ '/assets/img/ORCID_iD.png' | relative_url }}" alt="ORCiD" loading="lazy" decoding="async" width="16" height="16">
+          <img src="{% include asset-url.html path="/assets/img/optimized/ORCID_iD.png" %}" alt="ORCiD" loading="lazy" decoding="async" width="16" height="16">
         </a>
         <a href="https://www.researchgate.net/profile/Aniket-Abhishek-Soni" target="_blank" rel="noopener noreferrer" class="footer-icon" aria-label="ResearchGate">
-          <img src="{{ '/assets/img/ResearchGate_logo.png' | relative_url }}" alt="ResearchGate" loading="lazy" decoding="async" width="16" height="16">
+          <img src="{% include asset-url.html path="/assets/img/optimized/ResearchGate_logo.png" %}" alt="ResearchGate" loading="lazy" decoding="async" width="16" height="16">
         </a>
         <a href="https://www.semanticscholar.org/author/Aniket-Abhishek-Soni/2352272973" target="_blank" rel="noopener noreferrer" class="footer-icon footer-icon-text" aria-label="Semantic Scholar">SS</a>
         <a href="https://medium.com/@aniketsoni1" target="_blank" rel="noopener noreferrer" class="footer-icon footer-icon-text" aria-label="Medium">M</a>
@@ -3346,9 +3343,9 @@ document.querySelectorAll('.pipe-item').forEach(item => {
 });
 </script>
 
-<script src="{{ '/assets/js/navigation.js' | relative_url }}" defer onerror="document.documentElement.classList.remove('nav-enhanced')"></script>
-<script src="{{ '/assets/js/photo-gallery.js' | relative_url }}" defer></script>
-<script src="/assets/js/theme.js?v={{ site.time | date: '%s' }}" defer></script>
-<script src="/assets/js/section-nav.js?v={{ site.time | date: '%s' }}" defer></script>
+<script src="{% include asset-url.html path="/assets/js/navigation.js" %}" defer onerror="document.documentElement.classList.remove('nav-enhanced')"></script>
+<script src="{% include asset-url.html path="/assets/js/photo-gallery.js" %}" defer></script>
+<script src="{% include asset-url.html path="/assets/js/theme.js" %}" defer></script>
+<script src="{% include asset-url.html path="/assets/js/section-nav.js" %}" defer></script>
 </body>
 </html>

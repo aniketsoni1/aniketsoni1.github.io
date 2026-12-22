@@ -18,7 +18,7 @@
   var index = 0, previousOverflow = '', timer = null;
   function show(i) {
     index = (i + photos.length) % photos.length;
-    image.src = photos[index].currentSrc || photos[index].src;
+    image.src = photos[index].getAttribute('data-full-src') || photos[index].currentSrc || photos[index].src;
     image.alt = photos[index].alt;
     caption.textContent = 'Photo ' + (index + 1) + ' of ' + photos.length;
   }

@@ -1,0 +1,1 @@
+{%- assign av_path = include.path -%}{{- av_path | relative_url -}}{%- if site.data.asset_versions[av_path] -%}?v={{ site.data.asset_versions[av_path] }}{%- endif -%}
