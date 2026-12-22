@@ -44,7 +44,7 @@
   // ── Menu ──
   var btn = document.getElementById('theme-toggle');
   if (!btn) return;
-  btn.setAttribute('aria-haspopup', 'true');
+  btn.setAttribute('aria-haspopup', 'dialog');
   btn.setAttribute('aria-expanded', 'false');
   btn.setAttribute('aria-label', 'Theme: mode and color');
   btn.setAttribute('title', 'Theme');
