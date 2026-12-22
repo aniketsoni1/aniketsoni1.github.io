@@ -32,9 +32,7 @@ person:
   location: "New York, NY, USA"
   employer: "Cognizant Technology Solutions"
   summary: >-
-    Senior Data Engineer with 7+ years designing enterprise-scale data
-    infrastructure, AI-powered analytics and cloud-native pipelines for
-    regulated industries. Co-author of a book on AI-enabled cloud operations,
+    Senior Data Engineer building enterprise data infrastructure, AI-powered analytics and cloud-native pipelines, with data engineering work at Cognizant since 2021. Co-author of a book on AI-enabled cloud operations,
     contributing author to a forthcoming Wiley-Scrivener volume and author of peer-reviewed
     conference papers, named inventor on a published US patent application,
     Senior Member of IEEE, an invited judge for
@@ -1115,91 +1113,184 @@ publications:
       - { name: "Aniket Abhishek Soni", me: true }
     evidence: [ { label: "arXiv:2503.21025", url: "https://arxiv.org/abs/2503.21025", type: preprint } ]
 
-# ── 07 · Leading & Critical Role ─────────────────────────────────────
-roles:
-  - title: "Senior Data Engineer"
-    org: "Cognizant Technology Solutions"
-    location: "New York, NY"
-    date: "Mar 2021 - present · promoted Nov 2024"
-    summary: "Designs and builds enterprise data platforms for healthcare, asset and wealth management, and business financial-services clients. Promoted effective November 1, 2024."
-    highlights:
-      - "Since April 2026, architecting a healthcare claims-integrity and anomaly-detection platform: an end-to-end ML scoring pipeline on Databricks Delta Live Tables and Unity Catalog, using a Bronze/Silver/Gold medallion design with schema-driven data contracts, streaming data-quality validation and automated quarantine."
-      - "Designed a three-signal scoring framework combining CatBoost (63 clinical features), K-Means provider clustering (15 behavioral features) and LSTM patient-history analysis (110 sequence features), backed by a 188-feature registry."
-      - "Built PHI-free observability with drift detection (PSI, KL-divergence), SHA-256 audit manifests and tokenization-based privacy controls, so every scored result is reproducible."
-      - "Made onboarding a new health plan a YAML-only change with zero code modifications, and established CI/CD across four environments with AWS CDK, Terraform and Databricks Asset Bundles."
-      - "Automated high-volume ETL in Databricks and Snowflake processing 10M+ records per day from claims, custodial, trading, portfolio and reference systems."
-      - "Built Slack and Databricks incident monitoring that cut pipeline-failure resolution time by 60%; governance and validation frameworks improved data accuracy by 30-35% and reduced reporting errors by 37%."
-      - "Led Eagle workflow exploration in asset and wealth management, reducing requirement ambiguity by 40%; GitLab-based CI/CD practices cut deployment issues by 20%."
-      - "Mentors junior analysts and engineers on SQL optimization, data modeling and pipeline design, cutting onboarding time by 30%."
-  - title: "Research Analyst & Data Scientist"
-    org: "Climate Change Xplorers"
-    location: "New York, NY"
-    date: "Sep 2020 - Mar 2021"
-    summary: "Built data pipelines and geospatial analyses for a global IoT weather-station siting study at a climate-science nonprofit, as a volunteer: ETL from public weather sources such as NOAA, MADIS and IBM Watson, and analysis to identify candidate locations for additional stations."
-
-# ── Homepage Experience (terminal timeline) ──────────────────────────
-# Rendered by _layouts/default.html. Wrap a metric in [[ ]] to highlight it.
-# Keep these consistent with `roles` / `career` above (same facts, shorter).
+# ── 07 · Professional Experience ────────────────────────────────────
+# Shared by the homepage and profile. Official designations and technical work
+# descriptions are separate; project rows do not add to organization counts.
 experience:
-  - id: cognizant
-    cmd: "load_role --id cognizant --since 2021"
-    period: "Mar 2021 - Present"
-    company: "Cognizant"
-    role: "Senior Data Engineer · New York, US · Full-time · Promoted Nov 2024"
-    industries: ["Healthcare", "Financial services"]
+- id: cognizant
+  cmd: load_role --id cognizant --since 2021
+  period: 2021 - present
+  company: Cognizant
+  role: Sr. Associate - Projects
+  role_label: Official designation
+  location: New York, US
+  engagement: Full-time
+  focus: Data engineering and ML pipelines
+  summary: Senior Data Engineer (functional role) building and supporting enterprise data platforms across financial
+    services, asset management and healthcare. The work spans data integration, pipeline design, data quality,
+    reporting, production support and technical mentoring.
+  progression:
+  - role: Associate - Projects (joined as Hadoop Developer)
+    period: 2021 - Oct 2024
+  - role: Sr. Associate - Projects
+    period: Nov 2024 - present
+  industries:
+  - Financial services
+  - Healthcare
+  bullets:
+  - Designs data pipelines and validation workflows with Databricks, Snowflake, Python and SQL.
+  - Works on enterprise data integration, financial reporting and reconciliation, and production support, using
+    Microsoft Fabric, Power BI, Databricks and Snowflake.
+  - Works on data integration, production monitoring and deployment automation across financial-services and
+    healthcare engagements.
+  - Mentors colleagues on SQL, data modeling and pipeline design.
+  tags:
+  - Databricks
+  - Snowflake
+  - Python
+  - PySpark
+  - SQL
+  - Unity Catalog
+  - CI/CD
+  projects:
+  - id: claims-integrity
+    title: Healthcare claims integrity and ML scoring
+    period: '2026'
+    summary: Data pipeline design and implementation for a healthcare scoring workflow.
     bullets:
-      - "Architecting a healthcare claims-integrity & anomaly-detection ML platform (since Apr 2026) on [[Databricks DLT + Unity Catalog]]"
-      - "Three-signal scoring - CatBoost, K-Means, LSTM - over a [[188-feature]] registry with PSI / KL-divergence drift detection"
-      - "Designed ETL pipelines processing [[10M+ records/day]] across financial services and healthcare"
-      - "Improved data accuracy by [[30%]], reduced reporting errors by [[37%]]"
-      - "Built Slack + Databricks alerting cutting incident resolution by [[60%]]"
-      - "Implemented governance frameworks, improving onboarding efficiency by [[30%]]"
-      - "Mentored junior engineers, reducing onboarding time by [[30%]]"
-    tags: ["Databricks", "Delta Live Tables", "Unity Catalog", "CatBoost", "Snowflake", "PySpark", "Python", "SQL", "MongoDB"]
-  - id: climate
-    cmd: "load_role --id climate --year 2020"
-    period: "Sep 2020 - Mar 2021"
-    company: "Climate Change Xplorers"
-    role: "Research Analyst & Data Scientist · New York, US · Volunteer"
-    industries: ["Climate research"]
+    - Developed medallion data pipelines with Databricks Delta Live Tables and Unity Catalog.
+    - Implemented schema-driven data contracts, data-quality validation and pipeline observability.
+    - Worked on versioned deployment workflows and auditable data outputs.
+    tags:
+    - Databricks DLT
+    - Unity Catalog
+    - Python
+    - Data quality
+  - id: asset-management
+    title: Asset and wealth management data integration
+    period: Late 2025 - Mar 2026
+    summary: Integration and workflow development across enterprise data stores.
     bullets:
-      - "Analyzed public weather data to identify candidate locations for additional IoT weather stations"
-      - "Built ETL pipelines ingesting data from NOAA, FSI, MADIS and IBM Watson"
-      - "Designed geospatial visualizations with Folium"
-    tags: ["Python", "NOAA/FSI", "Folium", "Geospatial", "Pandas"]
-  - id: converseon
-    cmd: "load_role --id converseon --year 2020"
-    period: "Jul 2020 - Sep 2020"
-    company: "Converseon.AI"
-    role: "Software Engineer Intern · New York, US"
-    industries: ["Marketing analytics"]
+    - Translated business requirements and data dependencies into integration workflows using SQL Server, Snowflake
+      and MongoDB.
+    - Worked on validation and CI/CD practices for data pipeline delivery.
+    tags:
+    - SQL Server
+    - Snowflake
+    - MongoDB
+    - CI/CD
+  - id: healthcare-analytics
+    title: Healthcare analytics and reporting
+    period: Sep - Nov 2025
+    summary: Data engineering and reporting support for healthcare analytics.
     bullets:
-      - "Resolved [[7+ JIRA tickets/week]] in a Python-Django computer vision platform"
-      - "Built ETL cron-jobs ingesting Twitter & YouTube API data into ElasticSearch"
-      - "Created FAQ documentation saving [[4 dev hours/week]]"
-    tags: ["Python", "Django", "PostgreSQL", "ElasticSearch"]
-  - id: sau
-    cmd: "load_edu --sau --msc --year 2018-2020"
-    period: "Nov 2018 - May 2020"
-    company: "Southern Arkansas Univ."
-    role: "Graduate & Teaching Assistant · Magnolia, AR"
-    industries: ["Higher education"]
+    - Developed Databricks processing workflows and Power BI reporting datasets.
+    - Supported user acceptance testing and stakeholder data validation.
+    tags:
+    - Databricks
+    - Power BI
+    - UAT
+  - id: financial-data
+    title: Financial-services data platforms
+    period: 2021 - Jul 2025
+    summary: ETL development and production support for financial data workflows.
     bullets:
-      - "Maintained Honors College web server and developed academic webpages"
-      - "Managed library database and hardware support at Magale Library"
-      - "Provided front-line IT support to faculty and students"
-    tags: ["Web Dev", "DB Admin", "IT Support"]
-  - id: alok
-    cmd: "load_role --id alok --year 2018"
-    period: "Jan 2018 - Jun 2018"
-    company: "Alok Enterprise"
-    role: "Computer Programmer & Data Analyst · Ahmedabad, India"
-    industries: ["Retail & distribution"]
-    bullets:
-      - "Developed .NET applications supporting day-to-day business operations"
-      - "Analyzed sales and inventory data in Excel to improve decision-making"
-      - "Automated reporting tasks, reducing manual workload"
-    tags: [".NET", "MySQL", "Excel", "HTML/CSS"]
+    - Developed SQL and PySpark workflows in Databricks and Snowflake for financial data processing.
+    - Implemented reconciliation, error handling and operational monitoring, including incident alerts and
+      follow-up.
+    - Documented workflows and mentored colleagues on SQL, data modeling and pipeline design.
+    tags:
+    - Databricks
+    - Snowflake
+    - PySpark
+    - SQL
+    - Production support
+- id: climate
+  cmd: load_role --id climate --year 2020
+  period: 2020 - 2021
+  company: Climate Change Xplorers
+  role: Research Assistant and Data Scientist
+  location: New York, US
+  engagement: Volunteer
+  focus: Geospatial data engineering for climate research
+  summary: Contributed data pipelines and geospatial analysis to a weather-station siting study at a climate-science
+    nonprofit.
+  industries:
+  - Climate research
+  bullets:
+  - Built ETL workflows using public weather and satellite data, including NOAA, MADIS and IBM Watson sources.
+  - Used spatial analysis and visualization to identify candidate locations for additional weather stations.
+  tags:
+  - Python
+  - Geospatial analysis
+  - ETL
+  - Weather data
+- id: converseon
+  cmd: load_role --id converseon --year 2020
+  period: Jul 8 - Sep 11, 2020
+  company: Converseon
+  role: Junior Software Developer
+  location: New York, US
+  engagement: Part-time
+  focus: Python, SQL and data pipeline development
+  summary: Worked on software and data workflows supporting business intelligence applications.
+  industries:
+  - Software
+  - Analytics
+  bullets:
+  - Developed Python data pipeline processes and quality-assurance unit tests.
+  - Used Python and SQL for automated testing, relational schema maintenance and BI application support.
+  - Worked with Snowflake database administration and reporting requirements.
+  tags:
+  - Python
+  - SQL
+  - Snowflake
+  - Automated testing
+- id: sau
+  cmd: load_role --id sau --years 2018-2020
+  period: 2018 - 2020
+  company: Southern Arkansas University
+  role: Student and graduate assistantships
+  location: Magnolia, Arkansas
+  engagement: Part-time appointments
+  focus: Academic data analysis and university systems
+  summary: Held separate university appointments alongside graduate study, with work in academic data analysis
+    and Honors College web and administrative systems.
+  progression:
+  - role: Student Worker, College of Science and Engineering
+    period: Nov 2018 - May 2019
+  - role: Graduate Assistant
+    period: Fall 2019
+  - role: Graduate Assistant, Honors College
+    period: Spring 2020
+  industries:
+  - Higher education
+  bullets:
+  - Generated, visualized and analyzed academic data for the College of Science and Engineering.
+  - Maintained Honors College web pages and supported administrative and recruiting records during the Spring
+    2020 appointment.
+  tags:
+  - Data analysis
+  - Visualization
+  - Web systems
+- id: alok
+  cmd: load_role --id alok --year 2018
+  period: '2018'
+  company: Alok Enterprise
+  role: Software development and data reporting
+  location: Ahmedabad, India
+  focus: Business applications and reporting
+  summary: Early software development and business reporting experience.
+  industries:
+  - Business software
+  bullets:
+  - Developed and maintained applications and internal web pages using .NET, HTML and CSS.
+  - Prepared business reports in Excel and supported routine reporting, testing and documentation.
+  tags:
+  - .NET
+  - HTML/CSS
+  - Excel
+  - Reporting
 
 # ── Speaking (shown in section 06, Interviews, Articles & Speaking) ──
 # Talks the records show Aniket gave. A conference paper is not listed here unless
@@ -1365,14 +1456,14 @@ certifications:
 career:
   - { title: "Intern - cybersecurity and networking", org: "Bharat Sanchar Nigam Limited (BSNL), Ahmedabad", date: "Oct - Dec 2013", year: 2013 }
   - { title: "B.E. in Computer Engineering", org: "Gujarat Technological University", date: "2016", year: 2016 }
-  - { title: "Computer Programmer & Data Analyst", org: "Alok Enterprise, Ahmedabad", date: "Jan - Jun 2018", year: 2018 }
-  - { title: "Graduate & Teaching Assistant", org: "Southern Arkansas University", date: "Nov 2018 - May 2020", year: 2018 }
+  - { title: "Software development and data reporting", org: "Alok Enterprise, Ahmedabad", date: "2018", year: 2018 }
+  - { title: "Student and graduate assistantships", org: "Southern Arkansas University", date: "2018 - 2020", year: 2018 }
   - { title: "M.S. in Computer Science conferred", org: "Southern Arkansas University", date: "May 8, 2020", year: 2020 }
-  - { title: "Software Engineer Intern", org: "Converseon.AI, New York", date: "Jul - Sep 2020", year: 2020 }
-  - { title: "Research Analyst & Data Scientist (volunteer)", org: "Climate Change Xplorers", date: "Sep 2020 - Mar 2021", year: 2020 }
-  - { title: "Joined Cognizant Technology Solutions", org: "New York - enterprise data platforms for regulated financial services", date: "Mar 2021", year: 2021 }
-  - { title: "Promoted to Senior Associate - Projects (serving as Senior Data Engineer)", org: "Cognizant Technology Solutions", date: "Nov 1, 2024", year: 2024 }
-  - { title: "Architect, healthcare claims-integrity ML platform", org: "Cognizant Technology Solutions", date: "Apr 2026", year: 2026 }
+  - { title: "Junior Software Developer (part-time)", org: "Converseon.AI, New York", date: "Jul - Sep 2020", year: 2020 }
+  - { title: "Research Assistant & Data Scientist (volunteer)", org: "Climate Change Xplorers", date: "2020 - 2021", year: 2020 }
+  - { title: "Joined Cognizant Technology Solutions", org: "New York - enterprise data platforms for regulated financial services", date: "2021", year: 2021 }
+  - { title: "Promoted to Sr. Associate - Projects", org: "Cognizant Technology Solutions", date: "Nov 1, 2024", year: 2024 }
+  - { title: "Healthcare claims-integrity ML scoring engagement", org: "Cognizant Technology Solutions", date: "2026", year: 2026 }
 
 # One-line summary per year, shown at the top of each year on the timeline.
 # [peer_reviews] is filled in at build time with that year's completed peer
@@ -1389,6 +1480,6 @@ acclaim_years:
 # [peer_reviews] is filled in at build time with the total completed peer reviews.
 career_phases:
   - { span: "2013 - 2018", label: "Foundations", summary: "Telecom internship, engineering degree and early software and data roles in India." }
-  - { span: "2018 - 2021", label: "Graduate research", summary: "M.S. in Computer Science, university service, and applied climate and NLP analytics in New York." }
-  - { span: "2021 - 2024", label: "Enterprise builder", summary: "Enterprise data platforms for regulated financial services at 10M+ records per day; the AFCEA 40 Under Forty Award and first judging roles." }
-  - { span: "2025 - 2026", label: "Field-wide recognition", summary: "IEEE Senior Member, book and conference papers, patent filing, international judging, [peer_reviews] peer reviews and program committees, written interviews and contributed articles." }
+  - { span: "2018 - 2021", label: "Graduate study and research", summary: "M.S. in Computer Science, university service, and applied climate and NLP analytics in New York." }
+  - { span: "2021 - 2024", label: "Enterprise builder", summary: "Enterprise data engineering, production support and technical mentoring; the AFCEA 40 Under Forty Award and first judging roles." }
+  - { span: "2025 - 2026", label: "Research and service", summary: "IEEE Senior Member, book and conference papers, patent filing, international judging, [peer_reviews] peer reviews and program committees, written interviews and contributed articles." }

@@ -27,7 +27,7 @@
 <!-- ═══ OPEN GRAPH ═══ -->
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Aniket Abhishek Soni - Senior Data Engineer | IEEE Senior Member | Researcher">
-<meta property="og:description" content="Senior Data Engineer with 7+ years building enterprise-scale data pipelines and AI-powered analytics at Cognizant. Peer-reviewed researcher, co-author of a book on AI-enabled cloud operations, judge for technology awards and startup competitions, and conference peer reviewer.">
+<meta property="og:description" content="Senior Data Engineer focused on enterprise data pipelines and AI-powered analytics. Data engineering at Cognizant since 2021. Peer-reviewed researcher, co-author of a book on AI-enabled cloud operations, judge for technology awards and startup competitions, and conference peer reviewer.">
 <meta property="og:url" content="https://aniketsoni.com">
 <meta property="og:site_name" content="Aniket Abhishek Soni">
 <meta property="og:image" content="https://aniketsoni.com/assets/img/headshot_1.jpeg">
@@ -41,7 +41,7 @@
 <!-- ═══ TWITTER CARD ═══ -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Aniket Abhishek Soni - Senior Data Engineer | Published Researcher | IEEE Senior Member">
-<meta name="twitter:description" content="Senior Data Engineer with 7+ years building enterprise-scale data pipelines and AI-powered analytics. Peer-reviewed researcher, book co-author, and judge for the MIT $100K, SIIA Neal Awards, I-COM and Anthem Awards.">
+<meta name="twitter:description" content="Senior Data Engineer focused on enterprise data pipelines and AI-powered analytics. Peer-reviewed researcher, book co-author, and judge for the MIT $100K, SIIA Neal Awards, I-COM and Anthem Awards.">
 <meta name="twitter:image" content="https://aniketsoni.com/assets/img/headshot_1.jpeg">
 
 {%- comment -%} Phase 5: research citation figures appear only once a verified, dated figure is in
@@ -62,7 +62,7 @@
       "additionalName": "Abhishek",
       "familyName": "Soni",
       "jobTitle": "Senior Data Engineer",
-      "description": "Senior Data Engineer with 7+ years of experience designing enterprise-scale ETL pipelines, AI-powered analytics systems, and cloud-native data infrastructure at Cognizant Technology Solutions. Co-author of a book on AI-enabled cloud operations and author of peer-reviewed conference papers in AI, data engineering and distributed systems{% if hp_gs_ok %}, with {{ hp_gs.citations }} citations on Google Scholar{% endif %}. Judge for the MIT $100K, SIIA Neal Awards, I-COM Data Creativity Awards and Anthem Awards; peer reviewer for IEEE-affiliated and other international conferences; and recipient of the AFCEA 40 Under Forty Award (2024). Senior Member of IEEE (SMIEEE). Has mentored students and early-career professionals.",
+      "description": "Senior Data Engineer designing enterprise data pipelines, AI-powered analytics systems and cloud infrastructure. Data engineering at Cognizant Technology Solutions since 2021. Co-author of a book on AI-enabled cloud operations and author of peer-reviewed conference papers in AI, data engineering and distributed systems{% if hp_gs_ok %}, with {{ hp_gs.citations }} citations on Google Scholar{% endif %}. Judge for the MIT $100K, SIIA Neal Awards, I-COM Data Creativity Awards and Anthem Awards; peer reviewer for IEEE-affiliated and other international conferences; and recipient of the AFCEA 40 Under Forty Award (2024). Senior Member of IEEE (SMIEEE). Has mentored students and early-career professionals.",
       "url": "https://aniketsoni.com",
       "image": {
         "@type": "ImageObject",
@@ -555,6 +555,7 @@ nav.scrolled{
 .bento-cert{display:flex;flex-direction:column;justify-content:space-between}
 .cert-logo{font-size:1.6rem;margin-bottom:0.5rem}
 .cert-name{font-size:0.75rem;color:var(--text);font-weight:500;line-height:1.3}
+.cert-validity{font-size:.62rem;color:var(--muted);line-height:1.5;margin-top:.25rem}
 .cert-org{font-family:'JetBrains Mono',monospace;font-size:0.58rem;color:var(--muted);margin-top:0.3rem}
 
 .bento-ieee{
@@ -1872,6 +1873,8 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
 {%- include peer-review-metrics.html -%}
 {%- comment -%} Judging figures (jm_*) computed from site.data.profile.judging, same source as /profile/. {%- endcomment -%}
 {%- include judging-metrics.html -%}
+{%- assign hp_ace = site.data.profile.certifications | where: "title", "Associate Cloud Engineer" | first -%}
+{%- assign hp_dba = site.data.profile.certifications | where: "title", "Databricks Certified Data Engineer Associate" | first -%}
 
 <!-- ── CURSOR (desktop only, hidden on touch via CSS) ── -->
 <div id="cursor" aria-hidden="true"></div>
@@ -1917,7 +1920,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
     </p>
 
     <p class="hero-bio">
-      Senior Data Engineer with 7+ years building enterprise-scale ETL pipelines, AI-driven analytics platforms, and cloud-native infrastructure at Cognizant. Researcher with peer-reviewed conference papers in AI and data engineering - and co-author of a book on AI-enabled cloud operations. Beyond engineering, Aniket has judged technology awards and startup competitions, reviewed research papers for international conferences, spoken at DevFest Bronx, mentored students and early-career professionals, and contributed volunteer geospatial analysis to climate research.
+      Senior Data Engineer building enterprise data pipelines, AI analytics and cloud infrastructure. Data engineering at Cognizant since 2021. Researcher with peer-reviewed conference papers in AI and data engineering - and co-author of a book on AI-enabled cloud operations. Beyond engineering, Aniket has judged technology awards and startup competitions, reviewed research papers for international conferences, spoken at DevFest Bronx, mentored students and early-career professionals, and contributed volunteer geospatial analysis to climate research.
     </p>
 
     <div class="hero-cta">
@@ -1943,7 +1946,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
     <div class="bento bento-status">
       <div class="status-row">
         <div class="status-dot" aria-hidden="true"></div>
-        <span class="status-text">Current Role</span>
+        <span class="status-text">Functional role</span>
         <span class="status-val">Sr. Data Engineer @ Cognizant</span>
       </div>
       {%- comment -%} Conference papers by status, from site.data.profile.publications (also used by
@@ -1967,26 +1970,26 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
 
     <!-- Stats -->
     <div class="bento">
-      <div class="bento-label">Years Experience</div>
-      <div class="bento-big" data-counter="7">7+</div>
-      <div class="bento-sub">in data engineering & cloud</div>
+      <div class="bento-label">At Cognizant since</div>
+      <div class="bento-big">2021</div>
+      <div class="bento-sub">data engineering and cloud platforms</div>
     </div>
     <div class="bento">
-      <div class="bento-label">Records / Day</div>
-      <div class="bento-big" style="font-size:2.2rem;color:var(--blue)">10M+</div>
-      <div class="bento-sub">processed at enterprise scale</div>
+      <div class="bento-label">Engineering focus</div>
+      <div class="bento-big" style="font-size:2.2rem;color:var(--blue)">Data + AI</div>
+      <div class="bento-sub">pipelines, quality and observability</div>
     </div>
 
     <!-- Certs -->
     <div class="bento bento-cert">
       <div class="cert-logo" aria-hidden="true">☁️</div>
       <div class="cert-name">Associate Cloud Engineer</div>
-      <div class="cert-org">Google Cloud Certified</div>
+      <div class="cert-org">Google Cloud</div><div class="cert-validity">{{ hp_ace.date }}</div>
     </div>
     <div class="bento bento-cert">
       <div class="cert-logo" aria-hidden="true">🔷</div>
       <div class="cert-name">Data Engineer Associate</div>
-      <div class="cert-org">Databricks Certified</div>
+      <div class="cert-org">Databricks</div><div class="cert-validity">{{ hp_dba.date }}</div>
     </div>
 
     <!-- IEEE bento - brief, full list in Recognition section -->
@@ -2054,9 +2057,9 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
 </div>
 
 <!-- ════════════════════ IMPACT STRIP ════════════════════ -->
-<div class="impact-strip" aria-label="Key impact metrics">
-  <div class="impact-stat"><span class="impact-num" data-counter="7">7+</span><span class="impact-label">Years Experience</span></div>
-  <div class="impact-stat"><span class="impact-num">10M+</span><span class="impact-label">Records / Day</span></div>
+<div class="impact-strip" aria-label="Profile facts">
+  <div class="impact-stat"><span class="impact-num">2021</span><span class="impact-label">Joined Cognizant</span></div>
+  <div class="impact-stat"><span class="impact-num">Data + AI</span><span class="impact-label">Engineering focus</span></div>
   <div class="impact-stat"><span class="impact-num">{{ hp_conf_pub.size }}</span><span class="impact-label">Peer-reviewed Papers</span></div>
   {%- if hp_gs_ok %}
   <div class="impact-stat"><span class="impact-num">{{ hp_gs.citations }}</span><span class="impact-label">Citations (Scholar)</span></div>
@@ -2072,7 +2075,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
     <h2 class="sec-title">About</h2>
     <div class="about-grid reveal">
       <div class="about-text">
-        <p>Aniket Abhishek Soni is a <strong>Senior Data Engineer</strong> based in New York with over seven years of experience designing enterprise-scale data infrastructure, AI-powered analytics systems, and cloud-native pipelines. At Cognizant Technology Solutions, he has architected solutions processing over 10 million records per day across regulated industries - building the kind of reliable, auditable, and high-performance data foundations that make AI strategies viable in the real world.</p>
+        <p>Aniket Abhishek Soni is a <strong>Senior Data Engineer</strong> based in New York. His data engineering work at Cognizant Technology Solutions since 2021 spans financial services, asset management and healthcare. He designs data pipelines, validation workflows and production monitoring with Databricks, Snowflake, Python and SQL, and mentors colleagues on data modeling and pipeline design.</p>
         <p>Beyond his engineering role, Aniket is an active <strong>researcher and published author</strong>. His work includes {{ hp_conf_pub.size }} published peer-reviewed conference paper{% if hp_conf_pub.size != 1 %}s{% endif %} across AI, data engineering, distributed systems and cybersecurity, {% if hp_conf_pres.size > 0 %}{{ hp_conf_pres.size }} further conference paper{% if hp_conf_pres.size != 1 %}s{% endif %} presented with proceedings not yet published, {% endif %}a co-authored book with Technical Press, a forthcoming book chapter with Wiley-Scrivener, and a published US patent application.{% if hp_gs_ok %} His research has been cited {{ hp_gs.citations }} times on Google Scholar (as of {{ hp_gs.as_of | date: "%B %Y" }}).{% endif %} His publications are listed on ORCID and ResearchGate.</p>
         <p>Aniket has also worked on <strong>climate technology</strong>: as a volunteer research analyst at Climate Change Xplorers (2020 - 2021), he analyzed public weather data with geospatial methods to identify candidate locations for additional IoT weather stations.</p>
         {% assign pr_nw = "zero,one,two,three,four,five,six,seven,eight,nine" | split: "," %}<p>Aniket serves the technology community as a <strong>judge, peer reviewer, speaker and mentor</strong>. He has completed {{ jm_award }} competition and award judging engagements for {% if jm_award_orgs_n < 10 %}{{ pr_nw[jm_award_orgs_n] }}{% else %}{{ jm_award_orgs_n }}{% endif %} organizations, judging {{ jm_award_short | array_to_sentence_string }}. He has also served on {% if jm_cred < 10 %}{{ pr_nw[jm_cred] }}{% else %}{{ jm_cred }}{% endif %} IEEE Senior Member application review panel{% if jm_cred != 1 %}s{% endif %} and has completed {{ pr_total }} peer reviews, including {{ pr_conf }} conference paper reviews across {{ pr_editions_n }} conference editions and {% if pr_open < 10 %}{{ pr_nw[pr_open] }}{% else %}{{ pr_open }}{% endif %} open preprint reviews through PREreview. He has mentored students and early-career professionals through Freedom Employability Academy (India), ENGin (Ukraine), Southern Arkansas University's Career AIM program and TopMate.</p>
@@ -2182,7 +2185,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
           <div class="pipe-header"><span class="pipe-header-icon" aria-hidden="true">☁️</span>Cloud</div>
           <div class="pipe-items" role="list">
             <div class="pipe-item" role="listitem"><span class="pipe-dot" aria-hidden="true"></span>AWS (S3, Glue, EC2)</div>
-            <div class="pipe-item" role="listitem"><span class="pipe-dot" aria-hidden="true"></span>GCP (ACE Certified)</div>
+            <div class="pipe-item" role="listitem"><span class="pipe-dot" aria-hidden="true"></span>GCP</div>
             <div class="pipe-item" role="listitem"><span class="pipe-dot" aria-hidden="true"></span>Azure / OneLake</div>
             <div class="pipe-item" role="listitem"><span class="pipe-dot" aria-hidden="true"></span>Docker</div>
             <div class="pipe-item" role="listitem"><span class="pipe-dot" aria-hidden="true"></span>Kubernetes</div>
@@ -2250,7 +2253,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
       <div class="exp-stage" data-cmd="{{ e.cmd }}" data-i="{{ forloop.index0 }}">
         <div class="s-period">{{ e.period }}</div>
         <div class="s-co">{{ e.company }}</div>
-        <div class="s-role">{{ e.role }}</div>
+        <div class="s-role">{% if e.role_label %}{{ e.role_label }}: {% endif %}{{ e.role }}{% if e.engagement %} · {{ e.engagement }}{% endif %}</div>
         <div class="s-bullets">
           {%- for b in e.bullets %}
           <div class="s-bullet">{{ b | replace: "[[", '<span class="s-metric">' | replace: "]]", "</span>" }}</div>
@@ -2928,11 +2931,11 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
     </div>
 
     <!-- Certifications sub-section -->
-    <div class="sec-eyebrow" style="margin-top:3rem;margin-bottom:1rem">Certifications</div>
-    <div class="memb-wrap" aria-label="Professional certifications">
-      <span class="memb-chip" style="border-color:var(--border2);color:var(--green)">Google Cloud Certified - Associate Cloud Engineer</span>
-      <span class="memb-chip" style="border-color:var(--border2);color:var(--green)">Google Cloud Digital Leader</span>
-      <span class="memb-chip" style="border-color:var(--border2);color:var(--green)">Databricks Certified Data Engineer Associate</span>
+    <div class="sec-eyebrow" style="margin-top:3rem;margin-bottom:1rem">Certification and training history</div>
+    <div class="memb-wrap" aria-label="Certification and training history">
+      {%- for cert in site.data.profile.certifications %}
+      <span class="memb-chip" style="border-color:var(--border2);color:var(--green)">{{ cert.org }} - {{ cert.title }} · {{ cert.date }}</span>
+      {%- endfor %}
     </div>
   </div>
 </section>
@@ -3323,26 +3326,6 @@ if (!isTouch && !reducedMotion.matches) {
 // ── NAV SCROLL EFFECT ──
 const nav = document.getElementById('nav');
 window.addEventListener('scroll', () => nav.classList.toggle('scrolled', window.scrollY > 60), {passive:true});
-
-// ── COUNTER ANIMATION (Expo Out) ──
-function animCounter(el) {
-  const target = parseInt(el.dataset.counter);
-  if (reducedMotion.matches) { el.textContent = target + '+'; return; }
-  const duration = 1800;
-  const start = performance.now();
-  el.textContent = '0';
-  function frame(now) {
-    const progress = Math.min((now - start) / duration, 1);
-    const eased = 1 - Math.pow(2, -10 * progress);
-    el.textContent = Math.round(eased * target) + (progress >= 1 ? '+' : '');
-    if (progress < 1) requestAnimationFrame(frame);
-  }
-  requestAnimationFrame(frame);
-}
-const counterObs = new IntersectionObserver(entries => {
-  entries.forEach(e => { if(e.isIntersecting){ animCounter(e.target); counterObs.unobserve(e.target); }});
-}, {threshold:0.5});
-document.querySelectorAll('[data-counter]').forEach(el => counterObs.observe(el));
 
 // ── SCROLL REVEAL ──
 const revObs = new IntersectionObserver(entries => {
