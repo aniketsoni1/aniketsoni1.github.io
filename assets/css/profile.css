@@ -777,7 +777,7 @@ body:not(.pf-searching) .pr-table tr.is-out { display: none; }
   padding: .16rem .45rem; border: 1px solid var(--border); border-radius: 3px; color: var(--text); }
 .pf-status--completed { color: var(--lime); border-color: var(--lime-line); background: var(--lime-low); }
 .pf-status--active { border-style: dashed; }
-.pf-status--upcoming, .pf-status--accepted { border-style: dotted; }
+.pf-status--upcoming, .pf-status--accepted, .pf-status--pending { border-style: dotted; }
 .pf-status--tag { color: var(--muted); white-space: normal; text-align: right; }
 /* Section 06 (Phase 6B): secondary text at WCAG AA contrast in both themes (as in .jg-wrap). */
 #media { --muted: #8d8d8d; }

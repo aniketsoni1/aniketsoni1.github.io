@@ -150,7 +150,7 @@ awards:
 #             committee  program committee service (listed, never counted)
 #    org_id   one id per organization (a body running several programs shares one)
 #    short    name used in the homepage sentence
-#    rows     status: completed | active | upcoming | accepted
+#    rows     status: completed | active | upcoming | accepted | pending (period ended, completion not yet recorded; not counted)
 #             year:   year the work was completed (accepted, for committees)
 #             evals:  documented evaluation count, only where documented
 #             label:  optional display label for the status
@@ -222,7 +222,7 @@ judging:
     summary: "Judging for two programs run by IADAS: the Anthem Awards for purpose-driven and social-impact work, and the Webby Awards for excellence on the internet."
     rows:
       - { name: "6th Annual Anthem Awards", meta: "2026 · scored entries; the jury's scores determined the finalists", year: 2026, status: completed }
-      - { name: "31st Annual Webby Awards", meta: "judging Nov 30 - Dec 20, 2026", year: 2026, status: active, label: "In progress" }
+      - { name: "31st Annual Webby Awards", meta: "judging period Nov 30 - Dec 20, 2026", year: 2026, status: pending, label: "Completion not yet recorded" }
 
   - id: j-icom
     org_id: icom
@@ -673,6 +673,7 @@ media:
     facts:
       - { k: "Topic", v: "A production-like local lakehouse in Docker (Spark, Delta Lake, object storage, a catalog and orchestration) for testing pipelines in CI." }
       - { k: "Earlier version", v: "Adapted from the author's own post, first published on DEV and Medium (Jun 10, 2026)." }
+      - { k: "Homepage", v: "Featured on DZone's homepage, August 26, 2026." }
     evidence: [ { label: "Read on DZone", url: "https://dzone.com/articles/containerize-development-with-docker" } ]
   - title: "Medium"
     org: "Medium"
