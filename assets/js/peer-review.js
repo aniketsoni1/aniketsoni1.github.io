@@ -144,7 +144,9 @@
 
   // Deep link to a conference (#pr-punecon) that is outside the current view.
   function reveal() {
-    var id = decodeURIComponent(location.hash.slice(1));
+    var id;
+    try { id = decodeURIComponent(location.hash.slice(1)); }
+    catch (e) { return; }
     var el = id && document.getElementById(id);
     if (!el || !tbody.contains(el)) return;
     if (el.classList.contains('is-out')) {

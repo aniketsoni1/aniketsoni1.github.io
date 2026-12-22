@@ -189,7 +189,7 @@
       if (f) f.focus({ preventScroll: true });
     }
     if (c && window.matchMedia('(max-width: 900px)').matches) {
-      panel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      panel.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'nearest' });
     }
   }
   function setFilter(k) {

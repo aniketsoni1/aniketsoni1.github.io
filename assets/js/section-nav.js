@@ -35,10 +35,11 @@
     top.id = 'back-to-top';
     top.type = 'button';
     top.innerHTML = ICON.top;
-    top.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+    top.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); });
     window.addEventListener('scroll', function () { top.classList.toggle('visible', window.scrollY > 400); }, { passive: true });
   }
   top.setAttribute('aria-label', 'Back to top');
+  top.hidden = false;
   top.setAttribute('data-label', 'Back to top');
   top.removeAttribute('title');
   function mk(kind) {
@@ -59,7 +60,7 @@
   [prev, next].forEach(function (b) { b.addEventListener('click', function () { if (b._go) b._go(); }); });
 
   function clean(t) { return (t || '').replace(/\s+/g, ' ').trim(); }
-  function scrollTo(el) { el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+  function scrollTo(el) { el.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' }); }
   // index of the section whose top has passed ~35% of the viewport
   function currentIndex(list) {
     var line = window.innerHeight * 0.35, idx = 0;
