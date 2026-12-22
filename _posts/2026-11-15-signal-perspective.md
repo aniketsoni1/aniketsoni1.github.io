@@ -7,6 +7,7 @@ categories: [Perspective, AI, Data Engineering]
 tags: [AI, Ai Model Companies, AI Agents, Cloud, Open Source Foundations, Perspective]
 description: "Signal Perspective, week of November 9–15, 2026: what this week's AI signals mean for data and AI engineering teams."
 edition: perspective
+disclosure_clarified: 2026-12-22
 ---
 
 This week, AI was impossible to ignore. The validated stories reflect a clear acceleration in its practical application and foundational infrastructure, particularly within the cloud native and open source ecosystems. From legal firms rethinking operations to major tech companies scaling AI deployments, the shift is evident.
@@ -14,7 +15,7 @@ This week, AI was impossible to ignore. The validated stories reflect a clear ac
 
 ## The Week in Numbers
 
-Over the week of **November 9–15, 2026**, 7 daily briefs put **68 source-reviewed stories** from 15 distinct sources through validation. The themes that surfaced most often:
+Over the week of **November 9–15, 2026**, 7 daily briefs put **68 stories** from 15 distinct sources through automated validation. The themes that surfaced most often:
 
 - **AI** - 23 validated signals
 - **Ai Model Companies** - 22 validated signals
@@ -50,4 +51,4 @@ The stories this column is grounded in - each link re-validated at publish time:
 
 ---
 
-<span class="signal-disclaimer">This weekly perspective is AI-assisted and grounded exclusively in the week's source-reviewed Daily Tech Signal briefs.</span>
+<span class="signal-disclaimer">This weekly perspective is AI-assisted and grounded exclusively in the week's automatically validated Daily Tech Signal briefs.</span>

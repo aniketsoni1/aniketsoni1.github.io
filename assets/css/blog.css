@@ -281,6 +281,7 @@ nav#nav.scrolled {
 }
 .disclaimer-label { font-family:'JetBrains Mono',monospace; font-size:0.58rem; letter-spacing:0.14em; text-transform:uppercase; color:var(--lime); flex-shrink:0; padding-top:0.15rem; }
 .post-disclaimer p { font-size:0.8rem; color:var(--muted); margin:0; }
+.post-disclaimer p.disclosure-clarified { margin-top:0.5rem; }
 
 /* Post nav */
 .post-nav { margin-top:3rem; padding-top:1.6rem; border-top:1px solid var(--border); }

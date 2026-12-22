@@ -7,6 +7,7 @@ categories: [Perspective, AI, Data Engineering]
 tags: [AI, Ai Model Companies, AI Agents, AI Models, GPUs, Perspective]
 description: "Signal Perspective, week of November 30 – December 6, 2026: what this week's AI signals mean for data and AI engineering teams."
 edition: perspective
+disclosure_clarified: 2026-12-22
 ---
 
 This week, the dominant theme of our industry is undeniably AI, driven by announcements and operational realities that made it impossible to ignore. From public-sector software distribution to critical infrastructure cost overruns, the week's events forced us to look past the marketing narratives and confront the realities of deployment. As engineers and architects, we must examine these friction points-ranging from state-level enterprise licensing to delayed GPU-compute billing alerts-with absolute technical realism.
@@ -14,7 +15,7 @@ This week, the dominant theme of our industry is undeniably AI, driven by announ
 
 ## The Week in Numbers
 
-Over the week of **November 30 – December 6, 2026**, 6 daily briefs put **66 source-reviewed stories** from 19 distinct sources through validation. The themes that surfaced most often:
+Over the week of **November 30 – December 6, 2026**, 6 daily briefs put **66 stories** from 19 distinct sources through automated validation. The themes that surfaced most often:
 
 - **AI** - 24 validated signals
 - **Ai Model Companies** - 18 validated signals
@@ -48,4 +49,4 @@ The stories this column is grounded in - each link re-validated at publish time:
 
 ---
 
-<span class="signal-disclaimer">This weekly perspective is AI-assisted and grounded exclusively in the week's source-reviewed Daily Tech Signal briefs.</span>
+<span class="signal-disclaimer">This weekly perspective is AI-assisted and grounded exclusively in the week's automatically validated Daily Tech Signal briefs.</span>

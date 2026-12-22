@@ -7,6 +7,7 @@ categories: [Perspective, AI, Data Engineering]
 tags: [AI, Ai Model Companies, AI Models, Cloud Providers, AI Agents, Perspective]
 description: "Signal Perspective, week of October 19–25, 2026: what this week's AI signals mean for data and AI engineering teams."
 edition: perspective
+disclosure_clarified: 2026-12-22
 ---
 
 This week, AI was impossible to ignore. From the core infrastructure powering AI workloads to the agents leveraging these models, the impact of AI permeated every layer of the stack. We saw concrete examples of how AI is not just a theoretical construct, but a tangible force reshaping our operational realities.
@@ -14,7 +15,7 @@ This week, AI was impossible to ignore. From the core infrastructure powering AI
 
 ## The Week in Numbers
 
-Over the week of **October 19–25, 2026**, 7 daily briefs put **76 source-reviewed stories** from 20 distinct sources through validation. The themes that surfaced most often:
+Over the week of **October 19–25, 2026**, 7 daily briefs put **76 stories** from 20 distinct sources through automated validation. The themes that surfaced most often:
 
 - **AI** - 21 validated signals
 - **Ai Model Companies** - 20 validated signals
@@ -54,4 +55,4 @@ The stories this column is grounded in - each link re-validated at publish time:
 
 ---
 
-<span class="signal-disclaimer">This weekly perspective is AI-assisted and grounded exclusively in the week's source-reviewed Daily Tech Signal briefs.</span>
+<span class="signal-disclaimer">This weekly perspective is AI-assisted and grounded exclusively in the week's automatically validated Daily Tech Signal briefs.</span>
