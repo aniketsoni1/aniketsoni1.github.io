@@ -76,7 +76,7 @@
 /* ── Sections & cards ─────────────────────────────────────────────── */
 .pf-section { padding: 3rem 0 1rem; border-top: 1px solid var(--border); scroll-margin-top: 8rem; }
 .pf-sec-head { display: flex; gap: 1.2rem; align-items: flex-start; margin-bottom: 1.2rem; }
-.pf-sec-num { font-size: .75rem; color: var(--lime); border: 1px solid var(--lime-line); border-radius: var(--r); padding: .3rem .5rem; margin-top: .45rem; }
+.pf-sec-num { flex-shrink: 0; white-space: nowrap; font-size: .75rem; color: var(--lime); border: 1px solid var(--lime-line); border-radius: var(--r); padding: .3rem .5rem; margin-top: .45rem; }
 .pf-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1rem; }
 .pf-grid-wide { grid-template-columns: minmax(0, 1fr); }
 .pf-card { background: var(--card-bg); border: 1px solid var(--border); border-left: 2px solid var(--lime-line); border-radius: 6px;
@@ -912,4 +912,22 @@ body:not(.pf-searching) .pr-table tr.is-out { display: none; }
   #media, [data-theme] #media, #memberships, [data-theme] #memberships,
   #community, [data-theme] #community, #contributions, [data-theme] #contributions,
   .pf-ext, [data-theme] .pf-ext { --muted: #555; }
+}
+
+/* Long source URLs and multi-page lists need normal document flow on paper. */
+@media print {
+  .pf-grid-overview { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .pf-ov-map { display: block; grid-column: auto; }
+  .pf-grid, .pf-phases, .pf-tl, .pf-tl-list,
+  .pf-map-list, .pm-js .pf-map-list, .pf-map-country ul { display: block; }
+  .pf-grid > .pf-card, .pf-phases > li, .pf-tl-year,
+  .pf-map-country { margin-bottom: 1rem; }
+  .pf-phases > li, .pf-tl-list > li, .pf-map-country li,
+  .pf-card:not(.xp-card) { break-inside: avoid; }
+  .pf-tl-year, .pf-map-country { break-inside: auto; }
+  .pf-tl-list > li, .pf-map-country li { margin-bottom: .45rem; }
+  .pf-row { display: block; }
+  .pf-row-side { flex-direction: row; flex-wrap: wrap; justify-content: flex-start;
+    align-items: baseline; gap: .3rem .6rem; text-align: left; margin-top: .25rem; }
+  .pf-row-link { min-width: 0; overflow-wrap: anywhere; }
 }
