@@ -2131,7 +2131,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
           <p>Volunteer geospatial analysis of weather-station coverage using NOAA, FSI, MADIS and IBM Watson data (Climate Change Xplorers, 2020 - 2021).</p>
         </div>
         <div class="expertise-card">
-          <div class="expertise-card-label">Certifications</div>
+          <div class="expertise-card-label">Certification history</div>
           <div class="expertise-tags">
             <span class="expertise-tag" style="color:var(--green);border-color:color-mix(in srgb, var(--green) 30%, transparent);background:color-mix(in srgb, var(--green) 6%, transparent)">GCP Associate Cloud Engineer</span>
             <span class="expertise-tag" style="color:var(--green);border-color:color-mix(in srgb, var(--green) 30%, transparent);background:color-mix(in srgb, var(--green) 6%, transparent)">GCP Cloud Digital Leader</span>
@@ -2462,7 +2462,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
       <div class="judging-card">
         <div class="judging-type">{{ c.kind }} · {{ c.role }}{% if c.role_note %} ({{ c.role_note }}){% endif %}</div>
         <div class="judging-name">{% if c.evidence %}<a href="{{ c.evidence[0].url }}" target="_blank" rel="noopener noreferrer" style="color:inherit">{{ c.title }} ↗</a>{% else %}{{ c.title }}{% endif %}</div>
-        <div class="judging-context">{% for st in c.steps %}{% if st.done %}{% if forloop.first == false %} · {% endif %}{{ st.label }} {{ st.date }}{% endif %}{% endfor %} · not a granted patent</div>
+        <div class="judging-context">{% for st in c.steps %}{% if st.done %}{% if forloop.first == false %} · {% endif %}{{ st.label }} {{ st.date }}{% endif %}{% endfor %} · US patent application</div>
       </div>
       {%- endfor %}
     </div>

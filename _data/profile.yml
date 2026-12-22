@@ -213,16 +213,15 @@ judging:
     area: award
     kind: "Digital and impact awards"
     short: "the Anthem Awards"
-    title: "Anthem Awards · Webby Awards"
+    title: "Anthem Awards"
     org: "International Academy of Digital Arts and Sciences (IADAS)"
     role: "Judge, IADAS Associate Member"
     geo: US
     date: "2026"
     year: [2026]
-    summary: "Judging for two programs run by IADAS: the Anthem Awards for purpose-driven and social-impact work, and the Webby Awards for excellence on the internet."
+    summary: "Judging for the Anthem Awards, run by IADAS to recognize purpose-driven and social-impact work."
     rows:
       - { name: "6th Annual Anthem Awards", meta: "2026 · scored entries; the jury's scores determined the finalists", year: 2026, status: completed }
-      - { name: "31st Annual Webby Awards", meta: "judging period Nov 30 - Dec 20, 2026", year: 2026, status: pending, label: "Completion not yet recorded" }
 
   - id: j-icom
     org_id: icom
@@ -783,10 +782,7 @@ contributions:
     steps:
       - { label: "Filed", date: "Oct 10, 2025", done: true }
       - { label: "Published", date: "Feb 5, 2026", done: true }
-      - { label: "Examination", note: "Not independently verified" }
-      - { label: "Allowance", note: "Not independently verified" }
-      - { label: "Grant", note: "No grant published" }
-    status_note: "Status: published US patent application. Google Patents lists it as pending (checked Dec 18, 2026); examination, allowance and grant are not independently verified."
+    status_note: "Published US patent application. Application publication is distinct from a patent grant."
     facts:
       - { k: "Numbers", v: "Application No. 19/355,795 · Publication No. US20260037537A1 · CPC G06F 16/258, G06F 16/282" }
       - { k: "Describes", v: "A distributed big-data storage and retrieval system in which reinforcement-learning and predictive models adjust data placement, caching, replication and compression across storage nodes and tiers, with graph-based metadata for context-aware retrieval." }
@@ -1128,8 +1124,9 @@ experience:
   engagement: Full-time
   focus: Data engineering and ML pipelines
   summary: Senior Data Engineer (functional role) building and supporting enterprise data platforms across financial
-    services, asset management and healthcare. The work spans data integration, pipeline design, data quality,
-    reporting, production support and technical mentoring.
+    services, asset management and healthcare. Responsibilities include data integration, financial reporting and
+    reconciliation, data quality, production support and mentoring, using Microsoft Fabric, Power BI, Databricks
+    and Snowflake.
   progression:
   - role: Associate - Projects (joined as Hadoop Developer)
     period: 2021 - Oct 2024
