@@ -75,8 +75,8 @@
   background: var(--lime-dim);
 }
 .ext-btn-primary {
-  background: var(--lime);
-  border-color: var(--lime);
+  background: var(--lime-dark);
+  border-color: var(--lime-dark);
   color: #fff;
 }
 .ext-btn-primary:hover {

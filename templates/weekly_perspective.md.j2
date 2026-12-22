@@ -14,7 +14,7 @@ edition: perspective
 
 ## The Week in Numbers
 
-Over the week of **{{ week_label }}**, {{ runs_used }} daily brief{{ "s" if runs_used != 1 else "" }} put **{{ stories_reviewed }} source-reviewed stories** from {{ sources_count }} distinct sources through validation. The themes that surfaced most often:
+Over the week of **{{ week_label }}**, {{ runs_used }} daily brief{{ "s" if runs_used != 1 else "" }} put **{{ stories_reviewed }} automatically validated stories** from {{ sources_count }} distinct sources through validation. The themes that surfaced most often:
 
 {% for tc in tag_counts %}
 - **{{ tc.tag }}** - {{ tc.count }} validated signal{{ "s" if tc.count != 1 else "" }}

@@ -177,8 +177,9 @@ jobs:
 
       # Optional AI hero image - provider cascade (Gemini → FLUX → skip).
       # Never fails the job; the log shows which provider served (or none).
-      # GEMINI_IMAGE_MODEL is a one-line swap when gemini-2.5-flash-image
-      # reaches its scheduled 2026-10-02 shutdown (see generate_hero_image.py).
+      # GEMINI_IMAGE_MODEL stays configurable. As of 2026-12-20, Google's
+      # lifecycle table lists 2027-03-15 for gemini-2.5-flash-image; recheck
+      # https://ai.google.dev/gemini-api/docs/deprecations before changing it.
       - name: Generate Hero Image (cascade, never-fail)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}

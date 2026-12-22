@@ -1,0 +1,34 @@
+{
+  "generated_at": "2026-12-21T21:44:06.938999+00:00",
+  "post_date": "2026-12-21",
+  "home_region": "New York, NY",
+  "hubs_registered": 14,
+  "events_checked": 12,
+  "counts": {
+    "upcoming": 0,
+    "happening_today": 0,
+    "recent": 1
+  },
+  "events": [
+    {
+      "event_name": "AWS re:Invent 2026",
+      "organizer": "Amazon Web Services",
+      "event_url": "https://reinvent.awsevents.com/",
+      "start_date": "2026-11-30",
+      "end_date": "2026-12-04",
+      "location": "Las Vegas, NV, USA",
+      "event_state": "recent",
+      "summary": "AWS's global cloud & AI conference; in 2026 re:Inforce security content merges in.",
+      "relevance_tags": [
+        "cloud",
+        "aws",
+        "ai",
+        "serverless",
+        "data_engineering",
+        "security"
+      ],
+      "source_url": "https://aws.amazon.com/events/reinvent/"
+    }
+  ],
+  "count": 1
+}

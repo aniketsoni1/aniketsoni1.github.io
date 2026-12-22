@@ -6,14 +6,14 @@
   "metric": "install",
   "metric_label": "installs",
   "metric_note": "Marketplace installation counts, not unique or active users.",
-  "as_of": "2026-12-18",
-  "retrieved_at": "2026-12-18T15:07:05Z",
-  "total_installs": 127,
+  "as_of": "2026-12-20",
+  "retrieved_at": "2026-12-20T17:53:28Z",
+  "total_installs": 128,
   "extensions": [
     {
       "id": "AniketSoni.pipeline-failure-agent-vscode",
       "name": "Pipeline Failure Agent",
-      "installs": 63,
+      "installs": 64,
       "version": "0.1.2",
       "published": "2026-07-18",
       "updated": "2026-08-03",

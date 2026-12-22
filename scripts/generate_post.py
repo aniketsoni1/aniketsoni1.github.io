@@ -54,6 +54,8 @@ from utils import (
     write_json,
 )
 
+from disclosures import DAILY_DISCLAIMER as DISCLAIMER
+
 LOG = get_logger("generate_post")
 
 MIN_STORIES = 3         # below this, the brief runs as a Short Signal edition
@@ -82,7 +84,6 @@ def _daily_signal_cap(d: date) -> int:
     return random.Random(d.toordinal()).randint(MIN_TOP_SIGNALS, MAX_TOP_SIGNALS)
 
 AUTHOR = "Aniket Abhishek Soni"
-DISCLAIMER = "This daily brief is AI-assisted and source-reviewed for public technology awareness."
 MONTHS = [
     "January", "February", "March", "April", "May", "June",
     "July", "August", "September", "October", "November", "December",

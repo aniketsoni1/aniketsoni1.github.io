@@ -40,13 +40,11 @@ from utils import (
     write_json,
 )
 
+from disclosures import WEEKLY_DISCLAIMER as DISCLAIMER
+
 LOG = get_logger("generate_perspective")
 
 AUTHOR = "Aniket Abhishek Soni"
-DISCLAIMER = (
-    "This weekly perspective is AI-assisted and grounded exclusively in the week's "
-    "source-reviewed Daily Tech Signal briefs."
-)
 
 
 def _liquid_safe(text: Optional[str]) -> str:
@@ -104,7 +102,7 @@ def _fallback_opening(theme: str, n_stories: int, n_days: int, related: list[str
     return (
         f"Across th{'is' if n_days == 1 else 'e past'} week's {briefs}, "
         f"one theme kept resurfacing: **{theme}**{rel}. "
-        f"This column steps back from the day-to-day feed - {n_stories} source-reviewed stories "
+        f"This column steps back from the day-to-day feed - {n_stories} automatically validated stories "
         f"this week - to ask what the pattern actually means for the people who build and run "
         f"data and AI systems."
     )
@@ -114,7 +112,7 @@ def _fallback_analysis(theme: str, cited: list[dict]) -> str:
     lead = cited[0] if cited else None
     parts = [
         f"The volume of validated signals around {theme} this week is itself the story. "
-        "When a theme repeats across independent, source-reviewed items, it usually marks "
+        "When a theme repeats across independent, automatically validated items, it usually marks "
         "a capability that is moving from announcement to adoption - and that transition, "
         "not the launch, is where engineering organizations feel the impact."
     ]

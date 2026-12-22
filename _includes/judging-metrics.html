@@ -40,6 +40,8 @@
     {%- elsif jm_r.status == "upcoming" -%}
       {%- assign jm_upcoming = jm_upcoming | plus: 1 -%}
       {%- capture jm_x %}{{ jm_r.name }}{% endcapture %}{%- assign jm_upcoming_rows = jm_upcoming_rows | push: jm_x -%}
+    {%- elsif jm_r.status == "pending" -%}
+      {%- comment -%} Period ended; completion not yet recorded. Not counted. {%- endcomment -%}
     {%- elsif jm_r.status == "accepted" -%}
       {%- assign jm_comm_acc = jm_comm_acc | plus: 1 -%}
     {%- else -%}

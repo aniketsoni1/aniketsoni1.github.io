@@ -222,14 +222,14 @@ def _yaml_safe(text: str) -> str:
 
 def daily_seo_description(display: str, headlines: list[str], total: int) -> str:
     """
-    'October 1, 2026: <lead>; <second>; and 8 more source-reviewed stories
+    'October 1, 2026: <lead>; <second>; and 8 more automatically validated stories
     on AI, data engineering and cloud.' trimmed to SEO_DESC_LIMIT chars.
     """
     heads = [_yaml_safe(h).rstrip(".") for h in headlines if h and h.strip()]
     if not heads:
-        return _yaml_safe(f"The Daily Tech Signal for {display}: source-reviewed AI, data engineering and cloud news.")
+        return _yaml_safe(f"The Daily Tech Signal for {display}: automatically validated AI, data engineering and cloud news.")
     tail_n = max(total - 2, 0)
-    tail = f"; and {tail_n} more source-reviewed AI, data and cloud stories." if tail_n else "."
+    tail = f"; and {tail_n} more automatically validated AI, data and cloud stories." if tail_n else "."
     lead = f"{display}: {heads[0]}"
     full = lead + (f"; {heads[1]}" if len(heads) > 1 else "") + tail
     if len(full) <= SEO_DESC_LIMIT:

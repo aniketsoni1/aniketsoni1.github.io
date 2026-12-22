@@ -518,11 +518,11 @@ def write_intro(
             return (
                 "A quieter day for validated technology signals. Today's brief leans on the "
                 "event radar and a moment from computing history while we wait for more "
-                "corroborated stories to clear source review."
+                "eligible stories to pass automated validation."
             )
         theme_str = f" spanning {themes}" if themes else ""
         return (
-            f"Today's Daily Tech Signal tracks {n} source-reviewed "
+            f"Today's Daily Tech Signal tracks {n} automatically validated "
             f"{'story' if n == 1 else 'stories'}{theme_str}. The highlights below focus on what "
             "changed and why it matters for data and AI engineering teams, followed by the "
             "event radar and this day in computing history."
