@@ -16,13 +16,10 @@ description: "The Daily Tech Signal - a daily, AI-generated brief on AI, data en
     <h1 class="blog-title">The&nbsp;Daily<br><span class="lime-word">Tech&nbsp;Signal</span></h1>
     <p class="blog-subtitle">{{ site.blog.subtitle }}</p>
     <p class="blog-explainer">
-      A schema-first pipeline ingests official blogs, research feeds, open-source release
-      notes, and trusted tech press each morning, validates every source link, and renders a
-      concise brief: the day's top signals, why they matter for data &amp; AI engineers, an
-      event radar, and one moment of computing history. AI assists the summaries; every claim
-      is tied back to a source. On Sundays, the <strong>Signal Perspective</strong> column steps
-      back from the feed: a weekly thought-leadership read on the theme that mattered most,
-      grounded in the week's validated briefs.
+      An automated pipeline collects technology news and uses AI to generate summaries and
+      analysis, with formatting and source-link checks. Each edition includes source links,
+      an event radar and a computing-history note. On Sundays, the
+      <strong>Signal Perspective</strong> column explores a theme from the week's briefs.
     </p>
     <div class="blog-hero-meta">
       <span class="hm-item">Author <strong>{{ site.author.name }}</strong></span>
@@ -89,9 +86,7 @@ description: "The Daily Tech Signal - a daily, AI-generated brief on AI, data en
   <div class="sec-eyebrow"><span class="eyebrow-mark">//</span> Standing by</div>
   <h2 class="empty-title">The first signal is queued.</h2>
   <p class="empty-body">
-    The automation runs every morning at 9:00 AM America/New_York. The inaugural edition
-    will appear here after the first successful run - or trigger it manually from the
-    <em>Actions</em> tab with <code>workflow_dispatch</code>.
+    The first edition will appear here after a successful scheduled run.
   </p>
 </section>
 {% endif %}

@@ -1943,7 +1943,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
     </div>
   </div>
 
-  <div class="hero-right" aria-label="Key stats">
+  <div class="hero-right" role="group" aria-label="Key stats">
     <!-- Status bento -->
     <div class="bento bento-status">
       <div class="status-row">
@@ -2059,7 +2059,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
 </div>
 
 <!-- ════════════════════ IMPACT STRIP ════════════════════ -->
-<div class="impact-strip" aria-label="Profile facts">
+<div class="impact-strip" role="group" aria-label="Profile facts">
   <div class="impact-stat"><span class="impact-num">2021</span><span class="impact-label">Joined Cognizant</span></div>
   <div class="impact-stat"><span class="impact-num">Data + AI</span><span class="impact-label">Engineering focus</span></div>
   <div class="impact-stat"><span class="impact-num">{{ hp_conf_pub.size }}</span><span class="impact-label">Peer-reviewed Papers</span></div>
@@ -2131,7 +2131,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
           <p>Volunteer geospatial analysis of weather-station coverage using NOAA, FSI, MADIS and IBM Watson data (Climate Change Xplorers, 2020 - 2021).</p>
         </div>
         <div class="expertise-card">
-          <div class="expertise-card-label">Certifications</div>
+          <div class="expertise-card-label">Certification history</div>
           <div class="expertise-tags">
             <span class="expertise-tag" style="color:var(--green);border-color:color-mix(in srgb, var(--green) 30%, transparent);background:color-mix(in srgb, var(--green) 6%, transparent)">GCP Associate Cloud Engineer</span>
             <span class="expertise-tag" style="color:var(--green);border-color:color-mix(in srgb, var(--green) 30%, transparent);background:color-mix(in srgb, var(--green) 6%, transparent)">GCP Cloud Digital Leader</span>
@@ -2462,7 +2462,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
       <div class="judging-card">
         <div class="judging-type">{{ c.kind }} · {{ c.role }}{% if c.role_note %} ({{ c.role_note }}){% endif %}</div>
         <div class="judging-name">{% if c.evidence %}<a href="{{ c.evidence[0].url }}" target="_blank" rel="noopener noreferrer" style="color:inherit">{{ c.title }} ↗</a>{% else %}{{ c.title }}{% endif %}</div>
-        <div class="judging-context">{% for st in c.steps %}{% if st.done %}{% if forloop.first == false %} · {% endif %}{{ st.label }} {{ st.date }}{% endif %}{% endfor %} · not a granted patent</div>
+        <div class="judging-context">{% for st in c.steps %}{% if st.done %}{% if forloop.first == false %} · {% endif %}{{ st.label }} {{ st.date }}{% endif %}{% endfor %} · US patent application</div>
       </div>
       {%- endfor %}
     </div>
@@ -2790,7 +2790,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
     <h2 class="sec-title">Recognition</h2>
 
     <!-- Awards -->
-    <div class="awards-bento reveal reveal-stagger" aria-label="Professional awards">
+    <div class="awards-bento reveal reveal-stagger" role="group" aria-label="Professional awards">
       {%- assign hp_awards = P.awards | where: "home", true %}
       {%- for a in hp_awards %}
       <div class="award-tile reveal" style="--i:{{ forloop.index0 }}">
@@ -2883,13 +2883,13 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
 
     <!-- Professional Memberships -->
     <div class="sec-eyebrow" style="margin-bottom:1rem">Professional Memberships</div>
-    <div class="memb-wrap reveal" aria-label="Professional memberships">
+    <div class="memb-wrap reveal" role="group" aria-label="Professional memberships">
       {%- for m in P.memberships %}{% unless m.tier == 'affiliation' %}
       <span class="memb-chip">{{ m.title }} · {{ m.org }}</span>
       {%- endunless %}{% endfor %}
     </div>
     <div class="sec-eyebrow" style="margin:1.2rem 0 1rem">Affiliations</div>
-    <div class="memb-wrap reveal" aria-label="Professional affiliations">
+    <div class="memb-wrap reveal" role="group" aria-label="Professional affiliations">
       {%- for m in P.memberships %}{% if m.tier == 'affiliation' %}
       <span class="memb-chip">{{ m.title }} · {{ m.org }}</span>
       {%- endif %}{% endfor %}
@@ -2897,7 +2897,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
 
     <!-- Volunteering & Mentorship -->
     <div class="sec-eyebrow" style="margin-top:2rem;margin-bottom:1rem">Volunteering &amp; Mentorship</div>
-    <div class="volunteer-wrap reveal" aria-label="Volunteering and mentorship roles">
+    <div class="volunteer-wrap reveal" role="group" aria-label="Volunteering and mentorship roles">
       {%- for c in P.community %}
       {%- if c.kind == "Mentorship" or c.kind == "Community service" or c.kind == "Volunteer" %}
       <span class="vol-chip">{{ c.title }} · {{ c.org }}</span>
@@ -2935,7 +2935,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
 
     <!-- Certifications sub-section -->
     <div class="sec-eyebrow" style="margin-top:3rem;margin-bottom:1rem">Certification and training history</div>
-    <div class="memb-wrap" aria-label="Certification and training history">
+    <div class="memb-wrap" role="group" aria-label="Certification and training history">
       {%- for cert in site.data.profile.certifications %}
       <span class="memb-chip" style="border-color:var(--border2);color:var(--green)">{{ cert.org }} - {{ cert.title }} · {{ cert.date }}</span>
       {%- endfor %}
@@ -2947,7 +2947,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
 <section id="contact" class="section" style="border-top:1px solid var(--border);padding:8rem 3rem" aria-label="Contact and connect">
   <div class="contact-glow" aria-hidden="true"></div>
   <div class="sec-eyebrow" style="justify-content:center">Connect &amp; Collaborate</div>
-  <div class="contact-big" aria-label="Get in touch">
+  <div class="contact-big" role="heading" aria-level="2" aria-label="Get in touch">
     <span>GET IN </span>
     <span>TOUCH</span>
   </div>
