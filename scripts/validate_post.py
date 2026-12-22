@@ -29,10 +29,11 @@ import yaml
 
 from utils import get_logger, ny_today, read_json, run_dir, validate_urls, write_json, POSTS_DIR
 
+from disclosures import DAILY_DISCLAIMER as DISCLAIMER
+
 LOG = get_logger("validate_post")
 
 REQUIRED_AUTHOR = "Aniket Abhishek Soni"
-DISCLAIMER = "This daily brief is AI-assisted and source-reviewed for public technology awareness."
 MIN_LINKED_STORIES = 3
 
 _PLACEHOLDER_RE = re.compile(r"\b(TODO|FIXME|PLACEHOLDER|LOREM IPSUM|TKTK|XXXX|REPLACE_ME|INSERT_)\b", re.I)
@@ -88,7 +89,9 @@ def main() -> int:
             gate.err(f"front matter is not valid YAML: {exc}")
 
     edition = str(front.get("edition", "standard"))
-    is_short = edition == "short_signal" or "Short Signal edition" in text
+    if edition not in ("standard", "short_signal"):
+        gate.err(f"unknown edition: {edition!r}")
+    is_short = edition == "short_signal"
 
     if front:
         if str(front.get("layout")) != "post":
@@ -111,6 +114,8 @@ def main() -> int:
     # ── Content integrity ──
     if DISCLAIMER not in body:
         gate.err("AI-assisted disclaimer is missing")
+    if "source-reviewed" in body.lower():
+        gate.err("unsupported source-reviewed wording remains in generated content")
     if _PLACEHOLDER_RE.search(body):
         gate.err(f"placeholder text detected: {_PLACEHOLDER_RE.search(body).group(0)!r}")
     if _LIQUID_LEFTOVER_RE.search(body):
@@ -121,7 +126,7 @@ def main() -> int:
         gate.warn("Computing History section missing")
 
     # ── Linked story count ──
-    source_links = _SOURCE_LINK_RE.findall(body)
+    source_links = list(dict.fromkeys(_SOURCE_LINK_RE.findall(body)))
     if not is_short and len(source_links) < MIN_LINKED_STORIES:
         gate.err(
             f"standard edition requires >= {MIN_LINKED_STORIES} linked news stories, "

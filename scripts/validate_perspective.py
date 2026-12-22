@@ -24,13 +24,11 @@ import yaml
 
 from utils import POSTS_DIR, get_logger, ny_today, read_json, run_dir, validate_urls, write_json
 
+from disclosures import WEEKLY_DISCLAIMER as DISCLAIMER
+
 LOG = get_logger("validate_perspective")
 
 REQUIRED_AUTHOR = "Aniket Abhishek Soni"
-DISCLAIMER = (
-    "This weekly perspective is AI-assisted and grounded exclusively in the week's "
-    "source-reviewed Daily Tech Signal briefs."
-)
 MIN_CITATIONS = 2
 
 _PLACEHOLDER_RE = re.compile(r"\b(TODO|FIXME|PLACEHOLDER|LOREM IPSUM|TKTK|XXXX|REPLACE_ME|INSERT_)\b", re.I)
@@ -89,6 +87,8 @@ def main() -> int:
     # ── Content integrity ──
     if DISCLAIMER not in body:
         errors.append("weekly disclaimer is missing")
+    if "source-reviewed" in body.lower():
+        errors.append("unsupported source-reviewed wording remains in generated content")
     if _PLACEHOLDER_RE.search(body):
         errors.append(f"placeholder text detected: {_PLACEHOLDER_RE.search(body).group(0)!r}")
     if _LIQUID_LEFTOVER_RE.search(body):

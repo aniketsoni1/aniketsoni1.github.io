@@ -885,7 +885,7 @@ contributions:
     kind: "Automated publication"
     date: "Jun 2026 - present"
     year: 2026
-    summary: "A schema-first medallion pipeline (bronze, silver, gold) on GitHub Actions that collects technology news, generates a daily brief and a weekly column with large language models, validates them and checks every source link before publishing automatically. Each item links to its source; posts are not individually reviewed by a person before publication."
+    summary: "A schema-first medallion pipeline (bronze, silver, gold) on GitHub Actions that collects technology news, generates a daily brief and a weekly column with large language models, runs automated formatting and source-link checks, then publishes them automatically. Each item links to its source; posts are not individually reviewed by a person before publication."
     evidence: [ { label: "Read The Signal", url: "/blog/" } ]
 
 # ── 06 · Scholarly Authorship ────────────────────────────────────────

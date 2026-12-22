@@ -22,6 +22,7 @@ import re
 from datetime import date, datetime, timezone
 from enum import Enum
 from typing import Optional
+from disclosures import DAILY_DISCLAIMER
 
 from pydantic import (
     BaseModel,
@@ -248,9 +249,7 @@ class DailySignalPayload(BaseModel):
 
     categories: list[str] = Field(default_factory=lambda: ["AI", "Data Engineering", "Technology"])
     tags: list[str] = Field(default_factory=list)
-    disclaimer: str = (
-        "This daily brief is AI-assisted and source-reviewed for public technology awareness."
-    )
+    disclaimer: str = DAILY_DISCLAIMER
 
     generated_at: datetime = Field(default_factory=lambda: datetime.now(timezone.utc))
 
