@@ -3,13 +3,13 @@
 
   One association = one record (or one completed judging engagement) linked to one place.
   Participation is decided per association, never per organization:
-    in_person  documented employment, study or attendance at that location
+    in_person  documented physical participation at that location
     remote     documented remote participation linked to a host or organizer country
     location   a geographic relationship only (venue, organizer, publisher, filing office)
   A record's `mode` / `basis` (or a judging row's) overrides the group default in
   page.map.groups. geo WW = worldwide / online: listed separately, never pinned, never a country.
-  Not mapped: committee appointments and service (not completed engagements), accepted or
-  upcoming judging rows, and records without `geo`.
+  Committee service is a separate category, completed terms only, never judging/review credit.
+  Not mapped: accepted or upcoming appointments, and records without `geo`.
 
   Output:
     mpa   array of "sortkey~~id~~group~~country~~mode~~basis~~title~~org~~date~~year~~anchor~~note"
@@ -24,7 +24,8 @@
     {%- assign ii = forloop.index | prepend: "000" | slice: -3, 3 -%}
     {%- if g.filter and it.map_cat != g.filter %}{% continue %}{% endif -%}
     {%- if g.source == 'judging' -%}
-      {%- if it.area == 'committee' %}{% continue %}{% endif -%}
+      {%- if g.area == 'committee' -%}{%- unless it.area == 'committee' %}{% continue %}{% endunless -%}
+      {%- elsif it.area == 'committee' %}{% continue %}{% endif -%}
       {%- for r in it.rows -%}
         {%- unless r.status == 'completed' %}{% continue %}{% endunless -%}
         {%- assign c = r.geo | default: it.geo -%}{%- unless c %}{% continue %}{% endunless -%}
@@ -33,11 +34,12 @@
         {%- if c == 'WW' %}{% assign m = 'online' %}{% assign b = 'Online' %}{% endif -%}
         {%- capture id %}{{ it.id | default: it.org_id }}-{{ r.name | slugify }}{% endcapture -%}
         {%- assign note = r.name -%}
+        {%- assign target = it.id | default: g.anchor -%}
         {%- if c == 'WW' %}{% assign cn = 'zzz' %}{% else %}{% assign cn = site.data.geo[c].n %}{% endif -%}
         {%- assign dt = r.year -%}
         {%- assign segs = r.meta | split: " · " -%}
         {%- for sg in segs %}{% if sg contains "201" or sg contains "202" %}{% assign dt = sg %}{% break %}{% endif %}{% endfor -%}
-        {%- capture row %}{{ cn }}|{{ gi }}{{ ii }}{{ ri }}~~{{ id }}~~{{ g.key }}~~{{ c }}~~{{ m }}~~{{ b }}~~{{ it.title }}~~{{ it.org }}~~{{ dt }}~~{{ r.year }}~~{{ g.anchor }}~~{{ note }}{% endcapture -%}
+        {%- capture row %}{{ cn }}|{{ gi }}{{ ii }}{{ ri }}~~{{ id }}~~{{ g.key }}~~{{ c }}~~{{ m }}~~{{ b }}~~{{ it.title }}~~{{ it.org }}~~{{ dt }}~~{{ r.year }}~~{{ target }}~~{{ note }}{% endcapture -%}
         {%- assign mpa = mpa | push: row -%}
       {%- endfor -%}
     {%- else -%}
@@ -48,7 +50,10 @@
           {%- if it.kind == 'Conference' %}{% assign b = 'Conference venue' %}{% else %}{% assign b = 'Publisher' %}{% endif -%}
         {%- endif -%}
         {%- if c == 'WW' %}{% assign m = 'online' %}{% assign b = 'Online' %}{% endif -%}
+        {%- assign target = it.id | default: g.anchor -%}
+        {%- if g.source == 'career' -%}{%- capture target %}tl-ev-{{ it.id }}-{{ it.year }}{% endcapture -%}{%- endif -%}
         {%- if g.key == 'peer' -%}
+          {%- assign target = 'peer-review' -%}
           {%- capture id %}pr-{{ it.series | slugify }}-{{ it.edition | default: it.year }}{% endcapture -%}
           {%- capture note %}{% if it.where %}{{ it.where }} · {% endif %}{% if it.papers %}{{ it.papers }} review{% if it.papers != 1 %}s{% endif %} completed remotely{% endif %}{% endcapture -%}
           {%- assign t = it.name -%}{%- if it.year.first %}{% assign dt = it.year | join: ', ' %}{% else %}{% assign dt = it.year %}{% endif -%}
@@ -59,7 +64,7 @@
         {%- endif -%}
         {%- if c == 'WW' %}{% assign cn = 'zzz' %}{% else %}{% assign cn = site.data.geo[c].n %}{% endif -%}
         {%- if it.year.first %}{% assign yy = it.year | join: ", " %}{% else %}{% assign yy = it.year %}{% endif -%}
-        {%- capture row %}{{ cn }}|{{ gi }}{{ ii }}00~~{{ id }}~~{{ g.key }}~~{{ c }}~~{{ m }}~~{{ b }}~~{{ t }}~~{{ it.org }}~~{{ dt }}~~{{ yy }}~~{{ g.anchor }}~~{{ note }}{% endcapture -%}
+        {%- capture row %}{{ cn }}|{{ gi }}{{ ii }}00~~{{ id }}~~{{ g.key }}~~{{ c }}~~{{ m }}~~{{ b }}~~{{ t }}~~{{ it.org }}~~{{ dt }}~~{{ yy }}~~{{ target }}~~{{ note }}{% endcapture -%}
         {%- assign mpa = mpa | push: row -%}
       {%- endfor -%}
     {%- endif -%}

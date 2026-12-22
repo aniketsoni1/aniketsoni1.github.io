@@ -226,4 +226,54 @@ def test_print_and_empty_state_hooks():
     assert "beforeprint" in js and "afterprint" in js
     assert 'class="pm-empty" hidden' in html
     tjs = (Path(SITE) / "assets/js/profile-timeline.js").read_text(encoding="utf-8")
-    assert "hashchange" in tjs and "pf-q" in tjs
+    assert "hashchange" in tjs and "profile:search" in tjs
+
+
+def test_employment_and_education_do_not_infer_physical_attendance():
+    # Letters establish roles/institutions, not attendance. CCX explicitly documents Zoom supervision.
+    for record in P['career']:
+        if record.get('geo') and record['id'] != 'career-ccx-2020':
+            assert record['mode'] == 'location'
+    assert next(r for r in P['career'] if r['id'] == 'career-ccx-2020')['mode'] == 'remote'
+
+
+def test_engin_public_scope_preserves_mentee_privacy():
+    r = next(r for r in P['community'] if r.get('id') == 'c-engin-2023')
+    assert r['geo'] == 'WW'
+    assert "student's country" not in r.get('basis', '').lower()
+    assert 'student in Ukraine' not in r.get('summary', '')
+
+
+def test_completed_committee_term_is_distinct_from_judging_and_appointments():
+    data = map_data(site_page())
+    committee = [i for i in data['items'] if i['k'] == 'committee']
+    assert len(committee) == 1
+    assert committee[0]['c'] == 'AT' and committee[0]['m'] == 'location'
+    assert 'BDAA 2025' in committee[0]['n']
+    assert not any('2027' in i['n'] for i in committee)
+    assert len([i for i in data['items'] if i['k'] == 'judging']) == 16
+
+
+def test_bsnl_occurs_once_and_table_links_identify_records():
+    from bs4 import BeautifulSoup
+    soup = BeautifulSoup(site_page(), 'html.parser')
+    data = map_data(site_page())
+    assert len([i for i in data['items'] if 'career-bsnl' in i['id']]) == 1
+    assert len(soup.select('.pm-table tbody tr')) == len(data['items'])
+    ids = {e.get('id') for e in soup.select('[id]')}
+    for row in soup.select('.pm-table tbody tr'):
+        assert row.select_one('td').get_text(strip=True)
+        assert row.select_one('a')['href'][1:] in ids
+    assert soup.select_one('#tl-ev-c-engin-2023-2023')
+
+
+def test_annual_summaries_do_not_call_open_reviews_conference_editions():
+    from bs4 import BeautifulSoup
+    soup = BeautifulSoup(site_page(), 'html.parser')
+    for li in soup.select('[id^="tl-ev-peer-review-"]'):
+        year = int(li['data-y'])
+        venues = [v for v in P['peer_review']['venues'] if year in (v['year'] if isinstance(v['year'], list) else [v['year']])]
+        conferences = [v for v in venues if not v.get('open')]
+        assert str(len(conferences)) + ' conference edition' in li.get_text(' ', strip=True)
+        if any(v.get('open') for v in venues):
+            assert 'open preprint reviews' in li.get_text(' ', strip=True)

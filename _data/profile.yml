@@ -323,7 +323,7 @@ judging:
       - { name: "IEEE EDUCON 2027", meta: "TPC member · accepted Dec 2026", year: 2026, status: accepted }
       - { name: "IEEE CICN 2027", meta: "TPC reviewer · accepted Oct 2026", year: 2026, status: accepted }
       - { name: "IEEE CSNT 2027", meta: "TPC reviewer · accepted Jun 2026", year: 2026, status: accepted, geo: IN }
-      - { name: "BDAA 2025", meta: "International Program Committee · Innsbruck, Austria · Nov 25-27, 2025", year: 2025, status: completed, label: "Completed term", geo: AT }
+      - { name: "BDAA 2025", meta: "International Program Committee · Innsbruck, Austria · Nov 25-27, 2025", year: 2025, status: completed, label: "Completed term", geo: AT, mode: location, basis: "Conference venue (committee term)" }
 
 # ── Peer Review Activities (shown inside Judging) ────────────────────
 #  Single source of truth for every peer-review figure on /profile/: the
@@ -1396,16 +1396,16 @@ community:
     id: "c-engin-2023"
     tl_title: "Mentor - ENGin"
     mode: remote
-    basis: "Student's country (online program)"
+    basis: "Online mentoring program"
     org: "ENGin"
-    geo: UA
+    geo: WW
     date: "2023"
     year: 2023
     kind: "Mentorship"
-    summary: "One-to-one English conversation mentoring with a student in Ukraine in 2023, as a Cognizant corporate volunteer."
+    summary: "One-to-one English conversation mentoring through ENGin in 2023, as a Cognizant corporate volunteer."
     group: service
     row_name: "ENGin - mentor"
-    row_meta: "2023 · one-to-one English conversation mentoring with a student in Ukraine, as a Cognizant corporate volunteer"
+    row_meta: "2023 · one-to-one English conversation mentoring through ENGin, as a Cognizant corporate volunteer"
     row_link: { label: "ENGin volunteer post", url: "https://www.enginprogram.org/post/empowering-growth-aniket-abhishek-soni-a-journey-of-volunteer-impact-with-engin" }
   - title: "Mentor · 29 sessions"
     id: "c-topmate"
@@ -1467,14 +1467,14 @@ certifications:
 
 # Career milestones shown on the timeline under "Career".
 career:
-  - { id: "career-bsnl-2013", title: "Intern - cybersecurity and networking", geo: IN, mode: in_person, basis: "Workplace", map_cat: education, org: "Bharat Sanchar Nigam Limited (BSNL), Ahmedabad", date: "Oct - Dec 2013", year: 2013 }
-  - { id: "career-be-2016", title: "B.E. in Computer Engineering", geo: IN, mode: in_person, basis: "University", map_cat: education, org: "Gujarat Technological University", date: "2016", year: 2016 }
-  - { id: "career-alok-2018", title: "Software development and data reporting", geo: IN, mode: in_person, basis: "Workplace", map_cat: experience, org: "Alok Enterprise, Ahmedabad", date: "2018", year: 2018 }
-  - { id: "career-sau-2018", title: "Student and graduate assistantships", geo: US, mode: in_person, basis: "University", map_cat: experience, org: "Southern Arkansas University", date: "2018 - 2020", year: 2018 }
-  - { id: "career-ms-2020", title: "M.S. in Computer Science conferred", geo: US, mode: in_person, basis: "University", map_cat: education, org: "Southern Arkansas University", date: "May 8, 2020", year: 2020 }
-  - { id: "career-converseon-2020", title: "Junior Software Developer (part-time)", geo: US, mode: in_person, basis: "Workplace", map_cat: experience, org: "Converseon.AI, New York", date: "Jul - Sep 2020", year: 2020 }
+  - { id: "career-bsnl-2013", title: "Intern - cybersecurity and networking", geo: IN, mode: location, basis: "Employer location; attendance not established", map_cat: education, org: "Bharat Sanchar Nigam Limited (BSNL), Ahmedabad", date: "Oct - Dec 2013", year: 2013 }
+  - { id: "career-be-2016", title: "B.E. in Computer Engineering", geo: IN, mode: location, basis: "University location; attendance not established", map_cat: education, org: "Gujarat Technological University", date: "2016", year: 2016 }
+  - { id: "career-alok-2018", title: "Software development and data reporting", geo: IN, mode: location, basis: "Employer location; attendance not established", map_cat: experience, org: "Alok Enterprise, Ahmedabad", date: "2018", year: 2018 }
+  - { id: "career-sau-2018", title: "Student and graduate assistantships", geo: US, mode: location, basis: "University location; attendance not established", map_cat: experience, org: "Southern Arkansas University", date: "2018 - 2020", year: 2018 }
+  - { id: "career-ms-2020", title: "M.S. in Computer Science conferred", geo: US, mode: location, basis: "University location; attendance not established", map_cat: education, org: "Southern Arkansas University", date: "May 8, 2020", year: 2020 }
+  - { id: "career-converseon-2020", title: "Junior Software Developer (part-time)", geo: US, mode: location, basis: "Employer location; attendance not established", map_cat: experience, org: "Converseon.AI, New York", date: "Jul - Sep 2020", year: 2020 }
   - { id: "career-ccx-2020", title: "Research Assistant & Data Scientist (volunteer)", geo: US, mode: remote, basis: "Organization (remote volunteer work)", map_cat: experience, org: "Climate Change Xplorers", date: "2020 - 2021", year: 2020 }
-  - { id: "career-cognizant-2021", title: "Joined Cognizant Technology Solutions", geo: US, mode: in_person, basis: "Workplace", map_cat: experience, org: "New York - enterprise data platforms for regulated financial services", date: "2021", year: 2021 }
+  - { id: "career-cognizant-2021", title: "Joined Cognizant Technology Solutions", geo: US, mode: location, basis: "Employer location; attendance not established", map_cat: experience, org: "New York - enterprise data platforms for regulated financial services", date: "2021", year: 2021 }
   - { id: "career-promotion-2024", title: "Promoted to Sr. Associate - Projects", org: "Cognizant Technology Solutions", date: "Nov 1, 2024", year: 2024 }
   - { id: "career-claims-2026", title: "Healthcare claims-integrity ML scoring engagement", org: "Cognizant Technology Solutions", date: "2026", year: 2026 }
 

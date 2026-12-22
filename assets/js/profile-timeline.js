@@ -1,57 +1,79 @@
-/* Career timeline year controls (Phase 8B). The years are native <details>
-   elements, so they open, close and print without JavaScript. This adds Expand
-   all / Collapse all, opens the right year for a deep link or a profile search,
-   and restores the reader's own open/closed state when the search is cleared.
-   Printing is handled by the profile's print handler, which opens every
-   <details> and restores them afterwards. */
+/* One controller owns timeline category, search and year state. Native details
+   remain the no-script fallback; screen-only filtering never removes print data. */
 (function () {
   'use strict';
   var tl = document.getElementById('timeline');
   if (!tl) return;
-  var years = Array.prototype.slice.call(tl.querySelectorAll('details.pf-tl-year, details.pf-tl-forth'));
-  var controls = tl.querySelector('.pf-tl-controls');
+  var years = Array.from(tl.querySelectorAll('details.pf-tl-year, details.pf-tl-forth'));
+  var rows = Array.from(tl.querySelectorAll('.pf-tl-list li'));
+  var filter = tl.querySelector('.pf-tl-filter');
   var live = tl.querySelector('.pf-tl-live');
-  var q = document.getElementById('pf-q');
-  var searchSaved = null;
-  if (controls) controls.hidden = false;
-
-  function say(t) { if (live) { live.textContent = ''; setTimeout(function () { live.textContent = t; }, 30); } }
+  var category = 'all', query = '', searchSaved = null, categorySaved = null;
+  tl.querySelector('.pf-tl-controls').hidden = false;
+  filter.hidden = false;
+  function opened() { return years.map(function (d) { return d.open; }); }
+  function restore(s) { years.forEach(function (d, i) { d.open = s[i]; }); }
+  function say(t) { live.textContent = t; }
+  function render(expand) {
+    var hits = 0;
+    rows.forEach(function (li) {
+      var hit = (category === 'all' || li.dataset.g === category) && (!query || li.textContent.toLowerCase().indexOf(query) !== -1);
+      li.classList.toggle('tl-miss', !hit);
+      if (hit) hits++;
+    });
+    years.forEach(function (d) {
+      var any = !!d.querySelector('li:not(.tl-miss)');
+      d.classList.toggle('tl-nomatch', !any);
+      if (expand) d.open = any;
+    });
+    tl.style.display = query && !hits ? 'none' : '';
+    filter.querySelectorAll('button').forEach(function (b) {
+      var on = b.dataset.g === category;
+      b.classList.toggle('is-on', on); b.setAttribute('aria-pressed', String(on));
+    });
+    tl.querySelectorAll('.pf-seg').forEach(function (s) { s.style.opacity = category === 'all' || s.dataset.g === category ? '' : '0.15'; });
+    return hits;
+  }
+  function setCategory(g) {
+    if (!filter.querySelector('[data-g="' + g + '"]')) return;
+    if (category === 'all' && g !== 'all') categorySaved = opened();
+    category = g; render(g !== 'all');
+    if (g === 'all' && categorySaved) { restore(categorySaved); categorySaved = null; }
+    say(g === 'all' ? 'All timeline categories shown' : 'Timeline category selected');
+  }
+  filter.addEventListener('click', function (e) { var b = e.target.closest('button'); if (b) setCategory(b.dataset.g); });
+  window.addEventListener('profile:timeline-filter', function (e) { setCategory(e.detail.category); });
+  window.addEventListener('profile:search', function (e) {
+    var t = e.detail.query;
+    if (t && !query) { searchSaved = { open: opened(), category: category, categorySaved: categorySaved }; category = 'all'; }
+    query = t;
+    var hits = render(!!query);
+    e.detail.timelineMatches = query ? hits : 0;
+    if (!query && searchSaved) {
+      category = searchSaved.category; categorySaved = searchSaved.categorySaved;
+      render(false); restore(searchSaved.open); searchSaved = null;
+    }
+    say(query ? hits + ' timeline milestones match' : '');
+  });
   tl.addEventListener('click', function (e) {
     var b = e.target.closest('[data-tl]'); if (!b) return;
-    var open = b.getAttribute('data-tl') === 'expand';
-    years.forEach(function (d) { if (d.style.display !== 'none') d.open = open; });
-    say(open ? 'All years expanded' : 'All years collapsed');
+    var open = b.dataset.tl === 'expand';
+    years.forEach(function (d) { if (!d.classList.contains('tl-nomatch')) d.open = open; });
+    say(open ? 'All visible years expanded' : 'All years collapsed');
   });
-
-  // Deep links: #tl-YYYY, #tl-forthcoming or an event id (#tl-ev-...).
   function openTarget() {
-    var id = decodeURIComponent((location.hash || '').slice(1));
+    var id; try { id = decodeURIComponent(location.hash.slice(1)); } catch (e) { return; }
     if (!/^tl-/.test(id)) return;
     var el = document.getElementById(id); if (!el) return;
-    var d = el.tagName === 'DETAILS' ? el : el.closest('details.pf-tl-year, details.pf-tl-forth');
-    if (d) d.open = true;
-    if (el.tagName !== 'DETAILS') {
-      var a = el.querySelector('a');
-      requestAnimationFrame(function () { el.scrollIntoView({ block: 'center' }); if (a) a.focus({ preventScroll: true }); });
-    }
+    var d = el.matches('details') ? el : el.closest('details'); if (!d) return;
+    if (d.classList.contains('tl-nomatch') || el.classList.contains('tl-miss')) setCategory('all');
+    d.open = true;
+    requestAnimationFrame(function () {
+      var focus = el.matches('details') ? el.querySelector('summary') : el.querySelector('a');
+      el.scrollIntoView({ block: el.matches('details') ? 'start' : 'center', behavior: 'instant' });
+      if (focus) focus.focus({ preventScroll: true });
+    });
   }
   window.addEventListener('hashchange', openTarget);
   openTarget();
-
-  // Profile search also searches the timeline: matching years open, other rows hide.
-  if (q) q.addEventListener('input', function () {
-    var t = q.value.trim().toLowerCase();
-    if (t && !searchSaved) searchSaved = years.map(function (d) { return d.open; });
-    var hits = 0;
-    years.forEach(function (d) {
-      var any = false;
-      d.querySelectorAll('.pf-tl-list li').forEach(function (li) {
-        var hit = !t || li.textContent.toLowerCase().indexOf(t) !== -1;
-        li.classList.toggle('tl-miss', !hit); if (hit && t) { any = true; hits++; }
-      });
-      if (t) { d.open = any; d.classList.toggle('tl-nomatch', !any); } else d.classList.remove('tl-nomatch');
-    });
-    if (!t && searchSaved) { years.forEach(function (d, i) { d.open = searchSaved[i]; }); searchSaved = null; }
-    if (t) say(hits ? hits + ' timeline milestone' + (hits === 1 ? '' : 's') + ' match' : 'No timeline milestones match');
-  });
 })();

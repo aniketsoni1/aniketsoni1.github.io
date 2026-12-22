@@ -203,7 +203,8 @@
       {%- capture yk %}Y{{ y }}~~{% endcapture -%}
       {%- assign yev = tle | where_exp: "e", "e contains yk" -%}
       {%- assign c = yev.size -%}
-      {%- assign pr = P.peer_review.venues | where: "year", y -%}{%- if pr.size > 0 %}{% assign c = c | plus: 1 %}{% endif -%}
+      {%- assign pr = P.peer_review.venues | where: "year", y -%}
+          {%- assign pr_conferences = pr | where_exp: "v", "v.open != true" -%}{%- if pr.size > 0 %}{% assign c = c | plus: 1 %}{% endif -%}
       {%- if c > peak %}{% assign peak = c %}{% endif -%}
       {%- assign grand = grand | plus: c -%}{%- if c > 0 %}{% assign active = active | plus: 1 %}{% assign tl_years = tl_years | push: y %}{% endif -%}
     {%- endfor %}
@@ -325,6 +326,7 @@
           {%- for y in tl_years %}
             {%- capture yk %}Y{{ y }}~~{% endcapture -%}{%- assign yev = tle | where_exp: "e", "e contains yk" -%}
             {%- assign pr = P.peer_review.venues | where: "year", y -%}
+          {%- assign pr_conferences = pr | where_exp: "v", "v.open != true" -%}
             {%- assign c = yev.size -%}{%- if pr.size > 0 %}{% assign c = c | plus: 1 %}{% endif %}
             <a class="pf-chart-col" href="#tl-{{ y }}" data-y="{{ y }}" data-n="{{ c }}" aria-label="{{ y }}: {{ c }} milestones. Open year." aria-describedby="pf-chart-tip">
               <span class="pf-chart-area"><span class="pf-bar" style="height:{{ c | times: 100 | divided_by: peak }}%">
@@ -376,6 +378,7 @@
         {%- for y in tl_years reversed %}
           {%- capture yk %}Y{{ y }}~~{% endcapture -%}{%- assign yev = tle | where_exp: "e", "e contains yk" -%}
           {%- assign pr = P.peer_review.venues | where: "year", y -%}
+          {%- assign pr_conferences = pr | where_exp: "v", "v.open != true" -%}
           {%- assign c = yev.size -%}{%- if pr.size > 0 %}{% assign c = c | plus: 1 %}{% endif %}
           <details class="pf-tl-year" id="tl-{{ y }}"{% if tl_open contains y %} open data-default-open{% endif %}>
             <summary class="pf-tl-head">
@@ -394,19 +397,20 @@
                 {%- if pr_done == false and pr.size > 0 and gkey != 'career' and gkey != 'awards' and gkey != 'judging' -%}
                   {%- comment -%} The annual peer-review summary sits after judging events. {%- endcomment -%}
                   {%- assign jg = page.tl_groups | where: "key", "judging" | first -%}
-                  <li data-g="judging" data-y="{{ y }}" id="tl-ev-peer-review-{{ y }}"><a href="#peer-review"><span class="pf-chip g-judging">{{ jg.label }}</span> <strong>Peer review · {{ pr.size }} conference edition{% if pr.size != 1 %}s{% endif %}</strong> <em>· annual summary</em> <small>{{ pr_ty }} review{% if pr_ty != 1 %}s{% endif %} completed in {{ y }}</small></a></li>
+                  <li data-g="judging" data-y="{{ y }}" id="tl-ev-peer-review-{{ y }}"><a href="#peer-review"><span class="pf-chip g-judging">{{ jg.label }}</span> <strong>Peer review · {{ pr_conferences.size }} conference edition{% if pr_conferences.size != 1 %}s{% endif %}{% if pr.size > pr_conferences.size %} + open preprint reviews{% endif %}</strong> <em>· annual summary</em> <small>{{ pr_ty }} review{% if pr_ty != 1 %}s{% endif %} completed in {{ y }}</small></a></li>
                   {%- assign pr_done = true -%}
                 {%- endif -%}
                 {%- assign idx = f[4] | plus: 0 -%}{%- assign srcn = f[3] -%}{%- assign coll = P[srcn] -%}{%- assign it = coll[idx] -%}
                 {%- assign kind = f[6] -%}{%- assign label = "" -%}
                 {%- if kind == 'rec' -%}
                   {%- assign note = it.year_notes[y] | default: it.date -%}
+                  {%- if srcn == 'publications' and it.kind == 'Conference' %}{% assign note = note | prepend: 'Conference dates: ' %}{% endif -%}
                   {%- capture evid %}{{ it.id | default: it.title | slugify }}-{{ y }}{% endcapture -%}
                   {%- if f[3] == 'publications' and it.status == 'presented' %}{% assign label = "Presented" %}{% endif -%}
                   {%- assign ttl = it.tl_title | default: it.title -%}
                 {%- else -%}
                   {%- assign ri = f[5] | plus: 0 -%}{%- assign r = it.rows[ri] -%}
-                  {%- capture note %}{{ r.name }}{% if kind == 'appt' and r.meta %} · {{ r.meta }}{% endif %}{% endcapture -%}
+                  {%- capture note %}{{ r.name }}{% if r.meta %} · {{ r.meta }}{% endif %}{% endcapture -%}
                   {%- capture evid %}{{ it.id | default: it.org_id }}-{{ r.name | slugify }}{% endcapture -%}
                   {%- if kind == 'appt' %}{% assign label = "Appointment accepted" %}{% endif -%}
                   {%- assign ttl = it.title -%}
@@ -415,7 +419,7 @@
               {%- endfor -%}
               {%- if pr_done == false and pr.size > 0 -%}
                 {%- assign jg = page.tl_groups | where: "key", "judging" | first %}
-                  <li data-g="judging" data-y="{{ y }}" id="tl-ev-peer-review-{{ y }}"><a href="#peer-review"><span class="pf-chip g-judging">{{ jg.label }}</span> <strong>Peer review · {{ pr.size }} conference edition{% if pr.size != 1 %}s{% endif %}</strong> <em>· annual summary</em> <small>{{ pr_ty }} review{% if pr_ty != 1 %}s{% endif %} completed in {{ y }}</small></a></li>
+                  <li data-g="judging" data-y="{{ y }}" id="tl-ev-peer-review-{{ y }}"><a href="#peer-review"><span class="pf-chip g-judging">{{ jg.label }}</span> <strong>Peer review · {{ pr_conferences.size }} conference edition{% if pr_conferences.size != 1 %}s{% endif %}{% if pr.size > pr_conferences.size %} + open preprint reviews{% endif %}</strong> <em>· annual summary</em> <small>{{ pr_ty }} review{% if pr_ty != 1 %}s{% endif %} completed in {{ y }}</small></a></li>
               {%- endif %}
             </ul>
           </details>
@@ -613,6 +617,7 @@
         <div><span data-stat="online">{{ mpa_ww }}</span><small>Worldwide / online</small></div>
       </div>
 
+      <div class="pm-widget">
       <div class="pm-controls" hidden>
         <div class="pm-fgroup" role="group" aria-labelledby="pm-part-l">
           <span id="pm-part-l" class="pm-flabel">Participation</span>
@@ -636,6 +641,7 @@
             <button type="button" class="pm-view is-on" data-view="map" aria-pressed="true">Map view</button>
             <button type="button" class="pm-view" data-view="table" aria-pressed="false">Table view</button>
           </div>
+          <label class="pm-country-label" for="pm-country">Country <select id="pm-country"><option value="">Choose a country</option></select></label>
           <p class="pm-count" aria-live="polite"></p>
           <button type="button" class="pm-clear">Clear filters</button>
         </div>
@@ -643,19 +649,21 @@
 
       <div class="pm-mapwrap" hidden>
         <div class="pm-map" data-src="{{ '/assets/img/world-map.svg' | relative_url }}" data-vb="{{ page.map.viewbox }}" role="region" aria-label="World map of geographic associations. Use the zoom buttons or the table view; each marker opens a country panel.">
-          <div class="pm-canvas"></div>
+          <div class="pm-canvas" tabindex="0" role="group" aria-label="Interactive world map. Plus and minus zoom; arrow keys pan when zoomed."></div>
           <div class="pm-zoom" role="group" aria-label="Map view controls">
             <button type="button" data-zoom="in" aria-label="Zoom in">+</button>
             <button type="button" data-zoom="out" aria-label="Zoom out">&minus;</button>
             <button type="button" data-zoom="reset" aria-label="Reset map view">&#x21BA;</button>
+            <button type="button" data-zoom="pan" aria-label="Drag to pan map" aria-pressed="false">&#x2194;</button>
             <button type="button" data-zoom="full" aria-label="Expand map" aria-pressed="false">&#x26F6;</button>
           </div>
           <div class="pm-tip" role="tooltip" hidden></div>
         </div>
+        <p class="pm-help">Use a marker or the country menu for details. Marker labels may be offset; lines point to country locations. Zoom, then enable drag to pan; page scrolling stays available otherwise.</p>
         <ul class="pm-legend" aria-label="Marker legend">
           {%- for md in page.map.modes %}<li><svg class="pm-key pm-key--{{ md.key }}" viewBox="0 0 12 12" aria-hidden="true" focusable="false">{% case md.key %}{% when 'in_person' %}<circle cx="6" cy="6" r="5"/>{% when 'remote' %}<circle cx="6" cy="6" r="4.2"/>{% else %}<rect x="1.5" y="1.5" width="9" height="9"/>{% endcase %}</svg>{{ md.label }}</li>{% endfor %}
         </ul>
-        <aside class="pm-panel" role="dialog" aria-modal="false" aria-labelledby="pm-panel-h" hidden>
+        <aside id="pm-country-panel" class="pm-panel" role="dialog" aria-modal="false" aria-labelledby="pm-panel-h" hidden>
           <button type="button" class="pm-close" aria-label="Close country details">&times;</button>
           <h3 id="pm-panel-h" class="pm-panel-h"></h3>
           <div class="pm-panel-b"></div>
@@ -694,6 +702,9 @@
           {%- endif -%}{%- endfor %}
         </ul>
       </div>
+
+      </div><!-- /pm-widget -->
+      <dialog class="pm-expanded" aria-labelledby="pm-expanded-h"><h3 id="pm-expanded-h">Explore geographic connections</h3><button type="button" class="pm-full-close">Close expanded map</button><div class="pm-expanded-content"></div></dialog>
 
       {%- comment -%} Data for assets/js/profile-map.js (same records as the table). {%- endcomment -%}
       <script type="application/json" id="pf-map-data">{"groups":[{% for g in page.map.groups %}{"k":{{ g.key | jsonify }},"l":{{ g.label | jsonify }}}{% unless forloop.last %},{% endunless %}{% endfor %}],"modes":[{% for md in page.map.modes %}{"k":{{ md.key | jsonify }},"l":{{ md.label | jsonify }}}{% unless forloop.last %},{% endunless %}{% endfor %}],"geo":{ {%- for c in mpa_cs %}{% assign gg = site.data.geo[c] %}{{ c | jsonify }}:[{{ gg.n | jsonify }},{{ gg.x }},{{ gg.y }}]{% unless forloop.last %},{% endunless %}{% endfor %}},"items":[
@@ -846,6 +857,9 @@
           var any = Array.prototype.some.call(sec.querySelectorAll('.pf-card, .pf-searchable'), function (c) { return c.style.display !== 'none'; });
           sec.style.display = any ? '' : 'none';
         });
+        var detail = { query: t, timelineMatches: 0 };
+        window.dispatchEvent(new CustomEvent('profile:search', { detail: detail }));
+        shown += detail.timelineMatches;
         out.textContent = t ? shown + ' match' + (shown === 1 ? '' : 'es') : '';
         if (!t) { document.querySelectorAll('.pf-section').forEach(function (x) { x.style.display = ''; }); route(false); }
       });
@@ -854,27 +868,7 @@
       // fade chart segments of other categories.
       var tf = document.querySelector('.pf-tl-filter');
       function tlFilter(g) {
-          tf.querySelectorAll('button').forEach(function (x) {
-            var selected = x.getAttribute('data-g') === g;
-            x.classList.toggle('is-on', selected); x.setAttribute('aria-pressed', String(selected));
-          });
-          document.querySelectorAll('.pf-tl-list li').forEach(function (li) {
-            li.style.display = (g === 'all' || li.getAttribute('data-g') === g) ? '' : 'none';
-          });
-          document.querySelectorAll('.pf-tl-year').forEach(function (yr) {
-            var any = Array.prototype.some.call(yr.querySelectorAll('li'), function (li) { return li.style.display !== 'none'; });
-            yr.style.display = any ? '' : 'none';
-            if (g !== 'all' && any) yr.open = true;
-          });
-          document.querySelectorAll('.pf-seg').forEach(function (sg) {
-            sg.style.opacity = (g === 'all' || sg.getAttribute('data-g') === g) ? '' : '0.15';
-          });
-      }
-      if (tf) {
-        tf.hidden = false;
-        tf.addEventListener('click', function (e) {
-          var b = e.target.closest('button'); if (b) tlFilter(b.getAttribute('data-g'));
-        });
+        window.dispatchEvent(new CustomEvent('profile:timeline-filter', { detail: { category: g } }));
       }
 
       // ── Interactive chart: tooltip on hover/focus, click opens the year ──
