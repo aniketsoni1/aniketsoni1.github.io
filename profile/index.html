@@ -152,17 +152,28 @@ timeline:
 # Memberships are not mapped: they are not tied to a place.
 map:
   num: "11"
-  title: "Around the World"
-  blurb: "Peer review, judging, talks, research and community by country"
+  title: "Global Professional & Research Connections"
+  blurb: "Professional, research, judging and peer-review activity by country"
+  lede: "Explore professional activities, research venues, judging engagements and peer-review contributions across countries."
+  note: "A marker shows where an activity is based: an employer, university, event venue, conference host, organizer or filing office. It does not necessarily mean travel."
   viewbox: "0 0 960 427"
+  # Each group reads one collection. `mode` and `basis` are defaults; a record (or a judging
+  # row) can set its own. mode: in_person | remote | location. geo WW = worldwide / online.
   groups:
-    - { key: peer,      label: "Peer review",       source: peer_review,   anchor: judging }
-    - { key: judging,   label: "Judging",           source: judging,       anchor: judging }
-    - { key: talks,     label: "Talks",             source: speaking,      anchor: speaking }
-    - { key: research,  label: "Research",          source: publications,  anchor: publications }
-    - { key: patents,   label: "Patent applications", source: contributions, anchor: contributions }
-    - { key: awards,    label: "Awards",            source: awards,        anchor: awards }
-    - { key: community, label: "Community",         source: community,     anchor: community }
+    - { key: experience, label: "Professional experience",   source: career,        filter: experience, mode: location,  basis: "Workplace",                    anchor: roles }
+    - { key: education,  label: "Education",                 source: career,        filter: education,  mode: location,  basis: "University",                   anchor: credentials }
+    - { key: research,   label: "Research and publications", source: publications,  mode: location,  basis: "Conference venue or publisher", anchor: publications }
+    - { key: peer,       label: "Peer review",               source: peer_review,   mode: remote,    basis: "Conference host country",      anchor: peer-review }
+    - { key: judging,    label: "Expert judging",            source: judging,       mode: location,  basis: "Organizer country",            anchor: judging }
+    - { key: committee,  label: "Committee service",         source: judging, area: committee, mode: location, basis: "Conference venue", anchor: j-committees }
+    - { key: talks,      label: "Speaking",                  source: speaking,      mode: in_person, basis: "Event venue",                  anchor: speaking }
+    - { key: awards,     label: "Awards and recognition",    source: awards,        mode: location,  basis: "Award organizer",              anchor: awards }
+    - { key: community,  label: "Professional service",      source: community,     mode: location,  basis: "Program organizer",            anchor: community }
+    - { key: patents,    label: "Intellectual property",     source: contributions, mode: location,  basis: "Filing jurisdiction",          anchor: contributions }
+  modes:
+    - { key: in_person, label: "In person" }
+    - { key: remote,    label: "Remote" }
+    - { key: location,  label: "Geographic association only" }
 
 # Journals are always shown last; books and conference papers carry more weight.
 publication_order: ["Book", "Book chapter", "Conference", "Preprint", "Journal"]

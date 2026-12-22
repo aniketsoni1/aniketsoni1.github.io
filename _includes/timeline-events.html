@@ -1,0 +1,50 @@
+{%- comment -%}
+  Timeline events for the profile (Phase 8B), built once from the records in page.tl_groups.
+
+  Rules (one event = one dated historical milestone):
+    - A record with a single `year` gives one event in that year.
+    - A record with several years (for example a patent filed in 2025 and published in 2026)
+      gives one event per year; `year_notes[year]` labels each stage. It is still one record.
+    - Judging records give one event per engagement row: a completed row in the year it was
+      completed, an accepted appointment in the year it was accepted (the conference edition
+      stays in the row name). Upcoming rows are not events.
+    - A forthcoming publication is listed under "Forthcoming", not in a year, and not counted.
+    - Peer review gives one annual summary per year (not one row per review).
+  Dates keep their recorded precision; within a year, events are ordered by category and then
+  by record order, so the order is deterministic.
+
+  Output:
+    tle      array of "Y<year>~~<group#><record#><row#>~~group~~source~~recordIndex~~rowIndex~~kind"
+             (kind: rec | done | appt), sorted newest year first in rendering
+    tlf      array of "group~~source~~recordIndex" for forthcoming items
+{%- endcomment -%}
+{%- assign tle = "" | split: "" -%}{%- assign tlf = "" | split: "" -%}
+{%- for g in page.tl_groups -%}
+  {%- assign gi = forloop.index | prepend: "00" | slice: -2, 2 -%}
+  {%- for src in g.sources -%}
+    {%- assign si = forloop.index -%}
+    {%- for it in P[src] -%}
+      {%- assign idx = forloop.index0 -%}
+      {%- assign ii = forloop.index | prepend: "000" | slice: -3, 3 -%}
+      {%- if src == 'publications' and it.status == 'forthcoming' -%}
+        {%- capture e %}{{ g.key }}~~{{ src }}~~{{ idx }}{% endcapture %}{% assign tlf = tlf | push: e -%}
+        {%- continue -%}
+      {%- endif -%}
+      {%- if src == 'judging' and it.rows -%}
+        {%- for r in it.rows -%}
+          {%- assign ri = forloop.index | prepend: "00" | slice: -2, 2 -%}
+          {%- if r.status == 'completed' %}{% assign k = 'done' %}{% elsif r.status == 'accepted' %}{% assign k = 'appt' %}{% else %}{% continue %}{% endif -%}
+          {%- capture e %}Y{{ r.year }}~~{{ gi }}{{ si }}{{ ii }}{{ ri }}~~{{ g.key }}~~{{ src }}~~{{ idx }}~~{{ forloop.index0 }}~~{{ k }}{% endcapture -%}
+          {%- assign tle = tle | push: e -%}
+        {%- endfor -%}
+      {%- else -%}
+        {%- if it.year.first %}{% assign ys = it.year %}{% else %}{% assign ys = it.year | append: "" | split: "," %}{% endif -%}
+        {%- for y in ys -%}
+          {%- capture e %}Y{{ y }}~~{{ gi }}{{ si }}{{ ii }}00~~{{ g.key }}~~{{ src }}~~{{ idx }}~~-1~~rec{% endcapture -%}
+          {%- assign tle = tle | push: e -%}
+        {%- endfor -%}
+      {%- endif -%}
+    {%- endfor -%}
+  {%- endfor -%}
+{%- endfor -%}
+{%- assign tle = tle | sort -%}

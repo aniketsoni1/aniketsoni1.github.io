@@ -177,7 +177,7 @@ judging:
     year: [2024, 2025, 2026]
     summary: "Online judge for MIT's student-run entrepreneurship competition, scoring startup submissions in its Pitch, Accelerate and Launch contests."
     rows:
-      - { name: "Pitch 2024", meta: "online preliminary round · Oct 8-21, 2024", year: 2024, status: completed }
+      - { name: "Pitch 2024", meta: "online preliminary round · Oct 8-21, 2024", year: 2024, status: completed, mode: remote }
       - { name: "Pitch 2025", meta: "Oct 21-30, 2025", year: 2025, status: completed, evals: 7 }
       - { name: "Accelerate 2026", meta: "prototyping round · Jan - Feb 2026", year: 2026, status: completed, evals: 5 }
       - { name: "Launch", meta: "business-plan round · judged Mar 11 - Apr 14, 2026", year: 2026, status: completed, evals: 14 }
@@ -267,8 +267,8 @@ judging:
     year: [2024]
     summary: "Judged MLH-hosted digital hackathons after MLH approved his judge application in November 2023."
     rows:
-      - { name: "Web3Apps", meta: "Feb 18, 2024 · online", year: 2024, status: completed }
-      - { name: "All In Open Source", meta: "Mar 10, 2024 · online", year: 2024, status: completed }
+      - { name: "Web3Apps", meta: "Feb 18, 2024 · online", year: 2024, status: completed, mode: remote }
+      - { name: "All In Open Source", meta: "Mar 10, 2024 · online", year: 2024, status: completed, mode: remote }
     highlights:
       - "Reviewed the technical projects teams submitted over the hackathon weekend"
       - "Evaluated each project against MLH's judging criteria"
@@ -287,7 +287,7 @@ judging:
     year: [2026]
     summary: "One-day AI and financial technology hackathon in which teams built and demonstrated AI products for finance."
     rows:
-      - { name: "Finalist demo and judging session", meta: "Oct 17, 2026 · New York City", year: 2026, status: completed }
+      - { name: "Finalist demo and judging session", meta: "Oct 17, 2026 · New York City", year: 2026, status: completed, mode: in_person, basis: "Event venue" }
     highlights:
       - "Judged the live demos presented by finalist teams"
       - "Organizer's judging rubric: uniqueness, technical execution, design and PRISM proofs"
@@ -305,8 +305,8 @@ judging:
     year: [2025, 2026]
     summary: "Reviewed applications for elevation to the IEEE Senior Member grade against IEEE's published requirements."
     rows:
-      - { name: "Senior Member application review panel", meta: "Nov 23, 2025 · in person, New York", year: 2025, status: completed }
-      - { name: "Senior Member application virtual review panel", meta: "Nov 14, 2026 · virtual", year: 2026, status: completed }
+      - { name: "Senior Member application review panel", meta: "Nov 23, 2025 · in person, New York", year: 2025, status: completed, mode: in_person, basis: "Panel venue" }
+      - { name: "Senior Member application virtual review panel", meta: "Nov 14, 2026 · virtual", year: 2026, status: completed, mode: remote }
     repeat: "Invited back for the November 2026 panel."
     evidence: [ { label: "IEEE Senior Member requirements", url: "https://www.ieee.org/membership/senior/senior-requirements.html" } ]
 
@@ -323,7 +323,7 @@ judging:
       - { name: "IEEE EDUCON 2027", meta: "TPC member · accepted Dec 2026", year: 2026, status: accepted }
       - { name: "IEEE CICN 2027", meta: "TPC reviewer · accepted Oct 2026", year: 2026, status: accepted }
       - { name: "IEEE CSNT 2027", meta: "TPC reviewer · accepted Jun 2026", year: 2026, status: accepted, geo: IN }
-      - { name: "BDAA 2025", meta: "International Program Committee · Innsbruck, Austria · Nov 25-27, 2025", year: 2025, status: completed, label: "Completed term", geo: AT }
+      - { name: "BDAA 2025", meta: "International Program Committee · Innsbruck, Austria · Nov 25-27, 2025", year: 2025, status: completed, label: "Completed term", geo: AT, mode: location, basis: "Conference venue (committee term)" }
 
 # ── Peer Review Activities (shown inside Judging) ────────────────────
 #  Single source of truth for every peer-review figure on /profile/: the
@@ -973,6 +973,7 @@ publications:
     note: "Presented at the conference. Proceedings not yet published."
   - id: pub-daset-2026
     title: "Big Data Workload Profiling for Energy-Aware Cloud Resource Management"
+    map_note: "; conference based in Dundee, with an online session"
     kind: "Conference"
     status: presented
     org: "International Conference on Data Analytics for Sustainability and Engineering Technology (DASET 2026)"
@@ -1296,6 +1297,7 @@ experience:
 # Authorship (and on the timeline under Research).
 speaking:
   - title: "The Tech Mentor's Journey - Navigating Challenges and Shaping Futures"
+    id: "talk-devfest-bronx-2023"
     org: "DevFest Bronx 2023 · GDG Bronx"
     geo: US
     kind: "Talk"
@@ -1312,6 +1314,7 @@ speaking:
 # `row_meta`, optional `status` completed | active with `status_label`).
 community:
   - title: "IEEE Day Ambassador"
+    id: "c-ieee-day-2025"
     org: "IEEE"
     date: "Aug 2025"
     year: 2025
@@ -1321,6 +1324,7 @@ community:
     summary: "Appointed by the IEEE Day 2025 chair to represent IEEE Day, celebrated worldwide on October 7, 2025."
     geo: WW
   - title: "#SpecSquad Ambassador"
+    id: "c-specsquad-2025"
     org: "AnitaB.org - Grace Hopper Celebration"
     geo: US
     date: "Aug 2025"
@@ -1330,6 +1334,7 @@ community:
     role: "Completed"
     summary: "Ambassador for the Grace Hopper Celebration 2025."
   - title: "IEEEXtreme 19.0 Proctor"
+    id: "c-ieeextreme-2025"
     org: "IEEE"
     date: "Oct 25, 2025"
     year: 2025
@@ -1341,6 +1346,7 @@ community:
     row_meta: "IEEE · Oct 25, 2025 · guided competing teams · certificate of appreciation from the 2025 IEEE President"
     status: completed
   - title: "Success Champion track"
+    id: "c-atlassian-2026"
     org: "Atlassian Champions Program"
     geo: WW
     date: "Jan 2026"
@@ -1350,6 +1356,8 @@ community:
     role: "Participant"
     summary: "A program for practitioners who lead adoption, governance and user training for Atlassian tools in their organizations."
   - title: "Mentor"
+    id: "c-fea-2023"
+    tl_title: "Mentor - FEA"
     org: "Freedom Employability Academy (FEA)"
     geo: IN
     date: "2023"
@@ -1361,6 +1369,7 @@ community:
     row_meta: "2023 · mentored young people on careers in technology · two certificates of appreciation"
     status: completed
   - title: "Volunteer"
+    id: "c-cognizant-outreach-2023"
     org: "Cognizant Outreach"
     geo: US
     date: "2023"
@@ -1372,6 +1381,7 @@ community:
     row_meta: "2023 · community service through the employee volunteering platform · certificate of appreciation (Aug 12, 2023)"
     status: completed
   - title: "Alumni Mentor"
+    id: "c-sau-alumni-2025"
     org: "Southern Arkansas University - Career AIM (Alumni Inspiring Muleriders)"
     geo: US
     date: "Spring 2025"
@@ -1383,17 +1393,22 @@ community:
     row_meta: "Spring 2025 · matched with a current student for career planning in technology"
     status: completed
   - title: "Mentor"
+    id: "c-engin-2023"
+    tl_title: "Mentor - ENGin"
+    mode: remote
+    basis: "Online mentoring program"
     org: "ENGin"
-    geo: UA
+    geo: WW
     date: "2023"
     year: 2023
     kind: "Mentorship"
-    summary: "One-to-one English conversation mentoring with a student in Ukraine in 2023, as a Cognizant corporate volunteer."
+    summary: "One-to-one English conversation mentoring through ENGin in 2023, as a Cognizant corporate volunteer."
     group: service
     row_name: "ENGin - mentor"
-    row_meta: "2023 · one-to-one English conversation mentoring with a student in Ukraine, as a Cognizant corporate volunteer"
+    row_meta: "2023 · one-to-one English conversation mentoring through ENGin, as a Cognizant corporate volunteer"
     row_link: { label: "ENGin volunteer post", url: "https://www.enginprogram.org/post/empowering-growth-aniket-abhishek-soni-a-journey-of-volunteer-impact-with-engin" }
   - title: "Mentor · 29 sessions"
+    id: "c-topmate"
     org: "TopMate.io"
     geo: WW
     kind: "Mentorship"
@@ -1452,16 +1467,16 @@ certifications:
 
 # Career milestones shown on the timeline under "Career".
 career:
-  - { title: "Intern - cybersecurity and networking", org: "Bharat Sanchar Nigam Limited (BSNL), Ahmedabad", date: "Oct - Dec 2013", year: 2013 }
-  - { title: "B.E. in Computer Engineering", org: "Gujarat Technological University", date: "2016", year: 2016 }
-  - { title: "Software development and data reporting", org: "Alok Enterprise, Ahmedabad", date: "2018", year: 2018 }
-  - { title: "Student and graduate assistantships", org: "Southern Arkansas University", date: "2018 - 2020", year: 2018 }
-  - { title: "M.S. in Computer Science conferred", org: "Southern Arkansas University", date: "May 8, 2020", year: 2020 }
-  - { title: "Junior Software Developer (part-time)", org: "Converseon.AI, New York", date: "Jul - Sep 2020", year: 2020 }
-  - { title: "Research Assistant & Data Scientist (volunteer)", org: "Climate Change Xplorers", date: "2020 - 2021", year: 2020 }
-  - { title: "Joined Cognizant Technology Solutions", org: "New York - enterprise data platforms for regulated financial services", date: "2021", year: 2021 }
-  - { title: "Promoted to Sr. Associate - Projects", org: "Cognizant Technology Solutions", date: "Nov 1, 2024", year: 2024 }
-  - { title: "Healthcare claims-integrity ML scoring engagement", org: "Cognizant Technology Solutions", date: "2026", year: 2026 }
+  - { id: "career-bsnl-2013", title: "Intern - cybersecurity and networking", geo: IN, mode: location, basis: "Employer location; attendance not established", map_cat: education, org: "Bharat Sanchar Nigam Limited (BSNL), Ahmedabad", date: "Oct - Dec 2013", year: 2013 }
+  - { id: "career-be-2016", title: "B.E. in Computer Engineering", geo: IN, mode: location, basis: "University location; attendance not established", map_cat: education, org: "Gujarat Technological University", date: "2016", year: 2016 }
+  - { id: "career-alok-2018", title: "Software development and data reporting", geo: IN, mode: location, basis: "Employer location; attendance not established", map_cat: experience, org: "Alok Enterprise, Ahmedabad", date: "2018", year: 2018 }
+  - { id: "career-sau-2018", title: "Student and graduate assistantships", geo: US, mode: location, basis: "University location; attendance not established", map_cat: experience, org: "Southern Arkansas University", date: "2018 - 2020", year: 2018 }
+  - { id: "career-ms-2020", title: "M.S. in Computer Science conferred", geo: US, mode: location, basis: "University location; attendance not established", map_cat: education, org: "Southern Arkansas University", date: "May 8, 2020", year: 2020 }
+  - { id: "career-converseon-2020", title: "Junior Software Developer (part-time)", geo: US, mode: location, basis: "Employer location; attendance not established", map_cat: experience, org: "Converseon.AI, New York", date: "Jul - Sep 2020", year: 2020 }
+  - { id: "career-ccx-2020", title: "Research Assistant & Data Scientist (volunteer)", geo: US, mode: remote, basis: "Organization (remote volunteer work)", map_cat: experience, org: "Climate Change Xplorers", date: "2020 - 2021", year: 2020 }
+  - { id: "career-cognizant-2021", title: "Joined Cognizant Technology Solutions", geo: US, mode: location, basis: "Employer location; attendance not established", map_cat: experience, org: "New York - enterprise data platforms for regulated financial services", date: "2021", year: 2021 }
+  - { id: "career-promotion-2024", title: "Promoted to Sr. Associate - Projects", org: "Cognizant Technology Solutions", date: "Nov 1, 2024", year: 2024 }
+  - { id: "career-claims-2026", title: "Healthcare claims-integrity ML scoring engagement", org: "Cognizant Technology Solutions", date: "2026", year: 2026 }
 
 # One-line summary per year, shown at the top of each year on the timeline.
 # [peer_reviews] is filled in at build time with that year's completed peer

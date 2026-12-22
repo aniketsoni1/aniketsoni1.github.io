@@ -1,0 +1,86 @@
+{%- comment -%}
+  Geographic associations for the profile map (Phase 8B), built once from the records.
+
+  One association = one record (or one completed judging engagement) linked to one place.
+  Participation is decided per association, never per organization:
+    in_person  documented physical participation at that location
+    remote     documented remote participation linked to a host or organizer country
+    location   a geographic relationship only (venue, organizer, publisher, filing office)
+  A record's `mode` / `basis` (or a judging row's) overrides the group default in
+  page.map.groups. geo WW = worldwide / online: listed separately, never pinned, never a country.
+  Committee service is a separate category, completed terms only, never judging/review credit.
+  Not mapped: accepted or upcoming appointments, and records without `geo`.
+
+  Output:
+    mpa   array of "sortkey~~id~~group~~country~~mode~~basis~~title~~org~~date~~year~~anchor~~note"
+          sorted by country name (worldwide last), group order and record order
+    mpa_n / mpa_cn / mpa_in / mpa_rm / mpa_lo / mpa_ww   counts (countries exclude WW)
+{%- endcomment -%}
+{%- assign mpa = "" | split: "" -%}
+{%- for g in page.map.groups -%}
+  {%- assign gi = forloop.index | prepend: "00" | slice: -2, 2 -%}
+  {%- if g.source == 'peer_review' %}{% assign src = P.peer_review.venues %}{% else %}{% assign src = P[g.source] %}{% endif -%}
+  {%- for it in src -%}
+    {%- assign ii = forloop.index | prepend: "000" | slice: -3, 3 -%}
+    {%- if g.filter and it.map_cat != g.filter %}{% continue %}{% endif -%}
+    {%- if g.source == 'judging' -%}
+      {%- if g.area == 'committee' -%}{%- unless it.area == 'committee' %}{% continue %}{% endunless -%}
+      {%- elsif it.area == 'committee' %}{% continue %}{% endif -%}
+      {%- for r in it.rows -%}
+        {%- unless r.status == 'completed' %}{% continue %}{% endunless -%}
+        {%- assign c = r.geo | default: it.geo -%}{%- unless c %}{% continue %}{% endunless -%}
+        {%- assign ri = forloop.index | prepend: "00" | slice: -2, 2 -%}
+        {%- assign m = r.mode | default: it.mode | default: g.mode -%}{%- assign b = r.basis | default: it.basis | default: g.basis -%}
+        {%- if c == 'WW' %}{% assign m = 'online' %}{% assign b = 'Online' %}{% endif -%}
+        {%- capture id %}{{ it.id | default: it.org_id }}-{{ r.name | slugify }}{% endcapture -%}
+        {%- assign note = r.name -%}
+        {%- assign target = it.id | default: g.anchor -%}
+        {%- if c == 'WW' %}{% assign cn = 'zzz' %}{% else %}{% assign cn = site.data.geo[c].n %}{% endif -%}
+        {%- assign dt = r.year -%}
+        {%- assign segs = r.meta | split: " · " -%}
+        {%- for sg in segs %}{% if sg contains "201" or sg contains "202" %}{% assign dt = sg %}{% break %}{% endif %}{% endfor -%}
+        {%- capture row %}{{ cn }}|{{ gi }}{{ ii }}{{ ri }}~~{{ id }}~~{{ g.key }}~~{{ c }}~~{{ m }}~~{{ b }}~~{{ it.title }}~~{{ it.org }}~~{{ dt }}~~{{ r.year }}~~{{ target }}~~{{ note }}{% endcapture -%}
+        {%- assign mpa = mpa | push: row -%}
+      {%- endfor -%}
+    {%- else -%}
+      {%- unless it.geo %}{% continue %}{% endunless -%}
+      {%- for c in it.geo -%}
+        {%- assign m = it.mode | default: g.mode -%}{%- assign b = it.basis | default: g.basis -%}
+        {%- if g.key == 'research' -%}
+          {%- if it.kind == 'Conference' %}{% assign b = 'Conference venue' %}{% else %}{% assign b = 'Publisher' %}{% endif -%}
+        {%- endif -%}
+        {%- if c == 'WW' %}{% assign m = 'online' %}{% assign b = 'Online' %}{% endif -%}
+        {%- assign target = it.id | default: g.anchor -%}
+        {%- if g.source == 'career' -%}{%- capture target %}tl-ev-{{ it.id }}-{{ it.year }}{% endcapture -%}{%- endif -%}
+        {%- if g.key == 'peer' -%}
+          {%- assign target = 'peer-review' -%}
+          {%- capture id %}pr-{{ it.series | slugify }}-{{ it.edition | default: it.year }}{% endcapture -%}
+          {%- capture note %}{% if it.where %}{{ it.where }} · {% endif %}{% if it.papers %}{{ it.papers }} review{% if it.papers != 1 %}s{% endif %} completed remotely{% endif %}{% endcapture -%}
+          {%- assign t = it.name -%}{%- if it.year.first %}{% assign dt = it.year | join: ', ' %}{% else %}{% assign dt = it.year %}{% endif -%}
+        {%- else -%}
+          {%- capture id %}{{ it.id | default: it.title | slugify }}{% endcapture -%}
+          {%- capture note %}{% if it.status == 'forthcoming' %}Forthcoming{% elsif it.status == 'presented' %}Presented; proceedings not yet published{% endif %}{% if it.map_note %}{{ it.map_note }}{% endif %}{% endcapture -%}
+          {%- assign t = it.title | default: it.name -%}{%- assign dt = it.date -%}
+        {%- endif -%}
+        {%- if c == 'WW' %}{% assign cn = 'zzz' %}{% else %}{% assign cn = site.data.geo[c].n %}{% endif -%}
+        {%- if it.year.first %}{% assign yy = it.year | join: ", " %}{% else %}{% assign yy = it.year %}{% endif -%}
+        {%- capture row %}{{ cn }}|{{ gi }}{{ ii }}00~~{{ id }}~~{{ g.key }}~~{{ c }}~~{{ m }}~~{{ b }}~~{{ t }}~~{{ it.org }}~~{{ dt }}~~{{ yy }}~~{{ target }}~~{{ note }}{% endcapture -%}
+        {%- assign mpa = mpa | push: row -%}
+      {%- endfor -%}
+    {%- endif -%}
+  {%- endfor -%}
+{%- endfor -%}
+{%- assign mpa = mpa | sort -%}
+{%- assign mpa_n = mpa.size -%}{%- assign mpa_in = 0 -%}{%- assign mpa_rm = 0 -%}{%- assign mpa_lo = 0 -%}{%- assign mpa_ww = 0 -%}
+{%- assign mpa_cs = "" | split: "" -%}
+{%- for a in mpa -%}
+  {%- assign f = a | split: "~~" -%}
+  {%- case f[4] -%}
+    {%- when 'in_person' %}{% assign mpa_in = mpa_in | plus: 1 %}
+    {%- when 'remote' %}{% assign mpa_rm = mpa_rm | plus: 1 %}
+    {%- when 'location' %}{% assign mpa_lo = mpa_lo | plus: 1 %}
+    {%- when 'online' %}{% assign mpa_ww = mpa_ww | plus: 1 %}
+  {%- endcase -%}
+  {%- unless f[3] == 'WW' %}{% assign mpa_cs = mpa_cs | push: f[3] %}{% endunless -%}
+{%- endfor -%}
+{%- assign mpa_cs = mpa_cs | uniq -%}{%- assign mpa_cn = mpa_cs.size -%}
