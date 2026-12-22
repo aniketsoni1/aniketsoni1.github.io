@@ -1867,8 +1867,10 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
 .bento-ieee .ieee-desc { font-size:0.78rem; color:var(--muted); line-height:1.6; }
 </style>
 <link rel="stylesheet" href="/assets/css/themes.css?v={{ site.time | date: '%s' }}">
+<link rel="stylesheet" href="{{ '/assets/css/home-print.css' | relative_url }}" media="print">
+<style>.pub-table a.pub-title{display:block;color:var(--text);text-decoration:underline;text-underline-offset:.18em}</style>
 </head>
-<body>
+<body class="home-page">
 {%- comment -%} Peer-review figures (pr_*) computed from site.data.profile.peer_review, same source as /profile/. {%- endcomment -%}
 {%- include peer-review-metrics.html -%}
 {%- comment -%} Judging figures (jm_*) computed from site.data.profile.judging, same source as /profile/. {%- endcomment -%}
@@ -2485,7 +2487,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
           <tr class="pub-row" data-href="https://www.thetechnicalpress.com/home/details/78" style="cursor:pointer">
             <td><span class="pub-badge book">Book</span></td>
             <td>
-              <div class="pub-title">AI-Enabled Serverless Engineering for Autonomous Cloud Operations</div>
+              <a class="pub-title" href="https://www.thetechnicalpress.com/home/details/78" target="_blank" rel="noopener noreferrer">AI-Enabled Serverless Engineering for Autonomous Cloud Operations</a>
               <div class="pub-venue">Technical Press · ISBN 978-81-69069-56-4 · Co-author (with Milan Parikh)</div>
             </td>
             <td class="pub-year">2026</td>
@@ -2503,7 +2505,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
           <tr class="pub-row" data-href="https://doi.org/10.1109/CIACON70148.2026.11689135" style="cursor:pointer">
             <td><span class="pub-badge conf">Conf.</span></td>
             <td>
-              <div class="pub-title">Scalable Predictive Analytics for Project Risk Management Using Data-Driven Machine Learning Approach</div>
+              <a class="pub-title" href="https://doi.org/10.1109/CIACON70148.2026.11689135" target="_blank" rel="noopener noreferrer">Scalable Predictive Analytics for Project Risk Management Using Data-Driven Machine Learning Approach</a>
               <div class="pub-venue">CIACON 2026 · IEEE Xplore</div>
             </td>
             <td class="pub-year">Jul 2026</td>
@@ -2512,7 +2514,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
           <tr class="pub-row" data-href="https://doi.org/10.48550/arXiv.2601.11935" style="cursor:pointer">
             <td><span class="pub-badge conf">Conf.</span></td>
             <td>
-              <div class="pub-title">Big Data Workload Profiling for Energy-Aware Cloud Resource Management</div>
+              <a class="pub-title" href="https://doi.org/10.48550/arXiv.2601.11935" target="_blank" rel="noopener noreferrer">Big Data Workload Profiling for Energy-Aware Cloud Resource Management</a>
               <div class="pub-venue">DASET 2026 · Dundee, UK · presented in an online session, proceedings not yet published</div>
             </td>
             <td class="pub-year">Jan 2026</td>
@@ -2521,7 +2523,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
           <tr class="pub-row" data-href="https://doi.org/10.1109/CICN67655.2025.11367872" style="cursor:pointer">
             <td><span class="pub-badge conf">Conf.</span></td>
             <td>
-              <div class="pub-title">Reinforcement Learning for Dynamic Workflow Optimization in CI/CD Pipelines</div>
+              <a class="pub-title" href="https://doi.org/10.1109/CICN67655.2025.11367872" target="_blank" rel="noopener noreferrer">Reinforcement Learning for Dynamic Workflow Optimization in CI/CD Pipelines</a>
               <div class="pub-venue">17th IEEE CICN</div>
             </td>
             <td class="pub-year">Dec 2025</td>
@@ -2530,7 +2532,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
           <tr class="pub-row" data-href="https://doi.org/10.1109/DASA68193.2025.11498880" style="cursor:pointer">
             <td><span class="pub-badge conf">Conf.</span></td>
             <td>
-              <div class="pub-title">Data Foundations for a Successful AI Strategy: A Blueprint for AI-Ready Enterprises</div>
+              <a class="pub-title" href="https://doi.org/10.1109/DASA68193.2025.11498880" target="_blank" rel="noopener noreferrer">Data Foundations for a Successful AI Strategy: A Blueprint for AI-Ready Enterprises</a>
               <div class="pub-venue">DASA 2025 · Bahrain · IEEE Xplore</div>
             </td>
             <td class="pub-year">Dec 2025</td>
@@ -2539,7 +2541,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
           <tr class="pub-row" data-href="https://doi.org/10.1109/ICE2CPT66440.2025.11340514" style="cursor:pointer">
             <td><span class="pub-badge conf">Conf.</span></td>
             <td>
-              <div class="pub-title">Dynamic Context Tuning for Enhanced Multi-Turn Planning in Retrieval-Augmented Generation Systems</div>
+              <a class="pub-title" href="https://doi.org/10.1109/ICE2CPT66440.2025.11340514" target="_blank" rel="noopener noreferrer">Dynamic Context Tuning for Enhanced Multi-Turn Planning in Retrieval-Augmented Generation Systems</a>
               <div class="pub-venue">IEEE ICE2CPT 2025 · NIT Jamshedpur</div>
             </td>
             <td class="pub-year">Oct 2025</td>
@@ -2548,7 +2550,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
           <tr class="pub-row" data-href="https://doi.org/10.1109/AIBThings66987.2025.11296194" style="cursor:pointer">
             <td><span class="pub-badge conf">Conf.</span></td>
             <td>
-              <div class="pub-title">Combining Threat Intelligence with IoT Scanning to Predict Cyber Attacks</div>
+              <a class="pub-title" href="https://doi.org/10.1109/AIBThings66987.2025.11296194" target="_blank" rel="noopener noreferrer">Combining Threat Intelligence with IoT Scanning to Predict Cyber Attacks</a>
               <div class="pub-venue">IEEE AIBThings 2025 · IEEE Xplore</div>
             </td>
             <td class="pub-year">Sep 2025</td>
@@ -2557,7 +2559,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
           <tr class="pub-row" data-href="https://doi.org/10.1109/IC366947.2025.11290509" style="cursor:pointer">
             <td><span class="pub-badge conf">Conf.</span></td>
             <td>
-              <div class="pub-title">Detection of Advance Malware Threats using Hybrid Deep Learning Model and Image Analysis</div>
+              <a class="pub-title" href="https://doi.org/10.1109/IC366947.2025.11290509" target="_blank" rel="noopener noreferrer">Detection of Advance Malware Threats using Hybrid Deep Learning Model and Image Analysis</a>
               <div class="pub-venue">IC3 (International Conference on Contemporary Computing)</div>
             </td>
             <td class="pub-year">Aug 2025</td>
@@ -2566,7 +2568,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
           <tr class="pub-row" data-href="https://arxiv.org/abs/2503.21025" style="cursor:pointer">
             <td><span class="pub-badge arxiv">arXiv</span></td>
             <td>
-              <div class="pub-title">Improving Speech Recognition Accuracy Using Custom Language Models with the Vosk Toolkit</div>
+              <a class="pub-title" href="https://arxiv.org/abs/2503.21025" target="_blank" rel="noopener noreferrer">Improving Speech Recognition Accuracy Using Custom Language Models with the Vosk Toolkit</a>
               <div class="pub-venue">arXiv [cs.SD]</div>
             </td>
             <td class="pub-year">Mar 2025</td>
@@ -2575,10 +2577,11 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
           <tr class="pub-row" data-href="https://doi.org/10.21227/b62f-z190" style="cursor:pointer">
             <td><span class="pub-badge arxiv">Dataset</span></td>
             <td>
-              <div class="pub-title">Dataset for Dynamic Context Tuning in Retrieval-Augmented Generation</div>
+              <a class="pub-title" href="https://doi.org/10.21227/b62f-z190" target="_blank" rel="noopener noreferrer">Dataset for Dynamic Context Tuning in Retrieval-Augmented Generation</a>
               <div class="pub-venue">IEEE DataPort · Co-author</div>
             </td>
-            <td class="pub-year">Dec 2024</td>
+            {% assign home_dataset = site.data.profile.contributions | where: "id", "contrib-dct-dataset" | first %}
+            <td class="pub-year">{{ home_dataset.year }}</td>
             <td><span class="pub-doi">10.21227/b62f-z190 ↗</span></td>
           </tr>
         </tbody>
@@ -2999,21 +3002,21 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
       <div class="footer-tagline">Senior Data Engineer · Published Researcher · IEEE Senior Member</div>
       <div class="footer-profile-icons">
         <a href="https://www.linkedin.com/in/aniketsoni" target="_blank" rel="noopener noreferrer" class="footer-icon" aria-label="LinkedIn">
-          <img src="{{ '/assets/img/linkedin-icon.png' | relative_url }}" alt="LinkedIn">
+          <img src="{{ '/assets/img/linkedin-icon.png' | relative_url }}" alt="LinkedIn" loading="lazy" decoding="async" width="16" height="16">
         </a>
         <a href="https://github.com/aniketsoni1" target="_blank" rel="noopener noreferrer" class="footer-icon" aria-label="GitHub">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" role="img" aria-label="GitHub"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.72-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 2.9-.39c.98 0 1.97.13 2.9.39 2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.26 5.66.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .31.21.67.8.55A10.52 10.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
         </a>
         {%- unless hp_hold contains "Google Scholar" %}
         <a href="https://scholar.google.com/citations?user=Rtn7hFAAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" class="footer-icon" aria-label="Google Scholar">
-          <img src="{{ '/assets/img/Google_Scholar_logo.png' | relative_url }}" alt="Google Scholar">
+          <img src="{{ '/assets/img/Google_Scholar_logo.png' | relative_url }}" alt="Google Scholar" loading="lazy" decoding="async" width="16" height="16">
         </a>
         {%- endunless %}
         <a href="https://orcid.org/0009-0001-6312-2967" target="_blank" rel="noopener noreferrer" class="footer-icon" aria-label="ORCiD">
-          <img src="{{ '/assets/img/ORCID_iD.png' | relative_url }}" alt="ORCiD">
+          <img src="{{ '/assets/img/ORCID_iD.png' | relative_url }}" alt="ORCiD" loading="lazy" decoding="async" width="16" height="16">
         </a>
         <a href="https://www.researchgate.net/profile/Aniket-Abhishek-Soni" target="_blank" rel="noopener noreferrer" class="footer-icon" aria-label="ResearchGate">
-          <img src="{{ '/assets/img/ResearchGate_logo.png' | relative_url }}" alt="ResearchGate">
+          <img src="{{ '/assets/img/ResearchGate_logo.png' | relative_url }}" alt="ResearchGate" loading="lazy" decoding="async" width="16" height="16">
         </a>
         <a href="https://www.semanticscholar.org/author/Aniket-Abhishek-Soni/2352272973" target="_blank" rel="noopener noreferrer" class="footer-icon footer-icon-text" aria-label="Semantic Scholar">SS</a>
         <a href="https://medium.com/@aniketsoni1" target="_blank" rel="noopener noreferrer" class="footer-icon footer-icon-text" aria-label="Medium">M</a>
@@ -3297,7 +3300,9 @@ document.querySelector('.pub-filter-wrap').hidden = false;
 
 // ── PUBLICATION ROW CLICK ──
 document.querySelectorAll('tr.pub-row[data-href]').forEach(row => {
-  row.addEventListener('click', () => window.open(row.dataset.href,'_blank','noopener,noreferrer'));
+  row.addEventListener('click', event => {
+    if (!event.target.closest('a')) window.open(row.dataset.href,'_blank','noopener,noreferrer');
+  });
 });
 
 // ── PRESS IMAGE FADE-IN ──
