@@ -1,0 +1,814 @@
+{
+  "generated_at": "2026-12-22T19:57:30.039756+00:00",
+  "post_date": "2026-12-22",
+  "sources_checked": 48,
+  "candidates": 45,
+  "items": [
+    {
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "source_name": "OpenAI",
+      "source_url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "published_at": "2026-12-22T19:00:00+00:00",
+      "category": "ai_model_companies",
+      "tags": [
+        "Ai Model Companies"
+      ],
+      "confidence_score": 0.99,
+      "importance_score": 0.896,
+      "source_type": "official_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://openai.com/index/chatgpt-financial-services-updates"
+    },
+    {
+      "title": "Bringing real-time security oversight to AI agents",
+      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "source_name": "Google DeepMind",
+      "source_url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "published_at": "2026-12-22T14:02:46+00:00",
+      "category": "ai_model_companies",
+      "tags": [
+        "AI",
+        "AI Agents",
+        "Security",
+        "Ai Model Companies"
+      ],
+      "confidence_score": 0.99,
+      "importance_score": 0.8754,
+      "source_type": "official_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+    },
+    {
+      "title": "KubeCon + CloudNativeCon North America 2026: Observability notes from a 13,000-Kilometer journey to Salt Lake City",
+      "summary": "Team tracks to Salt Lake City KubeCon + CloudNativeCon North America 2026 brought the community back to Salt Lake City. It was my first trip to North America, and after a 15-hour flight, I joined my...",
+      "source_name": "CNCF",
+      "source_url": "https://www.cncf.io/blog/2026/12/22/kubecon-cloudnativecon-north-america-2026-observability-notes-from-a-13000-kilometer-journey-to-salt-lake-city/",
+      "published_at": "2026-12-22T12:00:00+00:00",
+      "category": "open_source_foundations",
+      "tags": [
+        "Cloud",
+        "Open Source Foundations"
+      ],
+      "confidence_score": 0.89,
+      "importance_score": 0.8669,
+      "source_type": "official_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.cncf.io/?p=179119"
+    },
+    {
+      "title": "An update on OpenAI’s approach to safety cases",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "source_name": "OpenAI",
+      "source_url": "https://openai.com/index/openai-safety-cases-update",
+      "published_at": "2026-12-22T12:00:00+00:00",
+      "category": "ai_model_companies",
+      "tags": [
+        "Ai Model Companies"
+      ],
+      "confidence_score": 0.99,
+      "importance_score": 0.8669,
+      "source_type": "official_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://openai.com/index/openai-safety-cases-update"
+    },
+    {
+      "title": "Ask HN: Are you going to stop using Claude at work?",
+      "summary": "It seems like lots of people are cancelling personal subscriptions due to Claude's anti-developer behavior. If more of Anthropic's revenue comes from Enterprise consumption by API, though, it seems like switching to use Neon or Astra at work could give nice leverage. If you've cancelled Claude for…",
+      "source_name": "Hacker News",
+      "source_url": "https://news.ycombinator.com/item?id=51010756",
+      "published_at": "2026-12-22T18:13:58+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.6665,
+      "importance_score": 0.8628,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51010756"
+    },
+    {
+      "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+      "published_at": "2026-12-22T17:56:45+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Open Source",
+        "Hacker News"
+      ],
+      "confidence_score": 0.651,
+      "importance_score": 0.8616,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51010508"
+    },
+    {
+      "title": "Claude Opus 5.6 requires data retention by default",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "published_at": "2026-12-22T17:21:32+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.7,
+      "importance_score": 0.8592,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51009951"
+    },
+    {
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://mistral.ai/news/mistral-discovery/",
+      "published_at": "2026-12-22T15:58:09+00:00",
+      "category": "aggregators",
+      "tags": [
+        "AI",
+        "Hacker News"
+      ],
+      "confidence_score": 0.7,
+      "importance_score": 0.8534,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51008586"
+    },
+    {
+      "title": "Endometriosis: A cancer-like phenomenon",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://www.intechopen.com/chapters/1241764",
+      "published_at": "2026-12-22T14:08:25+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.7,
+      "importance_score": 0.8458,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51006911"
+    },
+    {
+      "title": "Linux on Apple Silicon M1-M6",
+      "summary": "https://aurorasilicon.org/blog/aurora-beta/",
+      "source_name": "Hacker News",
+      "source_url": "https://aurorasilicon.org/",
+      "published_at": "2026-12-22T13:38:26+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.7,
+      "importance_score": 0.8437,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51006486"
+    },
+    {
+      "title": "Build in the cloud, ship behind the air gap: Cloud-speed DevX with GDC Sandbox",
+      "summary": "",
+      "source_name": "Google Cloud Blog",
+      "source_url": "https://cloud.google.com/blog/topics/hybrid-cloud/develop-for-behind-the-air-gap-with-gdc-sandbox/",
+      "published_at": "2026-12-22T19:57:14.300497+00:00",
+      "category": "cloud_providers",
+      "tags": [
+        "Cloud",
+        "Cloud Providers"
+      ],
+      "confidence_score": 0.92,
+      "importance_score": 0.84,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://cloud.google.com/blog/topics/hybrid-cloud/develop-for-behind-the-air-gap-with-gdc-sandbox/"
+    },
+    {
+      "title": "Code behind the air gap, ship at cloud speed: High-side DevX with Google Antigravity on Google Distributed Cloud",
+      "summary": "",
+      "source_name": "Google Cloud Blog",
+      "source_url": "https://cloud.google.com/blog/topics/hybrid-cloud/high-side-devx-with-antigravity-on-google-distributed-cloud/",
+      "published_at": "2026-12-22T19:57:14.300606+00:00",
+      "category": "cloud_providers",
+      "tags": [
+        "Cloud",
+        "Cloud Providers"
+      ],
+      "confidence_score": 0.92,
+      "importance_score": 0.84,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://cloud.google.com/blog/topics/hybrid-cloud/high-side-devx-with-antigravity-on-google-distributed-cloud/"
+    },
+    {
+      "title": "Bosch launches official heat pump APIs for local and remote access",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://developer.bosch-homecomfortgroup.com/",
+      "published_at": "2026-12-22T11:36:06+00:00",
+      "category": "aggregators",
+      "tags": [
+        "APIs",
+        "Hacker News"
+      ],
+      "confidence_score": 0.7,
+      "importance_score": 0.8352,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51005157"
+    },
+    {
+      "title": "My 2026 in Agents",
+      "summary": "In March, I told a colleague: \"We won't give AI write access to our GitHub repos. Full stop.\" Now, in December, my team of agents pushes signed commits to my repos every day, and my part is mostly decisions. I changed my mind. In March, the only way I knew to keep an agent in...",
+      "source_name": "Docker Blog",
+      "source_url": "https://www.docker.com/blog/my-2026-in-agents/",
+      "published_at": "2026-12-22T17:00:00+00:00",
+      "category": "developer_platforms",
+      "tags": [
+        "AI",
+        "AI Agents",
+        "Developer Tools",
+        "Developer Platforms"
+      ],
+      "confidence_score": 0.87,
+      "importance_score": 0.8277,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.docker.com/?p=96968"
+    },
+    {
+      "title": "Updating Claude’s constitution",
+      "summary": "Updating Claude’s constitution Anthropic",
+      "source_name": "Anthropic",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QUVhfcElRSmdMZkk2Y05pTDVCZVYwT2RlS3lzelpIbjVrVWhIUUo5SzlzMGctR3hBMDh5T0Y1dzFDcHNPMjdsek1XNk5IcW1GVkVSSWdNTGt0U010b1I0Skw3LWFHM2tkVXN2Nw?oc=5",
+      "published_at": "2026-12-22T01:52:35+00:00",
+      "category": "ai_model_companies",
+      "tags": [
+        "Ai Model Companies"
+      ],
+      "confidence_score": 0.99,
+      "importance_score": 0.8247,
+      "source_type": "official_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "CBMibEFVX3lxTE9QUVhfcElRSmdMZkk2Y05pTDVCZVYwT2RlS3lzelpIbjVrVWhIUUo5SzlzMGctR3hBMDh5T0Y1dzFDcHNPMjdsek1XNk5IcW1GVkVSSWdNTGt0U010b1I0Skw3LWFHM2tkVXN2Nw"
+    },
+    {
+      "title": "Secure Atlas Metrics with AWS PrivateLink for Prometheus",
+      "summary": "MongoDB Atlas now supports AWS PrivateLink as a private network path for Prometheus to scrape the Atlas Prometheus integration on dedicated clusters. PrivateLink changes how Prometheus reaches the integration; it does not add a separate PrivateLink-specific Prometheus metric set. The metrics available are those documented for the Atlas Prometheus integration . This advancement gives organizations a more secure and streamlined way to monitor their Atlas deployments. It…",
+      "source_name": "MongoDB Blog",
+      "source_url": "https://www.mongodb.com/company/blog/innovation/secure-atlas-metrics-aws-privatelink-for-prometheus",
+      "published_at": "2026-12-22T16:08:59+00:00",
+      "category": "databases",
+      "tags": [
+        "AWS",
+        "Databases"
+      ],
+      "confidence_score": 0.82,
+      "importance_score": 0.8241,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.mongodb.com/company/blog/innovation/secure-atlas-metrics-aws-privatelink-for-prometheus"
+    },
+    {
+      "title": "What if your data analytics agent can learn in between requests?",
+      "summary": "This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog .",
+      "source_name": "The GitHub Blog",
+      "source_url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+      "published_at": "2026-12-22T16:00:00+00:00",
+      "category": "developer_platforms",
+      "tags": [
+        "AI Agents",
+        "Developer Tools",
+        "Developer Platforms"
+      ],
+      "confidence_score": 0.92,
+      "importance_score": 0.8235,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://github.blog/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream"
+    },
+    {
+      "title": "Opening an OpenAI Office in Canada",
+      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "source_name": "OpenAI",
+      "source_url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "category": "ai_model_companies",
+      "tags": [
+        "AI",
+        "Ai Model Companies"
+      ],
+      "confidence_score": 0.99,
+      "importance_score": 0.8169,
+      "source_type": "official_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://openai.com/index/opening-an-openai-office-in-canada"
+    },
+    {
+      "title": "Piloting a speed limit on AI self-improvement",
+      "summary": "Piloting a speed limit on AI self-improvement Anthropic",
+      "source_name": "Anthropic",
+      "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SNW1VUEtSbmtvR2FpUk5KZUpXOFRvSnBINmNPRHF3NmhSU2xQSXlUU1k0LWtvWTVaTnRYZ0NPUThWeHRiczRqbm5BeFl3eGNBWWpPZ3FpVmhwN2k3UFNkY281bw?oc=5",
+      "published_at": "2026-12-21T23:57:16+00:00",
+      "category": "ai_model_companies",
+      "tags": [
+        "AI",
+        "Ai Model Companies"
+      ],
+      "confidence_score": 0.99,
+      "importance_score": 0.8167,
+      "source_type": "official_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "CBMiY0FVX3lxTE1SNW1VUEtSbmtvR2FpUk5KZUpXOFRvSnBINmNPRHF3NmhSU2xQSXlUU1k0LWtvWTVaTnRYZ0NPUThWeHRiczRqbm5BeFl3eGNBWWpPZ3FpVmhwN2k3UFNkY281bw"
+    },
+    {
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "published_at": "2026-12-22T06:05:14+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.7,
+      "importance_score": 0.8122,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51002442"
+    },
+    {
+      "title": "A simple shot shows promise to reverse osteoarthritis within weeks",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks",
+      "published_at": "2026-12-22T05:48:35+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.68,
+      "importance_score": 0.811,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51002321"
+    },
+    {
+      "title": "CNCF Celebrates Successful Mentees from LFX Mentorship 2026 Term 3",
+      "summary": "The Cloud Native Computing Foundation is thrilled to congratulate the 2026 Term 3 (September – November) CNCF LFX Mentorship Program mentees who have successfully completed the program! This term saw a fantastic cohort of 58 mentees...",
+      "source_name": "CNCF",
+      "source_url": "https://www.cncf.io/blog/2026/12/21/cncf-celebrates-successful-mentees-from-lfx-mentorship-2026-term-3/",
+      "published_at": "2026-12-21T22:26:26+00:00",
+      "category": "open_source_foundations",
+      "tags": [
+        "Cloud",
+        "Open Source Foundations"
+      ],
+      "confidence_score": 0.89,
+      "importance_score": 0.8104,
+      "source_type": "official_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.cncf.io/?p=179372"
+    },
+    {
+      "title": "Beyond one Pod per Agent: Inside Agent Substrate on Kubernetes",
+      "summary": "Platform teams know how to run stateless microservices and long-lived stateful databases on Kubernetes. Autonomous AI agents behave like neither. An AI agent, whether a coding assistant, a research workflow, or a stateful Model Context Protocol...",
+      "source_name": "CNCF",
+      "source_url": "https://www.cncf.io/blog/2026/12/21/beyond-one-pod-per-agent-inside-agent-substrate-on-kubernetes/",
+      "published_at": "2026-12-21T17:59:47+00:00",
+      "category": "open_source_foundations",
+      "tags": [
+        "AI",
+        "AI Agents",
+        "Kubernetes",
+        "Databases",
+        "AI Models",
+        "Research",
+        "Open Source Foundations"
+      ],
+      "confidence_score": 0.87,
+      "importance_score": 0.7918,
+      "source_type": "official_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.cncf.io/?p=179271"
+    },
+    {
+      "title": "“I can't give you that tokenizer”",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "published_at": "2026-12-21T23:34:20+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.7,
+      "importance_score": 0.7851,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-50999227"
+    },
+    {
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "summary": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.",
+      "source_name": "Google AI (The Keyword)",
+      "source_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "published_at": "2026-12-21T16:00:00+00:00",
+      "category": "ai_model_companies",
+      "tags": [
+        "Ai Model Companies"
+      ],
+      "confidence_score": 0.92,
+      "importance_score": 0.7835,
+      "source_type": "official_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/"
+    },
+    {
+      "title": "Introducing OpenAI Voyager",
+      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "source_name": "OpenAI",
+      "source_url": "https://openai.com/index/voyager",
+      "published_at": "2026-12-21T14:00:00+00:00",
+      "category": "ai_model_companies",
+      "tags": [
+        "AI",
+        "Research",
+        "Ai Model Companies"
+      ],
+      "confidence_score": 0.97,
+      "importance_score": 0.7752,
+      "source_type": "official_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://openai.com/index/voyager"
+    },
+    {
+      "title": "Fluid-Sinapis: Intelligent cloud native cache management",
+      "summary": "Fluid is a cloud-native, distributed elastic cache acceleration framework. It caches data from remote storage into the local Kubernetes cluster and provides unified orchestration and management of cache resources, improving applications’ data access performance. As Fluid...",
+      "source_name": "CNCF",
+      "source_url": "https://www.cncf.io/blog/2026/12/21/fluid-sinapis-intelligent-cloud-native-cache-management/",
+      "published_at": "2026-12-21T12:00:00+00:00",
+      "category": "open_source_foundations",
+      "tags": [
+        "Kubernetes",
+        "Cloud",
+        "Open Source Foundations"
+      ],
+      "confidence_score": 0.87,
+      "importance_score": 0.7669,
+      "source_type": "official_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.cncf.io/?p=179158"
+    },
+    {
+      "title": "I tried Joanna Gaines' biscuit recipe. I think they're an easy addition to any holiday meal.",
+      "summary": "Joanna Gaines serves her biscuits at Magnolia Table in Waco, Texas. The recipe is time-consuming, but the biscuits would work well for a holiday meal.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/joanna-gaines-biscuit-recipe-review-2026-11",
+      "published_at": "2026-12-22T19:49:18+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7594,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/joanna-gaines-biscuit-recipe-review-2026-11"
+    },
+    {
+      "title": "The Chaos of Amazon Is Staring Right at Us",
+      "summary": "Consumers rely on the site more than ever. But actually shopping on Amazon can be maddening.",
+      "source_name": "The New York Times - Technology",
+      "source_url": "https://www.nytimes.com/2026/12/22/technology/amazon-ads-buying-experience.html",
+      "published_at": "2026-12-22T19:37:32+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.84,
+      "importance_score": 0.7586,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.nytimes.com/2026/12/22/technology/amazon-ads-buying-experience.html"
+    },
+    {
+      "title": "Sorry, Americans. Canadians just got a shipment of Chinese-made EVs",
+      "summary": "Canada just got a boatload of Chinese EVs. Now, Canucks will be able to cross-shop homegrown Chinese brands in 2027.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/china-ev-geely-shipmen-canada-2026-12",
+      "published_at": "2026-12-22T19:30:33+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7581,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/china-ev-geely-shipmen-canada-2026-12"
+    },
+    {
+      "title": "Trump accounts are available to millions of American kids. Here's how they work and how to claim one.",
+      "summary": "Trump Accounts are investment accounts for kids, with government contributions and donations from billionaires like Elon Musk and Michael Dell.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/what-are-trump-accounts-who-qualifies-how-to-claim-2026-12",
+      "published_at": "2026-12-22T19:06:02+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7564,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/what-are-trump-accounts-who-qualifies-how-to-claim-2026-12"
+    },
+    {
+      "title": "Kubernetes v1.38: kubectl user preferences (kuberc) are now stable",
+      "summary": "Kubernetes has always been rather strict when it comes to backwards compatibility. You can read about it in the version skew policy or in the deprecation policy . On the one hand, this strong guarantee ensures that our users can always rely on kubectl's behavior to be consistent across versions. At the same time, this puts a lot of pressure on the kubectl maintainers to ensure that this statement remains true. Unfortunately, sometimes this means not being able to introduce…",
+      "source_name": "Kubernetes Blog",
+      "source_url": "https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable/",
+      "published_at": "2026-12-21T18:30:00+00:00",
+      "category": "open_source_foundations",
+      "tags": [
+        "Kubernetes",
+        "Open Source Foundations"
+      ],
+      "confidence_score": 0.9,
+      "importance_score": 0.7539,
+      "source_type": "release_notes",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable/"
+    },
+    {
+      "title": "My husband has dementia at 56. His care could cost $20,000 a month in the US, so we're looking at Mexico.",
+      "summary": "Carole Jones is exploring long-term dementia care in Mexico to protect her family's savings and her own financial future.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/husband-dementia-care-retirement-savings-financial-strain-2026-12",
+      "published_at": "2026-12-22T18:29:01+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7539,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/husband-dementia-care-retirement-savings-financial-strain-2026-12"
+    },
+    {
+      "title": "OpenWrt 25.12.7 fixes critical vulnerability",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://lwn.net/Articles/1115634/",
+      "published_at": "2026-12-22T13:37:05+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Security",
+        "Hacker News"
+      ],
+      "confidence_score": 0.614,
+      "importance_score": 0.7536,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51006467"
+    },
+    {
+      "title": "Home prices are poised for steeper drops in some markets next year as buyer demand falls",
+      "summary": "It's been a tough stretch for the housing market. Even as mortgage rates soar, sellers haven't budged much on price, but that could change next year.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/home-price-drops-2027-us-housing-market-outlook-2026-12",
+      "published_at": "2026-12-22T18:07:29+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7524,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/home-price-drops-2027-us-housing-market-outlook-2026-12"
+    },
+    {
+      "title": "😸 WATCH: Is 32GB enough to run AI locally?",
+      "summary": "Which models to download, when to use the cloud, and why your laptop might be running AI slower than it should.",
+      "source_name": "The Neuron",
+      "source_url": "https://www.theneurondaily.com/p/watch-is-32gb-enough-to-run-ai-locally",
+      "published_at": "2026-12-22T18:05:00+00:00",
+      "category": "ai_newsletters",
+      "tags": [
+        "AI",
+        "Cloud",
+        "AI Models",
+        "Ai Newsletters"
+      ],
+      "confidence_score": 0.64,
+      "importance_score": 0.7522,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.theneurondaily.com/p/watch-is-32gb-enough-to-run-ai-locally"
+    },
+    {
+      "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+      "summary": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
+      "source_name": "Wired",
+      "source_url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+      "published_at": "2026-12-22T18:00:43+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "Open Source",
+        "Security",
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.82,
+      "importance_score": 0.7519,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "6b256733d011319caec61ee3"
+    },
+    {
+      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+      "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday. The attacker got in late last week and moved through internal systems for 32 hours before being cut off. The attacker also read or",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+      "published_at": "2026-12-22T17:42:41+00:00",
+      "category": "cybersecurity",
+      "tags": [
+        "Cybersecurity"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7506,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html"
+    },
+    {
+      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+      "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled. The discovery, reported by ZeroBEC, comes after it identified a phishing campaign on December 11, 2026, disguised as an Adobe Sign request lure",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+      "published_at": "2026-12-22T17:31:20+00:00",
+      "category": "cybersecurity",
+      "tags": [
+        "Research",
+        "Cybersecurity"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7499,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html"
+    },
+    {
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+      "source_name": "TechCrunch - AI",
+      "source_url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "published_at": "2026-12-22T16:41:50+00:00",
+      "category": "enterprise_technology",
+      "tags": [
+        "AI",
+        "AI Agents",
+        "Enterprise Technology"
+      ],
+      "confidence_score": 0.82,
+      "importance_score": 0.7464,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://techcrunch.com/?p=3202558"
+    },
+    {
+      "title": "Microsoft summons the ghost of Windows XP to close out 2026",
+      "summary": "Bliss, bloom ... or just boom, as far as Windows is concerned",
+      "source_name": "The Register",
+      "source_url": "https://www.theregister.com/os-platforms/2026/12/22/microsoft-summons-the-ghost-of-windows-xp-to-close-out-2026/5318157",
+      "published_at": "2026-12-22T16:05:00+00:00",
+      "category": "enterprise_technology",
+      "tags": [
+        "Enterprise Technology"
+      ],
+      "confidence_score": 0.82,
+      "importance_score": 0.7439,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.theregister.com/a/5318157"
+    },
+    {
+      "title": "The Top 5 Biomedical Stories of 2026",
+      "summary": "Cortisol wearables, a radical new cancer treatment, and the pioneering early users of exoskeletons and BCIs",
+      "source_name": "IEEE Spectrum",
+      "source_url": "https://spectrum.ieee.org/top-biomedical-news-2026",
+      "published_at": "2026-12-22T15:00:02+00:00",
+      "category": "research_feeds",
+      "tags": [
+        "Research Feeds"
+      ],
+      "confidence_score": 0.89,
+      "importance_score": 0.7393,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://spectrum.ieee.org/top-biomedical-news-2026"
+    },
+    {
+      "title": "AI-resistance of materials science: the ch\\^ateau fort in the AI era",
+      "summary": "arXiv:2612.31364v1 Announce Type: new Abstract: Artificial intelligence (AI) has achieved remarkable success across multiple academic fields, particularly in mathematics and other abstract disciplines. In experimental sciences such as materials science, however, AI has primarily accelerated screening and candidate proposal rather than resolving general fundamental problems, and its future role remains uncertain. In this work, we introduce the AI-resistance to describe…",
+      "source_name": "arXiv cs.AI",
+      "source_url": "https://arxiv.org/abs/2612.31364",
+      "published_at": "2026-12-22T05:00:00+00:00",
+      "category": "research_feeds",
+      "tags": [
+        "AI",
+        "Research",
+        "Research Feeds"
+      ],
+      "confidence_score": 0.84,
+      "importance_score": 0.7377,
+      "source_type": "research",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "oai:arXiv.org:2612.31364v1"
+    },
+    {
+      "title": "Amazon Opens The Door",
+      "summary": "Plus: The Opus You Can't Get, OpenAI's Robot Brain Is Invitation Only",
+      "source_name": "AI Secret",
+      "source_url": "https://aisecret.us/amazon-opens-the-door/",
+      "published_at": "2026-12-22T13:30:00+00:00",
+      "category": "ai_newsletters",
+      "tags": [
+        "Ai Newsletters"
+      ],
+      "confidence_score": 0.64,
+      "importance_score": 0.7331,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "6b2880ad59c3015fdba66c17"
+    },
+    {
+      "title": "Agentic Smart Payment Routing With MongoDB / Part II: Card Routing and Cascading Failover",
+      "summary": "Sure, making an online payment tends to look like a very simple process to the customer. They click a checkout button in their cart and, assuming their method of payment has funds, everything goes through in seconds. But behind the scenes, much more is going on. Behind that seemingly simple click, the payment provider—a bank, fintech, PSP, orchestrator, or payment facilitator—chooses, on the merchant’s behalf, which acquirer, which merchant ID (MID), and which data to send…",
+      "source_name": "MongoDB Blog",
+      "source_url": "https://www.mongodb.com/company/blog/innovation/agentic-smart-payment-routing-part-ii-card-routing-cascading-failover",
+      "published_at": "2026-12-21T15:00:04+00:00",
+      "category": "databases",
+      "tags": [
+        "AI Agents",
+        "Databases"
+      ],
+      "confidence_score": 0.8,
+      "importance_score": 0.7193,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.mongodb.com/company/blog/innovation/agentic-smart-payment-routing-part-ii-card-routing-cascading-failover"
+    }
+  ]
+}
