@@ -5,7 +5,7 @@ date: 2026-07-02 09:00:00 -0400
 author: "Aniket Abhishek Soni"
 categories: [AI, Data Engineering, Technology]
 tags: [Hacker News, AI, Cloud, Enterprise Technology, Developer Tools, Ai Model Companies]
-description: "July 2, 2026: Joyride Through July With 12 Games Coming to GeForce NOW; and 5 more automatically validated AI, data and cloud stories."
+description: "July 2, 2026: Joyride Through July With 12 Games Coming to GeForce NOW; and 5 more source-linked AI, data and cloud stories."
 edition: standard
 disclosure_clarified: 2026-12-22
 ---
@@ -105,4 +105,4 @@ The throughline today is the same one that keeps showing up: capability is arriv
 
 ---
 
-<span class="signal-disclaimer">This daily brief is AI-assisted and automatically validated for public technology awareness.</span>
+<span class="signal-disclaimer">This daily brief is AI-assisted and generated from linked sources, with automated publishing checks, for public technology awareness.</span>

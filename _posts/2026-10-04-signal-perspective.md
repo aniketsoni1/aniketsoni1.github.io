@@ -15,7 +15,7 @@ This week, AI was impossible to ignore. The volume and breadth of announcements 
 
 ## The Week in Numbers
 
-Over the week of **September 28 – October 4, 2026**, 7 daily briefs put **81 stories** from 20 distinct sources through automated validation. The themes that surfaced most often:
+Over the week of **September 28 – October 4, 2026**, 7 daily briefs put **81 stories** from 20 distinct sources through automated publishing checks. The themes that surfaced most often:
 
 - **AI** - 34 validated signals
 - **Ai Model Companies** - 18 validated signals
@@ -49,4 +49,4 @@ The stories this column is grounded in - each link re-validated at publish time:
 
 ---
 
-<span class="signal-disclaimer">This weekly perspective is AI-assisted and grounded exclusively in the week's automatically validated Daily Tech Signal briefs.</span>
+<span class="signal-disclaimer">This weekly perspective is AI-assisted and grounded exclusively in the week's automatically generated Daily Tech Signal briefs.</span>

@@ -98,6 +98,8 @@ class PublishingTests(unittest.TestCase):
         text = p.read_text()
         self.assertIn(DAILY_DISCLAIMER, text)
         self.assertNotIn('source-reviewed', text)
+        self.assertNotIn('automatically validated', text)
+        self.assertIn('automated publishing checks', text)
         self.assertEqual(self.gate(validate_post, p), 0)
 
     def test_short_generator_avoids_fact_verification_claim(self):
@@ -124,6 +126,7 @@ class PublishingTests(unittest.TestCase):
         p = self.render_weekly()
         self.assertIn(WEEKLY_DISCLAIMER, p.read_text())
         self.assertNotIn('source-reviewed', p.read_text())
+        self.assertNotIn('automatically validated', p.read_text())
         self.assertEqual(self.gate(validate_perspective, p), 0)
 
     def test_weekly_missing_disclaimer_is_rejected(self):

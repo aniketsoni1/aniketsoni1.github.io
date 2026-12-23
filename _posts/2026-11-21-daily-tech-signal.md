@@ -126,4 +126,4 @@ The sheer volume of AI news, from model companies to mainstream press, underscor
 
 ---
 
-<span class="signal-disclaimer">This daily brief is AI-assisted and automatically validated for public technology awareness.</span>
+<span class="signal-disclaimer">This daily brief is AI-assisted and generated from linked sources, with automated publishing checks, for public technology awareness.</span>

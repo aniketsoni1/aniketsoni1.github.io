@@ -15,7 +15,7 @@ AI dominated my attention this week. The volume and breadth of AI-related announ
 
 ## The Week in Numbers
 
-Over the week of **November 16–22, 2026**, 7 daily briefs put **77 stories** from 23 distinct sources through automated validation. The themes that surfaced most often:
+Over the week of **November 16–22, 2026**, 7 daily briefs put **77 stories** from 23 distinct sources through automated publishing checks. The themes that surfaced most often:
 
 - **AI** - 20 validated signals
 - **Ai Model Companies** - 20 validated signals
@@ -57,4 +57,4 @@ The stories this column is grounded in - each link re-validated at publish time:
 
 ---
 
-<span class="signal-disclaimer">This weekly perspective is AI-assisted and grounded exclusively in the week's automatically validated Daily Tech Signal briefs.</span>
+<span class="signal-disclaimer">This weekly perspective is AI-assisted and grounded exclusively in the week's automatically generated Daily Tech Signal briefs.</span>

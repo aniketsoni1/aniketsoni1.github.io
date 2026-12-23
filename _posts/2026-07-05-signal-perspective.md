@@ -10,12 +10,12 @@ edition: perspective
 disclosure_clarified: 2026-12-22
 ---
 
-Across the past week's 3 daily briefs, one theme kept resurfacing: **AI**, alongside Ai Model Companies, Cloud, Open Source Foundations. This column steps back from the day-to-day feed - 21 automatically validated stories this week - to ask what the pattern actually means for the people who build and run data and AI systems.
+Across the past week's 3 daily briefs, one theme kept resurfacing: **AI**, alongside Ai Model Companies, Cloud, Open Source Foundations. This column steps back from the day-to-day feed - 21 source-linked stories this week - to ask what the pattern actually means for the people who build and run data and AI systems.
 <!--more-->
 
 ## The Week in Numbers
 
-Over the week of **June 29 – July 5, 2026**, 3 daily briefs put **21 stories** from 5 distinct sources through automated validation. The themes that surfaced most often:
+Over the week of **June 29 – July 5, 2026**, 3 daily briefs put **21 stories** from 5 distinct sources through automated publishing checks. The themes that surfaced most often:
 
 - **AI** - 6 validated signals
 - **Ai Model Companies** - 4 validated signals
@@ -26,7 +26,7 @@ Over the week of **June 29 – July 5, 2026**, 3 daily briefs put **21 stories**
 
 ## The Signal: AI
 
-The volume of validated signals around AI this week is itself the story. When a theme repeats across independent, automatically validated items, it usually marks a capability that is moving from announcement to adoption - and that transition, not the launch, is where engineering organizations feel the impact.
+The volume of validated signals around AI this week is itself the story. When a theme repeats across independent, source-linked items, it usually marks a capability that is moving from announcement to adoption - and that transition, not the launch, is where engineering organizations feel the impact.
 
 The strongest signal of the week - “The latest AI news we announced in June 2026” (Google AI (The Keyword)) - is the anchor for that read.
 
@@ -49,4 +49,4 @@ The stories this column is grounded in - each link re-validated at publish time:
 
 ---
 
-<span class="signal-disclaimer">This weekly perspective is AI-assisted and grounded exclusively in the week's automatically validated Daily Tech Signal briefs.</span>
+<span class="signal-disclaimer">This weekly perspective is AI-assisted and grounded exclusively in the week's automatically generated Daily Tech Signal briefs.</span>

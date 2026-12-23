@@ -97,7 +97,7 @@ layout: signal
     <p>{{ site.blog.disclaimer }}</p>
     {%- if page.disclosure_clarified %}
     {%- capture dc_date %}{{ page.disclosure_clarified | date: "%B %-d, %Y" }}{% endcapture %}
-    <p class="disclosure-clarified">Disclosure clarified {{ dc_date }}: {% if page.edition == 'meta' %}the pipeline is now described as "automatically validated"; its checks are automated and are not an individual human review.{% else %}this article was generated automatically from linked sources using automated validation checks.{% endif %}</p>
+    <p class="disclosure-clarified">Disclosure clarified {{ dc_date }}: {% if page.edition == 'meta' %}this essay now describes the pipeline's safeguards as automated publishing checks. They cover format, metadata, source links and unsupported figures; they do not confirm factual accuracy and are not an individual human review.{% else %}this AI-assisted article was generated from linked sources and passed automated publishing checks for format, metadata and source links. It was not fact-checked or individually reviewed by a person.{% endif %}</p>
     {%- endif %}
     </div>
   </aside>

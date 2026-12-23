@@ -15,7 +15,7 @@ This week, AI dominated my analysis. The sheer volume of validated stories, part
 
 ## The Week in Numbers
 
-Over the week of **October 12–18, 2026**, 7 daily briefs put **70 stories** from 21 distinct sources through automated validation. The themes that surfaced most often:
+Over the week of **October 12–18, 2026**, 7 daily briefs put **70 stories** from 21 distinct sources through automated publishing checks. The themes that surfaced most often:
 
 - **AI** - 29 validated signals
 - **AI Agents** - 18 validated signals
@@ -51,4 +51,4 @@ The stories this column is grounded in - each link re-validated at publish time:
 
 ---
 
-<span class="signal-disclaimer">This weekly perspective is AI-assisted and grounded exclusively in the week's automatically validated Daily Tech Signal briefs.</span>
+<span class="signal-disclaimer">This weekly perspective is AI-assisted and grounded exclusively in the week's automatically generated Daily Tech Signal briefs.</span>
