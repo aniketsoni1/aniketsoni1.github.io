@@ -1909,6 +1909,12 @@ a.jg-list-t:hover,a.jg-list-t:focus-visible{color:var(--lime);text-decoration:un
 .projects-masonry--two{grid-template-columns:repeat(2,minmax(0,1fr))}
 .projects-masonry--two .proj-card{grid-row:auto;grid-column:auto}
 @media(max-width:860px){.projects-masonry--two{grid-template-columns:1fr}}
+/* Contrast: dark-mode accents are light, so the filled primary button uses dark text there
+   (teal #009e9e: white 3.3:1, near-black 6.3:1); the nav Connect button keeps white text
+   instead of inheriting the muted menu-link colour. */
+:root:not([data-theme="light"]) .btn-lime{color:#050505}
+:root:not([data-theme="light"]) .btn-lime .btn-icon{filter:brightness(0)}
+.nav-menu a.nav-cta,.nav-menu a.nav-cta:hover{color:#fff}
 /* Hero content is visible from the first paint: the entrance moves, it never starts transparent,
    so a slow, background or animation-free render still shows the text (and LCP is not delayed). */
 @keyframes heroRise{from{transform:translateY(14px)}to{transform:none}}
