@@ -113,4 +113,4 @@ Today's deep dive into AI agents and models, particularly their interaction via 
 
 ---
 
-<span class="signal-disclaimer">This daily brief is AI-assisted and automatically validated for public technology awareness.</span>
+<span class="signal-disclaimer">This daily brief is generated from linked sources using an AI-assisted publishing pipeline with automated publishing checks. The checks do not establish factual accuracy. Posts are not individually reviewed by a person before publication.</span>

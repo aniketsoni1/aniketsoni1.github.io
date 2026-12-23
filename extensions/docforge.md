@@ -5,7 +5,7 @@ permalink: /extensions/docforge/
 eyebrow: "VS Code extension"
 ext_name: "DocForge - Document Generator"
 tagline: "Generate polished Markdown or HTML documents from a prompt, using whatever AI you already have - with an always-on offline fallback so it never hard-fails."
-description: "DocForge for VS Code: generate Markdown or HTML documents from a prompt using the VS Code Language Model API, a compatible AI extension, your own API key, or fully offline built-in templates. Sanitized HTML, strict CSP, no telemetry. Apache-2.0."
+description: "Generate Markdown or HTML in VS Code with DocForge, using optional AI providers or built-in offline templates. Includes sanitized HTML output."
 marketplace_id: "AniketSoni.docforge-vscode"
 marketplace_url: "https://marketplace.visualstudio.com/items?itemName=AniketSoni.docforge-vscode"
 repo_url: "https://github.com/aniketsoni1/doc-forge"

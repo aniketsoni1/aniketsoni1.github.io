@@ -57,6 +57,16 @@ class PublishingTests(unittest.TestCase):
     def test_daily_legacy_review_claim_is_rejected(self):
         self.assertNotEqual(self.gate(validate_post, self.daily(extra='Three source-reviewed stories.')), 0)
 
+    def test_old_validation_disclosure_does_not_satisfy_current_gate(self):
+        legacy = "This daily brief is AI-assisted and automatically validated for public technology awareness."
+        self.assertNotEqual(self.gate(validate_post, self.daily(disclaimer=legacy)), 0)
+
+    def test_public_disclosures_describe_checks_and_their_limits(self):
+        for text in (DAILY_DISCLAIMER, WEEKLY_DISCLAIMER):
+            self.assertIn("automated publishing checks", text)
+            self.assertIn("do not establish factual accuracy", text)
+            self.assertNotIn("automatically validated", text)
+
     def test_daily_broken_news_source_is_rejected(self):
         self.assertNotEqual(self.gate(validate_post, self.daily(), dead={'https://example.org/story-1'}), 0)
 

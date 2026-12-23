@@ -15,7 +15,7 @@ This week, the dominant theme of our industry is undeniably AI, driven by announ
 
 ## The Week in Numbers
 
-Over the week of **November 30 – December 6, 2026**, 6 daily briefs put **66 stories** from 19 distinct sources through automated validation. The themes that surfaced most often:
+Over the week of **November 30 – December 6, 2026**, 6 daily briefs put **66 stories** from 19 distinct sources through automated publishing checks. The themes that surfaced most often:
 
 - **AI** - 24 validated signals
 - **Ai Model Companies** - 18 validated signals
@@ -49,4 +49,4 @@ The stories this column is grounded in - each link re-validated at publish time:
 
 ---
 
-<span class="signal-disclaimer">This weekly perspective is AI-assisted and grounded exclusively in the week's automatically validated Daily Tech Signal briefs.</span>
+<span class="signal-disclaimer">This weekly perspective is generated using the week's linked Daily Tech Signal sources and an AI-assisted publishing pipeline with automated publishing checks. The checks do not establish factual accuracy. Posts are not individually reviewed by a person before publication.</span>

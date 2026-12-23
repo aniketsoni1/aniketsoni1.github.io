@@ -522,7 +522,7 @@ def write_intro(
             )
         theme_str = f" spanning {themes}" if themes else ""
         return (
-            f"Today's Daily Tech Signal tracks {n} automatically validated "
+            f"Today's Daily Tech Signal tracks {n} AI-assisted "
             f"{'story' if n == 1 else 'stories'}{theme_str}. The highlights below focus on what "
             "changed and why it matters for data and AI engineering teams, followed by the "
             "event radar and this day in computing history."

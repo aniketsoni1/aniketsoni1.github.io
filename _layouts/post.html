@@ -94,10 +94,14 @@ layout: signal
   <aside class="post-disclaimer" role="note">
     <span class="disclaimer-label">Disclosure</span>
     <div class="disclaimer-text">
+    {%- if page.manual_essay %}
+    <p>This launch essay was written by {{ site.author.name | escape }}. It introduces the AI-assisted publishing pipeline used for the daily and weekly editions.</p>
+    {%- else %}
     <p>{{ site.blog.disclaimer }}</p>
+    {%- endif %}
     {%- if page.disclosure_clarified %}
     {%- capture dc_date %}{{ page.disclosure_clarified | date: "%B %-d, %Y" }}{% endcapture %}
-    <p class="disclosure-clarified">Disclosure clarified {{ dc_date }}: {% if page.edition == 'meta' %}the pipeline is now described as "automatically validated"; its checks are automated and are not an individual human review.{% else %}this article was generated automatically from linked sources using automated validation checks.{% endif %}</p>
+    <p class="disclosure-clarified">Disclosure clarified {{ dc_date }}: {% if page.manual_essay %}this authored launch essay describes an AI-assisted publishing pipeline with linked sources and automated publishing checks. The essay is separate from the automatically generated daily and weekly articles.{% else %}this article was generated from linked sources using an AI-assisted publishing pipeline. Automated publishing checks do not establish factual accuracy or individual human review.{% endif %}</p>
     {%- endif %}
     </div>
   </aside>

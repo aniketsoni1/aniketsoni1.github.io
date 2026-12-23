@@ -20,6 +20,7 @@
 
   <!-- jekyll-seo-tag: title, description, canonical, Open Graph, Twitter, JSON-LD -->
   {% seo %}
+  {% include social-image.html %}
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="{% include asset-url.html path="/assets/css/fonts.css" %}" rel="stylesheet">
   <!-- blog.css supplies the shared design tokens, nav, footer and theme toggle. -->
@@ -138,6 +139,7 @@
   <!-- ══ Footer ══ -->
   <footer class="signal-footer">
     <div class="signal-footer-inner">
+      {% include analytics-disclosure.html %}
       <div class="footer-brand">
         <span class="footer-mark">VS Code Extensions</span>
         <span class="footer-by">by {{ site.author.name }}</span>

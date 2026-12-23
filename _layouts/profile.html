@@ -18,8 +18,8 @@
   <script>(function(){var r=document.documentElement,t='light',a='teal';r.classList.add('nav-enhanced');try{t=localStorage.getItem('theme')||'light';a=localStorage.getItem('accent-'+t)||'teal';}catch(e){}if(t==='light'){r.setAttribute('data-theme','light');}else{r.removeAttribute('data-theme');}r.setAttribute('data-accent',a);})();</script>
 
   <!-- ═══ SEO (hand-written so the title/description stay tight; no {% raw %}{% seo %}{% endraw %} to avoid duplicate tags) ═══ -->
-  <title>{{ page.seo_title }}</title>
-  <meta name="description" content="{{ page.description }}">
+  <title>{{ page.seo_title | escape }}</title>
+  <meta name="description" content="{{ page.description | escape }}">
   <meta name="keywords" content="{{ page.keywords }}">
   <meta name="author" content="{{ me.name }}">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
@@ -27,18 +27,24 @@
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2218%22 fill=%22%23050505%22/><text x=%2250%22 y=%2268%22 font-family=%22Arial,sans-serif%22 font-weight=%22bold%22 font-size=%2248%22 fill=%22%23009e9e%22 text-anchor=%22middle%22>AS</text></svg>">
   <meta property="og:type" content="profile">
   <meta property="og:site_name" content="{{ me.name }}">
-  <meta property="og:title" content="{{ page.seo_title }}">
-  <meta property="og:description" content="{{ page.description }}">
+  <meta property="og:title" content="{{ page.seo_title | escape }}">
+  <meta property="og:description" content="{{ page.description | escape }}">
   <meta property="og:url" content="{{ canonical }}">
   <meta property="og:image" content="{{ page.image | absolute_url }}">
-  <meta property="og:image:alt" content="{{ me.name }} - {{ me.title }}">
+  <meta property="og:image:alt" content="{{ me.name | escape }} - {{ me.title | escape }}">
+  {%- assign preview_photo = site.data.responsive_images.headshot_1 -%}
+  {%- if page.image == preview_photo.original %}
+  <meta property="og:image:width" content="{{ preview_photo.width }}">
+  <meta property="og:image:height" content="{{ preview_photo.height }}">
+  {%- endif %}
   <meta property="og:locale" content="en_US">
   <meta property="profile:first_name" content="Aniket">
   <meta property="profile:last_name" content="Soni">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="{{ page.seo_title }}">
-  <meta name="twitter:description" content="{{ page.description }}">
-  <meta name="twitter:image" content="{{ page.image | absolute_url }}">
+  <meta name="twitter:title" content="{{ page.seo_title | escape }}">
+  <meta name="twitter:description" content="{{ page.description | escape }}">
+  <meta name="twitter:image" content="{{ page.image | absolute_url | escape }}">
+  <meta name="twitter:image:alt" content="{{ me.name | escape }} - {{ me.title | escape }}">
 
   {%- comment -%}
     Structured data. The Person node reuses the homepage's @id so Google
@@ -411,7 +417,7 @@
                   {%- assign ri = f[5] | plus: 0 -%}{%- assign r = it.rows[ri] -%}
                   {%- capture note %}{{ r.name }}{% if r.meta %} · {{ r.meta }}{% endif %}{% endcapture -%}
                   {%- capture evid %}{{ it.id | default: it.org_id }}-{{ r.name | slugify }}{% endcapture -%}
-                  {%- if kind == 'appt' %}{% assign label = "Appointment accepted" %}{% endif -%}
+                  {%- if kind == 'appt' %}{% assign label = r.label | default: "Appointment accepted" %}{% endif -%}
                   {%- assign ttl = it.title -%}
                 {%- endif %}
                   <li data-g="{{ gkey }}" data-y="{{ y }}" id="tl-ev-{{ evid }}"><a href="#{{ g.anchor }}"><span class="pf-chip g-{{ gkey }}">{{ g.label }}</span> <strong>{{ ttl }}</strong>{% if it.org %} <em>· {{ it.org }}</em>{% endif %}{% if label != "" %} <span class="pf-tl-status">{{ label }}</span>{% endif %}{% if note %} <small>{{ note }}</small>{% endif %}</a></li>
@@ -738,6 +744,7 @@
   </main>
 
   <footer class="signal-footer">
+  {% include analytics-disclosure.html %}
     <div class="signal-footer-inner">
       <div class="footer-brand">
         <span class="footer-mark">Professional Profile</span>
