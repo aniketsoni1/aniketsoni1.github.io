@@ -15,21 +15,21 @@
   <meta name="color-scheme" content="dark light">
   <!-- Theme: light by default; saved mode + accent applied before first paint
        (assets/js/theme.js builds the picker). Same keys on every page. -->
-  <script>(function(){var r=document.documentElement,t='light',a='teal';r.classList.add('nav-enhanced');try{t=localStorage.getItem('theme')||'light';a=localStorage.getItem('accent-'+t)||'teal';}catch(e){}if(t==='light'){r.setAttribute('data-theme','light');}else{r.removeAttribute('data-theme');}r.setAttribute('data-accent',a);})();</script>
+  <script>(function(){var r=document.documentElement,t='light',a='teal';try{t=localStorage.getItem('theme')||'light';a=localStorage.getItem('accent-'+t)||'teal';}catch(e){}if(t==='light'){r.setAttribute('data-theme','light');}else{r.removeAttribute('data-theme');}r.setAttribute('data-accent',a);})();</script>
 
   <!-- ═══ SEO (hand-written so the title/description stay tight; no {% raw %}{% seo %}{% endraw %} to avoid duplicate tags) ═══ -->
   <title>{{ page.seo_title }}</title>
-  <meta name="description" content="{{ page.description }}">
-  <meta name="keywords" content="{{ page.keywords }}">
-  <meta name="author" content="{{ me.name }}">
+  <meta name="description" content="{{ page.description | escape }}">
+  <meta name="keywords" content="{{ page.keywords | escape }}">
+  <meta name="author" content="{{ me.name | escape }}">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
   <link rel="canonical" href="{{ canonical }}">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2218%22 fill=%22%23050505%22/><text x=%2250%22 y=%2268%22 font-family=%22Arial,sans-serif%22 font-weight=%22bold%22 font-size=%2248%22 fill=%22%23009e9e%22 text-anchor=%22middle%22>AS</text></svg>">
   <meta property="og:type" content="profile">
-  <meta property="og:site_name" content="{{ me.name }}">
-  <meta property="og:title" content="{{ page.seo_title }}">
-  <meta property="og:description" content="{{ page.description }}">
-  <meta property="og:url" content="{{ canonical }}">
+  <meta property="og:site_name" content="{{ me.name | escape }}">
+  <meta property="og:title" content="{{ page.seo_title | escape }}">
+  <meta property="og:description" content="{{ page.description | escape }}">
+  <meta property="og:url" content="{{ canonical | escape }}">
   <meta property="og:image" content="{{ page.social_image | default: page.image | absolute_url }}">
   <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
@@ -39,8 +39,8 @@
   <meta property="profile:first_name" content="Aniket">
   <meta property="profile:last_name" content="Soni">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="{{ page.seo_title }}">
-  <meta name="twitter:description" content="{{ page.description }}">
+  <meta name="twitter:title" content="{{ page.seo_title | escape }}">
+  <meta name="twitter:description" content="{{ page.description | escape }}">
   <meta name="twitter:image" content="{{ page.social_image | default: page.image | absolute_url }}">
   <meta name="twitter:image:alt" content="{{ me.name }}, Senior Data Engineer - portrait with name and title">
 
@@ -82,7 +82,7 @@
         "alumniOf": [{% for e in P.education %}{ "@type": "CollegeOrUniversity", "name": {{ e.org | jsonify }} }{% unless forloop.last %},{% endunless %}{% endfor %}],
         "hasCredential": [
           {% for e in P.education %}{ "@type": "EducationalOccupationalCredential", "name": {{ e.title | jsonify }}, "credentialCategory": "degree", "recognizedBy": { "@type": "CollegeOrUniversity", "name": {{ e.org | jsonify }} } },{% endfor %}
-          {% for c in P.certifications %}{ "@type": "EducationalOccupationalCredential", "name": {{ c.title | jsonify }}, "credentialCategory": "certification", "recognizedBy": { "@type": "Organization", "name": {{ c.org | jsonify }} } }{% unless forloop.last %},{% endunless %}{% endfor %}
+          {% for c in P.certifications %}{ "@type": "EducationalOccupationalCredential", "name": {{ c.title | jsonify }}, "credentialCategory": "certification history", "description": {{ c.date | jsonify }}, "recognizedBy": { "@type": "Organization", "name": {{ c.org | jsonify }} } }{% unless forloop.last %},{% endunless %}{% endfor %}
         ]
       },
       {%- comment -%} Only published works and preprints are listed. Presented and forthcoming
@@ -114,7 +114,7 @@
     ]
   }
   </script>
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  {% include font-preloads.html %}
 <link href="{% include asset-url.html path="/assets/css/fonts.css" %}" rel="stylesheet">
   <link rel="stylesheet" href="{% include asset-url.html path="/assets/css/blog.css" %}">
   <link rel="stylesheet" href="{% include asset-url.html path="/assets/css/profile.css" %}">
@@ -139,6 +139,9 @@
       <li><a href="{{ '/#contact' | absolute_url }}" class="nav-cta">Connect</a></li>
     </ul>
   </nav>
+<!-- Initialize navigation after its markup, before content can paint and move. -->
+<script src="{% include asset-url.html path="/assets/js/navigation.js" %}" onerror="document.documentElement.classList.remove('nav-enhanced')"></script>
+
 
   <main id="main" class="pf-main">
 
@@ -963,8 +966,7 @@
       });
     })();
   </script>
-  <script src="{% include asset-url.html path="/assets/js/navigation.js" %}" defer onerror="document.documentElement.classList.remove('nav-enhanced')"></script>
-  <script src="{% include asset-url.html path="/assets/js/theme.js" %}" defer></script>
+    <script src="{% include asset-url.html path="/assets/js/theme.js" %}" defer></script>
   <script src="{% include asset-url.html path="/assets/js/section-nav.js" %}" defer></script>
   <script src="{% include asset-url.html path="/assets/js/peer-review.js" %}" defer></script>
   <script src="{% include asset-url.html path="/assets/js/experience.js" %}" defer></script>

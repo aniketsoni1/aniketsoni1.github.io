@@ -433,3 +433,36 @@ body, nav#nav, .blog-hero, .bf-card, .archive-row, .post-content, .signal-footer
   text-transform:uppercase; color:var(--muted2); margin-top:0.5rem; text-align:right;
 }
 @media (max-width:860px) { .post-hero { padding:0 1.5rem; } }
+
+/* Fixed screen controls otherwise repeat over article text on every PDF page. */
+@media print {
+  html, body.signal-body {
+    background:#fff !important;
+    color:#111 !important;
+    overflow:visible !important;
+  }
+  body.signal-body {
+    --bg:#fff; --surface:#fff; --surface2:#f5f5f5;
+    --card-bg:#fff; --text:#111; --muted:#444; --muted2:#444;
+    --border:#bbb; --border2:#aaa; --lime:#006b6b; --lime-dark:#006b6b;
+  }
+  .signal-body #nav, .signal-body .grain, .signal-body #theme-toggle,
+  .signal-body .theme-menu, .signal-body .page-nav, .signal-body #back-to-top,
+  .signal-body .signal-footer, .signal-body .post-nav { display:none !important; }
+  .signal-body .signal-main { padding-top:0 !important; }
+  .signal-body .post-header, .signal-body .blog-hero, .signal-body .ext-header {
+    padding-top:1rem !important;
+    margin-top:0 !important;
+  }
+  .signal-body *, .signal-body *::before, .signal-body *::after {
+    color:#111 !important;
+    background:transparent !important;
+    box-shadow:none !important;
+    text-shadow:none !important;
+    animation:none !important;
+    transition:none !important;
+  }
+  .signal-body a { color:#006b6b !important; }
+  .signal-body h1, .signal-body h2, .signal-body h3 { break-after:avoid; }
+  .signal-body pre { white-space:pre-wrap; overflow-wrap:anywhere; }
+}

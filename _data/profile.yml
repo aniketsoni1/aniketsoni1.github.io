@@ -32,12 +32,9 @@ person:
   location: "New York, NY, USA"
   employer: "Cognizant Technology Solutions"
   summary: >-
-    Senior Data Engineer building enterprise data infrastructure, AI-powered analytics and cloud-native pipelines, with data engineering work at Cognizant since 2021. Co-author of a book on AI-enabled cloud operations,
-    contributing author to a forthcoming Wiley-Scrivener volume and author of peer-reviewed
-    conference papers, named inventor on a published US patent application,
-    Senior Member of IEEE, an invited judge for
-    international technology awards and startup competitions, and a peer
-    reviewer for IEEE-affiliated and other international conferences.
+    Senior Data Engineer whose data engineering work at Cognizant began in 2021, covering enterprise data pipelines,
+    data quality and applied AI. Co-author of a book on AI-enabled cloud operations,
+    IEEE Senior Member, technology awards judge and conference peer reviewer.
   expertise:
     - Enterprise Data Engineering
     - Data Pipelines & ETL/ELT
@@ -50,6 +47,7 @@ person:
   # record (Phase 5, D5-18). To restore a link, delete `hold: true` here and add it back
   # under `social.links` in _config.yml.
   profiles:
+    - { label: "Medium", url: "https://medium.com/@aniketsoni1", hold: true }
     - { label: "Google Scholar", url: "https://scholar.google.com/citations?user=Rtn7hFAAAAAJ&hl=en", hold: true }
     - { label: "ORCID", url: "https://orcid.org/0009-0001-6312-2967" }
     - { label: "ResearchGate", url: "https://www.researchgate.net/profile/Aniket-Abhishek-Soni" }
@@ -680,6 +678,7 @@ media:
     row_name: "Medium · technical articles"
     row_meta: "Nov 2023 - Jun 2026 · data engineering, containers and machine learning"
     row_tag: "Self-published"
+    profile_label: "Medium"
     row_link: { label: "Medium profile", url: "https://medium.com/@aniketsoni1" }
   - title: "DEV Community"
     org: "DEV Community"

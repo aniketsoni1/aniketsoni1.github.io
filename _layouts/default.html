@@ -4,8 +4,8 @@
 <meta charset="UTF-8">
 <!-- Theme: light by default; saved mode + accent applied before first paint
      (assets/js/theme.js builds the picker). Same keys on every page.
-     The `js` class lets scroll-reveal hide content only when scripts run. -->
-<script>(function(){var r=document.documentElement,t='light',a='teal';r.classList.add('nav-enhanced');r.classList.add('js');try{t=localStorage.getItem('theme')||'light';a=localStorage.getItem('accent-'+t)||'teal';}catch(e){}if(t==='light'){r.setAttribute('data-theme','light');}else{r.removeAttribute('data-theme');}r.setAttribute('data-accent',a);})();</script>
+     Content stays visible until the scroll-reveal controller is ready. -->
+<script>(function(){var r=document.documentElement,t='light',a='teal';try{t=localStorage.getItem('theme')||'light';a=localStorage.getItem('accent-'+t)||'teal';}catch(e){}if(t==='light'){r.setAttribute('data-theme','light');}else{r.removeAttribute('data-theme');}r.setAttribute('data-accent',a);})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 
@@ -111,7 +111,8 @@
         {
           "@type": "EducationalOccupationalCredential",
           "name": "Google Cloud Certified Associate Cloud Engineer",
-          "credentialCategory": "certification",
+          "credentialCategory": "certification history",
+          "description": "Issued April 2023; stated validity through April 2026.",
           "recognizedBy": {
             "@type": "Organization",
             "name": "Google Cloud"
@@ -120,7 +121,8 @@
         {
           "@type": "EducationalOccupationalCredential",
           "name": "Google Cloud Digital Leader",
-          "credentialCategory": "certification",
+          "credentialCategory": "certification history",
+          "description": "Listed in the certification history; current standing is not asserted.",
           "recognizedBy": {
             "@type": "Organization",
             "name": "Google Cloud"
@@ -129,7 +131,8 @@
         {
           "@type": "EducationalOccupationalCredential",
           "name": "Databricks Certified Data Engineer Associate",
-          "credentialCategory": "certification",
+          "credentialCategory": "certification history",
+          "description": "Stated validity through 2025.",
           "recognizedBy": {
             "@type": "Organization",
             "name": "Databricks"
@@ -166,9 +169,9 @@
         {% unless hp_hold contains "Google Scholar" %}"https://scholar.google.com/citations?user=Rtn7hFAAAAAJ&hl=en",{% endunless %}
         "https://orcid.org/0009-0001-6312-2967",
         "https://www.researchgate.net/profile/Aniket-Abhishek-Soni",
-        "https://www.semanticscholar.org/author/Aniket-Abhishek-Soni/2352272973",
-        {% unless hp_hold contains "The Lens" %}"https://www.lens.org/lens/search/scholar/list?q=author.orcid:0009-0001-6312-2967",{% endunless %}
-        "https://medium.com/@aniketsoni1"
+        "https://www.semanticscholar.org/author/Aniket-Abhishek-Soni/2352272973"
+        {% unless hp_hold contains "The Lens" %},"https://www.lens.org/lens/search/scholar/list?q=author.orcid:0009-0001-6312-2967"{% endunless %}
+        {% unless hp_hold contains "Medium" %},"https://medium.com/@aniketsoni1"{% endunless %}
       ]
     },
     {
@@ -223,6 +226,7 @@
       "author": {
         "@id": "https://aniketsoni.com/#person"
       },
+      "creativeWorkStatus": "Preprint",
       "datePublished": "2025-03",
       "url": "https://arxiv.org/abs/2503.21025",
       "sameAs": "https://doi.org/10.48550/arXiv.2503.21025",
@@ -239,6 +243,7 @@
         { "@type": "Person", "name": "Amit Singh" },
         { "@id": "https://aniketsoni.com/#person" }
       ],
+      "creativeWorkStatus": "Published",
       "datePublished": "2025-08",
       "url": "https://doi.org/10.1109/IC366947.2025.11290509",
       "publisher": {
@@ -251,7 +256,7 @@
 </script>
 
 {%- include analytics.html %}
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+{% include font-preloads.html %}
 <link href="{% include asset-url.html path="/assets/css/fonts.css" %}" rel="stylesheet">
 
 <style>
@@ -304,7 +309,9 @@ body{
    CUSTOM CURSOR - DESKTOP ONLY
 ═══════════════════════════════════════════ */
 @media(hover:hover) and (pointer:fine){
-  .js body{cursor:none}
+  .cursor-enhanced body{cursor:none}
+  #cursor,#cursor-ring{display:none}
+  .cursor-enhanced #cursor,.cursor-enhanced #cursor-ring{display:block}
   #cursor{
     position:fixed;width:12px;height:12px;
     background:var(--lime);border-radius:50%;
@@ -1100,9 +1107,6 @@ footer{
 /* ═══════════════════════════════════════════
    SCROLL REVEAL
 ═══════════════════════════════════════════ */
-.js .reveal{opacity:0;transform:translateY(20px);transition:opacity 0.7s ease,transform 0.7s ease}
-.js .reveal.in{opacity:1;transform:translateY(0)}
-.reveal-stagger .reveal{transition-delay:calc(var(--i,0)*80ms)}
 
 /* ═══════════════════════════════════════════
    RESPONSIVE
@@ -1147,11 +1151,11 @@ footer{
 
 
 /* ═══ PAGE-WIDE SCROLL FADE REVEAL ═══
-   Content is hidden for the fade only when scripts run (`js` class, set in <head>),
-   so it stays readable without JavaScript, and appears at once with reduced motion. */
-.js .reveal{opacity:0;transform:translateY(22px);transition:opacity 0.6s ease,transform 0.6s ease}
-.js .reveal.in{opacity:1;transform:translateY(0)}
-@media (prefers-reduced-motion: reduce){.js .reveal{opacity:1;transform:none;transition:none}}
+   Reveal enhancement starts only after its observer is installed. Content is visible
+   when JavaScript is disabled, interrupted or unavailable, and under reduced motion. */
+.reveal-ready .reveal{opacity:0;transform:translateY(22px);transition:opacity 0.6s ease,transform 0.6s ease}
+.reveal-ready .reveal.in{opacity:1;transform:translateY(0)}
+@media (prefers-reduced-motion: reduce){.reveal-ready .reveal{opacity:1;transform:none;transition:none}}
 /* Stagger children when parent has reveal-stagger */
 .reveal-stagger .reveal{transition-delay:calc(var(--i,0)*0.08s)}
 
@@ -1962,6 +1966,9 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
     <li><a href="#contact" class="nav-cta">Connect</a></li>
   </ul>
 </nav>
+<!-- Initialize navigation after its markup, before content can paint and move. -->
+<script src="{% include asset-url.html path="/assets/js/navigation.js" %}" onerror="document.documentElement.classList.remove('nav-enhanced')"></script>
+
 
 <!-- ════════════════════ HERO ════════════════════ -->
 <section id="hero" aria-label="Introduction">
@@ -1984,7 +1991,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
     </p>
 
     <p class="hero-bio">
-      Senior Data Engineer building enterprise data pipelines, AI analytics and cloud infrastructure, with data engineering at Cognizant since 2021. Researcher and co-author of a book on AI-enabled cloud operations, technology awards judge, conference peer reviewer, speaker and mentor.
+      At Cognizant since 2021, I build enterprise data pipelines, data-quality controls and AI analytics. I also research, write and review work in data engineering and applied AI.
     </p>
 
     <div class="hero-cta">
@@ -2009,7 +2016,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
     </div>
   </div>
 
-  <div class="hero-right" role="group" aria-label="Key stats">
+  <div class="hero-right" role="group" aria-label="Professional highlights">
     <!-- Status bento -->
     <div class="bento bento-status">
       <div class="status-row">
@@ -2464,7 +2471,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
         </thead>
         <tbody>
           <tr class="pub-row" style="cursor:default">
-            <td><span class="pub-badge book">Chapter</span></td>
+            <td><span class="pub-badge book">Forthcoming</span></td>
             <td>
               <div class="pub-title">Building Organizational Intelligence Using Digital Twins and Generative AI (Chapter)</div>
               <div class="pub-venue">Wiley-Scrivener Publishing · Forthcoming</div>
@@ -2473,7 +2480,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
             <td class="pub-year">-</td>
           </tr>
           <tr class="pub-row" data-href="https://doi.org/10.1109/CIACON70148.2026.11689135" style="cursor:pointer">
-            <td><span class="pub-badge conf">Paper</span></td>
+            <td><span class="pub-badge conf">Published</span></td>
             <td>
               <a class="pub-title" href="https://doi.org/10.1109/CIACON70148.2026.11689135" target="_blank" rel="noopener noreferrer">Scalable Predictive Analytics for Project Risk Management Using Data-Driven Machine Learning Approach</a>
               <div class="pub-venue">CIACON 2026 · IEEE Xplore</div>
@@ -2500,7 +2507,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
             <td><span class="pub-doi">arXiv:2601.11935 ↗</span></td>
           </tr>
           <tr class="pub-row" data-href="https://doi.org/10.1109/CICN67655.2025.11367872" style="cursor:pointer">
-            <td><span class="pub-badge conf">Paper</span></td>
+            <td><span class="pub-badge conf">Published</span></td>
             <td>
               <a class="pub-title" href="https://doi.org/10.1109/CICN67655.2025.11367872" target="_blank" rel="noopener noreferrer">Reinforcement Learning for Dynamic Workflow Optimization in CI/CD Pipelines</a>
               <div class="pub-venue">17th IEEE CICN</div>
@@ -2509,7 +2516,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
             <td><span class="pub-doi">10.1109/CICN… ↗</span></td>
           </tr>
           <tr class="pub-row" data-href="https://doi.org/10.1109/DASA68193.2025.11498880" style="cursor:pointer">
-            <td><span class="pub-badge conf">Paper</span></td>
+            <td><span class="pub-badge conf">Published</span></td>
             <td>
               <a class="pub-title" href="https://doi.org/10.1109/DASA68193.2025.11498880" target="_blank" rel="noopener noreferrer">Data Foundations for a Successful AI Strategy: A Blueprint for AI-Ready Enterprises</a>
               <div class="pub-venue">DASA 2025 · Bahrain · IEEE Xplore</div>
@@ -2518,7 +2525,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
             <td><span class="pub-doi">10.1109/DASA… ↗</span></td>
           </tr>
           <tr class="pub-row" data-href="https://doi.org/10.1109/ICE2CPT66440.2025.11340514" style="cursor:pointer">
-            <td><span class="pub-badge conf">Paper</span></td>
+            <td><span class="pub-badge conf">Published</span></td>
             <td>
               <a class="pub-title" href="https://doi.org/10.1109/ICE2CPT66440.2025.11340514" target="_blank" rel="noopener noreferrer">Dynamic Context Tuning for Enhanced Multi-Turn Planning in Retrieval-Augmented Generation Systems</a>
               <div class="pub-venue">IEEE ICE2CPT 2025 · NIT Jamshedpur</div>
@@ -2527,7 +2534,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
             <td><span class="pub-doi">10.1109/ICE2CPT… ↗</span></td>
           </tr>
           <tr class="pub-row" data-href="https://doi.org/10.1109/AIBThings66987.2025.11296194" style="cursor:pointer">
-            <td><span class="pub-badge conf">Paper</span></td>
+            <td><span class="pub-badge conf">Published</span></td>
             <td>
               <a class="pub-title" href="https://doi.org/10.1109/AIBThings66987.2025.11296194" target="_blank" rel="noopener noreferrer">Combining Threat Intelligence with IoT Scanning to Predict Cyber Attacks</a>
               <div class="pub-venue">IEEE AIBThings 2025 · IEEE Xplore</div>
@@ -2536,7 +2543,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
             <td><span class="pub-doi">10.1109/AIBThings… ↗</span></td>
           </tr>
           <tr class="pub-row" data-href="https://doi.org/10.1109/IC366947.2025.11290509" style="cursor:pointer">
-            <td><span class="pub-badge conf">Paper</span></td>
+            <td><span class="pub-badge conf">Published</span></td>
             <td>
               <a class="pub-title" href="https://doi.org/10.1109/IC366947.2025.11290509" target="_blank" rel="noopener noreferrer">Detection of Advance Malware Threats using Hybrid Deep Learning Model and Image Analysis</a>
               <div class="pub-venue">IC3 (International Conference on Contemporary Computing)</div>
@@ -2684,7 +2691,6 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
     <div class="press-subsection-label medium-col">Self-published on Medium</div>
     <ul class="press-list reveal">
       <li><a href="https://aniketsoni1.medium.com/it-works-on-my-cluster-containerizing-spark-and-lakehouse-development-with-docker-b17ac6931817" target="_blank" rel="noopener noreferrer">"It Works on My Cluster" - Containerizing Spark and Lakehouse Development with Docker</a> <span>Medium · Jun 2026 · later adapted for DZone</span></li>
-      <li><a href="https://aniketsoni1.medium.com/mastering-container-workflows-with-docker-building-sharing-and-scaling-like-a-captain-afc0654c473f" target="_blank" rel="noopener noreferrer">Mastering Container Workflows with Docker: Building, Sharing, and Scaling Like a Captain</a> <span>Medium · Oct 2025</span></li>
       <li><a href="https://aniketsoni1.medium.com/exploring-the-landscape-of-data-stores-a-guide-to-choosing-the-right-one-0c28aa01be42" target="_blank" rel="noopener noreferrer">Exploring the Landscape of Data Stores: A Guide to Choosing the Right One</a> <span>Medium · Feb 2024</span></li>
     </ul>
 
@@ -2922,7 +2928,9 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
           <img src="{% include asset-url.html path="/assets/img/optimized/ResearchGate_logo.png" %}" alt="ResearchGate" loading="lazy" decoding="async" width="16" height="16">
         </a>
         <a href="https://www.semanticscholar.org/author/Aniket-Abhishek-Soni/2352272973" target="_blank" rel="noopener noreferrer" class="footer-icon footer-icon-text" aria-label="Semantic Scholar">SS</a>
+        {%- unless hp_hold contains "Medium" %}
         <a href="https://medium.com/@aniketsoni1" target="_blank" rel="noopener noreferrer" class="footer-icon footer-icon-text" aria-label="Medium">M</a>
+        {%- endunless %}
       </div>
     </div>
     <div class="footer-nav-col">
@@ -3223,7 +3231,8 @@ if (!isTouch && !reducedMotion.matches) {
   const ring = document.getElementById('cursor-ring');
   if (cur && ring) {
     let mx=0,my=0,rx=0,ry=0;
-    document.addEventListener('mousemove', e => { mx=e.clientX; my=e.clientY; cur.style.left=mx+'px'; cur.style.top=my+'px'; });
+    document.addEventListener('mousemove', e => { mx=e.clientX; my=e.clientY; cur.style.left=mx+'px'; cur.style.top=my+'px'; if (!reducedMotion.matches) document.documentElement.classList.add('cursor-enhanced'); });
+    reducedMotion.addEventListener('change', () => { if (reducedMotion.matches) document.documentElement.classList.remove('cursor-enhanced'); });
     (function animRing(){ if (reducedMotion.matches) return; rx+=(mx-rx)*0.12; ry+=(my-ry)*0.12; ring.style.left=rx+'px'; ring.style.top=ry+'px'; requestAnimationFrame(animRing); })();
     document.querySelectorAll('a,button,label').forEach(el=>{
       el.addEventListener('mouseenter',()=>{cur.style.width='6px';cur.style.height='6px';ring.style.width='52px';ring.style.height='52px'});
@@ -3237,10 +3246,13 @@ const nav = document.getElementById('nav');
 window.addEventListener('scroll', () => nav.classList.toggle('scrolled', window.scrollY > 60), {passive:true});
 
 // ── SCROLL REVEAL ──
+if ('IntersectionObserver' in window && !reducedMotion.matches) {
 const revObs = new IntersectionObserver(entries => {
   entries.forEach(e => { if(e.isIntersecting){ e.target.classList.add('in'); revObs.unobserve(e.target); }});
 }, {threshold:0.08, rootMargin:'0px 0px -40px 0px'});
 document.querySelectorAll('.reveal').forEach(el => revObs.observe(el));
+document.documentElement.classList.add('reveal-ready');
+}
 
 // ── PIPELINE HOVER ──
 document.querySelectorAll('.pipe-item').forEach(item => {
@@ -3250,7 +3262,6 @@ document.querySelectorAll('.pipe-item').forEach(item => {
 });
 </script>
 
-<script src="{% include asset-url.html path="/assets/js/navigation.js" %}" defer onerror="document.documentElement.classList.remove('nav-enhanced')"></script>
 <script src="{% include asset-url.html path="/assets/js/photo-gallery.js" %}" defer></script>
 <script src="{% include asset-url.html path="/assets/js/theme.js" %}" defer></script>
 <script src="{% include asset-url.html path="/assets/js/section-nav.js" %}" defer></script>

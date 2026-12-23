@@ -37,7 +37,7 @@
         {%- assign m = r.mode | default: it.mode | default: g.mode -%}{%- assign b = r.basis | default: it.basis | default: g.basis -%}
         {%- if c == 'WW' %}{% assign m = 'online' %}{% assign b = 'Online' %}{% endif -%}
         {%- capture id %}{{ it.id | default: it.org_id }}-{{ r.name | slugify }}{% endcapture -%}
-        {%- assign note = r.name -%}
+        {%- assign note = r.name -%}{%- if r.status == "appointed" and r.label %}{% assign note = note | append: " · " | append: r.label %}{% endif -%}
         {%- assign target = it.id | default: g.anchor -%}
         {%- if c == 'WW' %}{% assign cn = 'zzz' %}{% else %}{% assign cn = site.data.geo[c].n %}{% endif -%}
         {%- assign dt = r.year -%}
