@@ -76,7 +76,7 @@ layout: signal
 
   <div class="post-rule"></div>
 
-  {%- if page.image %}
+  {%- if page.image and page.image.path == nil %}
   <!-- ══ AI-generated hero (front-matter `image:`; also og:image via seo-tag) ══ -->
   <figure class="post-hero">
     <img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | default: page.title }}"
