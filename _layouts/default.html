@@ -1888,7 +1888,9 @@ footer{border-top:1px solid var(--border);padding:2.5rem 3rem;background:var(--s
 @media(max-width:860px){.press-grid--four{grid-template-columns:1fr}.record-links{padding:1rem 1.5rem;justify-content:flex-start}}
 .projects-masonry--ext .proj-desc{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;line-clamp:4;overflow:hidden}
 @media print{.projects-masonry--ext .proj-desc{display:block;-webkit-line-clamp:unset;overflow:visible}}
-@media(max-width:600px){.impact-strip{display:grid;flex-direction:initial;grid-template-columns:1fr 1fr;padding:1rem}.impact-stat{border-right:none;padding:.7rem .4rem}.impact-num{font-size:1.9rem}}
+@media(max-width:600px){.impact-strip{display:grid;flex-direction:initial;grid-template-columns:1fr 1fr;gap:.2rem;padding:1rem}.impact-stat{border:0!important;padding:.7rem .4rem}.impact-stat:last-child:nth-child(odd){grid-column:1/-1}.impact-num{font-size:1.9rem}}
+.proj-link{padding:5px 0 3px}
+.press-grid--four .press-img-wrap{aspect-ratio:auto;height:88px}
 @media(max-width:860px){.press-img-wrap{height:72px}.press-img-wm{font-size:2rem}}
 .pub-badge--presented{color:var(--purple);border-color:color-mix(in srgb, var(--purple) 30%, transparent);background:color-mix(in srgb, var(--purple) 6%, transparent)}
 .jg-list{list-style:none;margin:0 0 2.5rem;padding:0;border-top:1px solid var(--border);display:grid;grid-template-columns:1fr 1fr;column-gap:2.5rem}
@@ -2074,7 +2076,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
 <!-- ════════════════════ IMPACT STRIP ════════════════════ -->
 {% assign hp_ext_n = site.data.marketplace.extensions | size %}
 <div class="impact-strip" role="group" aria-label="Profile at a glance">
-  <div class="impact-stat"><span class="impact-num">2021</span><span class="impact-label">Data engineering at Cognizant since</span></div>
+  <div class="impact-stat"><span class="impact-num">2021</span><span class="impact-label">Joined Cognizant (data engineering)</span></div>
   <div class="impact-stat"><span class="impact-num">{{ hp_conf_pub.size }}</span><span class="impact-label">Published conference papers</span></div>
   <div class="impact-stat"><span class="impact-num">{{ pr_total }}</span><span class="impact-label">Completed peer reviews</span></div>
   <div class="impact-stat"><span class="impact-num">{{ jm_done }}</span><span class="impact-label">Completed judging engagements</span></div>
@@ -2441,8 +2443,8 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
     <div class="pub-filter-wrap" role="group" aria-label="Filter publications by type" hidden>
       <button class="pub-filter-btn active" data-filter="all">All</button>
       <button class="pub-filter-btn" data-filter="book">Books &amp; chapters</button>
-      <button class="pub-filter-btn" data-filter="conf">Conference</button>
-      <button class="pub-filter-btn" data-filter="arxiv">arXiv</button>
+      <button class="pub-filter-btn" data-filter="conf">Conference papers</button>
+      <button class="pub-filter-btn" data-filter="arxiv">Preprints &amp; datasets</button>
     </div>
     <div class="reveal" style="overflow-x:auto">
       <table class="pub-table" aria-label="List of publications" style="cursor:default">
