@@ -1900,6 +1900,13 @@ a.jg-list-t:hover,a.jg-list-t:focus-visible{color:var(--lime);text-decoration:un
 .jg-list-c b{color:var(--lime);font-size:1rem;font-family:'Bebas Neue',sans-serif;letter-spacing:.02em;margin-right:.15rem}
 @media(max-width:860px){.jg-list{grid-template-columns:1fr}}
 @media(max-width:420px){.jg-list li{grid-template-columns:1fr}.jg-list-c{grid-column:1;grid-row:auto;text-align:left;white-space:normal}}
+/* Project cards: links sit on one row instead of a stacked column; curated highlights are a 2-up row */
+.proj-card{flex-direction:row;flex-wrap:wrap;align-content:flex-start;column-gap:1.1rem}
+.proj-card > :not(.proj-link){flex-basis:100%}
+.proj-card .proj-year{margin-top:auto}
+.projects-masonry--two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.projects-masonry--two .proj-card{grid-row:auto;grid-column:auto}
+@media(max-width:860px){.projects-masonry--two{grid-template-columns:1fr}}
 /* Hero content is visible from the first paint: the entrance moves, it never starts transparent,
    so a slow, background or animation-free render still shows the text (and LCP is not delayed). */
 @keyframes heroRise{from{transform:translateY(14px)}to{transform:none}}
@@ -2350,7 +2357,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
     </div>
 
     <div class="proj-group-label reveal">Curated Highlights</div>
-    <div class="projects-masonry reveal">
+    <div class="projects-masonry projects-masonry--two reveal">
 
       <article class="proj-card">
         <div class="proj-num" aria-hidden="true">01</div>
