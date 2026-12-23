@@ -15,14 +15,14 @@ This week, AI was impossible to ignore. From the core infrastructure powering AI
 
 ## The Week in Numbers
 
-Over the week of **October 19–25, 2026**, 7 daily briefs put **76 stories** from 20 distinct sources through automated publishing checks. The themes that surfaced most often:
+Over the week of **October 19–25, 2026**, 7 daily briefs included **76 stories** from 20 distinct sources. The themes that surfaced most often:
 
-- **AI** - 21 validated signals
-- **Ai Model Companies** - 20 validated signals
-- **AI Models** - 17 validated signals
-- **Cloud Providers** - 12 validated signals
-- **AI Agents** - 12 validated signals
-- **GPUs** - 10 validated signals
+- **AI** - 21 source-linked stories
+- **Ai Model Companies** - 20 source-linked stories
+- **AI Models** - 17 source-linked stories
+- **Cloud Providers** - 12 source-linked stories
+- **AI Agents** - 12 source-linked stories
+- **GPUs** - 10 source-linked stories
 
 ## The Signal: AI
 
@@ -44,7 +44,7 @@ Engineering teams need to immediately assess their telemetry strategies. The vol
 
 ## Evidence From the Week
 
-The stories this column is grounded in - each link re-validated at publish time:
+Sources linked in this column:
 
 - [Filtering and reducing AI agent telemetry with the OpenTelemetry Collector](https://www.cncf.io/blog/2026/10/22/filtering-and-reducing-ai-agent-telemetry-with-the-opentelemetry-collector/) - CNCF · October 22, 2026
 - [Before you evaluate an AI SRE, give your existing agent context](https://www.cncf.io/blog/2026/10/21/before-you-evaluate-an-ai-sre-give-your-existing-agent-context/) - CNCF · October 21, 2026
@@ -55,4 +55,4 @@ The stories this column is grounded in - each link re-validated at publish time:
 
 ---
 
-<span class="signal-disclaimer">This weekly perspective is AI-assisted and grounded exclusively in the week's automatically generated Daily Tech Signal briefs.</span>
+<span class="signal-disclaimer">This weekly perspective is AI-assisted and generated from the linked daily briefs, with automated publishing checks. These checks do not establish factual accuracy or independent editorial review. The automated workflow does not require individual editorial review before publication.</span>

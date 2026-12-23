@@ -120,4 +120,4 @@ Today’s chatter across Hacker News and AI newsletters highlights a growing fri
 
 ---
 
-<span class="signal-disclaimer">This daily brief is AI-assisted and generated from linked sources, with automated publishing checks, for public technology awareness.</span>
+<span class="signal-disclaimer">This daily brief is AI-assisted and generated from linked sources, with automated publishing checks. These checks do not establish factual accuracy or independent editorial review. The automated workflow does not require individual editorial review before publication.</span>

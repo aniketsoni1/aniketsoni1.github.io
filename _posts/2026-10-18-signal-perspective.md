@@ -15,14 +15,14 @@ This week, AI dominated my analysis. The sheer volume of validated stories, part
 
 ## The Week in Numbers
 
-Over the week of **October 12–18, 2026**, 7 daily briefs put **70 stories** from 21 distinct sources through automated publishing checks. The themes that surfaced most often:
+Over the week of **October 12–18, 2026**, 7 daily briefs included **70 stories** from 21 distinct sources. The themes that surfaced most often:
 
-- **AI** - 29 validated signals
-- **AI Agents** - 18 validated signals
-- **Ai Model Companies** - 16 validated signals
-- **Cloud Providers** - 11 validated signals
-- **Mainstream Press** - 9 validated signals
-- **AI Models** - 9 validated signals
+- **AI** - 29 source-linked stories
+- **AI Agents** - 18 source-linked stories
+- **Ai Model Companies** - 16 source-linked stories
+- **Cloud Providers** - 11 source-linked stories
+- **Mainstream Press** - 9 source-linked stories
+- **AI Models** - 9 source-linked stories
 
 ## The Signal: AI
 
@@ -40,7 +40,7 @@ However, a critical observation from Hacker News highlights a disconnect: while 
 
 ## Evidence From the Week
 
-The stories this column is grounded in - each link re-validated at publish time:
+Sources linked in this column:
 
 - [Teaching students to think and learn through questions](https://openai.com/index/teaching-students-to-think-and-learn-through-questions) - OpenAI · October 15, 2026
 - [Amp puts AI agents to work beyond code with OpenAI models](https://openai.com/index/amp-beyond-coding) - OpenAI · October 14, 2026
@@ -51,4 +51,4 @@ The stories this column is grounded in - each link re-validated at publish time:
 
 ---
 
-<span class="signal-disclaimer">This weekly perspective is AI-assisted and grounded exclusively in the week's automatically generated Daily Tech Signal briefs.</span>
+<span class="signal-disclaimer">This weekly perspective is AI-assisted and generated from the linked daily briefs, with automated publishing checks. These checks do not establish factual accuracy or independent editorial review. The automated workflow does not require individual editorial review before publication.</span>

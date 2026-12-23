@@ -41,8 +41,8 @@ def test_clarification_date_is_not_backdated():
 def test_site_disclaimer_states_limits():
     cfg = yaml.safe_load((ROOT / "_config.yml").read_text(encoding="utf-8"))
     text = cfg["blog"]["disclaimer"]
-    assert "do not confirm factual accuracy" in text
-    assert "not individually reviewed by a person" in text
+    assert "do not establish factual accuracy" in text
+    assert "does not require individual editorial review" in text
 
 
 @pytest.mark.skipif(not SITE, reason="PROFILE_SITE not set")
@@ -56,10 +56,9 @@ def test_rendered_posts_show_clarification_and_no_unsupported_wording():
         slug = p.stem[11:]
         d = str(fm["date"])[:10].split("-")
         page = site / "blog" / d[0] / d[1] / d[2] / slug / "index.html"
-        if not page.exists():
-            continue
+        assert page.exists(), (p, page)
         html = page.read_text(encoding="utf-8")
-        assert 'class="disclosure-clarified"' in html, page
+        assert html.count('class="disclosure-clarified"') == 1, page
         clarified += 1
     assert clarified > 0
     for page in site.rglob("*.html"):

@@ -55,6 +55,7 @@ from utils import (
 )
 
 from disclosures import DAILY_DISCLAIMER as DISCLAIMER
+from image_metadata import dimensions
 
 LOG = get_logger("generate_post")
 
@@ -293,12 +294,16 @@ def main() -> int:
         try:
             hm = read_json(hero_manifest_path)
             if hm.get("path"):
-                hero_image = {
-                    "path": hm["path"],
-                    "alt": hm.get("alt") or "Abstract artwork for today's Daily Tech Signal",
-                    "provider": hm.get("provider") or "unknown",
-                }
-                LOG.info("Hero image attached (%s): %s", hero_image["provider"], hero_image["path"])
+                image_path = POSTS_DIR.parent / hm["path"].lstrip("/")
+                size = dimensions(image_path.read_bytes())
+                if size:
+                    hero_image = {
+                        "path": hm["path"],
+                        "alt": hm.get("alt") or "Abstract artwork for today's Daily Tech Signal",
+                        "provider": hm.get("provider") or "unknown",
+                        "width": size[0], "height": size[1],
+                    }
+                    LOG.info("Hero image attached (%s): %s", hero_image["provider"], hero_image["path"])
         except Exception as exc:
             LOG.warning("hero manifest unreadable, post ships without image: %s", exc)
 

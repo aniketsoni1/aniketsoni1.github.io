@@ -15,14 +15,14 @@ This week, the dominant theme of our industry is undeniably AI, driven by announ
 
 ## The Week in Numbers
 
-Over the week of **November 30 – December 6, 2026**, 6 daily briefs put **66 stories** from 19 distinct sources through automated publishing checks. The themes that surfaced most often:
+Over the week of **November 30 – December 6, 2026**, 6 daily briefs included **66 stories** from 19 distinct sources. The themes that surfaced most often:
 
-- **AI** - 24 validated signals
-- **Ai Model Companies** - 18 validated signals
-- **AI Agents** - 13 validated signals
-- **AI Models** - 13 validated signals
-- **GPUs** - 9 validated signals
-- **Ai Newsletters** - 7 validated signals
+- **AI** - 24 source-linked stories
+- **Ai Model Companies** - 18 source-linked stories
+- **AI Agents** - 13 source-linked stories
+- **AI Models** - 13 source-linked stories
+- **GPUs** - 9 source-linked stories
+- **Ai Newsletters** - 7 source-linked stories
 
 ## The Signal: AI
 
@@ -38,7 +38,7 @@ For the coming week, engineering teams must audit their existing guardrails arou
 
 ## Evidence From the Week
 
-The stories this column is grounded in - each link re-validated at publish time:
+Sources linked in this column:
 
 - [Expanding AI access for California’s public servants](https://openai.com/index/expanding-ai-access-california-government) - OpenAI · December 4, 2026
 - [From runtime alert to merge request: An AI agent that mitigates Kubernetes threats with Falco and Kyverno](https://www.cncf.io/blog/2026/11/30/from-runtime-alert-to-merge-request-an-ai-agent-that-mitigates-kubernetes-threats-with-falco-and-kyverno/) - CNCF · November 30, 2026
@@ -49,4 +49,4 @@ The stories this column is grounded in - each link re-validated at publish time:
 
 ---
 
-<span class="signal-disclaimer">This weekly perspective is AI-assisted and grounded exclusively in the week's automatically generated Daily Tech Signal briefs.</span>
+<span class="signal-disclaimer">This weekly perspective is AI-assisted and generated from the linked daily briefs, with automated publishing checks. These checks do not establish factual accuracy or independent editorial review. The automated workflow does not require individual editorial review before publication.</span>

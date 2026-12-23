@@ -15,18 +15,18 @@ Across the past week's 7 daily briefs, one theme kept resurfacing: **AI**, along
 
 ## The Week in Numbers
 
-Over the week of **July 13–19, 2026**, 7 daily briefs put **89 stories** from 14 distinct sources through automated publishing checks. The themes that surfaced most often:
+Over the week of **July 13–19, 2026**, 7 daily briefs included **89 stories** from 14 distinct sources. The themes that surfaced most often:
 
-- **AI** - 40 validated signals
-- **Ai Model Companies** - 15 validated signals
-- **Open Source Foundations** - 14 validated signals
-- **AI Agents** - 11 validated signals
-- **Cloud** - 7 validated signals
-- **AI Models** - 7 validated signals
+- **AI** - 40 source-linked stories
+- **Ai Model Companies** - 15 source-linked stories
+- **Open Source Foundations** - 14 source-linked stories
+- **AI Agents** - 11 source-linked stories
+- **Cloud** - 7 source-linked stories
+- **AI Models** - 7 source-linked stories
 
 ## The Signal: AI
 
-The volume of validated signals around AI this week is itself the story. When a theme repeats across independent, source-linked items, it usually marks a capability that is moving from announcement to adoption - and that transition, not the launch, is where engineering organizations feel the impact.
+The volume of source-linked stories around AI this week is itself the story. When a theme repeats across independent, source-linked items, it usually marks a capability that is moving from announcement to adoption - and that transition, not the launch, is where engineering organizations feel the impact.
 
 The strongest signal of the week - “Anthropic commits $10 million to Canadian AI research” (Anthropic) - is the anchor for that read.
 
@@ -38,7 +38,7 @@ Treat AI the way you would any production dependency: pin what you rely on, meas
 
 ## Evidence From the Week
 
-The stories this column is grounded in - each link re-validated at publish time:
+Sources linked in this column:
 
 - [Anthropic commits $10 million to Canadian AI research](https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4ejNuaWNhdVA1UlpENzRGMmdNVWJEM3JrbHhiOVd5QW95OXNWRHdyLW5DbmY4d2xtemp3UTNheDZoRzZUSEdnVy05SEJtd1J4MWtPeHlmdGFMUXh4UG9LRA?oc=5) - Anthropic · July 14, 2026
 - [Is a Pod the right deployment unit for an AI agent?](https://www.cncf.io/blog/2026/07/14/is-a-pod-the-right-deployment-unit-for-an-ai-agent/) - CNCF · July 14, 2026
@@ -49,4 +49,4 @@ The stories this column is grounded in - each link re-validated at publish time:
 
 ---
 
-<span class="signal-disclaimer">This weekly perspective is AI-assisted and grounded exclusively in the week's automatically generated Daily Tech Signal briefs.</span>
+<span class="signal-disclaimer">This weekly perspective is AI-assisted and generated from the linked daily briefs, with automated publishing checks. These checks do not establish factual accuracy or independent editorial review. The automated workflow does not require individual editorial review before publication.</span>

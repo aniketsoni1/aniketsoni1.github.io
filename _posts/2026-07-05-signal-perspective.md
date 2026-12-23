@@ -15,18 +15,18 @@ Across the past week's 3 daily briefs, one theme kept resurfacing: **AI**, along
 
 ## The Week in Numbers
 
-Over the week of **June 29 – July 5, 2026**, 3 daily briefs put **21 stories** from 5 distinct sources through automated publishing checks. The themes that surfaced most often:
+Over the week of **June 29 – July 5, 2026**, 3 daily briefs included **21 stories** from 5 distinct sources. The themes that surfaced most often:
 
-- **AI** - 6 validated signals
-- **Ai Model Companies** - 4 validated signals
-- **Cloud** - 2 validated signals
-- **Open Source Foundations** - 2 validated signals
-- **Research** - 1 validated signal
-- **Open Source** - 1 validated signal
+- **AI** - 6 source-linked stories
+- **Ai Model Companies** - 4 source-linked stories
+- **Cloud** - 2 source-linked stories
+- **Open Source Foundations** - 2 source-linked stories
+- **Research** - 1 source-linked story
+- **Open Source** - 1 source-linked story
 
 ## The Signal: AI
 
-The volume of validated signals around AI this week is itself the story. When a theme repeats across independent, source-linked items, it usually marks a capability that is moving from announcement to adoption - and that transition, not the launch, is where engineering organizations feel the impact.
+The volume of source-linked stories around AI this week is itself the story. When a theme repeats across independent, source-linked items, it usually marks a capability that is moving from announcement to adoption - and that transition, not the launch, is where engineering organizations feel the impact.
 
 The strongest signal of the week - “The latest AI news we announced in June 2026” (Google AI (The Keyword)) - is the anchor for that read.
 
@@ -38,7 +38,7 @@ Treat AI the way you would any production dependency: pin what you rely on, meas
 
 ## Evidence From the Week
 
-The stories this column is grounded in - each link re-validated at publish time:
+Sources linked in this column:
 
 - [The latest AI news we announced in June 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-june-2026/) - Google AI (The Keyword) · July 1, 2026
 - [New York City educators and industry leaders gathered at Google’s offices to shape the future of AI in classrooms.](https://blog.google/products-and-platforms/products/education/nyc-ai-summit/) - Google AI (The Keyword) · July 1, 2026
@@ -49,4 +49,4 @@ The stories this column is grounded in - each link re-validated at publish time:
 
 ---
 
-<span class="signal-disclaimer">This weekly perspective is AI-assisted and grounded exclusively in the week's automatically generated Daily Tech Signal briefs.</span>
+<span class="signal-disclaimer">This weekly perspective is AI-assisted and generated from the linked daily briefs, with automated publishing checks. These checks do not establish factual accuracy or independent editorial review. The automated workflow does not require individual editorial review before publication.</span>

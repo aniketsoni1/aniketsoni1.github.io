@@ -134,4 +134,4 @@ Today's dive into AI, from the nuanced discussions on Hacker News to the broader
 
 ---
 
-<span class="signal-disclaimer">This daily brief is AI-assisted and generated from linked sources, with automated publishing checks, for public technology awareness.</span>
+<span class="signal-disclaimer">This daily brief is AI-assisted and generated from linked sources, with automated publishing checks. These checks do not establish factual accuracy or independent editorial review. The automated workflow does not require individual editorial review before publication.</span>

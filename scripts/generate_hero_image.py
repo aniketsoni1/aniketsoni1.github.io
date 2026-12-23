@@ -38,6 +38,7 @@ from __future__ import annotations
 import base64
 import json
 import os
+from image_metadata import dimensions
 from typing import Optional
 
 from utils import REPO_ROOT, get_logger, ny_today, read_json, run_dir, write_json
@@ -183,14 +184,17 @@ def main() -> int:
 
     if image is None:
         LOG.warning("No hero image today (both providers skipped/failed) - post ships without one.")
-    else:
+    elif dimensions(image):
         HERO_DIR.mkdir(parents=True, exist_ok=True)
         ext = _ext_for(image)
         path = HERO_DIR / f"{today.isoformat()}-hero{ext}"
         path.write_bytes(image)
         manifest["path"] = f"/assets/img/signal/{path.name}"
+        manifest["width"], manifest["height"] = dimensions(image)
         LOG.info("Hero image (%d KB, %s) → %s", len(image) // 1024, provider, path)
 
+    if image is not None and manifest["path"] is None:
+        LOG.warning("Artwork has no supported image dimensions; using the branded preview instead.")
     write_json(rundir / "hero_image.json", manifest)
 
     # Surface the outcome on the Actions run summary page (no log digging).

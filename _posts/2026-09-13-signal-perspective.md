@@ -15,18 +15,18 @@ Across the past week's 7 daily briefs, one theme kept resurfacing: **AI**, along
 
 ## The Week in Numbers
 
-Over the week of **September 7–13, 2026**, 7 daily briefs put **77 stories** from 14 distinct sources through automated publishing checks. The themes that surfaced most often:
+Over the week of **September 7–13, 2026**, 7 daily briefs included **77 stories** from 14 distinct sources. The themes that surfaced most often:
 
-- **AI** - 35 validated signals
-- **Ai Model Companies** - 19 validated signals
-- **Open Source Foundations** - 10 validated signals
-- **Cloud** - 9 validated signals
-- **AI Agents** - 7 validated signals
-- **Cloud Providers** - 6 validated signals
+- **AI** - 35 source-linked stories
+- **Ai Model Companies** - 19 source-linked stories
+- **Open Source Foundations** - 10 source-linked stories
+- **Cloud** - 9 source-linked stories
+- **AI Agents** - 7 source-linked stories
+- **Cloud Providers** - 6 source-linked stories
 
 ## The Signal: AI
 
-The volume of validated signals around AI this week is itself the story. When a theme repeats across independent, source-linked items, it usually marks a capability that is moving from announcement to adoption - and that transition, not the launch, is where engineering organizations feel the impact.
+The volume of source-linked stories around AI this week is itself the story. When a theme repeats across independent, source-linked items, it usually marks a capability that is moving from announcement to adoption - and that transition, not the launch, is where engineering organizations feel the impact.
 
 The strongest signal of the week - “3 ways to prep for your next big race with Search” (Google AI (The Keyword)) - is the anchor for that read.
 
@@ -38,7 +38,7 @@ Treat AI the way you would any production dependency: pin what you rely on, meas
 
 ## Evidence From the Week
 
-The stories this column is grounded in - each link re-validated at publish time:
+Sources linked in this column:
 
 - [3 ways to prep for your next big race with Search](https://blog.google/products-and-platforms/products/search/running-race-training-tips/) - Google AI (The Keyword) · September 10, 2026
 - [Get ready for the game with new football features in Search](https://blog.google/products-and-platforms/products/search/football-features-google-search/) - Google AI (The Keyword) · September 9, 2026
@@ -49,4 +49,4 @@ The stories this column is grounded in - each link re-validated at publish time:
 
 ---
 
-<span class="signal-disclaimer">This weekly perspective is AI-assisted and grounded exclusively in the week's automatically generated Daily Tech Signal briefs.</span>
+<span class="signal-disclaimer">This weekly perspective is AI-assisted and generated from the linked daily briefs, with automated publishing checks. These checks do not establish factual accuracy or independent editorial review. The automated workflow does not require individual editorial review before publication.</span>

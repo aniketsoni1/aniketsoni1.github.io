@@ -15,14 +15,14 @@ This week, AI was impossible to ignore. The sheer volume of developments, from n
 
 ## The Week in Numbers
 
-Over the week of **November 2–8, 2026**, 7 daily briefs put **83 stories** from 20 distinct sources through automated publishing checks. The themes that surfaced most often:
+Over the week of **November 2–8, 2026**, 7 daily briefs included **83 stories** from 20 distinct sources. The themes that surfaced most often:
 
-- **AI** - 29 validated signals
-- **Ai Model Companies** - 19 validated signals
-- **AI Agents** - 16 validated signals
-- **GPUs** - 14 validated signals
-- **AI Models** - 14 validated signals
-- **Cloud Providers** - 14 validated signals
+- **AI** - 29 source-linked stories
+- **Ai Model Companies** - 19 source-linked stories
+- **AI Agents** - 16 source-linked stories
+- **GPUs** - 14 source-linked stories
+- **AI Models** - 14 source-linked stories
+- **Cloud Providers** - 14 source-linked stories
 
 ## The Signal: AI
 
@@ -44,7 +44,7 @@ For the coming week, engineering teams should prioritize a…
 
 ## Evidence From the Week
 
-The stories this column is grounded in - each link re-validated at publish time:
+Sources linked in this column:
 
 - [The latest AI news we announced in October 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-2026/) - Google AI (The Keyword) · November 2, 2026
 - [OpenShell on Kubernetes: A guide for platform engineers](https://www.cncf.io/blog/2026/11/04/openshell-on-kubernetes-a-guide-for-platform-engineers/) - CNCF · November 4, 2026
@@ -55,4 +55,4 @@ The stories this column is grounded in - each link re-validated at publish time:
 
 ---
 
-<span class="signal-disclaimer">This weekly perspective is AI-assisted and grounded exclusively in the week's automatically generated Daily Tech Signal briefs.</span>
+<span class="signal-disclaimer">This weekly perspective is AI-assisted and generated from the linked daily briefs, with automated publishing checks. These checks do not establish factual accuracy or independent editorial review. The automated workflow does not require individual editorial review before publication.</span>

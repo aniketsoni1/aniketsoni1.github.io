@@ -15,14 +15,14 @@ This week, AI was impossible to ignore. The volume and breadth of announcements 
 
 ## The Week in Numbers
 
-Over the week of **September 28 – October 4, 2026**, 7 daily briefs put **81 stories** from 20 distinct sources through automated publishing checks. The themes that surfaced most often:
+Over the week of **September 28 – October 4, 2026**, 7 daily briefs included **81 stories** from 20 distinct sources. The themes that surfaced most often:
 
-- **AI** - 34 validated signals
-- **Ai Model Companies** - 18 validated signals
-- **AI Agents** - 13 validated signals
-- **Cloud Providers** - 11 validated signals
-- **Mainstream Press** - 10 validated signals
-- **AI Models** - 10 validated signals
+- **AI** - 34 source-linked stories
+- **Ai Model Companies** - 18 source-linked stories
+- **AI Agents** - 13 source-linked stories
+- **Cloud Providers** - 11 source-linked stories
+- **Mainstream Press** - 10 source-linked stories
+- **AI Models** - 10 source-linked stories
 
 ## The Signal: AI
 
@@ -38,7 +38,7 @@ For engineering teams, the message is clear: AI is no longer a future concept; i
 
 ## Evidence From the Week
 
-The stories this column is grounded in - each link re-validated at publish time:
+Sources linked in this column:
 
 - [Watch the winning trailer from the Future Vision XPRIZE, The Gifted.](https://blog.google/innovation-and-ai/technology/ai/winner-future-vision-xprize/) - Google AI (The Keyword) · September 28, 2026
 - [The eternal complement](https://openai.com/index/the-eternal-complement) - OpenAI · October 1, 2026
@@ -49,4 +49,4 @@ The stories this column is grounded in - each link re-validated at publish time:
 
 ---
 
-<span class="signal-disclaimer">This weekly perspective is AI-assisted and grounded exclusively in the week's automatically generated Daily Tech Signal briefs.</span>
+<span class="signal-disclaimer">This weekly perspective is AI-assisted and generated from the linked daily briefs, with automated publishing checks. These checks do not establish factual accuracy or independent editorial review. The automated workflow does not require individual editorial review before publication.</span>

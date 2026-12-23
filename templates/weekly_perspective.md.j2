@@ -14,10 +14,10 @@ edition: perspective
 
 ## The Week in Numbers
 
-Over the week of **{{ week_label }}**, {{ runs_used }} daily brief{{ "s" if runs_used != 1 else "" }} put **{{ stories_reviewed }} source-linked stories** from {{ sources_count }} distinct sources through automated publishing checks. The themes that surfaced most often:
+Over the week of **{{ week_label }}**, {{ runs_used }} daily brief{{ "s" if runs_used != 1 else "" }} put **{{ stories_reviewed }} source-linked stories** from {{ sources_count }} distinct sources. The themes that surfaced most often:
 
 {% for tc in tag_counts %}
-- **{{ tc.tag }}** - {{ tc.count }} validated signal{{ "s" if tc.count != 1 else "" }}
+- **{{ tc.tag }}** - {{ tc.count }} source-linked {{ "stories" if tc.count != 1 else "story" }}
 {% endfor %}
 
 ## The Signal: {{ theme }}
@@ -30,7 +30,7 @@ Over the week of **{{ week_label }}**, {{ runs_used }} daily brief{{ "s" if runs
 
 ## Evidence From the Week
 
-The stories this column is grounded in - each link re-validated at publish time:
+Sources linked in this column:
 
 {% for c in citations %}
 - [{{ c.title }}]({{ c.url }}) - {{ c.source_name }} · {{ c.date }}

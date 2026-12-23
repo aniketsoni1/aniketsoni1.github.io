@@ -15,18 +15,18 @@ Across the past week's 7 daily briefs, one theme kept resurfacing: **AI**, along
 
 ## The Week in Numbers
 
-Over the week of **July 6–12, 2026**, 7 daily briefs put **63 stories** from 11 distinct sources through automated publishing checks. The themes that surfaced most often:
+Over the week of **July 6–12, 2026**, 7 daily briefs included **63 stories** from 11 distinct sources. The themes that surfaced most often:
 
-- **AI** - 24 validated signals
-- **Open Source Foundations** - 8 validated signals
-- **AI Agents** - 7 validated signals
-- **Mainstream Press** - 5 validated signals
-- **Ai Model Companies** - 4 validated signals
-- **Cloud** - 4 validated signals
+- **AI** - 24 source-linked stories
+- **Open Source Foundations** - 8 source-linked stories
+- **AI Agents** - 7 source-linked stories
+- **Mainstream Press** - 5 source-linked stories
+- **Ai Model Companies** - 4 source-linked stories
+- **Cloud** - 4 source-linked stories
 
 ## The Signal: AI
 
-The volume of validated signals around AI this week is itself the story. When a theme repeats across independent, source-linked items, it usually marks a capability that is moving from announcement to adoption - and that transition, not the launch, is where engineering organizations feel the impact.
+The volume of source-linked stories around AI this week is itself the story. When a theme repeats across independent, source-linked items, it usually marks a capability that is moving from announcement to adoption - and that transition, not the launch, is where engineering organizations feel the impact.
 
 The strongest signal of the week - “Network boundary for AI agents using NGINX and OpenTelemetry” (CNCF) - is the anchor for that read.
 
@@ -38,7 +38,7 @@ Treat AI the way you would any production dependency: pin what you rely on, meas
 
 ## Evidence From the Week
 
-The stories this column is grounded in - each link re-validated at publish time:
+Sources linked in this column:
 
 - [Network boundary for AI agents using NGINX and OpenTelemetry](https://www.cncf.io/blog/2026/07/08/network-boundary-for-ai-agents-using-nginx-and-opentelemetry/) - CNCF · July 8, 2026
 - [Why sandboxing your agent is not enough](https://www.cncf.io/blog/2026/07/07/why-sandboxing-your-agent-is-not-enough/) - CNCF · July 7, 2026
@@ -49,4 +49,4 @@ The stories this column is grounded in - each link re-validated at publish time:
 
 ---
 
-<span class="signal-disclaimer">This weekly perspective is AI-assisted and grounded exclusively in the week's automatically generated Daily Tech Signal briefs.</span>
+<span class="signal-disclaimer">This weekly perspective is AI-assisted and generated from the linked daily briefs, with automated publishing checks. These checks do not establish factual accuracy or independent editorial review. The automated workflow does not require individual editorial review before publication.</span>

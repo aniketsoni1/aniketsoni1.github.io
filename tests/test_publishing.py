@@ -102,6 +102,22 @@ class PublishingTests(unittest.TestCase):
         self.assertIn('automated publishing checks', text)
         self.assertEqual(self.gate(validate_post, p), 0)
 
+    def test_optional_artwork_retains_actual_dimensions_and_alt(self):
+        import yaml
+        import html
+        image = self.root / 'assets/img/signal/fixture.png'
+        image.parent.mkdir(parents=True)
+        image.write_bytes((Path(__file__).resolve().parents[1] / 'assets/img/optimized/github-icon.png').read_bytes())
+        (self.runs / 'hero_image.json').write_text(json.dumps({
+            'path': '/assets/img/signal/fixture.png', 'provider': 'offline fixture',
+            'alt': 'A descriptive "quoted" alternative'}))
+        p = self.render_daily(3)
+        metadata = yaml.safe_load(p.read_text().split('---')[1])
+        self.assertEqual(metadata['image']['width'], 64)
+        self.assertEqual(metadata['image']['height'], 64)
+        self.assertEqual(html.unescape(metadata['image']['alt']), 'A descriptive "quoted" alternative')
+        self.assertNotIn('disclosure_clarified', metadata)
+
     def test_short_generator_avoids_fact_verification_claim(self):
         p = self.render_daily(0)
         self.assertNotIn('No unverified news', p.read_text())
