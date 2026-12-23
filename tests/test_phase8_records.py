@@ -244,7 +244,15 @@ def test_engin_public_scope_preserves_mentee_privacy():
     assert 'student in Ukraine' not in r.get('summary', '')
 
 
-def test_completed_committee_term_is_distinct_from_judging_and_appointments():
+def test_bdaa_is_an_appointment_not_a_completed_term():
+    rows = [r for j in P['judging'] if j['area'] == 'committee' for r in j['rows']]
+    bdaa = next(r for r in rows if r['name'] == 'BDAA 2025')
+    assert bdaa['status'] == 'appointed' and bdaa['label'] == 'Appointed (Jun 2025)'
+    assert bdaa['geo'] == 'AT' and bdaa['mode'] == 'location'
+    assert 'completed' not in bdaa['basis'].lower() and 'term' not in bdaa['basis'].lower()
+
+
+def test_committee_appointment_is_distinct_from_judging_and_future_appointments():
     data = map_data(site_page())
     committee = [i for i in data['items'] if i['k'] == 'committee']
     assert len(committee) == 1

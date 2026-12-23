@@ -150,7 +150,7 @@ awards:
 #             committee  program committee service (listed, never counted)
 #    org_id   one id per organization (a body running several programs shares one)
 #    short    name used in the homepage sentence
-#    rows     status: completed | active | upcoming | accepted | pending (period ended, completion not yet recorded; not counted)
+#    rows     status: completed | active | upcoming | accepted | appointed (committee only: appointment to a past edition documented, completed service not) | pending (period ended, completion not yet recorded; not counted)
 #             year:   year the work was completed (accepted, for committees)
 #             evals:  documented evaluation count, only where documented
 #             label:  optional display label for the status
@@ -323,7 +323,7 @@ judging:
       - { name: "IEEE EDUCON 2027", meta: "TPC member · accepted Dec 2026", year: 2026, status: accepted }
       - { name: "IEEE CICN 2027", meta: "TPC reviewer · accepted Oct 2026", year: 2026, status: accepted }
       - { name: "IEEE CSNT 2027", meta: "TPC reviewer · accepted Jun 2026", year: 2026, status: accepted, geo: IN }
-      - { name: "BDAA 2025", meta: "International Program Committee · Innsbruck, Austria · Nov 25-27, 2025", year: 2025, status: completed, label: "Completed term", geo: AT, mode: location, basis: "Conference venue (committee term)" }
+      - { name: "BDAA 2025", meta: "International Program Committee · Innsbruck, Austria · Nov 25-27, 2025", year: 2025, status: appointed, label: "Appointed (Jun 2025)", geo: AT, mode: location, basis: "Conference venue (committee appointment)" }
 
 # ── Peer Review Activities (shown inside Judging) ────────────────────
 #  Single source of truth for every peer-review figure on /profile/: the

@@ -8,8 +8,10 @@
     location   a geographic relationship only (venue, organizer, publisher, filing office)
   A record's `mode` / `basis` (or a judging row's) overrides the group default in
   page.map.groups. geo WW = worldwide / online: listed separately, never pinned, never a country.
-  Committee service is a separate category, completed terms only, never judging/review credit.
-  Not mapped: accepted or upcoming appointments, and records without `geo`.
+  Committee service is a separate category, never judging/review credit: completed terms and
+  documented appointments to a past edition (status appointed) are mapped by venue as a
+  geographic association only.
+  Not mapped: accepted or upcoming appointments to future editions, and records without `geo`.
 
   Output:
     mpa   array of "sortkey~~id~~group~~country~~mode~~basis~~title~~org~~date~~year~~anchor~~note"
@@ -27,7 +29,9 @@
       {%- if g.area == 'committee' -%}{%- unless it.area == 'committee' %}{% continue %}{% endunless -%}
       {%- elsif it.area == 'committee' %}{% continue %}{% endif -%}
       {%- for r in it.rows -%}
-        {%- unless r.status == 'completed' %}{% continue %}{% endunless -%}
+        {%- assign keep = false -%}
+        {%- if r.status == 'completed' %}{% assign keep = true %}{% elsif r.status == 'appointed' and g.area == 'committee' %}{% assign keep = true %}{% endif -%}
+        {%- unless keep %}{% continue %}{% endunless -%}
         {%- assign c = r.geo | default: it.geo -%}{%- unless c %}{% continue %}{% endunless -%}
         {%- assign ri = forloop.index | prepend: "00" | slice: -2, 2 -%}
         {%- assign m = r.mode | default: it.mode | default: g.mode -%}{%- assign b = r.basis | default: it.basis | default: g.basis -%}

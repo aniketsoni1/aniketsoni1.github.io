@@ -415,7 +415,7 @@
                   {%- assign ri = f[5] | plus: 0 -%}{%- assign r = it.rows[ri] -%}
                   {%- capture note %}{{ r.name }}{% if r.meta %} · {{ r.meta }}{% endif %}{% endcapture -%}
                   {%- capture evid %}{{ it.id | default: it.org_id }}-{{ r.name | slugify }}{% endcapture -%}
-                  {%- if kind == 'appt' %}{% assign label = "Appointment accepted" %}{% endif -%}
+                  {%- if kind == 'appt' %}{% assign label = r.label | default: "Appointment accepted" %}{% endif -%}
                   {%- assign ttl = it.title -%}
                 {%- endif %}
                   <li data-g="{{ gkey }}" data-y="{{ y }}" id="tl-ev-{{ evid }}"><a href="#{{ g.anchor }}"><span class="pf-chip g-{{ gkey }}">{{ g.label }}</span> <strong>{{ ttl }}</strong>{% if it.org %} <em>· {{ it.org }}</em>{% endif %}{% if label != "" %} <span class="pf-tl-status">{{ label }}</span>{% endif %}{% if note %} <small>{{ note }}</small>{% endif %}</a></li>

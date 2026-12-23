@@ -41,7 +41,7 @@
       <ul class="jd-also">
         {%- if jm_active > 0 %}<li><b>{{ jm_active }}</b> <span>judging assignment{% if jm_active != 1 %}s{% endif %} in progress: {{ jm_active_rows | join: "; " }}</span></li>{% endif %}
         {%- if jm_upcoming > 0 %}<li><b>{{ jm_upcoming }}</b> <span>upcoming edition: {{ jm_upcoming_rows | join: "; " }}</span></li>{% endif %}
-        {%- if jm_comm > 0 %}<li><b>{{ jm_comm }}</b> <span>program committee appointment{% if jm_comm != 1 %}s{% endif %}: {{ jm_comm_acc }} accepted for 2027 editions, {{ jm_comm_done }} completed term</span></li>{% endif %}
+        {%- if jm_comm > 0 %}{% assign jc_parts = "" | split: "" %}{% if jm_comm_acc > 0 %}{% capture jc_x %}{{ jm_comm_acc }} accepted for 2027 editions{% endcapture %}{% assign jc_parts = jc_parts | push: jc_x %}{% endif %}{% if jm_comm_appt > 0 %}{% capture jc_x %}{{ jm_comm_appt }} appointed for a 2025 edition{% endcapture %}{% assign jc_parts = jc_parts | push: jc_x %}{% endif %}{% if jm_comm_done > 0 %}{% capture jc_x %}{{ jm_comm_done }} completed term{% if jm_comm_done != 1 %}s{% endif %}{% endcapture %}{% assign jc_parts = jc_parts | push: jc_x %}{% endif %}<li><b>{{ jm_comm }}</b> <span>program committee appointment{% if jm_comm != 1 %}s{% endif %}: {{ jc_parts | join: ", " }}</span></li>{% endif %}
       </ul>
       <p class="pr-note">Completed engagements require a completion record such as a certificate, an organizer's thank-you, a published judging panel or the organizer's public acknowledgement. Invitations alone are not listed.</p>
     </figure>
