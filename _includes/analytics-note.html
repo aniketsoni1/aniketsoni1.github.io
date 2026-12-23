@@ -1,0 +1,8 @@
+{%- comment -%}
+  One-line analytics disclosure for every footer. Shown only when GoatCounter is
+  configured for a production build (the same condition as _includes/analytics.html).
+  Keep it factual: what is used and that it sets no cookies. No legal or anonymity claims.
+{%- endcomment -%}
+{%- if jekyll.environment == "production" and site.analytics.goatcounter and site.analytics.goatcounter != "" -%}
+<span class="analytics-note">Page views are counted with <a href="https://www.goatcounter.com/" rel="noopener">GoatCounter</a>, which does not use cookies{% if site.analytics.ga4 and site.analytics.ga4 != "" %}, and with Google Analytics{% endif %}.</span>
+{%- endif -%}
