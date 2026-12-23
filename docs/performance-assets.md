@@ -25,7 +25,7 @@ PROFILE_SITE=_site python -m pytest -q tests
 `assets/css/fonts.css` preserves the existing Google Fonts families, weights,
 styles and unicode ranges. The same WOFF2 binaries are now served locally from
 `assets/fonts/`, with content hashes in their filenames and the original SIL
-Open Font License notices beside them. No font family or language subset was removed.
+Open Font License notices beside them (trailing whitespace normalized; license text unchanged). No font family or language subset was removed.
 The three normal Latin fonts are preloaded with URLs matching the stylesheet.
 Font requests no longer depend on fonts.gstatic.com.
 
