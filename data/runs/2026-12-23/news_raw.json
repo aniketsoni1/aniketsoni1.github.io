@@ -1,0 +1,813 @@
+{
+  "generated_at": "2026-12-23T19:38:54.961935+00:00",
+  "post_date": "2026-12-23",
+  "sources_checked": 48,
+  "candidates": 45,
+  "items": [
+    {
+      "title": "Fighting maintainer fatigue in Kyverno: Automation first, AI second, and an OpenShell sandbox around it all",
+      "summary": "AI made writing code cheap, and open source is feeling it: anyone can turn an issue into a pull request in minutes, and projects are seeing a flood of PRs, issues and security reports as a...",
+      "source_name": "CNCF",
+      "source_url": "https://www.cncf.io/blog/2026/12/23/fighting-maintainer-fatigue-in-kyverno-automation-first-ai-second-and-an-openshell-sandbox-around-it-all/",
+      "published_at": "2026-12-23T15:11:51+00:00",
+      "category": "open_source_foundations",
+      "tags": [
+        "AI",
+        "Open Source",
+        "Security",
+        "Open Source Foundations"
+      ],
+      "confidence_score": 0.89,
+      "importance_score": 0.8815,
+      "source_type": "official_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.cncf.io/?p=178902"
+    },
+    {
+      "title": "Remediating CVEs across the stack",
+      "summary": "Back-to-back CVE announcements bring a stack of work: identify affected components, test the fixes, track upstream releases, and get patches into production. When the vulnerabilities affect different layers of your Kubernetes environments, each update comes with...",
+      "source_name": "CNCF",
+      "source_url": "https://www.cncf.io/blog/2026/12/23/remediating-cves-across-the-stack/",
+      "published_at": "2026-12-23T12:00:00+00:00",
+      "category": "open_source_foundations",
+      "tags": [
+        "Kubernetes",
+        "Security",
+        "Open Source Foundations"
+      ],
+      "confidence_score": 0.89,
+      "importance_score": 0.8681,
+      "source_type": "official_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.cncf.io/?p=179116"
+    },
+    {
+      "title": "Shellvetica",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://eieio.games/shellvetica/",
+      "published_at": "2026-12-23T17:13:48+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.7,
+      "importance_score": 0.8599,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51025885"
+    },
+    {
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://github.com/erfanzar/inferrex",
+      "published_at": "2026-12-23T13:43:24+00:00",
+      "category": "aggregators",
+      "tags": [
+        "LLMs",
+        "Hacker News"
+      ],
+      "confidence_score": 0.6755,
+      "importance_score": 0.8453,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51022963"
+    },
+    {
+      "title": "Undocumented Hacker News Features",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://github.com/minimaxir/hacker-news-undocumented",
+      "published_at": "2026-12-23T13:18:34+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.7,
+      "importance_score": 0.8436,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51022690"
+    },
+    {
+      "title": "Build in the cloud, ship behind the air gap: Cloud-speed DevX with GDC Sandbox",
+      "summary": "",
+      "source_name": "Google Cloud Blog",
+      "source_url": "https://cloud.google.com/blog/topics/hybrid-cloud/develop-for-behind-the-air-gap-with-gdc-sandbox/",
+      "published_at": "2026-12-23T19:38:39.262471+00:00",
+      "category": "cloud_providers",
+      "tags": [
+        "Cloud",
+        "Cloud Providers"
+      ],
+      "confidence_score": 0.92,
+      "importance_score": 0.84,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://cloud.google.com/blog/topics/hybrid-cloud/develop-for-behind-the-air-gap-with-gdc-sandbox/"
+    },
+    {
+      "title": "Code behind the air gap, ship at cloud speed: High-side DevX with Google Antigravity on Google Distributed Cloud",
+      "summary": "",
+      "source_name": "Google Cloud Blog",
+      "source_url": "https://cloud.google.com/blog/topics/hybrid-cloud/high-side-devx-with-antigravity-on-google-distributed-cloud/",
+      "published_at": "2026-12-23T19:38:39.262579+00:00",
+      "category": "cloud_providers",
+      "tags": [
+        "Cloud",
+        "Cloud Providers"
+      ],
+      "confidence_score": 0.92,
+      "importance_score": 0.84,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://cloud.google.com/blog/topics/hybrid-cloud/high-side-devx-with-antigravity-on-google-distributed-cloud/"
+    },
+    {
+      "title": "Keep business context and reference links in sync across the AWS Glue Data Catalog and Atlan",
+      "summary": "Business context for the AWS Glue Data Catalog is now generally available. This post shows how to add a glossary term, business description, metadata form, and reference link to a table, grant Atlan access through a cross-account IAM role, and review the imported context in Atlan as changes sync in both directions.",
+      "source_name": "AWS Big Data Blog",
+      "source_url": "https://aws.amazon.com/blogs/big-data/keep-business-context-and-reference-links-in-sync-across-the-aws-glue-data-catalog-and-atlan/",
+      "published_at": "2026-12-23T19:19:18+00:00",
+      "category": "cloud_providers",
+      "tags": [
+        "AWS",
+        "Cloud Providers"
+      ],
+      "confidence_score": 0.92,
+      "importance_score": 0.8387,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "f8becbbf7ea5ba899a3378d5c1676f387471aa02"
+    },
+    {
+      "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://yle.fi/a/74-20263893",
+      "published_at": "2026-12-23T14:00:19+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.6425,
+      "importance_score": 0.8277,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51023153"
+    },
+    {
+      "title": "Announcing data lineage in AWS Glue Data Catalog: From source tables to trained models, with impact analysis in AWS Context",
+      "summary": "AWS Glue Data Catalog now captures data lineage from source tables through transformation jobs to the Amazon SageMaker AI models built on them. You can trace a model back to its training data, run impact analysis before a schema change, query lineage with SQL in Amazon Athena, and explore it with AI agents in AWS Context.",
+      "source_name": "AWS Big Data Blog",
+      "source_url": "https://aws.amazon.com/blogs/big-data/announcing-data-lineage-in-aws-glue-data-catalog-from-source-tables-to-trained-models-with-impact-analysis-in-aws-context/",
+      "published_at": "2026-12-23T16:30:13+00:00",
+      "category": "cloud_providers",
+      "tags": [
+        "AI",
+        "AI Agents",
+        "AWS",
+        "AI Models",
+        "Cloud Providers"
+      ],
+      "confidence_score": 0.92,
+      "importance_score": 0.8269,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "dfde70027ee551cdfac56b95fb5b23e2c06fec68"
+    },
+    {
+      "title": "Beating optimized CUDA with ordinary Rust",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+      "published_at": "2026-12-23T16:29:20+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.6355,
+      "importance_score": 0.8206,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51025260"
+    },
+    {
+      "title": "Animating worlds",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "source_name": "OpenAI",
+      "source_url": "https://openai.com/index/animating-worlds",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "category": "ai_model_companies",
+      "tags": [
+        "AI",
+        "Ai Model Companies"
+      ],
+      "confidence_score": 0.99,
+      "importance_score": 0.8182,
+      "source_type": "official_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://openai.com/index/animating-worlds"
+    },
+    {
+      "title": "Baldur's Gate II",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+      "published_at": "2026-12-23T07:10:24+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.69,
+      "importance_score": 0.818,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51019482"
+    },
+    {
+      "title": "Moonshot Kimi 3.2 Flash",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "published_at": "2026-12-23T06:27:34+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.7,
+      "importance_score": 0.815,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51019176"
+    },
+    {
+      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+      "published_at": "2026-12-23T04:44:21+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.7,
+      "importance_score": 0.8079,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51018472"
+    },
+    {
+      "title": "Microsoft's 1.4B Buildings",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
+      "published_at": "2026-12-23T07:44:01+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.6425,
+      "importance_score": 0.8016,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51019777"
+    },
+    {
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "source_name": "OpenAI",
+      "source_url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "published_at": "2026-12-22T19:00:00+00:00",
+      "category": "ai_model_companies",
+      "tags": [
+        "Ai Model Companies"
+      ],
+      "confidence_score": 0.97,
+      "importance_score": 0.7973,
+      "source_type": "official_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://openai.com/index/chatgpt-financial-services-updates"
+    },
+    {
+      "title": "Ask HN: What is your experience with DeepSeek harness?",
+      "summary": "It got a lot of hype when it was announced, but I haven't seen many mentions or opinions about it since then. I'm wondering if anyone has been using it for a long time and could share their experience.",
+      "source_name": "Hacker News",
+      "source_url": "https://news.ycombinator.com/item?id=51021542",
+      "published_at": "2026-12-23T11:29:39+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.629,
+      "importance_score": 0.7835,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51021542"
+    },
+    {
+      "title": "Bringing real-time security oversight to AI agents",
+      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "source_name": "Google DeepMind",
+      "source_url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "published_at": "2026-12-22T14:02:46+00:00",
+      "category": "ai_model_companies",
+      "tags": [
+        "AI",
+        "AI Agents",
+        "Security",
+        "Ai Model Companies"
+      ],
+      "confidence_score": 0.97,
+      "importance_score": 0.7767,
+      "source_type": "official_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+    },
+    {
+      "title": "Starship Caught",
+      "summary": "https://www.bbc.com/news/live/c6y9948vyq7xt https://www.cnn.com/2026/12/21/science/live-news/spacex-star... Starship Flight 16 - https://news.ycombinator.com/item?id=50997451 (135 comments)",
+      "source_name": "Hacker News",
+      "source_url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "published_at": "2026-12-22T19:46:26+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.7,
+      "importance_score": 0.7705,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51012156"
+    },
+    {
+      "title": "An update on OpenAI’s approach to safety cases",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "source_name": "OpenAI",
+      "source_url": "https://openai.com/index/openai-safety-cases-update",
+      "published_at": "2026-12-22T12:00:00+00:00",
+      "category": "ai_model_companies",
+      "tags": [
+        "Ai Model Companies"
+      ],
+      "confidence_score": 0.97,
+      "importance_score": 0.7682,
+      "source_type": "official_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://openai.com/index/openai-safety-cases-update"
+    },
+    {
+      "title": "KubeCon + CloudNativeCon North America 2026: Observability notes from a 13,000-Kilometer journey to Salt Lake City",
+      "summary": "Team tracks to Salt Lake City KubeCon + CloudNativeCon North America 2026 brought the community back to Salt Lake City. It was my first trip to North America, and after a 15-hour flight, I joined my...",
+      "source_name": "CNCF",
+      "source_url": "https://www.cncf.io/blog/2026/12/22/kubecon-cloudnativecon-north-america-2026-observability-notes-from-a-13000-kilometer-journey-to-salt-lake-city/",
+      "published_at": "2026-12-22T12:00:00+00:00",
+      "category": "open_source_foundations",
+      "tags": [
+        "Cloud",
+        "Open Source Foundations"
+      ],
+      "confidence_score": 0.87,
+      "importance_score": 0.7681,
+      "source_type": "official_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.cncf.io/?p=179119"
+    },
+    {
+      "title": "The Langlands Lab",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
+      "published_at": "2026-12-23T09:36:47+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.6235,
+      "importance_score": 0.762,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51020661"
+    },
+    {
+      "title": "I've been a professional baker for over a decade. Here are my top 8 tips for making perfect cookies.",
+      "summary": "As a professional baker, I've learned tips for baking the best, most perfect cookies at home, from chilling dough to properly creaming ingredients.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/best-cookie-baking-tips-professional-baker-2026-12",
+      "published_at": "2026-12-23T19:26:29+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7591,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/best-cookie-baking-tips-professional-baker-2026-12"
+    },
+    {
+      "title": "Head-shaving time? MKBHD posts photo of gold razor after first Cybercab delivered to customer",
+      "summary": "The popular YouTuber said he'd shave his head if Tesla accomplished its lofty Cybercab goals. On Wednesday, an owner parked one in his driveway.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/mkbhd-hair-shaving-cybercab-bet-deadline-2026-12",
+      "published_at": "2026-12-23T19:11:34+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7581,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/mkbhd-hair-shaving-cybercab-bet-deadline-2026-12"
+    },
+    {
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "summary": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+      "source_name": "TechCrunch - AI",
+      "source_url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "published_at": "2026-12-23T18:51:10+00:00",
+      "category": "enterprise_technology",
+      "tags": [
+        "AI",
+        "AI Agents",
+        "Research",
+        "Enterprise Technology"
+      ],
+      "confidence_score": 0.82,
+      "importance_score": 0.7567,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://techcrunch.com/?p=3203045"
+    },
+    {
+      "title": "Kubernetes v1.38: Seccomp profiles from OCI registries (alpha)",
+      "summary": "A seccomp profile restricts which system calls a container can make. Kubernetes v1.38 lets a Pod pull its seccomp profile from an OCI registry, the same way it pulls its container images. With the alpha SecurityProfileOCI feature gate enabled, you set the type of the seccompProfile to OCI and point oci.ref at a profile that you published to a registry. The container runtime merges the pulled profile with a base profile on the node, so a profile from a registry can make a…",
+      "source_name": "Kubernetes Blog",
+      "source_url": "https://kubernetes.io/blog/2026/12/22/kubernetes-v1-38-seccomp-profiles-from-oci-registries-alpha/",
+      "published_at": "2026-12-22T18:30:00+00:00",
+      "category": "open_source_foundations",
+      "tags": [
+        "Kubernetes",
+        "Security",
+        "Open Source Foundations"
+      ],
+      "confidence_score": 0.9,
+      "importance_score": 0.7552,
+      "source_type": "release_notes",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://kubernetes.io/blog/2026/12/22/kubernetes-v1-38-seccomp-profiles-from-oci-registries-alpha/"
+    },
+    {
+      "title": "Vintage photos show Gilded Age mansions on New York City's 'Millionaires' Row' that have since been demolished",
+      "summary": "New York City was once home to \"Millionaires' Row,\" where the wealthiest business tycoons of the Gilded Age built palatial homes on Fifth Avenue.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/gilded-age-nyc-mansions-demolished-old-photos-millionaires-row-2025-7",
+      "published_at": "2026-12-23T17:37:16+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7516,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/gilded-age-nyc-mansions-demolished-old-photos-millionaires-row-2025-7"
+    },
+    {
+      "title": "Trump Accounts top Apple's App Store as SpaceX shares are dispersed",
+      "summary": "The surge comes on the heels of Elon Musk and SpaceX's massive donation to the program, which began hitting Trump Accounts earlier this week.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/trump-accounts-top-apple-app-store-2026-12",
+      "published_at": "2026-12-23T17:24:54+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7507,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/trump-accounts-top-apple-app-store-2026-12"
+    },
+    {
+      "title": "Train schedule board derails to demand an update",
+      "summary": "Wellington Station's old system was 'unreliable with little resilience,' so how about using Windows?",
+      "source_name": "The Register",
+      "source_url": "https://www.theregister.com/offbeat/2026/12/23/train-schedule-board-derails-to-demand-an-update/5318288",
+      "published_at": "2026-12-23T17:20:09+00:00",
+      "category": "enterprise_technology",
+      "tags": [
+        "Enterprise Technology"
+      ],
+      "confidence_score": 0.82,
+      "importance_score": 0.7504,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.theregister.com/a/5318288"
+    },
+    {
+      "title": "The Chaos of Amazon Is Staring Right at Us",
+      "summary": "Consumers rely on the site more than ever. But actually shopping on Amazon can be maddening.",
+      "source_name": "The New York Times - Technology",
+      "source_url": "https://www.nytimes.com/2026/12/22/technology/amazon-ads-buying-experience.html",
+      "published_at": "2026-12-23T17:20:31+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.84,
+      "importance_score": 0.7504,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.nytimes.com/2026/12/22/technology/amazon-ads-buying-experience.html"
+    },
+    {
+      "title": "Watch the Tesla Cybercab deliver itself to its first owner",
+      "summary": "The gold-colored, driverless consumer car reached a shopper's driveway on Wednesday. That might satisfy a big bet Musk had with YouTuber MKBHD.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/tesla-cybercab-first-consumer-delivery-2026-12",
+      "published_at": "2026-12-23T17:07:28+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7495,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/tesla-cybercab-first-consumer-delivery-2026-12"
+    },
+    {
+      "title": "The problem with crop-based jet fuel",
+      "summary": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes? That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-friendly because they’re…",
+      "source_name": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+      "published_at": "2026-12-23T17:00:00+00:00",
+      "category": "research_feeds",
+      "tags": [
+        "Research Feeds"
+      ],
+      "confidence_score": 0.89,
+      "importance_score": 0.749,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.technologyreview.com/?p=1153980"
+    },
+    {
+      "title": "See the data behind our investigation of deaths at the border",
+      "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We believe this information could be broadly useful to a variety of…",
+      "source_name": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+      "published_at": "2026-12-23T17:00:00+00:00",
+      "category": "research_feeds",
+      "tags": [
+        "Research Feeds"
+      ],
+      "confidence_score": 0.89,
+      "importance_score": 0.749,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.technologyreview.com/?p=1154595"
+    },
+    {
+      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+      "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the…",
+      "source_name": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+      "published_at": "2026-12-23T17:00:00+00:00",
+      "category": "research_feeds",
+      "tags": [
+        "AI Agents",
+        "Research Feeds"
+      ],
+      "confidence_score": 0.89,
+      "importance_score": 0.749,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.technologyreview.com/?p=1154786"
+    },
+    {
+      "title": "Mind the gap: Closing the AI trust gap for developers",
+      "summary": "Developer trust is synonymous with a willingness to deploy AI-generated code to production systems with minimal human review, as well as assurance that AI tools aren’t introducing unacceptable risks and technical debt that will burden you down the line.",
+      "source_name": "Stack Overflow Blog",
+      "source_url": "https://stackoverflow.blog/2026/12/23/closing-the-developer-ai-trust-gap/",
+      "published_at": "2026-12-23T16:59:22+00:00",
+      "category": "developer_platforms",
+      "tags": [
+        "AI",
+        "Developer Platforms"
+      ],
+      "confidence_score": 0.84,
+      "importance_score": 0.7489,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "064ef7fa-b026-487a-a9b1-de9f70770bc3"
+    },
+    {
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "published_at": "2026-12-23T17:46:50+00:00",
+      "category": "aggregators",
+      "tags": [
+        "AI",
+        "AI Models",
+        "Hacker News"
+      ],
+      "confidence_score": 0.6045,
+      "importance_score": 0.7485,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51026332"
+    },
+    {
+      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+      "summary": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted agent, a single or small group of threat actors are taking over corporate WhatsApp accounts, sending fake invoices to customers and stealing further email, cloud and bank account",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+      "published_at": "2026-12-23T16:50:51+00:00",
+      "category": "cybersecurity",
+      "tags": [
+        "AI Agents",
+        "Cloud",
+        "Research",
+        "Cybersecurity"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7483,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html"
+    },
+    {
+      "title": "Figma CEO Dylan Field warns of an AI-fueled 'societal-level catastrophic event' in a holiday message",
+      "summary": "Figma CEO Dylan Field shared a 1,000-word screed on what he called the worrisome direction of AI.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/figma-ceo-dylan-field-ai-holiday-warning-2026-12",
+      "published_at": "2026-12-23T16:47:14+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "AI",
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7481,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/figma-ceo-dylan-field-ai-holiday-warning-2026-12"
+    },
+    {
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+      "source_name": "TechCrunch - AI",
+      "source_url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "published_at": "2026-12-23T16:43:29+00:00",
+      "category": "enterprise_technology",
+      "tags": [
+        "AI",
+        "Cloud",
+        "Security",
+        "Enterprise Technology"
+      ],
+      "confidence_score": 0.82,
+      "importance_score": 0.7478,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://techcrunch.com/?p=3203042"
+    },
+    {
+      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+      "summary": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it affects installations that let new users register themselves, a setting the company calls the default. Ops Manager is",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+      "published_at": "2026-12-23T16:09:00+00:00",
+      "category": "cybersecurity",
+      "tags": [
+        "Cybersecurity"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7454,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
+    },
+    {
+      "title": "The Hunt for Superconductors",
+      "summary": "Plus: Google Deletes the Truth, Epic's AI Double Standard",
+      "source_name": "AI Secret",
+      "source_url": "https://aisecret.us/the-hunt-for-superconductors/",
+      "published_at": "2026-12-23T13:30:00+00:00",
+      "category": "ai_newsletters",
+      "tags": [
+        "AI",
+        "Ai Newsletters"
+      ],
+      "confidence_score": 0.64,
+      "importance_score": 0.7344,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "6b2880af59c3015fdba66c20"
+    },
+    {
+      "title": "Anthropic gets its first safety report card",
+      "summary": "Anthropic gets its first safety report card Superhuman AI",
+      "source_name": "Superhuman (Zain Kahn)",
+      "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9OVFJqWHNPaUlDZXpnSGRWOS1xQ3BlVmFnX01TY0NPQWVyVmxzcUZ3WGRibmdyZ3lWMzRSYmREZUZseXpWWGtIdXpoZ2g4SEVBUFA5cnZzbE9FaU5zVmRjc29NV00ydXpqM1pyQm0wWXFPamQ4WFZvYUJnUQ?oc=5",
+      "published_at": "2026-12-23T12:45:19+00:00",
+      "category": "ai_newsletters",
+      "tags": [
+        "AI",
+        "Ai Newsletters"
+      ],
+      "confidence_score": 0.64,
+      "importance_score": 0.7313,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "CBMie0FVX3lxTE9OVFJqWHNPaUlDZXpnSGRWOS1xQ3BlVmFnX01TY0NPQWVyVmxzcUZ3WGRibmdyZ3lWMzRSYmREZUZseXpWWGtIdXpoZ2g4SEVBUFA5cnZzbE9FaU5zVmRjc29NV00ydXpqM1pyQm0wWXFPamQ4WFZvYUJnUQ"
+    },
+    {
+      "title": "My 2026 in Agents",
+      "summary": "In March, I told a colleague: \"We won't give AI write access to our GitHub repos. Full stop.\" Now, in December, my team of agents pushes signed commits to my repos every day, and my part is mostly decisions. I changed my mind. In March, the only way I knew to keep an agent in...",
+      "source_name": "Docker Blog",
+      "source_url": "https://www.docker.com/blog/my-2026-in-agents/",
+      "published_at": "2026-12-22T17:00:00+00:00",
+      "category": "developer_platforms",
+      "tags": [
+        "AI",
+        "AI Agents",
+        "Developer Tools",
+        "Developer Platforms"
+      ],
+      "confidence_score": 0.85,
+      "importance_score": 0.729,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.docker.com/?p=96968"
+    },
+    {
+      "title": "Secure Atlas Metrics with AWS PrivateLink for Prometheus",
+      "summary": "MongoDB Atlas now supports AWS PrivateLink as a private network path for Prometheus to scrape the Atlas Prometheus integration on dedicated clusters. PrivateLink changes how Prometheus reaches the integration; it does not add a separate PrivateLink-specific Prometheus metric set. The metrics available are those documented for the Atlas Prometheus integration . This advancement gives organizations a more secure and streamlined way to monitor their Atlas deployments. It…",
+      "source_name": "MongoDB Blog",
+      "source_url": "https://www.mongodb.com/company/blog/innovation/secure-atlas-metrics-aws-privatelink-for-prometheus",
+      "published_at": "2026-12-22T16:08:59+00:00",
+      "category": "databases",
+      "tags": [
+        "AWS",
+        "Databases"
+      ],
+      "confidence_score": 0.8,
+      "importance_score": 0.7254,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.mongodb.com/company/blog/innovation/secure-atlas-metrics-aws-privatelink-for-prometheus"
+    }
+  ]
+}
