@@ -5,7 +5,7 @@ date: 2026-12-18 09:00:00 -0500
 author: "Aniket Abhishek Soni"
 categories: [AI, Data Engineering, Technology]
 tags: [Security, Open Source Foundations, Ai Model Companies, Cloud, Cloud Providers, AI, Ai Newsletters, AI Agents, Containers, Developer Platforms]
-description: "December 18, 2026: Istio PQC Update; How we built Intelligent UI in ChatGPT; and 13 more AI, data and cloud stories from linked sources."
+description: "December 18, 2026: Istio PQC Update; How we built Intelligent UI in ChatGPT; and 13 more source-linked AI, data and cloud stories."
 edition: standard
 disclosure_clarified: 2026-12-22
 ---
@@ -159,4 +159,4 @@ As AI model companies rapidly push the boundaries of capability and AI agents re
 
 ---
 
-<span class="signal-disclaimer">This daily brief is generated from linked sources using an AI-assisted publishing pipeline with automated publishing checks. The checks do not establish factual accuracy. Posts are not individually reviewed by a person before publication.</span>
+<span class="signal-disclaimer">This daily brief is AI-assisted and generated from linked sources, with automated publishing checks. These checks do not establish factual accuracy or independent editorial review. The automated workflow does not require individual editorial review before publication.</span>

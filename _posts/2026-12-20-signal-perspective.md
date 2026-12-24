@@ -15,14 +15,14 @@ As a data engineer tracking enterprise infrastructure and applied research, I fo
 
 ## The Week in Numbers
 
-Over the week of **December 14–20, 2026**, 6 daily briefs put **73 stories** from 20 distinct sources through automated publishing checks. The themes that surfaced most often:
+Over the week of **December 14–20, 2026**, 6 daily briefs included **73 stories** from 20 distinct sources. The themes that surfaced most often:
 
-- **AI** - 25 validated signals
-- **Ai Model Companies** - 25 validated signals
-- **AI Agents** - 11 validated signals
-- **Cloud** - 10 validated signals
-- **AI Models** - 10 validated signals
-- **Cloud Providers** - 9 validated signals
+- **AI** - 25 source-linked stories
+- **Ai Model Companies** - 25 source-linked stories
+- **AI Agents** - 11 source-linked stories
+- **Cloud** - 10 source-linked stories
+- **AI Models** - 10 source-linked stories
+- **Cloud Providers** - 9 source-linked stories
 
 ## The Signal: AI
 
@@ -38,7 +38,7 @@ For the coming week, I advise platform engineering teams to implement a Safe Ope
 
 ## Evidence From the Week
 
-The stories this column is grounded in - each link re-validated at publish time:
+Sources linked in this column:
 
 - [How scientists really use AI, according to new data](https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/) - Google AI (The Keyword) · December 15, 2026
 - [3 things we learned from 60 million AI interactions](https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/) - Google AI (The Keyword) · December 15, 2026
@@ -49,4 +49,4 @@ The stories this column is grounded in - each link re-validated at publish time:
 
 ---
 
-<span class="signal-disclaimer">This weekly perspective is generated using the week's linked Daily Tech Signal sources and an AI-assisted publishing pipeline with automated publishing checks. The checks do not establish factual accuracy. Posts are not individually reviewed by a person before publication.</span>
+<span class="signal-disclaimer">This weekly perspective is AI-assisted and generated from the linked daily briefs, with automated publishing checks. These checks do not establish factual accuracy or independent editorial review. The automated workflow does not require individual editorial review before publication.</span>

@@ -15,14 +15,14 @@ This week, AI was impossible to ignore. The mainstream press, AI model companies
 
 ## The Week in Numbers
 
-Over the week of **November 23–29, 2026**, 7 daily briefs put **73 stories** from 21 distinct sources through automated publishing checks. The themes that surfaced most often:
+Over the week of **November 23–29, 2026**, 7 daily briefs included **73 stories** from 21 distinct sources. The themes that surfaced most often:
 
-- **AI** - 23 validated signals
-- **Mainstream Press** - 21 validated signals
-- **AI Agents** - 12 validated signals
-- **Ai Model Companies** - 12 validated signals
-- **Ai Newsletters** - 10 validated signals
-- **AI Models** - 7 validated signals
+- **AI** - 23 source-linked stories
+- **Mainstream Press** - 21 source-linked stories
+- **AI Agents** - 12 source-linked stories
+- **Ai Model Companies** - 12 source-linked stories
+- **Ai Newsletters** - 10 source-linked stories
+- **AI Models** - 7 source-linked stories
 
 ## The Signal: AI
 
@@ -44,7 +44,7 @@ Enterprise adoption is accelerating. Piramal Finance is scaling an internal agen
 
 ## Evidence From the Week
 
-The stories this column is grounded in - each link re-validated at publish time:
+Sources linked in this column:
 
 - [🚀 The story behind “Drone 2”: My KubeCon + CloudNativeCon North America 2026 keynote](https://www.cncf.io/blog/2026/11/25/%f0%9f%9a%80-the-story-behind-drone-2-my-kubecon-cloudnativecon-north-america-2026-keynote/) - CNCF · November 25, 2026
 - [Donald Knuth suspends error bounties due to an influx of AI-generated reports](https://cs.stanford.edu/~knuth/moratorium.html) - Hacker News · November 28, 2026
@@ -55,4 +55,4 @@ The stories this column is grounded in - each link re-validated at publish time:
 
 ---
 
-<span class="signal-disclaimer">This weekly perspective is generated using the week's linked Daily Tech Signal sources and an AI-assisted publishing pipeline with automated publishing checks. The checks do not establish factual accuracy. Posts are not individually reviewed by a person before publication.</span>
+<span class="signal-disclaimer">This weekly perspective is AI-assisted and generated from the linked daily briefs, with automated publishing checks. These checks do not establish factual accuracy or independent editorial review. The automated workflow does not require individual editorial review before publication.</span>

@@ -32,12 +32,9 @@ person:
   location: "New York, NY, USA"
   employer: "Cognizant Technology Solutions"
   summary: >-
-    Senior Data Engineer building enterprise data infrastructure, AI-powered analytics and cloud-native pipelines, with data engineering work at Cognizant since 2021. Co-author of a book on AI-enabled cloud operations,
-    contributing author to a forthcoming Wiley-Scrivener volume and author of peer-reviewed
-    conference papers, named inventor on a published US patent application,
-    Senior Member of IEEE, an invited judge for
-    international technology awards and startup competitions, and a peer
-    reviewer for IEEE-affiliated and other international conferences.
+    Senior Data Engineer whose data engineering work at Cognizant began in 2021, covering enterprise data pipelines,
+    data quality and applied AI. Co-author of a book on AI-enabled cloud operations,
+    IEEE Senior Member, technology awards judge and conference peer reviewer.
   expertise:
     - Enterprise Data Engineering
     - Data Pipelines & ETL/ELT
@@ -50,6 +47,7 @@ person:
   # record (Phase 5, D5-18). To restore a link, delete `hold: true` here and add it back
   # under `social.links` in _config.yml.
   profiles:
+    - { label: "Medium", url: "https://medium.com/@aniketsoni1", hold: true }
     - { label: "Google Scholar", url: "https://scholar.google.com/citations?user=Rtn7hFAAAAAJ&hl=en", hold: true }
     - { label: "ORCID", url: "https://orcid.org/0009-0001-6312-2967" }
     - { label: "ResearchGate", url: "https://www.researchgate.net/profile/Aniket-Abhishek-Soni" }
@@ -150,7 +148,7 @@ awards:
 #             committee  program committee service (listed, never counted)
 #    org_id   one id per organization (a body running several programs shares one)
 #    short    name used in the homepage sentence
-#    rows     status: completed | active | upcoming | accepted | pending (period ended, completion not yet recorded; not counted)
+#    rows     status: completed | active | upcoming | accepted | appointed (committee only: appointment to a past edition documented, completed service not) | pending (period ended, completion not yet recorded; not counted)
 #             year:   year the work was completed (accepted, for committees)
 #             evals:  documented evaluation count, only where documented
 #             label:  optional display label for the status
@@ -314,16 +312,16 @@ judging:
     org_id: committees
     area: committee
     kind: "Program committees"
-    title: "Technical Program Committee appointments"
+    title: "Technical Program Committee service"
     role: "Program committee member"
     date: "2025 - 2027 editions"
-    year: []
+    year: [2025]
     summary: "Program committee appointments for conferences. Listed separately: they are not counted as judging engagements or as peer reviews."
     rows:
       - { name: "IEEE EDUCON 2027", meta: "TPC member · accepted Dec 2026", year: 2026, status: accepted }
       - { name: "IEEE CICN 2027", meta: "TPC reviewer · accepted Oct 2026", year: 2026, status: accepted }
       - { name: "IEEE CSNT 2027", meta: "TPC reviewer · accepted Jun 2026", year: 2026, status: accepted, geo: IN }
-      - { name: "BDAA 2025", meta: "International Program Committee · appointed Jun 27, 2025 · Innsbruck, Austria (conference Nov 25-27, 2025)", year: 2025, status: accepted, label: "Appointed (Jun 2025)", geo: AT, mode: location, basis: "Conference venue (committee appointment)", map_association: true }
+      - { name: "BDAA 2025", meta: "International Program Committee · Innsbruck, Austria · Nov 25-27, 2025", year: 2025, status: appointed, label: "Appointed (Jun 2025)", geo: AT, mode: location, basis: "Conference venue (committee appointment)" }
 
 # ── Peer Review Activities (shown inside Judging) ────────────────────
 #  Single source of truth for every peer-review figure on /profile/: the
@@ -680,6 +678,7 @@ media:
     row_name: "Medium · technical articles"
     row_meta: "Nov 2023 - Jun 2026 · data engineering, containers and machine learning"
     row_tag: "Self-published"
+    profile_label: "Medium"
     row_link: { label: "Medium profile", url: "https://medium.com/@aniketsoni1" }
   - title: "DEV Community"
     org: "DEV Community"

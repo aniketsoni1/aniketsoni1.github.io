@@ -11,7 +11,7 @@
   <meta name="color-scheme" content="dark light">
   <!-- Theme: light by default; saved mode + accent applied before first paint
        (assets/js/theme.js builds the picker). Same keys on every page. -->
-  <script>(function(){var r=document.documentElement,t='light',a='teal';r.classList.add('nav-enhanced');try{t=localStorage.getItem('theme')||'light';a=localStorage.getItem('accent-'+t)||'teal';}catch(e){}if(t==='light'){r.setAttribute('data-theme','light');}else{r.removeAttribute('data-theme');}r.setAttribute('data-accent',a);})();</script>
+  <script>(function(){var r=document.documentElement,t='light',a='teal';try{t=localStorage.getItem('theme')||'light';a=localStorage.getItem('accent-'+t)||'teal';}catch(e){}if(t==='light'){r.setAttribute('data-theme','light');}else{r.removeAttribute('data-theme');}r.setAttribute('data-accent',a);})();</script>
   <meta name="author" content="{{ site.author.name }}">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
 
@@ -20,8 +20,7 @@
 
   <!-- jekyll-seo-tag: title, description, canonical, Open Graph, Twitter, JSON-LD -->
   {% seo %}
-  {% include social-image.html %}
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  {% include font-preloads.html %}
 <link href="{% include asset-url.html path="/assets/css/fonts.css" %}" rel="stylesheet">
   <!-- blog.css supplies the shared design tokens, nav, footer and theme toggle. -->
   <link rel="stylesheet" href="{% include asset-url.html path="/assets/css/blog.css" %}">
@@ -83,6 +82,9 @@
       <li><a href="{{ '/#contact' | absolute_url }}" class="nav-cta">Connect</a></li>
     </ul>
   </nav>
+<!-- Initialize navigation after its markup, before content can paint and move. -->
+<script src="{% include asset-url.html path="/assets/js/navigation.js" %}" onerror="document.documentElement.classList.remove('nav-enhanced')"></script>
+
 
   <!-- ══ Page content ══ -->
   <main id="main" class="signal-main ext-main">
@@ -139,7 +141,6 @@
   <!-- ══ Footer ══ -->
   <footer class="signal-footer">
     <div class="signal-footer-inner">
-      {% include analytics-disclosure.html %}
       <div class="footer-brand">
         <span class="footer-mark">VS Code Extensions</span>
         <span class="footer-by">by {{ site.author.name }}</span>
@@ -159,6 +160,7 @@
       <div class="site-footline">
         <span>&copy; {{ site.time | date: "%Y" }} Aniket Abhishek Soni · Made end-to-end with code</span>
         <span>New York, US · <a href="https://aniketsoni.com">aniketsoni.com</a></span>
+        {% include analytics-note.html %}
       </div>
     </div>
   </footer>
@@ -196,8 +198,7 @@
     })();
   </script>
 
-  <script src="{% include asset-url.html path="/assets/js/navigation.js" %}" defer onerror="document.documentElement.classList.remove('nav-enhanced')"></script>
-  <script src="{% include asset-url.html path="/assets/js/theme.js" %}" defer></script>
+    <script src="{% include asset-url.html path="/assets/js/theme.js" %}" defer></script>
   <script src="{% include asset-url.html path="/assets/js/section-nav.js" %}" defer></script>
 </body>
 </html>

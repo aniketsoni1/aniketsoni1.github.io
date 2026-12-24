@@ -5,7 +5,7 @@ permalink: /extensions/pipeline-failure-agent/
 eyebrow: "VS Code extension"
 ext_name: "Pipeline Failure Agent"
 tagline: "Investigate failed data pipelines, jobs, queries and workflows without leaving VS Code - deterministic-first, evidence-labeled, with optional AI that is off by default."
-description: "Investigate failed data pipelines in VS Code with deterministic diagnostics, redaction and optional AI. Connectors include Databricks, Snowflake and dbt."
+description: "Pipeline Failure Agent for VS Code: root-cause analysis for failed data pipelines across Databricks, Snowflake, dbt and more, with secret and PII redaction."
 marketplace_id: "AniketSoni.pipeline-failure-agent-vscode"
 marketplace_url: "https://marketplace.visualstudio.com/items?itemName=AniketSoni.pipeline-failure-agent-vscode"
 repo_url: "https://github.com/aniketsoni1/pipeline-failure-agent"

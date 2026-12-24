@@ -4,14 +4,14 @@
 <meta charset="UTF-8">
 <!-- Theme: light by default; saved mode + accent applied before first paint
      (assets/js/theme.js builds the picker). Same keys on every page.
-     The `js` class lets scroll-reveal hide content only when scripts run. -->
-<script>(function(){var r=document.documentElement,t='light',a='teal';r.classList.add('nav-enhanced');r.classList.add('js');try{t=localStorage.getItem('theme')||'light';a=localStorage.getItem('accent-'+t)||'teal';}catch(e){}if(t==='light'){r.setAttribute('data-theme','light');}else{r.removeAttribute('data-theme');}r.setAttribute('data-accent',a);})();</script>
+     Content stays visible until the scroll-reveal controller is ready. -->
+<script>(function(){var r=document.documentElement,t='light',a='teal';try{t=localStorage.getItem('theme')||'light';a=localStorage.getItem('accent-'+t)||'teal';}catch(e){}if(t==='light'){r.setAttribute('data-theme','light');}else{r.removeAttribute('data-theme');}r.setAttribute('data-accent',a);})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 
 <!-- ═══ PRIMARY SEO ═══ -->
 <title>Aniket Abhishek Soni - Senior Data Engineer & IEEE Senior Member</title>
-<meta name="description" content="Aniket Abhishek Soni, Senior Data Engineer in New York: enterprise data pipelines and AI analytics. IEEE Senior Member, book co-author and peer-reviewed researcher.">
+<meta name="description" content="Aniket Abhishek Soni, Senior Data Engineer in New York: enterprise data pipelines and AI analytics. IEEE Senior Member, book co-author and researcher.">
 <meta name="google-site-verification" content="5ea494305f5de25e">
 <meta name="keywords" content="Aniket Abhishek Soni, Senior Data Engineer, IEEE Senior Member, Databricks, Snowflake, PySpark, Data Pipelines, Cloud Engineer, Research, SMIEEE, New York">
 <meta name="author" content="Aniket Abhishek Soni">
@@ -20,30 +20,31 @@
 <meta name="theme-color" content="#f4f4f2" media="(prefers-color-scheme: light)">
 <meta name="color-scheme" content="dark light">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2218%22 fill=%22%23050505%22/><text x=%2250%22 y=%2268%22 font-family=%22Arial,sans-serif%22 font-weight=%22bold%22 font-size=%2248%22 fill=%22%23009e9e%22 text-anchor=%22middle%22>AS</text></svg>">
-<link rel="canonical" href="https://aniketsoni.com">
+<link rel="canonical" href="https://aniketsoni.com/">
 <link rel="alternate" type="application/atom+xml" title="The Daily Tech Signal - Aniket Abhishek Soni" href="https://aniketsoni.com/feed.xml">
 <link rel="author" href="https://www.linkedin.com/in/aniketsoni">
 
 <!-- ═══ OPEN GRAPH ═══ -->
 <meta property="og:type" content="profile">
-<meta property="og:title" content="Aniket Abhishek Soni - Senior Data Engineer | IEEE Senior Member | Researcher">
-<meta property="og:description" content="Data engineer focused on enterprise pipelines and AI analytics. IEEE Senior Member, published researcher and book co-author based in New York.">
-<meta property="og:url" content="https://aniketsoni.com">
+<meta property="og:title" content="Aniket Abhishek Soni - Senior Data Engineer and IEEE Senior Member">
+<meta property="og:description" content="Senior Data Engineer focused on enterprise data pipelines and AI-powered analytics, with data engineering at Cognizant since 2021. Peer-reviewed researcher, book co-author, technology awards judge and conference peer reviewer.">
+<meta property="og:url" content="https://aniketsoni.com/">
 <meta property="og:site_name" content="Aniket Abhishek Soni">
-<meta property="og:image" content="https://aniketsoni.com/assets/img/headshot_1.jpeg">
-<meta property="og:image:alt" content="Aniket Abhishek Soni - Senior Data Engineer">
-<meta property="og:image:width" content="1600">
-<meta property="og:image:height" content="1067">
+<meta property="og:image" content="https://aniketsoni.com/assets/img/social/aniket-abhishek-soni-portfolio.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="Aniket Abhishek Soni, Senior Data Engineer - portrait with name and title">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:locale" content="en_US">
 <meta property="profile:first_name" content="Aniket">
 <meta property="profile:last_name" content="Soni">
 
 <!-- ═══ TWITTER CARD ═══ -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Aniket Abhishek Soni - Senior Data Engineer | Published Researcher | IEEE Senior Member">
-<meta name="twitter:description" content="Data engineer focused on enterprise pipelines and AI analytics. IEEE Senior Member, published researcher and book co-author based in New York.">
-<meta name="twitter:image" content="https://aniketsoni.com/assets/img/headshot_1.jpeg">
-<meta name="twitter:image:alt" content="Aniket Abhishek Soni - Senior Data Engineer">
+<meta name="twitter:title" content="Aniket Abhishek Soni - Senior Data Engineer and IEEE Senior Member">
+<meta name="twitter:description" content="Senior Data Engineer focused on enterprise data pipelines and AI-powered analytics, with data engineering at Cognizant since 2021. Peer-reviewed researcher, book co-author, technology awards judge and conference peer reviewer.">
+<meta name="twitter:image" content="https://aniketsoni.com/assets/img/social/aniket-abhishek-soni-portfolio.jpg">
+<meta name="twitter:image:alt" content="Aniket Abhishek Soni, Senior Data Engineer - portrait with name and title">
 
 {%- comment -%} Phase 5: research citation figures appear only once a verified, dated figure is in
     _data/research_metrics.yml; profile links marked `hold: true` in _data/profile.yml stay off the page. {%- endcomment -%}
@@ -110,7 +111,8 @@
         {
           "@type": "EducationalOccupationalCredential",
           "name": "Google Cloud Certified Associate Cloud Engineer",
-          "credentialCategory": "certification",
+          "credentialCategory": "certification history",
+          "description": "Issued April 2023; stated validity through April 2026.",
           "recognizedBy": {
             "@type": "Organization",
             "name": "Google Cloud"
@@ -119,7 +121,8 @@
         {
           "@type": "EducationalOccupationalCredential",
           "name": "Google Cloud Digital Leader",
-          "credentialCategory": "certification",
+          "credentialCategory": "certification history",
+          "description": "Listed in the certification history; current standing is not asserted.",
           "recognizedBy": {
             "@type": "Organization",
             "name": "Google Cloud"
@@ -128,7 +131,8 @@
         {
           "@type": "EducationalOccupationalCredential",
           "name": "Databricks Certified Data Engineer Associate",
-          "credentialCategory": "certification",
+          "credentialCategory": "certification history",
+          "description": "Stated validity through 2025.",
           "recognizedBy": {
             "@type": "Organization",
             "name": "Databricks"
@@ -165,9 +169,9 @@
         {% unless hp_hold contains "Google Scholar" %}"https://scholar.google.com/citations?user=Rtn7hFAAAAAJ&hl=en",{% endunless %}
         "https://orcid.org/0009-0001-6312-2967",
         "https://www.researchgate.net/profile/Aniket-Abhishek-Soni",
-        "https://www.semanticscholar.org/author/Aniket-Abhishek-Soni/2352272973",
-        {% unless hp_hold contains "The Lens" %}"https://www.lens.org/lens/search/scholar/list?q=author.orcid:0009-0001-6312-2967",{% endunless %}
-        "https://medium.com/@aniketsoni1"
+        "https://www.semanticscholar.org/author/Aniket-Abhishek-Soni/2352272973"
+        {% unless hp_hold contains "The Lens" %},"https://www.lens.org/lens/search/scholar/list?q=author.orcid:0009-0001-6312-2967"{% endunless %}
+        {% unless hp_hold contains "Medium" %},"https://medium.com/@aniketsoni1"{% endunless %}
       ]
     },
     {
@@ -222,6 +226,7 @@
       "author": {
         "@id": "https://aniketsoni.com/#person"
       },
+      "creativeWorkStatus": "Preprint",
       "datePublished": "2025-03",
       "url": "https://arxiv.org/abs/2503.21025",
       "sameAs": "https://doi.org/10.48550/arXiv.2503.21025",
@@ -238,6 +243,7 @@
         { "@type": "Person", "name": "Amit Singh" },
         { "@id": "https://aniketsoni.com/#person" }
       ],
+      "creativeWorkStatus": "Published",
       "datePublished": "2025-08",
       "url": "https://doi.org/10.1109/IC366947.2025.11290509",
       "publisher": {
@@ -250,7 +256,7 @@
 </script>
 
 {%- include analytics.html %}
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+{% include font-preloads.html %}
 <link href="{% include asset-url.html path="/assets/css/fonts.css" %}" rel="stylesheet">
 
 <style>
@@ -303,7 +309,9 @@ body{
    CUSTOM CURSOR - DESKTOP ONLY
 ═══════════════════════════════════════════ */
 @media(hover:hover) and (pointer:fine){
-  .js body{cursor:none}
+  .cursor-enhanced body{cursor:none}
+  #cursor,#cursor-ring{display:none}
+  .cursor-enhanced #cursor,.cursor-enhanced #cursor-ring{display:block}
   #cursor{
     position:fixed;width:12px;height:12px;
     background:var(--lime);border-radius:50%;
@@ -1099,9 +1107,6 @@ footer{
 /* ═══════════════════════════════════════════
    SCROLL REVEAL
 ═══════════════════════════════════════════ */
-.js .reveal{opacity:0;transform:translateY(20px);transition:opacity 0.7s ease,transform 0.7s ease}
-.js .reveal.in{opacity:1;transform:translateY(0)}
-.reveal-stagger .reveal{transition-delay:calc(var(--i,0)*80ms)}
 
 /* ═══════════════════════════════════════════
    RESPONSIVE
@@ -1144,12 +1149,13 @@ footer{
   .current-item{font-size:0.75rem}
 }
 
+
 /* ═══ PAGE-WIDE SCROLL FADE REVEAL ═══
-   Content is hidden for the fade only when scripts run (`js` class, set in <head>),
-   so it stays readable without JavaScript, and appears at once with reduced motion. */
-.js .reveal{opacity:0;transform:translateY(22px);transition:opacity 0.6s ease,transform 0.6s ease}
-.js .reveal.in{opacity:1;transform:translateY(0)}
-@media (prefers-reduced-motion: reduce){.js .reveal{opacity:1;transform:none;transition:none}}
+   Reveal enhancement starts only after its observer is installed. Content is visible
+   when JavaScript is disabled, interrupted or unavailable, and under reduced motion. */
+.reveal-ready .reveal{opacity:0;transform:translateY(22px);transition:opacity 0.6s ease,transform 0.6s ease}
+.reveal-ready .reveal.in{opacity:1;transform:translateY(0)}
+@media (prefers-reduced-motion: reduce){.reveal-ready .reveal{opacity:1;transform:none;transition:none}}
 /* Stagger children when parent has reveal-stagger */
 .reveal-stagger .reveal{transition-delay:calc(var(--i,0)*0.08s)}
 
@@ -1553,7 +1559,7 @@ body,nav,.bento,.exp-card,.proj-card,.press-card,.award-tile,.role-card,.edu-car
 .jg-st{flex-shrink:0;font-family:'JetBrains Mono',monospace;font-size:0.56rem;letter-spacing:0.08em;text-transform:uppercase;white-space:nowrap;padding:0.12rem 0.4rem;border:1px solid var(--border2);border-radius:3px;color:var(--text)}
 .jg-st--completed{color:var(--lime);border-color:var(--lime-line);background:var(--lime-low)}
 .jg-st--active{border-style:dashed}
-.jg-st--upcoming,.jg-st--accepted{border-style:dotted}
+.jg-st--upcoming,.jg-st--accepted,.jg-st--appointed{border-style:dotted}
 .jg-more{align-self:flex-start;margin-top:auto;font-size:0.74rem}
 .jg-wide{grid-column:1/-1}
 .jg-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
@@ -1644,7 +1650,9 @@ footer{border-top:1px solid var(--border);padding:2.5rem 3rem;background:var(--s
   border-top:1px solid var(--border);
   display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.5rem;
 }
-.footer-copy,.footer-loc{font-family:'JetBrains Mono',monospace;font-size:0.6rem;color:var(--muted2);letter-spacing:0.06em}
+.footer-copy,.footer-loc,.footer-bottom .analytics-note{font-family:'JetBrains Mono',monospace;font-size:0.6rem;color:var(--muted2);letter-spacing:0.06em}
+.footer-bottom .analytics-note{flex-basis:100%}
+.footer-bottom .analytics-note a{color:inherit;text-decoration:underline;text-underline-offset:2px}
 @media(max-width:860px){
   .footer-grid{grid-template-columns:1fr}
   footer{padding:2rem 1.5rem}
@@ -1857,6 +1865,66 @@ footer{border-top:1px solid var(--border);padding:2.5rem 3rem;background:var(--s
 /* ═══ FEATURE 10 - BOOK COVER IMAGE ═══ */
 .book-cover-img{width:85px;min-width:85px;height:118px;border-radius:4px;overflow:hidden;box-shadow:0 8px 24px rgba(0,0,0,0.5);flex-shrink:0}
 .book-cover-img img{width:100%;height:100%;object-fit:cover;display:block}
+/* ═══ Phase 11C: hero actions, record links, compact lists ═══ */
+.hero-links{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1rem;animation:heroRise .9s .35s ease both}
+.hero-link{display:inline-flex;align-items:center;gap:.45rem;min-height:44px;padding:.35rem .8rem;border:1px solid var(--border);border-radius:var(--r);color:var(--muted);text-decoration:none;font-family:'JetBrains Mono',monospace;font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;transition:border-color .2s,color .2s}
+.hero-link:hover,.hero-link:focus-visible{border-color:var(--lime);color:var(--lime)}
+.hero-link .btn-icon{width:14px;height:14px}
+.btn-lime,.btn-outline{min-height:44px}
+.record-links{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:.4rem 1.2rem;padding:1rem 3rem;border-bottom:1px solid var(--border);font-family:'JetBrains Mono',monospace;font-size:.66rem;letter-spacing:.06em}
+.record-links-lead{color:var(--muted)}
+.record-links a{color:var(--lime);text-decoration:none;display:inline-flex;align-items:center;min-height:32px}
+.record-links a:hover,.record-links a:focus-visible{text-decoration:underline;text-underline-offset:3px}
+.impact-label{max-width:12rem;margin:.35rem auto 0}
+.sec-more{margin-top:1.5rem;font-family:'JetBrains Mono',monospace;font-size:.72rem;letter-spacing:.06em}
+.sec-more a{color:var(--lime);text-decoration:none;display:inline-flex;min-height:44px;align-items:center}
+.sec-more a:hover,.sec-more a:focus-visible{text-decoration:underline;text-underline-offset:3px}
+.proj-earlier{margin-top:2.5rem}
+.proj-earlier-h{font-family:'JetBrains Mono',monospace;font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:500;margin-bottom:.8rem}
+.proj-earlier-list,.press-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--border)}
+.proj-earlier-list li,.press-list li{display:flex;flex-wrap:wrap;align-items:baseline;gap:.25rem .8rem;padding:.7rem 0;border-bottom:1px solid var(--border);font-size:.86rem;line-height:1.5;color:var(--text)}
+.proj-earlier-list span,.press-list span{color:var(--muted);font-size:.8rem}
+.proj-earlier-list em{margin-left:auto;font-style:normal;font-family:'JetBrains Mono',monospace;font-size:.62rem;color:var(--muted)}
+.press-list a{color:var(--text);text-decoration:none;font-weight:500}
+.press-list a:hover,.press-list a:focus-visible{color:var(--lime);text-decoration:underline;text-underline-offset:3px}
+.press-grid--four{grid-template-columns:repeat(4,1fr)}
+@media(max-width:1200px){.press-grid--four{grid-template-columns:repeat(2,1fr)}.press-grid--four .press-card:last-child{grid-column:auto}}
+@media(max-width:860px){.press-grid--four{grid-template-columns:1fr}.record-links{padding:1rem 1.5rem;justify-content:flex-start}}
+.projects-masonry--ext .proj-desc{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;line-clamp:4;overflow:hidden}
+@media print{.projects-masonry--ext .proj-desc{display:block;-webkit-line-clamp:unset;overflow:visible}}
+@media(max-width:600px){.impact-strip{display:grid;flex-direction:initial;grid-template-columns:1fr 1fr;gap:.2rem;padding:1rem}.impact-stat{border:0!important;padding:.7rem .4rem}.impact-stat:last-child:nth-child(odd){grid-column:1/-1}.impact-num{font-size:1.9rem}}
+.proj-link{padding:5px 0 3px}
+.press-grid--four .press-img-wrap{aspect-ratio:auto;height:88px}
+@media(max-width:860px){.press-img-wrap{height:72px}.press-img-wm{font-size:2rem}}
+.pub-badge--presented{color:var(--purple);border-color:color-mix(in srgb, var(--purple) 30%, transparent);background:color-mix(in srgb, var(--purple) 6%, transparent)}
+.jg-list{list-style:none;margin:0 0 2.5rem;padding:0;border-top:1px solid var(--border);display:grid;grid-template-columns:1fr 1fr;column-gap:2.5rem}
+.jg-list li{display:grid;grid-template-columns:1fr auto;gap:.15rem 1rem;align-items:baseline;padding:.75rem 0;border-bottom:1px solid var(--border)}
+.jg-list-t{grid-column:1;font-weight:600;font-size:.92rem;color:var(--text);text-decoration:none;line-height:1.35}
+a.jg-list-t:hover,a.jg-list-t:focus-visible{color:var(--lime);text-decoration:underline;text-underline-offset:3px}
+.jg-list-m{grid-column:1;font-size:.78rem;color:var(--muted);line-height:1.45}
+.jg-list-c{grid-column:2;grid-row:1 / span 2;align-self:center;font-family:'JetBrains Mono',monospace;font-size:.62rem;letter-spacing:.06em;color:var(--muted);text-align:right;white-space:nowrap}
+.jg-list-c b{color:var(--lime);font-size:1rem;font-family:'Bebas Neue',sans-serif;letter-spacing:.02em;margin-right:.15rem}
+@media(max-width:860px){.jg-list{grid-template-columns:1fr}}
+@media(max-width:420px){.jg-list li{grid-template-columns:1fr}.jg-list-c{grid-column:1;grid-row:auto;text-align:left;white-space:normal}}
+/* Project cards: links sit on one row instead of a stacked column; curated highlights are a 2-up row */
+.proj-card{flex-direction:row;flex-wrap:wrap;align-content:flex-start;column-gap:1.1rem}
+.proj-card > :not(.proj-link){flex-basis:100%}
+.proj-card .proj-year{margin-top:auto}
+.projects-masonry--two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.projects-masonry--two .proj-card{grid-row:auto;grid-column:auto}
+@media(max-width:860px){.projects-masonry--two{grid-template-columns:1fr}}
+/* Contrast: dark-mode accents are light, so the filled primary button uses dark text there
+   (teal #009e9e: white 3.3:1, near-black 6.3:1); the nav Connect button keeps white text
+   instead of inheriting the muted menu-link colour. */
+:root:not([data-theme="light"]) .btn-lime{color:#050505}
+:root:not([data-theme="light"]) .btn-lime .btn-icon{filter:brightness(0)}
+.nav-menu a.nav-cta,.nav-menu a.nav-cta:hover{color:#fff}
+/* Hero content is visible from the first paint: the entrance moves, it never starts transparent,
+   so a slow, background or animation-free render still shows the text (and LCP is not delayed). */
+@keyframes heroRise{from{transform:translateY(14px)}to{transform:none}}
+.hero-name,.hero-role,.hero-bio,.hero-cta{animation-name:heroRise}
+.hero-right,.hero-status{animation-name:heroRise}
+
 </style>
 <style>
 /* pub rows - clickable highlight */
@@ -1887,17 +1955,20 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
   {% include site-nav-toggle.html %}
   <ul id="primary-navigation" class="nav-menu" role="list">
     <li><a href="#about">About</a></li>
-    <li><a href="#skills">Stack</a></li>
     <li><a href="#experience">Experience</a></li>
     <li><a href="#projects">Projects</a></li>
     <li><a href="/extensions/">Extensions</a></li>
     <li><a href="#publications">Research</a></li>
     <li><a href="#press">Articles</a></li>
     <li><a href="#recognition">Recognition</a></li>
+    <li><a href="/profile/">Profile</a></li>
     <li><a href="/blog/">The Signal</a></li>
     <li><a href="#contact" class="nav-cta">Connect</a></li>
   </ul>
 </nav>
+<!-- Initialize navigation after its markup, before content can paint and move. -->
+<script src="{% include asset-url.html path="/assets/js/navigation.js" %}" onerror="document.documentElement.classList.remove('nav-enhanced')"></script>
+
 
 <!-- ════════════════════ HERO ════════════════════ -->
 <section id="hero" aria-label="Introduction">
@@ -1920,45 +1991,49 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
     </p>
 
     <p class="hero-bio">
-      Senior Data Engineer building enterprise data pipelines, AI analytics and cloud infrastructure. Data engineering at Cognizant since 2021. Researcher with peer-reviewed conference papers in AI and data engineering - and co-author of a book on AI-enabled cloud operations. Beyond engineering, Aniket has judged technology awards and startup competitions, reviewed research papers for international conferences, spoken at DevFest Bronx, mentored students and early-career professionals, and contributed volunteer geospatial analysis to climate research.
+      At Cognizant since 2021, I build enterprise data pipelines, data-quality controls and AI analytics. I also research, write and review work in data engineering and applied AI.
     </p>
 
     <div class="hero-cta">
-      <a href="https://www.linkedin.com/in/aniketsoni" target="_blank" rel="noopener noreferrer" class="btn-lime">
+      <a href="/profile/" class="btn-lime">View full profile <span aria-hidden="true">→</span></a>
+      <a href="#contact" class="btn-outline">Connect</a>
+    </div>
+    <div class="hero-links" aria-label="Professional profiles">
+      <a href="https://www.linkedin.com/in/aniketsoni" target="_blank" rel="noopener noreferrer" class="hero-link" aria-label="LinkedIn">
         <img src="{% include asset-url.html path="/assets/img/optimized/linkedin-icon.png" %}" alt="" class="btn-icon" aria-hidden="true">LinkedIn
       </a>
-      <a href="https://github.com/aniketsoni1" target="_blank" rel="noopener noreferrer" class="btn-outline">
+      <a href="https://github.com/aniketsoni1" target="_blank" rel="noopener noreferrer" class="hero-link" aria-label="GitHub">
         <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.72-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 2.9-.39c.98 0 1.97.13 2.9.39 2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.26 5.66.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .31.21.67.8.55A10.52 10.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>GitHub
       </a>
       {%- unless hp_hold contains "Google Scholar" %}
-      <a href="https://scholar.google.com/citations?user=Rtn7hFAAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" class="btn-outline">
+      <a href="https://scholar.google.com/citations?user=Rtn7hFAAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" class="hero-link" aria-label="Google Scholar">
         <img src="{% include asset-url.html path="/assets/img/optimized/Google_Scholar_logo.png" %}" alt="" class="btn-icon" aria-hidden="true">Scholar
       </a>
       {%- endunless %}
-      <a href="https://www.researchgate.net/profile/Aniket-Abhishek-Soni" target="_blank" rel="noopener noreferrer" class="btn-outline">
+      <a href="https://www.researchgate.net/profile/Aniket-Abhishek-Soni" target="_blank" rel="noopener noreferrer" class="hero-link" aria-label="ResearchGate">
         <img src="{% include asset-url.html path="/assets/img/optimized/ResearchGate_logo.png" %}" alt="" class="btn-icon" aria-hidden="true">ResearchGate
       </a>
     </div>
   </div>
 
-  <div class="hero-right" role="group" aria-label="Key stats">
+  <div class="hero-right" role="group" aria-label="Professional highlights">
     <!-- Status bento -->
     <div class="bento bento-status">
       <div class="status-row">
         <div class="status-dot" aria-hidden="true"></div>
-        <span class="status-text">Functional role</span>
-        <span class="status-val">Sr. Data Engineer @ Cognizant</span>
+        <span class="status-text">Professional focus</span>
+        <span class="status-val">Data engineering &amp; AI analytics</span>
+      </div>
+      <div class="status-row">
+        <div class="status-dot" aria-hidden="true"></div>
+        <span class="status-text">Employer</span>
+        <span class="status-val">Cognizant · since 2021</span>
       </div>
       {%- comment -%} Conference papers by status, from site.data.profile.publications (also used by
           the impact strip and the About text below). {%- endcomment -%}
       {%- assign hp_conf = site.data.profile.publications | where: "kind", "Conference" -%}
       {%- assign hp_conf_pub = hp_conf | where: "status", "published" -%}
       {%- assign hp_conf_pres = hp_conf | where: "status", "presented" %}
-      <div class="status-row">
-        <div class="status-dot" aria-hidden="true"></div>
-        <span class="status-text">Published Papers</span>
-        <span class="status-val">{{ hp_conf_pub.size }} peer-reviewed (conference)</span>
-      </div>
       {%- if hp_gs_ok %}
       <div class="status-row">
         <div class="status-dot" aria-hidden="true"></div>
@@ -1968,33 +2043,9 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
       {%- endif %}
     </div>
 
-    <!-- Stats -->
-    <div class="bento">
-      <div class="bento-label">At Cognizant since</div>
-      <div class="bento-big">2021</div>
-      <div class="bento-sub">data engineering and cloud platforms</div>
-    </div>
-    <div class="bento">
-      <div class="bento-label">Engineering focus</div>
-      <div class="bento-big" style="font-size:2.2rem;color:var(--blue)">Data + AI</div>
-      <div class="bento-sub">pipelines, quality and observability</div>
-    </div>
-
-    <!-- Certs -->
-    <div class="bento bento-cert">
-      <div class="cert-logo" aria-hidden="true">☁️</div>
-      <div class="cert-name">Associate Cloud Engineer</div>
-      <div class="cert-org">Google Cloud</div><div class="cert-validity">{{ hp_ace.date }}</div>
-    </div>
-    <div class="bento bento-cert">
-      <div class="cert-logo" aria-hidden="true">🔷</div>
-      <div class="cert-name">Data Engineer Associate</div>
-      <div class="cert-org">Databricks</div><div class="cert-validity">{{ hp_dba.date }}</div>
-    </div>
-
     <!-- IEEE bento - brief, full list in Recognition section -->
     <div class="bento bento-ieee">
-      <div class="ieee-desc">Senior Member IEEE (SMIEEE) · Upsilon Pi Epsilon · {{ pr_total }} peer reviews · IEEE Day 2025 Ambassador</div>
+      <div class="ieee-desc">Senior Member IEEE (SMIEEE) · Upsilon Pi Epsilon · IEEE Day 2025 Ambassador</div>
     </div>
 
     <!-- Currently Working On -->
@@ -2035,37 +2086,27 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
   </div>
 </section>
 
-<!-- ════════════════════ MARQUEE ════════════════════ -->
-<div class="marquee-section" aria-hidden="true">
-  <div class="marquee-track">
-    <div class="mq-item"><span>🏆</span><div><div class="mq-name">AFCEA</div><div class="mq-sub">40 Under Forty · 2024</div></div></div>
-    <div class="mq-item"><span>🎓</span><div><div class="mq-name">MIT $100K</div><div class="mq-sub">Judge · Pitch, Accelerate &amp; Launch</div></div></div>
-    <div class="mq-item"><span>📡</span><div><div class="mq-name">IEEE</div><div class="mq-sub">Senior Member · SMIEEE</div></div></div>
-    <div class="mq-item"><span>📊</span><div><div class="mq-name">SIIA Neal Awards</div><div class="mq-sub">Judge · 2024-26</div></div></div>
-    <div class="mq-item"><span>⚡</span><div><div class="mq-name">MLH Hackathons</div><div class="mq-sub">Judge · 2024</div></div></div>
-    <div class="mq-item"><span>🔬</span><div><div class="mq-name">DevFest Bronx</div><div class="mq-sub">Talk · 2023</div></div></div>
-    <div class="mq-item"><span>📖</span><div><div class="mq-name">Technical Press</div><div class="mq-sub">Book · 2026</div></div></div>
-    <!-- duplicate set for seamless loop -->
-    <div class="mq-item"><span>🏆</span><div><div class="mq-name">AFCEA</div><div class="mq-sub">40 Under Forty · 2024</div></div></div>
-    <div class="mq-item"><span>🎓</span><div><div class="mq-name">MIT $100K</div><div class="mq-sub">Judge · Pitch, Accelerate &amp; Launch</div></div></div>
-    <div class="mq-item"><span>📡</span><div><div class="mq-name">IEEE</div><div class="mq-sub">Senior Member · SMIEEE</div></div></div>
-    <div class="mq-item"><span>📊</span><div><div class="mq-name">SIIA Neal Awards</div><div class="mq-sub">Judge · 2024-26</div></div></div>
-    <div class="mq-item"><span>⚡</span><div><div class="mq-name">MLH Hackathons</div><div class="mq-sub">Judge · 2024</div></div></div>
-    <div class="mq-item"><span>🔬</span><div><div class="mq-name">DevFest Bronx</div><div class="mq-sub">Talk · 2023</div></div></div>
-    <div class="mq-item"><span>📖</span><div><div class="mq-name">Technical Press</div><div class="mq-sub">Book · 2026</div></div></div>
-  </div>
-</div>
-
 <!-- ════════════════════ IMPACT STRIP ════════════════════ -->
-<div class="impact-strip" role="group" aria-label="Profile facts">
-  <div class="impact-stat"><span class="impact-num">2021</span><span class="impact-label">Joined Cognizant</span></div>
-  <div class="impact-stat"><span class="impact-num">Data + AI</span><span class="impact-label">Engineering focus</span></div>
-  <div class="impact-stat"><span class="impact-num">{{ hp_conf_pub.size }}</span><span class="impact-label">Peer-reviewed Papers</span></div>
-  {%- if hp_gs_ok %}
-  <div class="impact-stat"><span class="impact-num">{{ hp_gs.citations }}</span><span class="impact-label">Citations (Scholar)</span></div>
-  {%- if hp_gs.h_index %}<div class="impact-stat"><span class="impact-num">{{ hp_gs.h_index }}</span><span class="impact-label">h-index</span></div>{% endif %}
+{% assign hp_ext_n = site.data.marketplace.extensions | size %}
+<div class="impact-strip" role="group" aria-label="Profile at a glance">
+  <div class="impact-stat"><span class="impact-num">2021</span><span class="impact-label">Joined Cognizant (data engineering)</span></div>
+  <div class="impact-stat"><span class="impact-num">{{ hp_conf_pub.size }}</span><span class="impact-label">Published conference papers</span></div>
+  <div class="impact-stat"><span class="impact-num">{{ pr_total }}</span><span class="impact-label">Completed peer reviews</span></div>
+  <div class="impact-stat"><span class="impact-num">{{ jm_done }}</span><span class="impact-label">Completed judging engagements</span></div>
+  {%- if hp_ext_n > 0 %}
+  <div class="impact-stat"><span class="impact-num">{{ hp_ext_n }}</span><span class="impact-label">Published VS Code extensions</span></div>
   {%- endif %}
-  <div class="impact-stat"><span class="impact-num">{{ jm_done }}</span><span class="impact-label">Judging &amp; Evaluation</span></div>
+  {%- if hp_gs_ok %}
+  <div class="impact-stat"><span class="impact-num">{{ hp_gs.citations }}</span><span class="impact-label">Citations (Scholar, {{ hp_gs.as_of | date: "%b %Y" }})</span></div>
+  {%- endif %}
+</div>
+<div class="record-links">
+  <span class="record-links-lead">Full record on the profile:</span>
+  <a href="/profile/#timeline">Achievement timeline</a>
+  <a href="/profile/#map">Global connections map</a>
+  <a href="/profile/#publications">Publications</a>
+  <a href="/profile/#judging">Judging &amp; peer review</a>
+  <a href="/profile/#media">Interviews &amp; articles</a>
 </div>
 
 <!-- ════════════════════ ABOUT ════════════════════ -->
@@ -2076,9 +2117,8 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
     <div class="about-grid reveal">
       <div class="about-text">
         <p>Aniket Abhishek Soni is a <strong>Senior Data Engineer</strong> based in New York. His data engineering work at Cognizant Technology Solutions since 2021 spans financial services, asset management and healthcare. He designs data pipelines, validation workflows and production monitoring with Databricks, Snowflake, Python and SQL, and mentors colleagues on data modeling and pipeline design.</p>
-        <p>Beyond his engineering role, Aniket is an active <strong>researcher and published author</strong>. His work includes {{ hp_conf_pub.size }} published peer-reviewed conference paper{% if hp_conf_pub.size != 1 %}s{% endif %} across AI, data engineering, distributed systems and cybersecurity, {% if hp_conf_pres.size > 0 %}{{ hp_conf_pres.size }} further conference paper{% if hp_conf_pres.size != 1 %}s{% endif %} presented with proceedings not yet published, {% endif %}a co-authored book with Technical Press, a forthcoming book chapter with Wiley-Scrivener, and a published US patent application.{% if hp_gs_ok %} His research has been cited {{ hp_gs.citations }} times on Google Scholar (as of {{ hp_gs.as_of | date: "%B %Y" }}).{% endif %} His publications are listed on ORCID and ResearchGate.</p>
-        <p>Aniket has also worked on <strong>climate technology</strong>: as a volunteer research analyst at Climate Change Xplorers (2020 - 2021), he analyzed public weather data with geospatial methods to identify candidate locations for additional IoT weather stations.</p>
-        {% assign pr_nw = "zero,one,two,three,four,five,six,seven,eight,nine" | split: "," %}<p>Aniket serves the technology community as a <strong>judge, peer reviewer, speaker and mentor</strong>. He has completed {{ jm_award }} competition and award judging engagements for {% if jm_award_orgs_n < 10 %}{{ pr_nw[jm_award_orgs_n] }}{% else %}{{ jm_award_orgs_n }}{% endif %} organizations, judging {{ jm_award_short | array_to_sentence_string }}. He has also served on {% if jm_cred < 10 %}{{ pr_nw[jm_cred] }}{% else %}{{ jm_cred }}{% endif %} IEEE Senior Member application review panel{% if jm_cred != 1 %}s{% endif %} and has completed {{ pr_total }} peer reviews, including {{ pr_conf }} conference paper reviews across {{ pr_editions_n }} conference editions and {% if pr_open < 10 %}{{ pr_nw[pr_open] }}{% else %}{{ pr_open }}{% endif %} open preprint reviews through PREreview. He has mentored students and early-career professionals through Freedom Employability Academy (India), ENGin (Ukraine), Southern Arkansas University's Career AIM program and TopMate.</p>
+        <p>Beyond his engineering role, Aniket is an active <strong>researcher and published author</strong>: peer-reviewed conference papers in AI, data engineering, distributed systems and cybersecurity, a co-authored book with Technical Press, a forthcoming book chapter with Wiley-Scrivener and a published US patent application.{% if hp_gs_ok %} His research has been cited {{ hp_gs.citations }} times on Google Scholar (as of {{ hp_gs.as_of | date: "%B %Y" }}).{% endif %}</p>
+        <p>He serves the technology community as a <strong>judge, peer reviewer, speaker and mentor</strong>: judging for {{ jm_award_short | array_to_sentence_string }}; IEEE Senior Member application review panels; conference and open preprint peer review; and mentoring through Freedom Employability Academy (India), ENGin (Ukraine), Southern Arkansas University's Career AIM program and TopMate. Earlier, as a volunteer with Climate Change Xplorers (2020 - 2021), he analyzed public weather data with geospatial methods to suggest locations for additional IoT weather stations.</p>
       </div>
       <div class="about-sidebar">
         <div class="about-photos-new" style="position:relative">
@@ -2122,18 +2162,6 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
             <span class="expertise-tag">Distributed Systems Research</span>
             <span class="expertise-tag">Climate Tech &amp; Geospatial</span>
             <span class="expertise-tag">Data Governance</span>
-          </div>
-        </div>
-        <div class="climate-callout">
-          <div class="climate-callout-label">🌍 Climate Research</div>
-          <p>Volunteer geospatial analysis of weather-station coverage using NOAA, FSI, MADIS and IBM Watson data (Climate Change Xplorers, 2020 - 2021).</p>
-        </div>
-        <div class="expertise-card">
-          <div class="expertise-card-label">Certification history</div>
-          <div class="expertise-tags">
-            <span class="expertise-tag" style="color:var(--green);border-color:color-mix(in srgb, var(--green) 30%, transparent);background:color-mix(in srgb, var(--green) 6%, transparent)">GCP Associate Cloud Engineer</span>
-            <span class="expertise-tag" style="color:var(--green);border-color:color-mix(in srgb, var(--green) 30%, transparent);background:color-mix(in srgb, var(--green) 6%, transparent)">GCP Cloud Digital Leader</span>
-            <span class="expertise-tag" style="color:var(--green);border-color:color-mix(in srgb, var(--green) 30%, transparent);background:color-mix(in srgb, var(--green) 6%, transparent)">Databricks DE Associate</span>
           </div>
         </div>
       </div>
@@ -2344,7 +2372,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
     </div>
 
     <div class="proj-group-label reveal">Curated Highlights</div>
-    <div class="projects-masonry reveal">
+    <div class="projects-masonry projects-masonry--two reveal">
 
       <article class="proj-card">
         <div class="proj-num" aria-hidden="true">01</div>
@@ -2374,56 +2402,16 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
         <div class="proj-year">Aug 2024 · Competition entry</div>
       </article>
 
-      <article class="proj-card">
-        <div class="proj-num" aria-hidden="true">03</div>
-        <div class="proj-cat">NLP · Speech · Python</div>
-        <h3 class="proj-title">Offline Speech-to-Text (Vosk)</h3>
-        <p class="proj-desc">Offline transcription with Vosk and Python: audio is recognized by the Kaldi recognizer with a pre-trained or custom language model and exported as a DOCX transcript. Related research: a sole-authored arXiv preprint on custom language models with Vosk.</p>
-        <div class="proj-stats">
-          <span class="proj-stat">Offline-First</span>
-          <span class="proj-stat">DOCX Export</span>
-        </div>
-        <a href="https://arxiv.org/abs/2503.21025" target="_blank" rel="noopener noreferrer" class="proj-link">View Paper ↗</a>
-        <a href="https://github.com/aniketsoni1" target="_blank" rel="noopener noreferrer" class="proj-link">GitHub ↗</a>
-        <div class="proj-year">2024 - 2025 · arXiv:2503.21025</div>
-      </article>
 
-      <article class="proj-card">
-        <div class="proj-num" aria-hidden="true">04</div>
-        <div class="proj-cat">Web · Air Quality · Django</div>
-        <h3 class="proj-title">Air Quality Web App</h3>
-        <p class="proj-desc">Real-time AQI lookup by ZIP code built with Python-Django backend and Bootstrap frontend - providing live air quality data via an intuitive search interface.</p>
-        <div class="proj-year">Jun 2020</div>
-      </article>
-
-      <article class="proj-card">
-        <div class="proj-num" aria-hidden="true">05</div>
-        <div class="proj-cat">Data Analysis · Public Health · Python</div>
-        <h3 class="proj-title">COVID-19 Data Analysis</h3>
-        <p class="proj-desc">Pulled Johns Hopkins COVID-19 data, analyzed with Pandas, and visualized with Plotly + Folium. Compared countries by social distancing, government response, healthcare capacity, and testing feasibility during peak pandemic uncertainty.</p>
-        <div class="proj-stats">
-          <span class="proj-stat">Johns Hopkins DB</span>
-          <span class="proj-stat">Plotly + Folium</span>
-        </div>
-        <div class="proj-year">May 2020</div>
-      </article>
-
-      <article class="proj-card">
-        <div class="proj-num" aria-hidden="true">06</div>
-        <div class="proj-cat">NLP · Twitter API · Python</div>
-        <h3 class="proj-title">Twitter Sentiment Analysis</h3>
-        <p class="proj-desc">Python script that searches recent tweets for a keyword through the Twitter API (Tweepy), scores each tweet's polarity with TextBlob, groups the results into seven sentiment bands and plots them as a pie chart; the cleaned tweet text is saved to CSV.</p>
-        <div class="proj-year">Apr 2020</div>
-      </article>
-
-      <article class="proj-card">
-        <div class="proj-num" aria-hidden="true">07</div>
-        <div class="proj-cat">.NET · Healthcare · ERP</div>
-        <h3 class="proj-title">Medicines Stock Management System</h3>
-        <p class="proj-desc">Full-stack .NET application with prescription management, real-time dashboards, automated email/SMS alerts to distributors, and smart low-stock threshold detection.</p>
-        <div class="proj-year">May 2016 · Capstone Project</div>
-      </article>
-
+    </div>
+    <div class="proj-earlier reveal">
+      <h3 class="proj-earlier-h">Earlier projects</h3>
+      <ul class="proj-earlier-list">
+        <li><b>Air Quality Web App</b> <span>Real-time AQI lookup by ZIP code (Python, Django, Bootstrap)</span> <em>Jun 2020</em></li>
+        <li><b>COVID-19 Data Analysis</b> <span>Johns Hopkins data analysed with Pandas, visualised with Plotly and Folium</span> <em>May 2020</em></li>
+        <li><b>Twitter Sentiment Analysis</b> <span>Keyword search with Tweepy, TextBlob polarity scoring and banded charts</span> <em>Apr 2020</em></li>
+        <li><b>Medicines Stock Management System</b> <span>.NET application with prescriptions, dashboards and low-stock alerts (capstone)</span> <em>May 2016</em></li>
+      </ul>
     </div>
   </div>
 </section>
@@ -2468,8 +2456,8 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
     <div class="pub-filter-wrap" role="group" aria-label="Filter publications by type" hidden>
       <button class="pub-filter-btn active" data-filter="all">All</button>
       <button class="pub-filter-btn" data-filter="book">Books &amp; chapters</button>
-      <button class="pub-filter-btn" data-filter="conf">Conference</button>
-      <button class="pub-filter-btn" data-filter="arxiv">arXiv</button>
+      <button class="pub-filter-btn" data-filter="conf">Conference papers</button>
+      <button class="pub-filter-btn" data-filter="arxiv">Preprints &amp; datasets</button>
     </div>
     <div class="reveal" style="overflow-x:auto">
       <table class="pub-table" aria-label="List of publications" style="cursor:default">
@@ -2482,17 +2470,8 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
           </tr>
         </thead>
         <tbody>
-          <tr class="pub-row" data-href="https://www.thetechnicalpress.com/home/details/78" style="cursor:pointer">
-            <td><span class="pub-badge book">Book</span></td>
-            <td>
-              <a class="pub-title" href="https://www.thetechnicalpress.com/home/details/78" target="_blank" rel="noopener noreferrer">AI-Enabled Serverless Engineering for Autonomous Cloud Operations</a>
-              <div class="pub-venue">Technical Press · ISBN 978-81-69069-56-4 · Co-author (with Milan Parikh)</div>
-            </td>
-            <td class="pub-year">2026</td>
-            <td><span class="pub-doi">ISBN ↗</span></td>
-          </tr>
           <tr class="pub-row" style="cursor:default">
-            <td><span class="pub-badge book">Chapter</span></td>
+            <td><span class="pub-badge book">Forthcoming</span></td>
             <td>
               <div class="pub-title">Building Organizational Intelligence Using Digital Twins and Generative AI (Chapter)</div>
               <div class="pub-venue">Wiley-Scrivener Publishing · Forthcoming</div>
@@ -2501,7 +2480,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
             <td class="pub-year">-</td>
           </tr>
           <tr class="pub-row" data-href="https://doi.org/10.1109/CIACON70148.2026.11689135" style="cursor:pointer">
-            <td><span class="pub-badge conf">Conf.</span></td>
+            <td><span class="pub-badge conf">Published</span></td>
             <td>
               <a class="pub-title" href="https://doi.org/10.1109/CIACON70148.2026.11689135" target="_blank" rel="noopener noreferrer">Scalable Predictive Analytics for Project Risk Management Using Data-Driven Machine Learning Approach</a>
               <div class="pub-venue">CIACON 2026 · IEEE Xplore</div>
@@ -2509,8 +2488,17 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
             <td class="pub-year">Jul 2026</td>
             <td><span class="pub-doi">10.1109/CIACON… ↗</span></td>
           </tr>
+          <tr class="pub-row" style="cursor:default">
+            <td><span class="pub-badge conf pub-badge--presented">Presented</span></td>
+            <td>
+              <div class="pub-title">Metaheuristic-Enabled AI Modernization for Performance and Resource Efficiency</div>
+              <div class="pub-venue">ITAI 2026 · Newton, MA, USA · presented, proceedings not yet published</div>
+            </td>
+            <td class="pub-year">Mar 2026</td>
+            <td class="pub-year">-</td>
+          </tr>
           <tr class="pub-row" data-href="https://doi.org/10.48550/arXiv.2601.11935" style="cursor:pointer">
-            <td><span class="pub-badge conf">Conf.</span></td>
+            <td><span class="pub-badge conf pub-badge--presented">Presented</span></td>
             <td>
               <a class="pub-title" href="https://doi.org/10.48550/arXiv.2601.11935" target="_blank" rel="noopener noreferrer">Big Data Workload Profiling for Energy-Aware Cloud Resource Management</a>
               <div class="pub-venue">DASET 2026 · Dundee, UK · presented in an online session, proceedings not yet published</div>
@@ -2519,7 +2507,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
             <td><span class="pub-doi">arXiv:2601.11935 ↗</span></td>
           </tr>
           <tr class="pub-row" data-href="https://doi.org/10.1109/CICN67655.2025.11367872" style="cursor:pointer">
-            <td><span class="pub-badge conf">Conf.</span></td>
+            <td><span class="pub-badge conf">Published</span></td>
             <td>
               <a class="pub-title" href="https://doi.org/10.1109/CICN67655.2025.11367872" target="_blank" rel="noopener noreferrer">Reinforcement Learning for Dynamic Workflow Optimization in CI/CD Pipelines</a>
               <div class="pub-venue">17th IEEE CICN</div>
@@ -2528,7 +2516,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
             <td><span class="pub-doi">10.1109/CICN… ↗</span></td>
           </tr>
           <tr class="pub-row" data-href="https://doi.org/10.1109/DASA68193.2025.11498880" style="cursor:pointer">
-            <td><span class="pub-badge conf">Conf.</span></td>
+            <td><span class="pub-badge conf">Published</span></td>
             <td>
               <a class="pub-title" href="https://doi.org/10.1109/DASA68193.2025.11498880" target="_blank" rel="noopener noreferrer">Data Foundations for a Successful AI Strategy: A Blueprint for AI-Ready Enterprises</a>
               <div class="pub-venue">DASA 2025 · Bahrain · IEEE Xplore</div>
@@ -2537,7 +2525,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
             <td><span class="pub-doi">10.1109/DASA… ↗</span></td>
           </tr>
           <tr class="pub-row" data-href="https://doi.org/10.1109/ICE2CPT66440.2025.11340514" style="cursor:pointer">
-            <td><span class="pub-badge conf">Conf.</span></td>
+            <td><span class="pub-badge conf">Published</span></td>
             <td>
               <a class="pub-title" href="https://doi.org/10.1109/ICE2CPT66440.2025.11340514" target="_blank" rel="noopener noreferrer">Dynamic Context Tuning for Enhanced Multi-Turn Planning in Retrieval-Augmented Generation Systems</a>
               <div class="pub-venue">IEEE ICE2CPT 2025 · NIT Jamshedpur</div>
@@ -2546,7 +2534,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
             <td><span class="pub-doi">10.1109/ICE2CPT… ↗</span></td>
           </tr>
           <tr class="pub-row" data-href="https://doi.org/10.1109/AIBThings66987.2025.11296194" style="cursor:pointer">
-            <td><span class="pub-badge conf">Conf.</span></td>
+            <td><span class="pub-badge conf">Published</span></td>
             <td>
               <a class="pub-title" href="https://doi.org/10.1109/AIBThings66987.2025.11296194" target="_blank" rel="noopener noreferrer">Combining Threat Intelligence with IoT Scanning to Predict Cyber Attacks</a>
               <div class="pub-venue">IEEE AIBThings 2025 · IEEE Xplore</div>
@@ -2555,7 +2543,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
             <td><span class="pub-doi">10.1109/AIBThings… ↗</span></td>
           </tr>
           <tr class="pub-row" data-href="https://doi.org/10.1109/IC366947.2025.11290509" style="cursor:pointer">
-            <td><span class="pub-badge conf">Conf.</span></td>
+            <td><span class="pub-badge conf">Published</span></td>
             <td>
               <a class="pub-title" href="https://doi.org/10.1109/IC366947.2025.11290509" target="_blank" rel="noopener noreferrer">Detection of Advance Malware Threats using Hybrid Deep Learning Model and Image Analysis</a>
               <div class="pub-venue">IC3 (International Conference on Contemporary Computing)</div>
@@ -2564,7 +2552,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
             <td><span class="pub-doi">10.1109/IC3… ↗</span></td>
           </tr>
           <tr class="pub-row" data-href="https://arxiv.org/abs/2503.21025" style="cursor:pointer">
-            <td><span class="pub-badge arxiv">arXiv</span></td>
+            <td><span class="pub-badge arxiv">Preprint</span></td>
             <td>
               <a class="pub-title" href="https://arxiv.org/abs/2503.21025" target="_blank" rel="noopener noreferrer">Improving Speech Recognition Accuracy Using Custom Language Models with the Vosk Toolkit</a>
               <div class="pub-venue">arXiv [cs.SD]</div>
@@ -2585,8 +2573,9 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
         </tbody>
       </table>
     </div>
-    <div style="margin-top:1.5rem;font-family:'JetBrains Mono',monospace;font-size:0.65rem;color:var(--muted)">
-      → Full list on
+    <p class="sec-more"><a href="/profile/#publications">View the full publication record <span aria-hidden="true">→</span></a></p>
+    <div style="margin-top:1rem;font-family:'JetBrains Mono',monospace;font-size:0.65rem;color:var(--muted)">
+      → Also listed on
       {%- unless hp_hold contains "Google Scholar" %}
       <a href="https://scholar.google.com/citations?user=Rtn7hFAAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" style="color:var(--lime);text-decoration:none">Google Scholar</a> ·
       {%- endunless %}
@@ -2606,7 +2595,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
     <div class="sec-eyebrow">Writing &amp; Speaking</div>
     <h2 class="sec-title">Interviews &amp; Articles</h2>
     <div class="press-subsection-label press-col">Written interviews &amp; contributed articles</div>
-    <div class="press-grid reveal">
+    <div class="press-grid press-grid--four reveal">
 
       <!-- Article 1 - MedCity News -->
       <a href="https://medcitynews.com/2026/06/where-healthcare-data-systems-fail-and-how-to-build-them-better/"
@@ -2636,7 +2625,6 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
          aria-label="Read interview: Why AI Fails Without Data Foundations on The AI Journal">
         <div class="press-img-wrap press-img-wrap--aij">
           <div class="press-img-bg" aria-hidden="true"><span class="press-img-wm">AIJ</span></div>
-          
         </div>
         <div class="press-pub">
           <div class="press-pub-monogram" style="background:color-mix(in srgb, var(--blue) 10%, transparent);color:var(--blue)">AI</div>
@@ -2672,48 +2660,6 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
         </div>
       </a>
 
-      <!-- Article 4 - APM Digest -->
-      <a href="https://www.apmdigest.com/hidden-data-engineering-work-required-make-enterprise-ai-viable"
-         target="_blank" rel="noopener noreferrer"
-         class="press-card"
-         aria-label="Read article: The Hidden Data Engineering Work Required to Make Enterprise AI Viable on APMdigest">
-        <div class="press-img-wrap press-img-wrap--apm">
-          <div class="press-img-bg" aria-hidden="true"><span class="press-img-wm">APM</span></div>
-        </div>
-        <div class="press-pub">
-          <div class="press-pub-monogram" style="background:color-mix(in srgb, var(--green) 12%, transparent);color:var(--green)">AP</div>
-          <div class="press-pub-name">APMdigest</div>
-          <div class="press-pub-type">Contributed article</div>
-        </div>
-        <div class="press-title">The Hidden Data Engineering Work Required to Make Enterprise AI Viable</div>
-        <div class="press-desc">The article argues that when AI plans are disconnected from governance and organizational learning, the problem is one of management discipline rather than technology.</div>
-        <div class="press-footer">
-          <div class="press-meta">May 6, 2026 · contributor byline</div>
-          <div class="press-cta">Read Article <span aria-hidden="true">→</span></div>
-        </div>
-      </a>
-
-      <!-- Article 5 - DEVOPSdigest -->
-      <a href="https://www.devopsdigest.com/the-data-quality-crisis-undermining-enterprise-analytics"
-         target="_blank" rel="noopener noreferrer"
-         class="press-card"
-         aria-label="Read article: The Data Quality Crisis Undermining Enterprise Analytics on DEVOPSdigest">
-        <div class="press-img-wrap press-img-wrap--dod">
-          <div class="press-img-bg" aria-hidden="true"><span class="press-img-wm">DOD</span></div>
-        </div>
-        <div class="press-pub">
-          <div class="press-pub-monogram" style="background:var(--lime-low);color:var(--lime)">DD</div>
-          <div class="press-pub-name">DEVOPSdigest</div>
-          <div class="press-pub-type">Contributed article</div>
-        </div>
-        <div class="press-title">The Data Quality Crisis Undermining Enterprise Analytics</div>
-        <div class="press-desc">Why modern data stacks still produce dashboards nobody trusts, and the case for schema enforcement, observability and governance built into pipelines from the start.</div>
-        <div class="press-footer">
-          <div class="press-meta">Jul 7, 2026 · contributor byline</div>
-          <div class="press-cta">Read Article <span aria-hidden="true">→</span></div>
-        </div>
-      </a>
-
       <!-- Article 6 - DZone -->
       <a href="https://dzone.com/articles/containerize-development-with-docker"
          target="_blank" rel="noopener noreferrer"
@@ -2737,40 +2683,18 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
 
     </div>
 
+    <div class="press-subsection-label press-col">More contributed articles</div>
+    <ul class="press-list reveal">
+      <li><a href="https://www.devopsdigest.com/the-data-quality-crisis-undermining-enterprise-analytics" target="_blank" rel="noopener noreferrer">The Data Quality Crisis Undermining Enterprise Analytics</a> <span>DEVOPSdigest · Jul 7, 2026 · contributor byline</span></li>
+      <li><a href="https://www.apmdigest.com/hidden-data-engineering-work-required-make-enterprise-ai-viable" target="_blank" rel="noopener noreferrer">The Hidden Data Engineering Work Required to Make Enterprise AI Viable</a> <span>APMdigest · May 6, 2026 · contributor byline</span></li>
+    </ul>
     <div class="press-subsection-label medium-col">Self-published on Medium</div>
-    <div class="press-medium-grid reveal">
-      <a href="https://aniketsoni1.medium.com/it-works-on-my-cluster-containerizing-spark-and-lakehouse-development-with-docker-b17ac6931817" target="_blank" rel="noopener noreferrer" class="press-card-medium">
-        <div class="medium-pub">
-          <div class="medium-monogram">M</div>
-          <span class="medium-pub-name">Medium</span>
-          <span class="medium-pub-type">Self-published</span>
-        </div>
-        <div class="medium-title">"It Works on My Cluster" - Containerizing Spark and Lakehouse Development with Docker</div>
-        <div class="medium-desc">Reproducible Spark and lakehouse development environments with Docker. Later adapted for DZone.</div>
-        <div class="medium-meta"><span>Jun 2026</span><span class="medium-cta">Read →</span></div>
-      </a>
-      <a href="https://aniketsoni1.medium.com/mastering-container-workflows-with-docker-building-sharing-and-scaling-like-a-captain-afc0654c473f" target="_blank" rel="noopener noreferrer" class="press-card-medium">
-        <div class="medium-pub">
-          <div class="medium-monogram">M</div>
-          <span class="medium-pub-name">Medium</span>
-          <span class="medium-pub-type">Self-published</span>
-        </div>
-        <div class="medium-title">Mastering Container Workflows with Docker: Building, Sharing, and Scaling Like a Captain</div>
-        <div class="medium-desc">Building, sharing and scaling container images with Docker.</div>
-        <div class="medium-meta"><span>Oct 2025</span><span class="medium-cta">Read →</span></div>
-      </a>
-      <a href="https://aniketsoni1.medium.com/exploring-the-landscape-of-data-stores-a-guide-to-choosing-the-right-one-0c28aa01be42" target="_blank" rel="noopener noreferrer" class="press-card-medium">
-        <div class="medium-pub">
-          <div class="medium-monogram">M</div>
-          <span class="medium-pub-name">Medium</span>
-          <span class="medium-pub-type">Self-published</span>
-        </div>
-        <div class="medium-title">Exploring the Landscape of Data Stores: A Guide to Choosing the Right One</div>
-        <div class="medium-desc">Choosing a data store for software development and data management needs.</div>
-        <div class="medium-meta"><span>Feb 2024</span><span class="medium-cta">Read →</span></div>
-      </a>
-    </div>
+    <ul class="press-list reveal">
+      <li><a href="https://aniketsoni1.medium.com/it-works-on-my-cluster-containerizing-spark-and-lakehouse-development-with-docker-b17ac6931817" target="_blank" rel="noopener noreferrer">"It Works on My Cluster" - Containerizing Spark and Lakehouse Development with Docker</a> <span>Medium · Jun 2026 · later adapted for DZone</span></li>
+      <li><a href="https://aniketsoni1.medium.com/exploring-the-landscape-of-data-stores-a-guide-to-choosing-the-right-one-0c28aa01be42" target="_blank" rel="noopener noreferrer">Exploring the Landscape of Data Stores: A Guide to Choosing the Right One</a> <span>Medium · Feb 2024</span></li>
+    </ul>
 
+    <p class="sec-more"><a href="/profile/#media">View all interviews and articles <span aria-hidden="true">→</span></a></p>
     <p class="press-more">Short notes on AWS data engineering appear on <a href="https://dev.to/aniketsoni" target="_blank" rel="noopener noreferrer">DEV Community</a>; most recent posts there carry DEV's AI-assisted label. The talk and all self-published writing are listed on the <a href="{{ '/profile/#media' | relative_url }}">profile</a>.</p>
   </div>
 </section>
@@ -2831,49 +2755,39 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
     {%- if jm_upcoming > 0 %}{% capture jg_x %}{{ jm_upcoming }} upcoming edition{% if jm_upcoming != 1 %}s{% endif %}{% endcapture %}{% assign jg_parts = jg_parts | push: jg_x %}{% endif -%}
     {%- if jm_comm > 0 %}{% capture jg_x %}{{ jm_comm }} program committee appointment{% if jm_comm != 1 %}s{% endif %}{% endcapture %}{% assign jg_parts = jg_parts | push: jg_x %}{% endif %}
     <p class="jg-note">Counts include completed engagements only.{% if jg_parts.size > 0 %} Also shown below, not counted: {{ jg_parts | array_to_sentence_string }}.{% endif %} <a href="{{ jg_url }}#judging">Full record with editions and sources <span aria-hidden="true">→</span></a></p>
-    <div class="judging-grid jg-judging reveal">
+    {%- comment -%} One row per program: what it is, who runs it, and how many editions are complete.
+        Every edition, status and source stays on /profile/#judging. {%- endcomment %}
+    <ul class="jg-list reveal">
       {%- for j in P.judging %}{% unless j.area == "committee" %}
-      <article class="judging-card jg-card">
-        <div class="jg-top"><span class="judging-type">{{ j.kind }}</span>{% if j.date %}<span class="jg-date">{{ j.date }}</span>{% endif %}</div>
-        <h3 class="judging-name">{{ j.title }}</h3>
-        <p class="judging-context">{% if j.org %}{{ j.org }} · {% endif %}{{ j.role }}</p>
-        <ul class="jg-rows">
-          {%- for r in j.rows %}
-          <li><span>{{ r.name }}</span><span class="jg-st jg-st--{{ r.status }}">{% if r.label %}{{ r.label }}{% else %}{{ r.status | capitalize }}{% endif %}</span></li>
-          {%- endfor %}
-        </ul>
-        <a class="jg-more" href="{{ jg_url }}#{{ j.id }}">Details<span class="jg-sr"> on {{ j.title }}</span> <span aria-hidden="true">→</span></a>
-      </article>
+      {%- assign jr_done = j.rows | where: "status", "completed" -%}{%- assign jr_up = j.rows | where: "status", "upcoming" -%}{%- assign jr_act = j.rows | where: "status", "active" %}
+      <li>
+        <a class="jg-list-t" href="{{ jg_url }}#{{ j.id }}">{{ j.title }}</a>
+        <span class="jg-list-m">{{ j.kind }}{% if j.org %} · {{ j.org }}{% endif %}{% if j.date %} · {{ j.date }}{% endif %}</span>
+        <span class="jg-list-c"><b>{{ jr_done.size }}</b> completed{% if jr_act.size > 0 %} · {{ jr_act.size }} in progress{% endif %}{% if jr_up.size > 0 %} · {{ jr_up.size }} upcoming{% endif %}</span>
+      </li>
       {%- endunless %}{% endfor %}
       {%- for c in jg_comm %}
-      <article class="judging-card jg-card">
-        <div class="jg-top"><span class="judging-type">{{ c.kind }}</span>{% if c.date %}<span class="jg-date">{{ c.date }}</span>{% endif %}</div>
-        <h3 class="judging-name">{{ c.title }}</h3>
-        <p class="judging-context">{{ c.summary }}</p>
-        <ul class="jg-rows">
-          {%- for r in c.rows %}
-          <li><span>{{ r.name }}</span><span class="jg-st jg-st--{{ r.status }}">{% if r.label %}{{ r.label }}{% else %}{{ r.status | capitalize }}{% endif %}</span></li>
-          {%- endfor %}
-        </ul>
-        <a class="jg-more" href="{{ jg_url }}#{{ c.id }}">Details<span class="jg-sr"> on {{ c.title }}</span> <span aria-hidden="true">→</span></a>
-      </article>
+      {%- assign jr_acc = c.rows | where: "status", "accepted" -%}{%- assign jr_appt = c.rows | where: "status", "appointed" -%}{%- assign jr_cdone = c.rows | where: "status", "completed" %}
+      <li class="jg-list--muted">
+        <a class="jg-list-t" href="{{ jg_url }}#{{ c.id }}">{{ c.title }}</a>
+        <span class="jg-list-m">{{ c.kind }} · listed, not counted{% for r in jr_appt %} · {{ r.name }}: {{ r.label | default: "Appointed" }}{% endfor %}</span>
+        <span class="jg-list-c">{% if jr_acc.size > 0 %}{{ jr_acc.size }} accepted{% endif %}{% if jr_appt.size > 0 %}{% if jr_acc.size > 0 %} · {% endif %}{{ jr_appt.size }} appointed{% endif %}{% if jr_cdone.size > 0 %} · {{ jr_cdone.size }} completed{% endif %}</span>
+      </li>
       {%- endfor %}
-      <article class="judging-card jg-card{% if jg_left == 1 %} jg-wide{% endif %}">
-        {%- assign pr_y0 = pr_years | first -%}{%- assign pr_y1 = pr_years | last %}
-        <div class="jg-top"><span class="judging-type">Peer Reviewer</span><span class="jg-date">{{ pr_y0 }}{% if pr_y1 != pr_y0 %} - {{ pr_y1 }}{% endif %}</span></div>
-        <h3 class="judging-name">{{ pr_total }} Peer Reviews · {{ pr_editions_n }} Conference Editions</h3>
-        <p class="judging-context">{{ pr_conf }} reviews completed in {{ pr_y0 }}{% if pr_y1 != pr_y0 %}-{{ pr_y1 }}{% endif %} for {{ pr_editions_n }} editions of IEEE-affiliated and other international conferences ({{ pr_series_n }} conference series in {{ pr_country_n }} countries), among them IEEE SysCon, IEEE EDUCON, IEEE CICN, IEEE ICTMOD and IEEE PuneCon - evaluating submitted research for technical rigor and contribution. Also {{ pr_open }} credited open preprint reviews of {{ pr_open_works }} preprints through PREreview.</p>
-        <a class="jg-more" href="{{ jg_url }}#peer-review">Peer review record <span aria-hidden="true">→</span></a>
-      </article>
+      {%- assign pr_y0 = pr_years | first -%}{%- assign pr_y1 = pr_years | last %}
+      <li>
+        <a class="jg-list-t" href="{{ jg_url }}#peer-review">Peer review</a>
+        <span class="jg-list-m">{{ pr_conf }} conference reviews for {{ pr_editions_n }} editions ({{ pr_series_n }} series) and {{ pr_open }} open preprint reviews · {{ pr_y0 }}{% if pr_y1 != pr_y0 %} - {{ pr_y1 }}{% endif %}</span>
+        <span class="jg-list-c"><b>{{ pr_total }}</b> completed</span>
+      </li>
       {%- assign amb = P.community | where: "kind", "Ambassador" %}
-      {%- if amb.size > 0 %}
-      <div class="judging-card jg-wide">
-        <div class="judging-type">Ambassador</div>
-        <div class="judging-name">{% for x in amb %}{{ x.title }} ({{ x.org }}){% unless forloop.last %} · {% endunless %}{% endfor %}</div>
-        <div class="judging-context">{% for x in amb %}{% if x.significance %}{{ x.significance }} {% elsif x.summary %}{{ x.summary }} {% endif %}{% endfor %}</div>
-      </div>
-      {%- endif %}
-    </div>
+      {%- for x in amb %}
+      <li class="jg-list--muted">
+        <span class="jg-list-t">{{ x.title }}</span>
+        <span class="jg-list-m">Ambassador · {{ x.org }}</span>
+      </li>
+      {%- endfor %}
+    </ul>
     </div>
 
     <!-- Professional Memberships -->
@@ -2939,7 +2853,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
 </section>
 
 <!-- ════════════════════ CONTACT ════════════════════ -->
-<section id="contact" class="section" style="border-top:1px solid var(--border);padding:8rem 3rem" aria-label="Contact and connect">
+<section id="contact" class="section" style="border-top:1px solid var(--border);padding:5rem 3rem" aria-label="Contact and connect">
   <div class="contact-glow" aria-hidden="true"></div>
   <div class="sec-eyebrow" style="justify-content:center">Connect &amp; Collaborate</div>
   <div class="contact-big" role="heading" aria-level="2" aria-label="Get in touch">
@@ -2991,7 +2905,6 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
 
 <!-- ════════════════════ FOOTER ════════════════════ -->
 <footer role="contentinfo">
-  {% include analytics-disclosure.html %}
   <div class="footer-grid">
     <div class="footer-brand">
       <div class="footer-wordmark">AS</div>
@@ -3015,7 +2928,9 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
           <img src="{% include asset-url.html path="/assets/img/optimized/ResearchGate_logo.png" %}" alt="ResearchGate" loading="lazy" decoding="async" width="16" height="16">
         </a>
         <a href="https://www.semanticscholar.org/author/Aniket-Abhishek-Soni/2352272973" target="_blank" rel="noopener noreferrer" class="footer-icon footer-icon-text" aria-label="Semantic Scholar">SS</a>
+        {%- unless hp_hold contains "Medium" %}
         <a href="https://medium.com/@aniketsoni1" target="_blank" rel="noopener noreferrer" class="footer-icon footer-icon-text" aria-label="Medium">M</a>
+        {%- endunless %}
       </div>
     </div>
     <div class="footer-nav-col">
@@ -3036,6 +2951,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
   <div class="footer-bottom">
     <span class="footer-copy">© {{ site.time | date: "%Y" }} Aniket Abhishek Soni · Made end-to-end with code</span>
     <span class="footer-loc">New York, US · <a href="https://aniketsoni.com" style="color:inherit;text-decoration:none">aniketsoni.com</a></span>
+    {% include analytics-note.html %}
   </div>
 </footer>
 
@@ -3315,7 +3231,8 @@ if (!isTouch && !reducedMotion.matches) {
   const ring = document.getElementById('cursor-ring');
   if (cur && ring) {
     let mx=0,my=0,rx=0,ry=0;
-    document.addEventListener('mousemove', e => { mx=e.clientX; my=e.clientY; cur.style.left=mx+'px'; cur.style.top=my+'px'; });
+    document.addEventListener('mousemove', e => { mx=e.clientX; my=e.clientY; cur.style.left=mx+'px'; cur.style.top=my+'px'; if (!reducedMotion.matches) document.documentElement.classList.add('cursor-enhanced'); });
+    reducedMotion.addEventListener('change', () => { if (reducedMotion.matches) document.documentElement.classList.remove('cursor-enhanced'); });
     (function animRing(){ if (reducedMotion.matches) return; rx+=(mx-rx)*0.12; ry+=(my-ry)*0.12; ring.style.left=rx+'px'; ring.style.top=ry+'px'; requestAnimationFrame(animRing); })();
     document.querySelectorAll('a,button,label').forEach(el=>{
       el.addEventListener('mouseenter',()=>{cur.style.width='6px';cur.style.height='6px';ring.style.width='52px';ring.style.height='52px'});
@@ -3329,10 +3246,13 @@ const nav = document.getElementById('nav');
 window.addEventListener('scroll', () => nav.classList.toggle('scrolled', window.scrollY > 60), {passive:true});
 
 // ── SCROLL REVEAL ──
+if ('IntersectionObserver' in window && !reducedMotion.matches) {
 const revObs = new IntersectionObserver(entries => {
   entries.forEach(e => { if(e.isIntersecting){ e.target.classList.add('in'); revObs.unobserve(e.target); }});
 }, {threshold:0.08, rootMargin:'0px 0px -40px 0px'});
 document.querySelectorAll('.reveal').forEach(el => revObs.observe(el));
+document.documentElement.classList.add('reveal-ready');
+}
 
 // ── PIPELINE HOVER ──
 document.querySelectorAll('.pipe-item').forEach(item => {
@@ -3342,7 +3262,6 @@ document.querySelectorAll('.pipe-item').forEach(item => {
 });
 </script>
 
-<script src="{% include asset-url.html path="/assets/js/navigation.js" %}" defer onerror="document.documentElement.classList.remove('nav-enhanced')"></script>
 <script src="{% include asset-url.html path="/assets/js/photo-gallery.js" %}" defer></script>
 <script src="{% include asset-url.html path="/assets/js/theme.js" %}" defer></script>
 <script src="{% include asset-url.html path="/assets/js/section-nav.js" %}" defer></script>

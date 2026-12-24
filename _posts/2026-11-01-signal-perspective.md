@@ -15,14 +15,14 @@ This week, AI was impossible to ignore. The sheer volume of significant announce
 
 ## The Week in Numbers
 
-Over the week of **October 26 – November 1, 2026**, 7 daily briefs put **91 stories** from 22 distinct sources through automated publishing checks. The themes that surfaced most often:
+Over the week of **October 26 – November 1, 2026**, 7 daily briefs included **91 stories** from 22 distinct sources. The themes that surfaced most often:
 
-- **AI** - 38 validated signals
-- **AI Models** - 23 validated signals
-- **Ai Model Companies** - 23 validated signals
-- **AI Agents** - 20 validated signals
-- **Cloud Providers** - 15 validated signals
-- **GPUs** - 11 validated signals
+- **AI** - 38 source-linked stories
+- **AI Models** - 23 source-linked stories
+- **Ai Model Companies** - 23 source-linked stories
+- **AI Agents** - 20 source-linked stories
+- **Cloud Providers** - 15 source-linked stories
+- **GPUs** - 11 source-linked stories
 
 ## The Signal: AI
 
@@ -40,7 +40,7 @@ OpenAI is also addressing data governance, introducing a `robots.txt` signal to 
 
 ## Evidence From the Week
 
-The stories this column is grounded in - each link re-validated at publish time:
+Sources linked in this column:
 
 - [The boundary problem in agentic AI is a platform problem](https://www.cncf.io/blog/2026/10/29/the-boundary-problem-in-agentic-ai-is-a-platform-problem/) - CNCF · October 29, 2026
 - [An updated Model Spec for more capable and beneficial AI](https://openai.com/index/updated-model-spec) - OpenAI · October 29, 2026
@@ -51,4 +51,4 @@ The stories this column is grounded in - each link re-validated at publish time:
 
 ---
 
-<span class="signal-disclaimer">This weekly perspective is generated using the week's linked Daily Tech Signal sources and an AI-assisted publishing pipeline with automated publishing checks. The checks do not establish factual accuracy. Posts are not individually reviewed by a person before publication.</span>
+<span class="signal-disclaimer">This weekly perspective is AI-assisted and generated from the linked daily briefs, with automated publishing checks. These checks do not establish factual accuracy or independent editorial review. The automated workflow does not require individual editorial review before publication.</span>

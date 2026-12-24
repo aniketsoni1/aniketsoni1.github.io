@@ -167,6 +167,8 @@
   border-top: 1px solid var(--border); font-family: 'JetBrains Mono', monospace; font-size: .6rem; letter-spacing: .06em; color: var(--muted); }
 .site-footline a { color: inherit; text-decoration: none; }
 .site-footline a:hover { color: var(--lime); }
+.site-footline .analytics-note { flex-basis: 100%; }
+.site-footline .analytics-note a { text-decoration: underline; text-underline-offset: 2px; }
 
 /* The source tree has no book-cover image: use an honest typographic marker. */
 .purple-book .book-cover-fallback { background: var(--surface); border: 1px solid var(--border2); }

@@ -15,14 +15,14 @@ This week, AI was impossible to ignore. The validated stories reflect a clear ac
 
 ## The Week in Numbers
 
-Over the week of **November 9–15, 2026**, 7 daily briefs put **68 stories** from 15 distinct sources through automated publishing checks. The themes that surfaced most often:
+Over the week of **November 9–15, 2026**, 7 daily briefs included **68 stories** from 15 distinct sources. The themes that surfaced most often:
 
-- **AI** - 23 validated signals
-- **Ai Model Companies** - 22 validated signals
-- **AI Agents** - 13 validated signals
-- **Cloud** - 12 validated signals
-- **Open Source Foundations** - 10 validated signals
-- **Mainstream Press** - 8 validated signals
+- **AI** - 23 source-linked stories
+- **Ai Model Companies** - 22 source-linked stories
+- **AI Agents** - 13 source-linked stories
+- **Cloud** - 12 source-linked stories
+- **Open Source Foundations** - 10 source-linked stories
+- **Mainstream Press** - 8 source-linked stories
 
 ## The Signal: AI
 
@@ -40,7 +40,7 @@ For engineering teams, the immediate takeaway is to prioritize robust, scalable 
 
 ## Evidence From the Week
 
-The stories this column is grounded in - each link re-validated at publish time:
+Sources linked in this column:
 
 - [Gilbert + Tobin rethinks the business of law with AI](https://openai.com/index/gilbert-tobin-sam-nickless) - OpenAI · November 11, 2026
 - [Meta Wins CNCF End User Case Study Contest for Accelerating AI Infrastructure Deployments From Hours to Minutes](https://www.cncf.io/announcements/2026/11/11/meta-wins-cncf-end-user-case-study-contest-for-accelerating-ai-infrastructure-deployments-from-hours-to-minutes/) - CNCF · November 11, 2026
@@ -51,4 +51,4 @@ The stories this column is grounded in - each link re-validated at publish time:
 
 ---
 
-<span class="signal-disclaimer">This weekly perspective is generated using the week's linked Daily Tech Signal sources and an AI-assisted publishing pipeline with automated publishing checks. The checks do not establish factual accuracy. Posts are not individually reviewed by a person before publication.</span>
+<span class="signal-disclaimer">This weekly perspective is AI-assisted and generated from the linked daily briefs, with automated publishing checks. These checks do not establish factual accuracy or independent editorial review. The automated workflow does not require individual editorial review before publication.</span>

@@ -15,7 +15,7 @@
 {%- endcomment -%}
 {%- assign jm_R = site.data.profile.judging -%}
 {%- assign jm_award = 0 -%}{%- assign jm_cred = 0 -%}{%- assign jm_active = 0 -%}{%- assign jm_upcoming = 0 -%}
-{%- assign jm_comm = 0 -%}{%- assign jm_comm_done = 0 -%}{%- assign jm_comm_acc = 0 -%}
+{%- assign jm_comm = 0 -%}{%- assign jm_comm_done = 0 -%}{%- assign jm_comm_acc = 0 -%}{%- assign jm_comm_appt = 0 -%}
 {%- assign jm_orgs_n = 0 -%}{%- assign jm_award_orgs_n = 0 -%}{%- assign jm_repeat_n = 0 -%}
 {%- assign jm_ys = "" -%}{%- assign jm_ids = "," -%}{%- assign jm_err = "" -%}
 {%- assign jm_award_short = "" | split: "" -%}{%- assign jm_active_rows = "" | split: "" -%}{%- assign jm_upcoming_rows = "" | split: "" -%}
@@ -44,6 +44,11 @@
       {%- comment -%} Period ended; completion not yet recorded. Not counted. {%- endcomment -%}
     {%- elsif jm_r.status == "accepted" -%}
       {%- assign jm_comm_acc = jm_comm_acc | plus: 1 -%}
+    {%- elsif jm_r.status == "appointed" and jm_it.area == "committee" -%}
+      {%- comment -%} Appointment documented; completed service is not. Listed, never counted;
+          its year still anchors the committee record. {%- endcomment -%}
+      {%- assign jm_comm_appt = jm_comm_appt | plus: 1 -%}
+      {%- assign jm_ky = jm_ky | append: jm_r.year | append: "," -%}
     {%- else -%}
       {%- assign jm_err = jm_err | append: jm_it.id | append: " unknown status; " -%}
     {%- endif -%}

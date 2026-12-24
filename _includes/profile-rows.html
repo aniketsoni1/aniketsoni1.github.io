@@ -17,7 +17,7 @@
       <span class="pf-row-side">
         {%- if it.row_tag %}<span class="pf-status pf-status--tag">{{ it.row_tag }}</span>{% endif -%}
         {%- if it.status %}<span class="pf-status pf-status--{{ it.status }}">{{ it.status_label | default: it.status | capitalize }}</span>{% endif -%}
-        {%- if it.row_link %}{% assign rl0 = it.row_link.url | slice: 0 %}<a class="pf-row-link" href="{% if rl0 == '/' %}{{ it.row_link.url | relative_url }}{% else %}{{ it.row_link.url }}{% endif %}"{% unless rl0 == '/' %} rel="noopener" target="_blank"{% endunless %}>{{ it.row_link.label }}<span class="pf-visually-hidden"> for {{ it.row_name | default: it.org }}</span><span aria-hidden="true">{% if rl0 == '/' %} →{% else %} ↗{% endif %}</span></a>{% endif -%}
+        {%- assign row_link_held = false -%}{%- if it.profile_label -%}{%- assign rp = site.data.profile.person.profiles | where: "label", it.profile_label | first -%}{%- if rp.hold %}{% assign row_link_held = true %}{% endif -%}{%- endif -%}{%- if it.row_link and row_link_held != true %}{% assign rl0 = it.row_link.url | slice: 0 %}<a class="pf-row-link" href="{% if rl0 == '/' %}{{ it.row_link.url | relative_url }}{% else %}{{ it.row_link.url }}{% endif %}"{% unless rl0 == '/' %} rel="noopener" target="_blank"{% endunless %}>{{ it.row_link.label }}<span class="pf-visually-hidden"> for {{ it.row_name | default: it.org }}</span><span aria-hidden="true">{% if rl0 == '/' %} →{% else %} ↗{% endif %}</span></a>{% endif -%}
       </span>
       {%- endif %}
     </li>

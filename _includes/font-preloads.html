@@ -1,0 +1,4 @@
+{%- comment -%} Exact same-origin URLs as fonts.css; content hashes version the binaries. {%- endcomment -%}
+{%- for font in site.data.font_preloads %}
+<link rel="preload" href="{{ font | relative_url }}" as="font" type="font/woff2" crossorigin>
+{%- endfor %}

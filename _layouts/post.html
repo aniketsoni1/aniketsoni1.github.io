@@ -76,10 +76,14 @@ layout: signal
 
   <div class="post-rule"></div>
 
-  {%- if page.image %}
+  {%- assign post_image = false -%}
+  {%- if page.image_credit %}{% assign post_image = page.image.path | default: page.image %}
+  {%- elsif page.image and page.image.path == nil %}{% assign post_image = page.image %}{% endif -%}
+  {%- if post_image %}
   <!-- ══ AI-generated hero (front-matter `image:`; also og:image via seo-tag) ══ -->
   <figure class="post-hero">
-    <img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | default: page.title }}"
+    <img src="{{ post_image | relative_url }}" alt="{{ page.image.alt | default: page.image_alt | default: page.title | escape_once }}"
+         {% if page.image.width and page.image.height %}width="{{ page.image.width }}" height="{{ page.image.height }}"{% endif %}
          loading="eager" decoding="async" itemprop="image">
     {%- if page.image_credit %}<figcaption class="post-hero-credit">{{ page.image_credit }}</figcaption>{%- endif %}
   </figure>
@@ -94,14 +98,14 @@ layout: signal
   <aside class="post-disclaimer" role="note">
     <span class="disclaimer-label">Disclosure</span>
     <div class="disclaimer-text">
-    {%- if page.manual_essay %}
+    {%- if page.edition == 'meta' %}
     <p>This launch essay was written by {{ site.author.name | escape }}. It introduces the AI-assisted publishing pipeline used for the daily and weekly editions.</p>
     {%- else %}
     <p>{{ site.blog.disclaimer }}</p>
     {%- endif %}
     {%- if page.disclosure_clarified %}
     {%- capture dc_date %}{{ page.disclosure_clarified | date: "%B %-d, %Y" }}{% endcapture %}
-    <p class="disclosure-clarified">Disclosure clarified {{ dc_date }}: {% if page.manual_essay %}this authored launch essay describes an AI-assisted publishing pipeline with linked sources and automated publishing checks. The essay is separate from the automatically generated daily and weekly articles.{% else %}this article was generated from linked sources using an AI-assisted publishing pipeline. Automated publishing checks do not establish factual accuracy or individual human review.{% endif %}</p>
+    <p class="disclosure-clarified">Disclosure clarified {{ dc_date }}: {% if page.edition == 'meta' %}this authored launch essay describes the AI-assisted publishing pipeline used for the daily and weekly editions.{% else %}this article was generated from linked sources using an AI-assisted publishing pipeline.{% endif %} Automated publishing checks do not establish factual accuracy or independent editorial review.</p>
     {%- endif %}
     </div>
   </aside>

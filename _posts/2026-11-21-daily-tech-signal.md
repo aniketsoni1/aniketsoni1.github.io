@@ -126,4 +126,4 @@ The sheer volume of AI news, from model companies to mainstream press, underscor
 
 ---
 
-<span class="signal-disclaimer">This daily brief is generated from linked sources using an AI-assisted publishing pipeline with automated publishing checks. The checks do not establish factual accuracy. Posts are not individually reviewed by a person before publication.</span>
+<span class="signal-disclaimer">This daily brief is AI-assisted and generated from linked sources, with automated publishing checks. These checks do not establish factual accuracy or independent editorial review. The automated workflow does not require individual editorial review before publication.</span>

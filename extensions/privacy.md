@@ -4,7 +4,7 @@ title: "Privacy Policy"
 permalink: /extensions/privacy/
 eyebrow: "VS Code extensions"
 tagline: "How Code Trio, DocForge and Pipeline Failure Agent handle your data. The short version: they do not collect any of it."
-description: "Privacy information for Code Trio, DocForge and Pipeline Failure Agent, including local processing, optional AI providers and data handling."
+description: "Privacy policy for Code Trio, DocForge and Pipeline Failure Agent, the VS Code extensions by Aniket Abhishek Soni: no telemetry, analytics or data collection."
 ---
 
 **Last updated:** 3 August 2026

@@ -22,15 +22,13 @@ python scripts/update_asset_versions.py --check
 PROFILE_SITE=_site python -m pytest -q tests
 ```
 
-`assets/css/fonts.css` freezes the same Google Fonts declarations, weights,
-styles, unicode ranges and WOFF2 URLs previously requested by the site. The font
-files still use the existing fonts.gstatic.com service; no new family or service
-was introduced. The stylesheet was retrieved on 2026-12-22 using this existing URL:
+`assets/css/fonts.css` preserves the existing Google Fonts families, weights,
+styles and unicode ranges. The same WOFF2 binaries are now served locally from
+`assets/fonts/`, with content hashes in their filenames and the original SIL
+Open Font License notices beside them (trailing whitespace normalized; license text unchanged). No font family or language subset was removed.
+The three normal Latin fonts are preloaded with URLs matching the stylesheet.
+Font requests no longer depend on fonts.gstatic.com.
 
-https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&family=JetBrains+Mono:wght@300;400;500&display=swap
-
-A future font update should deliberately refresh these declarations, retain
-`font-display: swap`, regenerate asset versions and repeat browser, typography,
-fallback, print and paired performance checks. Do not silently add or remove
-families, weights or language coverage. The current font files and stylesheet
-are reused across pages and are independent of daily content publishing.
+For a deliberate font update, preserve the licenses and language coverage,
+use content-hashed filenames, refresh `_data/font_preloads.json` and asset
+versions, then repeat typography, browser and print checks.

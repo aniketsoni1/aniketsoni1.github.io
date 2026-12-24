@@ -7,8 +7,11 @@ categories: [{% for c in categories %}{{ c }}{% if not loop.last %}, {% endif %}
 tags: [{% for t in tags %}{{ t }}{% if not loop.last %}, {% endif %}{% endfor %}]
 description: "{{ description }}"
 {% if hero_image %}
-image: {{ hero_image.path }}
-image_alt: "{{ hero_image.alt }}"
+image:
+  path: {{ hero_image.path | tojson }}
+  alt: {{ hero_image.alt | e | tojson }}
+  width: {{ hero_image.width }}
+  height: {{ hero_image.height }}
 image_credit: "AI-generated abstract artwork ({{ hero_image.provider }})"
 {% endif %}
 edition: {{ edition }}

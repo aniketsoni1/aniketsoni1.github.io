@@ -7,7 +7,6 @@ categories: [Meta, AI, Data Engineering]
 tags: [Automation, Data Engineering, Meta]
 description: "Why I built The Daily Tech Signal: an AI-assisted technology brief with linked sources and automated publishing checks."
 edition: meta
-manual_essay: true
 disclosure_clarified: 2026-12-22
 ---
 

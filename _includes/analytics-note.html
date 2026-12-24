@@ -1,0 +1,9 @@
+{%- comment -%} Match the independently configured production analytics providers. {%- endcomment -%}
+{%- if jekyll.environment == "production" -%}
+{%- assign has_gc = false -%}{%- assign has_ga = false -%}
+{%- if site.analytics.goatcounter and site.analytics.goatcounter != "" %}{% assign has_gc = true %}{% endif -%}
+{%- if site.analytics.ga4 and site.analytics.ga4 != "" %}{% assign has_ga = true %}{% endif -%}
+{%- if has_gc or has_ga -%}
+<span class="analytics-note">Page views are counted with {% if has_gc %}<a href="https://www.goatcounter.com/" rel="noopener">GoatCounter</a>{% endif %}{% if has_gc and has_ga %} and {% endif %}{% if has_ga %}Google Analytics{% endif %}.</span>
+{%- endif -%}
+{%- endif -%}

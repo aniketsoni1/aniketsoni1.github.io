@@ -5,7 +5,7 @@ permalink: /extensions/code-trio/
 eyebrow: "VS Code extension"
 ext_name: "Code Trio - Compare Beautify Spellcheck"
 tagline: "Compare, three-way merge, code-aware spell check, and beautify - four offline developer tools in one VS Code extension. No network calls, no telemetry, ever."
-description: "Compare files, merge changes, check spelling and format code in VS Code with Code Trio. Works offline and uses installed language-formatting tools."
+description: "Code Trio for VS Code: compare, three-way merge, code-aware spell check and beautify/format in one offline extension. Open source, with no telemetry."
 marketplace_id: "AniketSoni.code-trio-compare-beautify-spellcheck"
 marketplace_url: "https://marketplace.visualstudio.com/items?itemName=AniketSoni.code-trio-compare-beautify-spellcheck"
 repo_url: "https://github.com/aniketsoni1/code-trio-compare-beautify-spellcheck"
