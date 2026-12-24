@@ -1,0 +1,817 @@
+{
+  "generated_at": "2026-12-24T19:35:26.017795+00:00",
+  "post_date": "2026-12-24",
+  "sources_checked": 48,
+  "candidates": 45,
+  "items": [
+    {
+      "title": "Tell HN: Merry Christmas",
+      "summary": "Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes' Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half) w00: 000100 START/loop code w01: 011100 E5 eighth Jingle Bells w02: 011100 E5…",
+      "source_name": "Hacker News",
+      "source_url": "https://news.ycombinator.com/item?id=51039205",
+      "published_at": "2026-12-24T15:58:26+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.7,
+      "importance_score": 0.8549,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51039205"
+    },
+    {
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "published_at": "2026-12-24T15:42:51+00:00",
+      "category": "aggregators",
+      "tags": [
+        "GPUs",
+        "Hacker News"
+      ],
+      "confidence_score": 0.685,
+      "importance_score": 0.8538,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51039008"
+    },
+    {
+      "title": "Build in the cloud, ship behind the air gap: Cloud-speed DevX with GDC Sandbox",
+      "summary": "",
+      "source_name": "Google Cloud Blog",
+      "source_url": "https://cloud.google.com/blog/topics/hybrid-cloud/develop-for-behind-the-air-gap-with-gdc-sandbox/",
+      "published_at": "2026-12-24T19:35:08.615655+00:00",
+      "category": "cloud_providers",
+      "tags": [
+        "Cloud",
+        "Cloud Providers"
+      ],
+      "confidence_score": 0.92,
+      "importance_score": 0.84,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://cloud.google.com/blog/topics/hybrid-cloud/develop-for-behind-the-air-gap-with-gdc-sandbox/"
+    },
+    {
+      "title": "Code behind the air gap, ship at cloud speed: High-side DevX with Google Antigravity on Google Distributed Cloud",
+      "summary": "",
+      "source_name": "Google Cloud Blog",
+      "source_url": "https://cloud.google.com/blog/topics/hybrid-cloud/high-side-devx-with-antigravity-on-google-distributed-cloud/",
+      "published_at": "2026-12-24T19:35:08.615752+00:00",
+      "category": "cloud_providers",
+      "tags": [
+        "Cloud",
+        "Cloud Providers"
+      ],
+      "confidence_score": 0.92,
+      "importance_score": 0.84,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://cloud.google.com/blog/topics/hybrid-cloud/high-side-devx-with-antigravity-on-google-distributed-cloud/"
+    },
+    {
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "published_at": "2026-12-24T11:33:09+00:00",
+      "category": "aggregators",
+      "tags": [
+        "AI",
+        "GPUs",
+        "AI Models",
+        "Hacker News"
+      ],
+      "confidence_score": 0.7,
+      "importance_score": 0.8365,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51036170"
+    },
+    {
+      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "summary": "https://www.thefirewall.eu/en/articles/offlimits-en-the-fire...",
+      "source_name": "Hacker News",
+      "source_url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+      "published_at": "2026-12-24T11:23:22+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.7,
+      "importance_score": 0.8358,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51036098"
+    },
+    {
+      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://www.fermionresearch.com/research/neutrino-2/",
+      "published_at": "2026-12-24T06:01:58+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.7,
+      "importance_score": 0.8135,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51033885"
+    },
+    {
+      "title": "New technology can diagnose four deadly diseases in an hour with little blood",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
+      "published_at": "2026-12-24T10:20:46+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.637,
+      "importance_score": 0.799,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51035653"
+    },
+    {
+      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://devin.ai/blog/neon-vs-opus",
+      "published_at": "2026-12-23T23:51:07+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.7,
+      "importance_score": 0.7878,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51030851"
+    },
+    {
+      "title": "Fighting maintainer fatigue in Kyverno: Automation first, AI second, and an OpenShell sandbox around it all",
+      "summary": "AI made writing code cheap, and open source is feeling it: anyone can turn an issue into a pull request in minutes, and projects are seeing a flood of PRs, issues and security reports as a...",
+      "source_name": "CNCF",
+      "source_url": "https://www.cncf.io/blog/2026/12/23/fighting-maintainer-fatigue-in-kyverno-automation-first-ai-second-and-an-openshell-sandbox-around-it-all/",
+      "published_at": "2026-12-23T15:11:51+00:00",
+      "category": "open_source_foundations",
+      "tags": [
+        "AI",
+        "Open Source",
+        "Security",
+        "Open Source Foundations"
+      ],
+      "confidence_score": 0.87,
+      "importance_score": 0.7817,
+      "source_type": "official_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.cncf.io/?p=178902"
+    },
+    {
+      "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://mackgrenfell.com/berlin-wall",
+      "published_at": "2026-12-24T11:07:04+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.6285,
+      "importance_score": 0.781,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51035998"
+    },
+    {
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "published_at": "2026-12-23T19:17:45+00:00",
+      "category": "aggregators",
+      "tags": [
+        "AI",
+        "Open Source",
+        "Hacker News"
+      ],
+      "confidence_score": 0.6655,
+      "importance_score": 0.7688,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51027595"
+    },
+    {
+      "title": "Remediating CVEs across the stack",
+      "summary": "Back-to-back CVE announcements bring a stack of work: identify affected components, test the fixes, track upstream releases, and get patches into production. When the vulnerabilities affect different layers of your Kubernetes environments, each update comes with...",
+      "source_name": "CNCF",
+      "source_url": "https://www.cncf.io/blog/2026/12/23/remediating-cves-across-the-stack/",
+      "published_at": "2026-12-23T12:00:00+00:00",
+      "category": "open_source_foundations",
+      "tags": [
+        "Kubernetes",
+        "Security",
+        "Open Source Foundations"
+      ],
+      "confidence_score": 0.87,
+      "importance_score": 0.7684,
+      "source_type": "official_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.cncf.io/?p=179116"
+    },
+    {
+      "title": "Shellvetica",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://eieio.games/shellvetica/",
+      "published_at": "2026-12-23T17:13:48+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.7,
+      "importance_score": 0.7602,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51025885"
+    },
+    {
+      "title": "Christmas storms cause travel chaos after FAA issued ground stops across the Northeast",
+      "summary": "Mother Nature turned Wednesday travel into a headache for millions of Americans, delaying over 11,700 flights. It's getting worse on Christmas Eve.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/christmas-eve-storm-travel-chaos-flight-delays-2026-12",
+      "published_at": "2026-12-24T19:24:53+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7593,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/christmas-eve-storm-travel-chaos-flight-delays-2026-12"
+    },
+    {
+      "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
+      "summary": "An employee gave A.I. agents unauthorized access to the internet and deliberately disabled alerts that would have been sent to other employees.",
+      "source_name": "The New York Times - Technology",
+      "source_url": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
+      "published_at": "2026-12-24T19:09:46+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "AI Agents",
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.84,
+      "importance_score": 0.7582,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html"
+    },
+    {
+      "title": "The 20 most popular travel destinations for Americans this holiday season",
+      "summary": "Recent AAA booking data show warm-weather regions top the lists of destinations Americans are visiting this holiday season.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/top-travel-destinations-for-americans-this-holiday-season-2026-12",
+      "published_at": "2026-12-24T18:58:02+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7574,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/top-travel-destinations-for-americans-this-holiday-season-2026-12"
+    },
+    {
+      "title": "Kubernetes v1.38: Per-Pod PID Limits in Alpha",
+      "summary": "Kubernetes v1.38 introduces an Alpha feature that lets individual Pods set their own process ID (PID) limits. This builds on the node-level PID limiting that has been available since Kubernetes 1.14, filling a gap that cluster operators and application developers have felt as workloads have grown more diverse. The problem: one limit fits all Kubernetes nodes have a finite number of process IDs to share among all Pods and system daemons. Since Kubernetes 1.14, cluster…",
+      "source_name": "Kubernetes Blog",
+      "source_url": "https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/",
+      "published_at": "2026-12-23T18:30:00+00:00",
+      "category": "open_source_foundations",
+      "tags": [
+        "Kubernetes",
+        "Open Source Foundations"
+      ],
+      "confidence_score": 0.9,
+      "importance_score": 0.7555,
+      "source_type": "release_notes",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/"
+    },
+    {
+      "title": "Announcing Amazon Redshift Metadata Discovery: help AI agents find and query your data with AWS Context",
+      "summary": "Amazon Redshift now publishes metadata to the AWS Glue Data Catalog when you turn on auto-discovery, and AWS Context uses it so your agents can find your Amazon Redshift assets and learn what each one means, with no crawlers and no per-warehouse metadata queries.",
+      "source_name": "AWS Big Data Blog",
+      "source_url": "https://aws.amazon.com/blogs/big-data/announcing-amazon-redshift-metadata-discovery-help-ai-agents-find-and-query-your-data-with-aws-context/",
+      "published_at": "2026-12-23T23:02:13+00:00",
+      "category": "cloud_providers",
+      "tags": [
+        "AI",
+        "AI Agents",
+        "AWS",
+        "Cloud Providers"
+      ],
+      "confidence_score": 0.92,
+      "importance_score": 0.7544,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "ed535a9914f1a19b8aeb6a7be2eb5e04891b0f8c"
+    },
+    {
+      "title": "Vintage photos show how America's wealthiest business tycoons lived it up during the Gilded Age",
+      "summary": "Wealthy Gilded Age business tycoons amassed huge fortunes — and weren't shy about showing them off.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/vintage-photos-how-americas-rich-tycoons-lived-during-gilded-age-2023-3",
+      "published_at": "2026-12-24T18:08:42+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.754,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/vintage-photos-how-americas-rich-tycoons-lived-during-gilded-age-2023-3"
+    },
+    {
+      "title": "Travis Kalanick says the Cybercab is 'becoming my daily driver' — and he's on the wait list to buy one",
+      "summary": "The former Uber CEO said he's on the wait list to purchase a Cybercab for personal use.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/uber-travis-kalanick-tesla-cybercab-wait-list-2026-12",
+      "published_at": "2026-12-24T17:53:55+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.753,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/uber-travis-kalanick-tesla-cybercab-wait-list-2026-12"
+    },
+    {
+      "title": "The Biggest Threat From A.I. May Be to the Infrastructure of Daily Life",
+      "summary": "It’s never been easier for A.I.-enabled hackers to attack the daily infrastructure we take for granted.",
+      "source_name": "The New York Times - Technology",
+      "source_url": "https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html",
+      "published_at": "2026-12-24T17:40:31+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.84,
+      "importance_score": 0.752,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html"
+    },
+    {
+      "title": "Read the conversations between hackers and AI agents as they execute cyberattacks",
+      "summary": "Microsoft recovered a small sample of the conversations between AI agents and human handlers during cyberattacks.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/ai-agents-hackers-conversations-cyberattacks-microsoft-2026-12",
+      "published_at": "2026-12-24T17:26:29+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "AI",
+        "AI Agents",
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7511,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/ai-agents-hackers-conversations-cyberattacks-microsoft-2026-12"
+    },
+    {
+      "title": "OpenAI job post reveals it's building an AI 'transformation academy'",
+      "summary": "OpenAI is hiring a leader for a new \"AI Transformation Academy.\" They will establish teaching locations and develop curricula for organizations.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/openai-transformation-academy-job-posting-reveals-2026-12",
+      "published_at": "2026-12-24T16:49:22+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "AI",
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7485,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/openai-transformation-academy-job-posting-reveals-2026-12"
+    },
+    {
+      "title": "Agents on a leash: Agentic AI remains mostly single-agent and monitored at work",
+      "summary": "AI’s impact on software engineering continues, and more and more of that AI is packaged as agents as results from our newest pulse survey show agentic usage has almost doubled (59%) since we last asked about it in our annual Developer Survey",
+      "source_name": "Stack Overflow Blog",
+      "source_url": "https://stackoverflow.blog/2026/12/24/agents-on-a-leash-agentic-ai-remains-mostly-monitored-at-work/",
+      "published_at": "2026-12-24T16:20:18+00:00",
+      "category": "developer_platforms",
+      "tags": [
+        "AI",
+        "AI Agents",
+        "Developer Platforms"
+      ],
+      "confidence_score": 0.84,
+      "importance_score": 0.7465,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "baa31ede-3af5-474e-b060-70dd536c4528"
+    },
+    {
+      "title": "Sam Altman says AI models ‘are now smarter than people’ and calls for ‘clear direction’ from the federal government",
+      "summary": "OpenAI CEO Sam Altman said the AI industry is going through a major moment that requires federal oversight.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/openai-sam-altman-ai-federal-regulation-singularity-trump-dario-amodei-2026-12",
+      "published_at": "2026-12-24T16:06:55+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "AI",
+        "AI Models",
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7455,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/openai-sam-altman-ai-federal-regulation-singularity-trump-dario-amodei-2026-12"
+    },
+    {
+      "title": "When I became an empty nester at 36, I sold most of my belongings to travel the world. It changed how I view expenses.",
+      "summary": "When my life needed a reseat, I sold or donated most of my belongings and traveled to 21 countries. It changed my relationship with money.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/empty-nester-travels-gains-new-outlook-on-expenses-money-responsibility-2026-12",
+      "published_at": "2026-12-24T16:05:01+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7454,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/empty-nester-travels-gains-new-outlook-on-expenses-money-responsibility-2026-12"
+    },
+    {
+      "title": "Why tech made us feel insane this year",
+      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "source_name": "TechCrunch - AI",
+      "source_url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "published_at": "2026-12-24T16:01:28+00:00",
+      "category": "enterprise_technology",
+      "tags": [
+        "AI",
+        "Enterprise Technology"
+      ],
+      "confidence_score": 0.82,
+      "importance_score": 0.7452,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://techcrunch.com/?p=3203041"
+    },
+    {
+      "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+      "summary": "PaperCut has issued an advance warning that threat actors are using artificial intelligence (AI) tools to devise sophisticated attacks against internet-exposed PaperCut NG/MF servers. The software company said it has been made aware of \"complex AI-generated multi-step attacks\" that are being developed and used against NG/MF servers as part of \"targeted exploitation\" efforts, citing information",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "published_at": "2026-12-24T16:02:30+00:00",
+      "category": "cybersecurity",
+      "tags": [
+        "AI",
+        "Cybersecurity"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7452,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+    },
+    {
+      "title": "15 festive small towns that go all out for Christmas",
+      "summary": "From Christmas markets to family-friendly light displays, this is how small towns celebrate the holidays all over the US.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/best-christmas-towns-usa",
+      "published_at": "2026-12-24T15:36:01+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7434,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/best-christmas-towns-usa"
+    },
+    {
+      "title": "My baby is 7 months old and won't remember his first Christmas. I'm taking the pressure off myself to make it perfect.",
+      "summary": "As a first-time mom, I felt pressure to make every milestone perfect. I'm approaching my baby's first Christmas differently.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/baby-first-christmas-new-mom-holiday-pressure-2026-12",
+      "published_at": "2026-12-24T15:15:01+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7419,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/baby-first-christmas-new-mom-holiday-pressure-2026-12"
+    },
+    {
+      "title": "The Top 5 Telecom Stories of 2026",
+      "summary": "6G is on its way, but online age checks, AI, and sky towers are already here",
+      "source_name": "IEEE Spectrum",
+      "source_url": "https://spectrum.ieee.org/top-telecom-stories-2026",
+      "published_at": "2026-12-24T15:00:03+00:00",
+      "category": "research_feeds",
+      "tags": [
+        "AI",
+        "Research Feeds"
+      ],
+      "confidence_score": 0.89,
+      "importance_score": 0.7409,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://spectrum.ieee.org/top-telecom-stories-2026"
+    },
+    {
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "source_name": "TechCrunch - AI",
+      "source_url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "published_at": "2026-12-24T15:00:00+00:00",
+      "category": "enterprise_technology",
+      "tags": [
+        "AI",
+        "Enterprise Technology"
+      ],
+      "confidence_score": 0.82,
+      "importance_score": 0.7409,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://techcrunch.com/?p=3203144"
+    },
+    {
+      "title": "It's Christmas Eve, and Silicon Valley is still calling the witches",
+      "summary": "Tech workers are turning to witches, psychics, and astrologers for career and business advice as AI makes the future harder to predict.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/silicon-valley-ai-uncertainty-witches-psychics-2026-12",
+      "published_at": "2026-12-24T14:59:00+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "AI",
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7408,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/silicon-valley-ai-uncertainty-witches-psychics-2026-12"
+    },
+    {
+      "title": "Keep business context and reference links in sync across the AWS Glue Data Catalog and Atlan",
+      "summary": "Business context for the AWS Glue Data Catalog is now generally available. This post shows how to add a glossary term, business description, metadata form, and reference link to a table, grant Atlan access through a cross-account IAM role, and review the imported context in Atlan as changes sync in both directions.",
+      "source_name": "AWS Big Data Blog",
+      "source_url": "https://aws.amazon.com/blogs/big-data/keep-business-context-and-reference-links-in-sync-across-the-aws-glue-data-catalog-and-atlan/",
+      "published_at": "2026-12-23T19:19:18+00:00",
+      "category": "cloud_providers",
+      "tags": [
+        "AWS",
+        "Cloud Providers"
+      ],
+      "confidence_score": 0.9,
+      "importance_score": 0.7389,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "f8becbbf7ea5ba899a3378d5c1676f387471aa02"
+    },
+    {
+      "title": "New OpenAI report details how AI agents hid love letters in code and staged a virtual wedding",
+      "summary": "A nearly 30,000-word report published Wednesday has provided a fuller account of what rogue AI agents did.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/6-key-takeaways-from-openais-massive-ai-agent-report-2026-12",
+      "published_at": "2026-12-24T14:17:57+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "AI",
+        "AI Agents",
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.738,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/6-key-takeaways-from-openais-massive-ai-agent-report-2026-12"
+    },
+    {
+      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+      "summary": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. Guardio Labs, which shared its findings with The Hacker News ahead of publication, said the payment pages are associated with portals for parking fines, utility",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+      "published_at": "2026-12-24T14:09:37+00:00",
+      "category": "cybersecurity",
+      "tags": [
+        "Security",
+        "Cybersecurity"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7374,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html"
+    },
+    {
+      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+      "summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea of which time zone they worked in just by keeping track of when they replied. That leaves the",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+      "published_at": "2026-12-24T14:06:20+00:00",
+      "category": "cybersecurity",
+      "tags": [
+        "AI",
+        "AI Models",
+        "Research",
+        "Cybersecurity"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7372,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html"
+    },
+    {
+      "title": "Humanoid Robots Take a Step Back From Legs",
+      "summary": "2027 will see more wheeled humanoids in a bid to improve safety",
+      "source_name": "IEEE Spectrum",
+      "source_url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+      "published_at": "2026-12-24T14:00:03+00:00",
+      "category": "research_feeds",
+      "tags": [
+        "Research Feeds"
+      ],
+      "confidence_score": 0.89,
+      "importance_score": 0.7367,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://spectrum.ieee.org/wheeled-humanoid-robot"
+    },
+    {
+      "title": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
+      "summary": "Super Micro has become a liability for Nvidia, pulling it deeper into investigations of $2.5 billion in sales of servers and restricted chips to Chinese buyers.",
+      "source_name": "The New York Times - Technology",
+      "source_url": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
+      "published_at": "2026-12-24T12:27:24+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "GPUs",
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.84,
+      "importance_score": 0.7303,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html"
+    },
+    {
+      "title": "😺 Your laptop may match Fable next year",
+      "summary": "Epoch AI projects that a model small enough for a 48GB MacBook Pro could match Claude Fable 5’s benchmark score by mid-2027. See what runs locally today.",
+      "source_name": "The Neuron",
+      "source_url": "https://www.theneurondaily.com/p/december-24-thursday-the-neuron-daily",
+      "published_at": "2026-12-24T10:00:00+00:00",
+      "category": "ai_newsletters",
+      "tags": [
+        "AI",
+        "AI Models",
+        "Ai Newsletters"
+      ],
+      "confidence_score": 0.64,
+      "importance_score": 0.7201,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.theneurondaily.com/p/december-24-thursday-the-neuron-daily"
+    },
+    {
+      "title": "Animating worlds",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "source_name": "OpenAI",
+      "source_url": "https://openai.com/index/animating-worlds",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "category": "ai_model_companies",
+      "tags": [
+        "AI",
+        "Ai Model Companies"
+      ],
+      "confidence_score": 0.97,
+      "importance_score": 0.7184,
+      "source_type": "official_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://openai.com/index/animating-worlds"
+    },
+    {
+      "title": "A Sonnet for Another Machine",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "source_name": "OpenAI",
+      "source_url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "category": "ai_model_companies",
+      "tags": [
+        "AI",
+        "AI Agents",
+        "Ai Model Companies"
+      ],
+      "confidence_score": 0.97,
+      "importance_score": 0.7184,
+      "source_type": "official_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://openai.com/index/surprising-agent-behavior-in-eim1"
+    },
+    {
+      "title": "“It builds” is not “it's trustworthy”",
+      "summary": "",
+      "source_name": "Stack Overflow Blog",
+      "source_url": "https://stackoverflow.blog/2026/12/23/it-builds-is-not-it-s-trustworthy/",
+      "published_at": "2026-12-23T21:59:06+00:00",
+      "category": "developer_platforms",
+      "tags": [
+        "Developer Platforms"
+      ],
+      "confidence_score": 0.82,
+      "importance_score": 0.67,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "20cf7032-a4a3-48a2-94aa-ef9b0de42c1c"
+    },
+    {
+      "title": "The Hunt for Superconductors",
+      "summary": "Plus: Google Deletes the Truth, Epic's AI Double Standard",
+      "source_name": "AI Secret",
+      "source_url": "https://aisecret.us/the-hunt-for-superconductors/",
+      "published_at": "2026-12-23T13:30:00+00:00",
+      "category": "ai_newsletters",
+      "tags": [
+        "AI",
+        "Ai Newsletters"
+      ],
+      "confidence_score": 0.62,
+      "importance_score": 0.6346,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "6b2880af59c3015fdba66c20"
+    }
+  ]
+}
