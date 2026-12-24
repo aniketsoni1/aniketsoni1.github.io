@@ -20,6 +20,7 @@
 
   <!-- jekyll-seo-tag: title, description, canonical, Open Graph, Twitter, JSON-LD -->
   {% seo %}
+  {% include social-image.html %}
   <!-- jekyll-feed: RSS/Atom autodiscovery -->
   {% feed_meta %}
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -60,6 +61,7 @@
   <!-- ══ Footer ══ -->
   <footer class="signal-footer">
     <div class="signal-footer-inner">
+      {% include analytics-disclosure.html %}
       <div class="footer-brand">
         <span class="footer-mark">{{ site.blog.brand }}</span>
         <span class="footer-by">by {{ site.author.name }}</span>

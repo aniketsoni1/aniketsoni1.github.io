@@ -314,16 +314,16 @@ judging:
     org_id: committees
     area: committee
     kind: "Program committees"
-    title: "Technical Program Committee service"
+    title: "Technical Program Committee appointments"
     role: "Program committee member"
     date: "2025 - 2027 editions"
-    year: [2025]
+    year: []
     summary: "Program committee appointments for conferences. Listed separately: they are not counted as judging engagements or as peer reviews."
     rows:
       - { name: "IEEE EDUCON 2027", meta: "TPC member · accepted Dec 2026", year: 2026, status: accepted }
       - { name: "IEEE CICN 2027", meta: "TPC reviewer · accepted Oct 2026", year: 2026, status: accepted }
       - { name: "IEEE CSNT 2027", meta: "TPC reviewer · accepted Jun 2026", year: 2026, status: accepted, geo: IN }
-      - { name: "BDAA 2025", meta: "International Program Committee · Innsbruck, Austria · Nov 25-27, 2025", year: 2025, status: completed, label: "Completed term", geo: AT, mode: location, basis: "Conference venue (committee term)" }
+      - { name: "BDAA 2025", meta: "International Program Committee · appointed Jun 27, 2025 · Innsbruck, Austria (conference Nov 25-27, 2025)", year: 2025, status: accepted, label: "Appointed (Jun 2025)", geo: AT, mode: location, basis: "Conference venue (committee appointment)", map_association: true }
 
 # ── Peer Review Activities (shown inside Judging) ────────────────────
 #  Single source of truth for every peer-review figure on /profile/: the

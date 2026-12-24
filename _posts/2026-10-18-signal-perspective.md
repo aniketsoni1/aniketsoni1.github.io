@@ -7,6 +7,7 @@ categories: [Perspective, AI, Data Engineering]
 tags: [AI, AI Agents, Ai Model Companies, Cloud Providers, Mainstream Press, Perspective]
 description: "Signal Perspective, week of October 12–18, 2026: what this week's AI signals mean for data and AI engineering teams."
 edition: perspective
+disclosure_clarified: 2026-12-22
 ---
 
 This week, AI dominated my analysis. The sheer volume of validated stories, particularly those detailing the practical application and scaling of AI agents, made it impossible to ignore the rapid advancements and their implications across various sectors.
@@ -14,7 +15,7 @@ This week, AI dominated my analysis. The sheer volume of validated stories, part
 
 ## The Week in Numbers
 
-Over the week of **October 12–18, 2026**, 7 daily briefs put **70 source-reviewed stories** from 21 distinct sources through validation. The themes that surfaced most often:
+Over the week of **October 12–18, 2026**, 7 daily briefs put **70 stories** from 21 distinct sources through automated publishing checks. The themes that surfaced most often:
 
 - **AI** - 29 validated signals
 - **AI Agents** - 18 validated signals
@@ -50,4 +51,4 @@ The stories this column is grounded in - each link re-validated at publish time:
 
 ---
 
-<span class="signal-disclaimer">This weekly perspective is AI-assisted and grounded exclusively in the week's source-reviewed Daily Tech Signal briefs.</span>
+<span class="signal-disclaimer">This weekly perspective is generated using the week's linked Daily Tech Signal sources and an AI-assisted publishing pipeline with automated publishing checks. The checks do not establish factual accuracy. Posts are not individually reviewed by a person before publication.</span>

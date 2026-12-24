@@ -4,7 +4,7 @@ title: "Support"
 permalink: /extensions/support/
 eyebrow: "VS Code extensions"
 tagline: "Where to report a bug, request a feature, or ask a question about Code Trio, DocForge and Pipeline Failure Agent."
-description: "Support for the VS Code extensions published by Aniket Abhishek Soni - Code Trio, DocForge and Pipeline Failure Agent. Issue trackers, what to include in a bug report, and security disclosure."
+description: "Get help with Code Trio, DocForge and Pipeline Failure Agent: issue trackers, bug-report details and security contact information."
 ---
 
 All three extensions are open source and developed in the open. **The GitHub issue tracker for the relevant repository is the fastest route** for anything actionable - it keeps the discussion public, searchable, and linked to the code.

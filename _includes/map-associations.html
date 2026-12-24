@@ -9,7 +9,8 @@
   A record's `mode` / `basis` (or a judging row's) overrides the group default in
   page.map.groups. geo WW = worldwide / online: listed separately, never pinned, never a country.
   Committee service is a separate category, completed terms only, never judging/review credit.
-  Not mapped: accepted or upcoming appointments, and records without `geo`.
+  An explicitly listed appointment may have a venue association when map_association is true.
+  Other accepted/upcoming appointments and records without geo are not mapped.
 
   Output:
     mpa   array of "sortkey~~id~~group~~country~~mode~~basis~~title~~org~~date~~year~~anchor~~note"
@@ -27,13 +28,16 @@
       {%- if g.area == 'committee' -%}{%- unless it.area == 'committee' %}{% continue %}{% endunless -%}
       {%- elsif it.area == 'committee' %}{% continue %}{% endif -%}
       {%- for r in it.rows -%}
-        {%- unless r.status == 'completed' %}{% continue %}{% endunless -%}
+        {%- assign map_row = false -%}
+        {%- if r.status == 'completed' %}{% assign map_row = true %}{% endif -%}
+        {%- if it.area == 'committee' and r.status == 'accepted' and r.map_association == true %}{% assign map_row = true %}{% endif -%}
+        {%- unless map_row %}{% continue %}{% endunless -%}
         {%- assign c = r.geo | default: it.geo -%}{%- unless c %}{% continue %}{% endunless -%}
         {%- assign ri = forloop.index | prepend: "00" | slice: -2, 2 -%}
         {%- assign m = r.mode | default: it.mode | default: g.mode -%}{%- assign b = r.basis | default: it.basis | default: g.basis -%}
         {%- if c == 'WW' %}{% assign m = 'online' %}{% assign b = 'Online' %}{% endif -%}
         {%- capture id %}{{ it.id | default: it.org_id }}-{{ r.name | slugify }}{% endcapture -%}
-        {%- assign note = r.name -%}
+        {%- capture note %}{{ r.name }}{% if r.label %} · {{ r.label }}{% endif %}{% endcapture -%}
         {%- assign target = it.id | default: g.anchor -%}
         {%- if c == 'WW' %}{% assign cn = 'zzz' %}{% else %}{% assign cn = site.data.geo[c].n %}{% endif -%}
         {%- assign dt = r.year -%}
