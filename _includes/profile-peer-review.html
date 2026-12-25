@@ -181,6 +181,20 @@
   </section>
   {%- endif %}
 
+  {%- comment -%} 4b · Abstract reviewing: listed on its own, never part of a peer-review figure {%- endcomment %}
+  {%- assign pr_abs = site.data.profile.abstract_reviews %}
+  {%- if pr_abs.size > 0 %}
+  <section class="pr-panel pr-abstracts" aria-labelledby="pr-abstracts-h">
+    <h4 id="pr-abstracts-h" class="pr-panel-h">Abstract reviewing <span>Separate, not part of the {{ pr_total }} peer reviews</span></h4>
+    <ul class="pr-abs-list">
+      {%- for pr_a in pr_abs %}
+      <li class="pf-searchable"><a href="{{ pr_a.link }}" rel="noopener" target="_blank">{{ pr_a.name }}&nbsp;<span aria-hidden="true">↗</span></a><span class="pr-date">{{ pr_a.abstracts }} abstracts scored · {{ pr_a.date }}</span></li>
+      {%- endfor %}
+    </ul>
+    <p class="pr-note">Short abstracts for a medical meeting, scored on the society's scale. This is a different task from reviewing a full engineering paper, so it is listed on its own.</p>
+  </section>
+  {%- endif %}
+
   {%- comment -%} 5 · Method {%- endcomment %}
   <details open class="pf-evidence pr-method" id="pr-method">
     <summary>How these numbers are calculated</summary>

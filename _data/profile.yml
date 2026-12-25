@@ -493,6 +493,19 @@ peer_review:
       - { type: collaborative, date: "2025-04-29", work: p2, title: "Live review of a preprint on machine learning for clinical speech classification, hosted by PREreview and JMIR Publications", url: "https://prereview.org/reviews/15304661" }
       - { type: collaborative, date: "2025-06-03", work: p3, title: "Live review of a preprint on predictive modelling of lower-limb kinematics, hosted by PREreview and JMIR Publications", url: "https://prereview.org/reviews/15586283" }
 
+# ── Abstract reviewing (separate from peer review) ───────────────────
+#  Scoring of short abstracts for a scientific meeting. It is a different task
+#  from reviewing a full paper and this one is outside engineering, so these
+#  records are listed on their own and are NEVER added to a peer-review figure,
+#  the timeline summary or the map. Count only: no titles, authors or scores.
+abstract_reviews:
+  - id: ar-ags-2027
+    name: "American Geriatrics Society 2027 Annual Scientific Meeting"
+    field: "Medicine"
+    abstracts: 56
+    date: "December 2026"
+    link: "https://meeting.americangeriatrics.org/"
+
 # ── Appreciation: organizers', chairs' and editors' own words ───────
 # Quoted verbatim from certificates, letters and emails on file. Each quote
 # renders at the bottom of its section (cat = section key; peer-review

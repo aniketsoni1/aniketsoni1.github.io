@@ -729,6 +729,10 @@ body:not(.pf-searching) .pr-table tr.is-out { display: none; }
 .pr-open-col a { color: var(--text); text-decoration: none; border-bottom: 1px dotted var(--lime-line); }
 .pr-open-col a:hover, .pr-open-col a:focus-visible { color: var(--lime); border-bottom-style: solid; outline: none; }
 .pr-date { font-family: 'JetBrains Mono', monospace; font-size: .64rem; color: var(--muted); white-space: nowrap; }
+.pr-abs-list { list-style: none; margin: 0; padding: 0; display: grid; gap: .55rem; }
+.pr-abs-list li { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .2rem 1rem; padding-left: .7rem; border-left: 2px solid var(--border); font-size: .85rem; line-height: 1.45; }
+.pr-abs-list a { color: var(--text); text-decoration: none; border-bottom: 1px dotted var(--lime-line); }
+.pr-abs-list a:hover, .pr-abs-list a:focus-visible { color: var(--lime); border-bottom-style: solid; outline: none; }
 
 /* 5 · Method */
 .pr-method { margin-top: .2rem; scroll-margin-top: 9.5rem; }
@@ -739,7 +743,7 @@ body:not(.pf-searching) .pr-table tr.is-out { display: none; }
 /* While the profile search is active, show only matching conferences and records. */
 .pr-dash.is-search .pr-summary, .pr-dash.is-search .pr-foot, .pr-dash.is-search .pr-lede, .pr-dash.is-search .pr-grid2,
 .pr-dash.is-search .pr-tools, .pr-dash.is-search .pr-more, .pr-dash.is-search .pr-key, .pr-dash.is-search .pr-key + .pr-note,
-.pr-dash.is-search .pr-method, .pr-dash.is-search .pr-open-sum, .pr-dash.is-search .pr-open .pr-note, .pr-dash.is-search .pr-status { display: none !important; }
+.pr-dash.is-search .pr-method, .pr-dash.is-search .pr-open-sum, .pr-dash.is-search .pr-open .pr-note, .pr-dash.is-search .pr-abstracts .pr-note, .pr-dash.is-search .pr-status { display: none !important; }
 .pr-dash[data-empty="true"], .pr-dash [data-empty="true"] { display: none !important; }
 
 @media (max-width: 900px) {
