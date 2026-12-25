@@ -1,0 +1,9 @@
+{%- comment -%}
+  The main story of a daily edition, taken from its description:
+  "December 24, 2026: An Arm Hackintosh ...; and 12 more ..." -> "An Arm Hackintosh ...".
+  Weekly and other posts have no such pattern and print nothing.
+{%- endcomment -%}
+{%- assign pl_date = include.post.date | date: "%B %-d, %Y" | append: ": " -%}
+{%- if include.post.description contains pl_date -%}
+{{- include.post.description | remove_first: pl_date | split: "; and " | first | strip | escape -}}
+{%- endif -%}

@@ -68,7 +68,7 @@ layout: signal
     {%- if page.tags and page.tags.size > 0 %}
     <ul class="post-tags" role="list">
       {%- for tag in page.tags %}
-      <li class="post-tag">{{ tag }}</li>
+      <li><a class="post-tag" href="{{ '/blog/' | relative_url }}?q={{ tag | url_encode }}#archive">{{ tag }}</a></li>
       {%- endfor %}
     </ul>
     {%- endif %}
@@ -117,13 +117,17 @@ layout: signal
       {%- if page.previous %}
       <a class="post-nav-prev" href="{{ page.previous.url | relative_url }}" rel="prev">
         <span class="pn-label">Previous</span>
+        {%- capture lead %}{% include post-lead.html post=page.previous %}{% endcapture %}
         <span class="pn-title">{{ page.previous.title }}</span>
+        {%- if lead != "" %}<span class="pn-lead">{{ lead }}</span>{% endif %}
       </a>
       {%- endif %}
       {%- if page.next %}
       <a class="post-nav-next" href="{{ page.next.url | relative_url }}" rel="next">
         <span class="pn-label">Next</span>
+        {%- capture lead %}{% include post-lead.html post=page.next %}{% endcapture %}
         <span class="pn-title">{{ page.next.title }}</span>
+        {%- if lead != "" %}<span class="pn-lead">{{ lead }}</span>{% endif %}
       </a>
       {%- endif %}
     </div>
