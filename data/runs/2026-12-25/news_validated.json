@@ -1,0 +1,824 @@
+{
+  "post_date": "2026-12-25",
+  "sources_checked": 48,
+  "count": 45,
+  "items": [
+    {
+      "title": "When can you retire a signing algorithm?",
+      "summary": "A path to cryptoagility with SPIRE If you maintain a software library, you probably know when you last shipped a security fix. It’s usually harder to say when the last application that depends on your library...",
+      "source_name": "CNCF",
+      "source_url": "https://www.cncf.io/blog/2026/12/25/when-can-you-retire-a-signing-algorithm/",
+      "published_at": "2026-12-25T12:30:00Z",
+      "category": "open_source_foundations",
+      "tags": [
+        "Security",
+        "Open Source Foundations"
+      ],
+      "confidence_score": 0.89,
+      "importance_score": 0.8713,
+      "source_type": "official_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.cncf.io/?p=179423"
+    },
+    {
+      "title": "When OpenTelemetry context survives a message broker, and when it doesn’t",
+      "summary": "A request comes in over HTTP, a service publishes a message to Kafka, and another service picks it up. Both services create spans and nothing logs an error. But the consumer’s spans are in a different...",
+      "source_name": "CNCF",
+      "source_url": "https://www.cncf.io/blog/2026/12/25/when-opentelemetry-context-survives-a-message-broker-and-when-it-doesnt/",
+      "published_at": "2026-12-25T12:00:00Z",
+      "category": "open_source_foundations",
+      "tags": [
+        "Streaming",
+        "Open Source Foundations"
+      ],
+      "confidence_score": 0.89,
+      "importance_score": 0.8693,
+      "source_type": "official_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.cncf.io/?p=179133"
+    },
+    {
+      "title": "Found a backdoor on my NixOS laptop",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+      "published_at": "2026-12-25T14:59:10Z",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.7,
+      "importance_score": 0.8517,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51050196"
+    },
+    {
+      "title": "Coinbase Hack – $80M+ Stolen",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
+      "published_at": "2026-12-25T14:24:43Z",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.6525,
+      "importance_score": 0.8493,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51049880"
+    },
+    {
+      "title": "The Grug Brained Developer (2022)",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://grugbrain.dev/",
+      "published_at": "2026-12-25T13:35:44Z",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.7,
+      "importance_score": 0.8459,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51049398"
+    },
+    {
+      "title": "Opus disagreed with my decisions changed my project and lied about it",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://twitter.com/ky__zo/status/2136193907243286847",
+      "published_at": "2026-12-25T12:45:18Z",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.7,
+      "importance_score": 0.8424,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51048937"
+    },
+    {
+      "title": "Build in the cloud, ship behind the air gap: Cloud-speed DevX with GDC Sandbox",
+      "summary": "",
+      "source_name": "Google Cloud Blog",
+      "source_url": "https://cloud.google.com/blog/topics/hybrid-cloud/develop-for-behind-the-air-gap-with-gdc-sandbox/",
+      "published_at": "2026-12-25T19:22:31.655835Z",
+      "category": "cloud_providers",
+      "tags": [
+        "Cloud",
+        "Cloud Providers"
+      ],
+      "confidence_score": 0.92,
+      "importance_score": 0.84,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://cloud.google.com/blog/topics/hybrid-cloud/develop-for-behind-the-air-gap-with-gdc-sandbox/"
+    },
+    {
+      "title": "Code behind the air gap, ship at cloud speed: High-side DevX with Google Antigravity on Google Distributed Cloud",
+      "summary": "",
+      "source_name": "Google Cloud Blog",
+      "source_url": "https://cloud.google.com/blog/topics/hybrid-cloud/high-side-devx-with-antigravity-on-google-distributed-cloud/",
+      "published_at": "2026-12-25T19:22:31.655954Z",
+      "category": "cloud_providers",
+      "tags": [
+        "Cloud",
+        "Cloud Providers"
+      ],
+      "confidence_score": 0.92,
+      "importance_score": 0.84,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://cloud.google.com/blog/topics/hybrid-cloud/high-side-devx-with-antigravity-on-google-distributed-cloud/"
+    },
+    {
+      "title": "KFC Japan breach exposes up to 17.45M app accounts",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://japan.kfc.co.jp/news_release/8208",
+      "published_at": "2026-12-25T11:12:12Z",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.6515,
+      "importance_score": 0.8359,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51048325"
+    },
+    {
+      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+      "published_at": "2026-12-25T05:34:38Z",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.7,
+      "importance_score": 0.8125,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51046440"
+    },
+    {
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "summary": "Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and conduct research (excluding model training) Section 2 says: ...to train and improve Anthropic AI models, unless you opt out through your…",
+      "source_name": "Hacker News",
+      "source_url": "https://news.ycombinator.com/item?id=51050528",
+      "published_at": "2026-12-25T15:34:21Z",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.6315,
+      "importance_score": 0.8079,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51050528"
+    },
+    {
+      "title": "How to build your own DBaaS",
+      "summary": "First of all, we need to understand why users decide to use fully managed databases delivered by hyperscalers or managed service providers. There are a lot of perks, including reduced operational overhead, automated backups, built-in high...",
+      "source_name": "CNCF",
+      "source_url": "https://www.cncf.io/blog/2026/12/24/how-to-build-your-own-dbaas/",
+      "published_at": "2026-12-24T20:24:41Z",
+      "category": "open_source_foundations",
+      "tags": [
+        "Databases",
+        "Open Source Foundations"
+      ],
+      "confidence_score": 0.89,
+      "importance_score": 0.8043,
+      "source_type": "official_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.cncf.io/?p=179109"
+    },
+    {
+      "title": "Anacron was backdoored, what now",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
+      "published_at": "2026-12-25T03:05:17Z",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.6635,
+      "importance_score": 0.8021,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51045657"
+    },
+    {
+      "title": "Inference Cooperative is AI under users' control",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://docs.inference.coop/",
+      "published_at": "2026-12-25T15:49:54Z",
+      "category": "aggregators",
+      "tags": [
+        "AI",
+        "Hacker News"
+      ],
+      "confidence_score": 0.6285,
+      "importance_score": 0.8014,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51050669"
+    },
+    {
+      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+      "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian university network and are one FreeBSD-based OPNsense firewall,\" Censys researchers Andrew Northern and",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+      "published_at": "2026-12-25T18:28:52Z",
+      "category": "cybersecurity",
+      "tags": [
+        "Research",
+        "Cybersecurity"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7563,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html"
+    },
+    {
+      "title": "Photos show flooding and travel disruption as powerful winter storms batter the Northeast over Christmas",
+      "summary": "A massive winter storm hit the Northeast on Christmas Eve, causing flooding, heavy snow, and lingering travel delays.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/photos-show-flooding-storms-disrupting-christmas-travel-us-2026-12",
+      "published_at": "2026-12-25T17:48:22Z",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7534,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/photos-show-flooding-storms-disrupting-christmas-travel-us-2026-12"
+    },
+    {
+      "title": "Student-debt relief is on Democratic lawmakers’ minds as they take the majority in the new year",
+      "summary": "Sen. Bernie Sanders is among the top Democratic lawmakers pushing for broad student-loan forgiveness in the next Congress.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/student-loan-forgiveness-democrats-majority-new-year-debt-relief-repayment-2026-12",
+      "published_at": "2026-12-25T17:28:30Z",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7521,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/student-loan-forgiveness-democrats-majority-new-year-debt-relief-repayment-2026-12"
+    },
+    {
+      "title": "I took my parents and toddler on a family vacation to Paris. Hiring a babysitter made the trip better for me.",
+      "summary": "Traveling with my 82-year-old parents and preschooler required patience and flexibility. I also made sure to prioritize my own needs.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/sandwich-generation-multigenerational-vacation-travel-2026-12",
+      "published_at": "2026-12-25T17:24:01Z",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7518,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/sandwich-generation-multigenerational-vacation-travel-2026-12"
+    },
+    {
+      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+      "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds were not affected. \"Earlier this morning we detected a deposit processing bug that was exploited",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+      "published_at": "2026-12-25T17:19:21Z",
+      "category": "cybersecurity",
+      "tags": [
+        "Cybersecurity"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7514,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
+    },
+    {
+      "title": "Pope Leo says the AI era requires an 'awakening of our consciences' during Christmas speech",
+      "summary": "In his annual Christmas message, Pope Leo XIV said that an age of technological advances \"demands an awakening of our consciences.\"",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/pope-leo-xiv-christmas-message-ai-humanity-2026-12",
+      "published_at": "2026-12-25T17:16:20Z",
+      "category": "mainstream_press",
+      "tags": [
+        "AI",
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7512,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/pope-leo-xiv-christmas-message-ai-humanity-2026-12"
+    },
+    {
+      "title": "France suspends online fine payments after ANSSI confirms compromise",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended",
+      "published_at": "2026-12-25T12:52:34Z",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.613,
+      "importance_score": 0.7504,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51048999"
+    },
+    {
+      "title": "Video Friday: Happy Robot Holidays 2026!",
+      "summary": "Your weekly selection of awesome robot holiday videos",
+      "source_name": "IEEE Spectrum",
+      "source_url": "https://spectrum.ieee.org/video-friday-christmas-robot-2026",
+      "published_at": "2026-12-25T17:00:02Z",
+      "category": "research_feeds",
+      "tags": [
+        "Research Feeds"
+      ],
+      "confidence_score": 0.89,
+      "importance_score": 0.7501,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://spectrum.ieee.org/video-friday-christmas-robot-2026"
+    },
+    {
+      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+      "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisory published today and says the official Docker image is affected as it ships. Updating the usual",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+      "published_at": "2026-12-25T15:53:47Z",
+      "category": "cybersecurity",
+      "tags": [
+        "Containers",
+        "Security",
+        "Databases",
+        "Cybersecurity"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7455,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html"
+    },
+    {
+      "title": "See how 17 actors transformed into real-life tech CEOs and founders, from Sam Altman to Steve Jobs",
+      "summary": "The micro-genre of tech CEO biopics is growing, with companies like Facebook, OpenAI, and Apple getting their own on-screen origin stories.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/actors-who-played-startup-founders-tech-ceos",
+      "published_at": "2026-12-25T15:12:01Z",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7426,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/actors-who-played-startup-founders-tech-ceos"
+    },
+    {
+      "title": "AI is becoming a second brain at the expense of your first one",
+      "summary": "The risk isn’t just that we’ll get lazy and become lousy at critical thinking; the risk is that we’ll outsource our judgement and lose the ability to make qualitative, moral, and interpersonal judgments altogether.",
+      "source_name": "Stack Overflow Blog",
+      "source_url": "https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one/",
+      "published_at": "2026-12-25T15:00:00Z",
+      "category": "developer_platforms",
+      "tags": [
+        "AI",
+        "Developer Platforms"
+      ],
+      "confidence_score": 0.84,
+      "importance_score": 0.7418,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "c1a384f5-4361-4bc8-8022-c209e79a4f02"
+    },
+    {
+      "title": "(Why) Are AI Models Dishonest?",
+      "summary": "arXiv:2612.37768v1 Announce Type: new Abstract: Large language models may generate \"dishonest\" claims that contradict their internal beliefs when pressured to do so. Prior work attributes model dishonesty to training that rewards agreeable responses, but leaves open which contextual features lead a model to lie. We treat a model's statement as the outcome of its internal belief, the information and pressure in its context, and the weight it assigns to each, and test this…",
+      "source_name": "arXiv cs.AI",
+      "source_url": "https://arxiv.org/abs/2612.37768",
+      "published_at": "2026-12-25T05:00:00Z",
+      "category": "research_feeds",
+      "tags": [
+        "AI",
+        "LLMs",
+        "AI Models",
+        "Research",
+        "Research Feeds"
+      ],
+      "confidence_score": 0.84,
+      "importance_score": 0.7401,
+      "source_type": "research",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "oai:arXiv.org:2612.37768v1"
+    },
+    {
+      "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+      "summary": "arXiv:2612.37838v1 Announce Type: new Abstract: AI agents are increasingly used for complex, real-world engineering work. Yet current frontier benchmarks still grade them with fixed tests in frozen environments, leaving many production-grade situations unevaluated. In production engineering, an agent changes a system that is already running and serving users, ships the change through the team's release process, and makes sure it still works as production moves on. Existing…",
+      "source_name": "arXiv cs.AI",
+      "source_url": "https://arxiv.org/abs/2612.37838",
+      "published_at": "2026-12-25T05:00:00Z",
+      "category": "research_feeds",
+      "tags": [
+        "AI",
+        "AI Agents",
+        "Research",
+        "Research Feeds"
+      ],
+      "confidence_score": 0.84,
+      "importance_score": 0.7401,
+      "source_type": "research",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "oai:arXiv.org:2612.37838v1"
+    },
+    {
+      "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+      "summary": "arXiv:2612.37840v1 Announce Type: new Abstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to justify keep changing: fine-tuning, distillation, prompting, tool integration, and handoffs between organizations alter the build, the operating context, or the dependencies of a claim. Safety cases, provenance records, and change management can represent…",
+      "source_name": "arXiv cs.AI",
+      "source_url": "https://arxiv.org/abs/2612.37840",
+      "published_at": "2026-12-25T05:00:00Z",
+      "category": "research_feeds",
+      "tags": [
+        "LLMs",
+        "AI Models",
+        "Research",
+        "Research Feeds"
+      ],
+      "confidence_score": 0.84,
+      "importance_score": 0.7401,
+      "source_type": "research",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "oai:arXiv.org:2612.37840v1"
+    },
+    {
+      "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
+      "summary": "arXiv:2612.37875v1 Announce Type: new Abstract: Most mathematical-reasoning benchmarks pair a static question with one reference answer. Computer-aided assessment encodes more: randomized parameters give one question many versions, typed answer fields restrict what can be submitted, and question-specific rules, not a single key, decide equivalence, partial credit, and feedback. Flattening this structure discards the grading contract. We introduce MathStack-DE, a corpus of…",
+      "source_name": "arXiv cs.AI",
+      "source_url": "https://arxiv.org/abs/2612.37875",
+      "published_at": "2026-12-25T05:00:00Z",
+      "category": "research_feeds",
+      "tags": [
+        "Research",
+        "Research Feeds"
+      ],
+      "confidence_score": 0.84,
+      "importance_score": 0.7401,
+      "source_type": "research",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "oai:arXiv.org:2612.37875v1"
+    },
+    {
+      "title": "Rethinking Abstraction in AI",
+      "summary": "arXiv:2612.37879v1 Announce Type: new Abstract: As AI systems, especially foundation models, become societally impactful agents, understanding their abilities and shortcomings becomes increasingly important. Today's statistical AI often learns patterns that fail to generalize to novel contexts, prompting renewed interest in abstraction. We argue that abstraction remains a key challenge for AI meant to empower users reliably, and that progress requires critically examining…",
+      "source_name": "arXiv cs.AI",
+      "source_url": "https://arxiv.org/abs/2612.37879",
+      "published_at": "2026-12-25T05:00:00Z",
+      "category": "research_feeds",
+      "tags": [
+        "AI",
+        "AI Agents",
+        "AI Models",
+        "Research",
+        "Research Feeds"
+      ],
+      "confidence_score": 0.84,
+      "importance_score": 0.7401,
+      "source_type": "research",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "oai:arXiv.org:2612.37879v1"
+    },
+    {
+      "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
+      "summary": "arXiv:2612.37882v1 Announce Type: new Abstract: While large language models have achieved remarkable success on formal benchmarks, from winning mathematical Olympiads to solving challenging coding competitions, their ability to reason through multi-constraint logic problems grounded in naturalistic contexts remains underexplored. We introduce ReasonBench, a benchmark of carefully curated reasoning problems that test capabilities such as constraint satisfaction, reference…",
+      "source_name": "arXiv cs.AI",
+      "source_url": "https://arxiv.org/abs/2612.37882",
+      "published_at": "2026-12-25T05:00:00Z",
+      "category": "research_feeds",
+      "tags": [
+        "LLMs",
+        "AI Models",
+        "Research",
+        "Research Feeds"
+      ],
+      "confidence_score": 0.84,
+      "importance_score": 0.7401,
+      "source_type": "research",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "oai:arXiv.org:2612.37882v1"
+    },
+    {
+      "title": "Coordinate-Free Hidden-State Diagnostics Measure In-Context Meaning Override",
+      "summary": "arXiv:2612.37899v1 Announce Type: new Abstract: A language model must sometimes follow a local convention that conflicts with a familiar meaning. The same flexibility can let misleading examples re-anchor the meaning of an unchanged literal prompt: a driving assistant told ``turn left'' to avoid an obstacle may then read it as ``turn right'', and no check of the text would catch it. In arithmetic, after seeing 85-62=147, should a model answer 44-42 as 2 or 86? We study when…",
+      "source_name": "arXiv cs.AI",
+      "source_url": "https://arxiv.org/abs/2612.37899",
+      "published_at": "2026-12-25T05:00:00Z",
+      "category": "research_feeds",
+      "tags": [
+        "AI Models",
+        "Research",
+        "Research Feeds"
+      ],
+      "confidence_score": 0.84,
+      "importance_score": 0.7401,
+      "source_type": "research",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "oai:arXiv.org:2612.37899v1"
+    },
+    {
+      "title": "Reveal Policies in Diffusion Language Models",
+      "summary": "arXiv:2612.37904v1 Announce Type: new Abstract: Masked diffusion language models (DLMs) generate text by repeatedly predicting masked tokens and choosing which position to reveal next. We show that this reveal policy is part of the decoder specification. With the same conditional predictions, different causal policies induce different distributions over final answers. We characterize the polytope of these reachable answer laws recursively, show that completed outputs depend…",
+      "source_name": "arXiv cs.AI",
+      "source_url": "https://arxiv.org/abs/2612.37904",
+      "published_at": "2026-12-25T05:00:00Z",
+      "category": "research_feeds",
+      "tags": [
+        "AI Models",
+        "Research",
+        "Research Feeds"
+      ],
+      "confidence_score": 0.84,
+      "importance_score": 0.7401,
+      "source_type": "research",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "oai:arXiv.org:2612.37904v1"
+    },
+    {
+      "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
+      "summary": "arXiv:2612.37911v1 Announce Type: new Abstract: Corporate bond pricing is challenging due to wide variations in bond liquidity and high sensitivity to market volatility. We introduce a multi-agent LLM pipeline, SHARP, that adapts to a bond's liquidity and the prevailing market volatility in two ways: spatially, it routes through a hierarchy of pricing agents which look at trades from bonds in progressively broader cohorts, stopping when an agent's elicited confidence crosses…",
+      "source_name": "arXiv cs.AI",
+      "source_url": "https://arxiv.org/abs/2612.37911",
+      "published_at": "2026-12-25T05:00:00Z",
+      "category": "research_feeds",
+      "tags": [
+        "LLMs",
+        "AI Agents",
+        "Data Pipelines",
+        "Research",
+        "Research Feeds"
+      ],
+      "confidence_score": 0.84,
+      "importance_score": 0.7401,
+      "source_type": "research",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "oai:arXiv.org:2612.37911v1"
+    },
+    {
+      "title": "From Open-World Ontologies to Runtime Assurance Contracts: An Event-Sourced Knowledge Graph Architecture",
+      "summary": "arXiv:2612.37956v1 Announce Type: new Abstract: Moving from file exchange at BIM Stage 2 to Digital Twin Construction at ISO 19650 Stage 3 requires machine-interpretable schemas and enforceable decision rules. Modular construction ontologies rarely reach live site control due to four mismatches: monolithic ifcOWL reasoning latency; OWL's Open-World Assumption (OWA), which treats missing BIM properties and uninspected hidden works as non-violations; in-place updates that…",
+      "source_name": "arXiv cs.AI",
+      "source_url": "https://arxiv.org/abs/2612.37956",
+      "published_at": "2026-12-25T05:00:00Z",
+      "category": "research_feeds",
+      "tags": [
+        "Research",
+        "Research Feeds"
+      ],
+      "confidence_score": 0.84,
+      "importance_score": 0.7401,
+      "source_type": "research",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "oai:arXiv.org:2612.37956v1"
+    },
+    {
+      "title": "Glass-Box Your Compaction: Explaining and Controlling AgentWorking Memory with Graph Edits",
+      "summary": "arXiv:2612.37982v1 Announce Type: new Abstract: Existing context compaction methods for agents remove or reorganize interaction histories to reduce computational cost while preserving task success as far as possible. However, these methods are primarily evaluated by context length and task success rates, without explicitly describing information retention, removal, and merging. This limits our ability to explain compaction outcomes and control information selection. We…",
+      "source_name": "arXiv cs.AI",
+      "source_url": "https://arxiv.org/abs/2612.37982",
+      "published_at": "2026-12-25T05:00:00Z",
+      "category": "research_feeds",
+      "tags": [
+        "AI Agents",
+        "Research",
+        "Research Feeds"
+      ],
+      "confidence_score": 0.84,
+      "importance_score": 0.7401,
+      "source_type": "research",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "oai:arXiv.org:2612.37982v1"
+    },
+    {
+      "title": "Where Does the Error Live? A Three-Level Framework for Evaluating Multi-Agent Workflows in Production",
+      "summary": "arXiv:2612.38007v1 Announce Type: new Abstract: Agents that recommend under uncertainty, in medical triage, incident response, security operations, produce outputs whose correctness is revealed only when a human resolves the case. We present a three-level evaluation framework that exploits this structure: resolution records, generated as a byproduct of normal operations, serve as free ground truth requiring no labeling effort. Deployed on a large infrastructure diagnostic…",
+      "source_name": "arXiv cs.AI",
+      "source_url": "https://arxiv.org/abs/2612.38007",
+      "published_at": "2026-12-25T05:00:00Z",
+      "category": "research_feeds",
+      "tags": [
+        "AI Agents",
+        "Security",
+        "Research",
+        "Research Feeds"
+      ],
+      "confidence_score": 0.84,
+      "importance_score": 0.7401,
+      "source_type": "research",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "oai:arXiv.org:2612.38007v1"
+    },
+    {
+      "title": "Trips to St. Barts, ski slopes, and a 7-fish feast: How business and tech leaders are celebrating the holidays",
+      "summary": "From gaming to gifting, tech and business leaders have been sharing how they're spending the holidays.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/business-tech-leaders-celebrated-christmas-holidays-photos-travel-food-2026-12",
+      "published_at": "2026-12-25T14:25:26Z",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7394,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/business-tech-leaders-celebrated-christmas-holidays-photos-travel-food-2026-12"
+    },
+    {
+      "title": "The Top 5 Consumer Electronics Stories of 2026",
+      "summary": "Surveillance, AI hardware, and open-source tech topped Spectrum’s coverage this year",
+      "source_name": "IEEE Spectrum",
+      "source_url": "https://spectrum.ieee.org/top-consumer-electronics-news-2026",
+      "published_at": "2026-12-25T14:00:02Z",
+      "category": "research_feeds",
+      "tags": [
+        "AI",
+        "Open Source",
+        "Research Feeds"
+      ],
+      "confidence_score": 0.89,
+      "importance_score": 0.7376,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://spectrum.ieee.org/top-consumer-electronics-news-2026"
+    },
+    {
+      "title": "I spent decades at Microsoft, and photos of my desk over the years track how the company's tech has changed",
+      "summary": "Justin Long spent more than 26 years at Microsoft, documenting it all through photos of his decked-out office.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/microsoft-employee-office-photos-buyout-tech-gear-2026-12",
+      "published_at": "2026-12-25T13:53:51Z",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7372,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/microsoft-employee-office-photos-buyout-tech-gear-2026-12"
+    },
+    {
+      "title": "I moved to New York City after almost a decade in Florida. Here are the 12 biggest surprises so far.",
+      "summary": "After living in Florida for nearly a decade, I moved to New York hoping to secure my career as a recent graduate in an uncertain economy.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/moving-to-new-york-from-florida-things-that-surprised-me",
+      "published_at": "2026-12-25T13:07:01Z",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7339,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/moving-to-new-york-from-florida-things-that-surprised-me"
+    },
+    {
+      "title": "BOFH: O Christmas tree, O Christmas tree, how lethal are your branches",
+      "summary": "God rest ye merry gentlemen. Until 3am",
+      "source_name": "The Register",
+      "source_url": "https://www.theregister.com/bofh/2026/12/25/bofh-o-christmas-tree-o-christmas-tree-how-lethal-are-your-branches/5316958",
+      "published_at": "2026-12-25T08:31:00Z",
+      "category": "enterprise_technology",
+      "tags": [
+        "Enterprise Technology"
+      ],
+      "confidence_score": 0.82,
+      "importance_score": 0.7147,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.theregister.com/a/5316958"
+    },
+    {
+      "title": "A Markdown file isn’t a guardrail",
+      "summary": "Ryan chats with DV Lamba, Chief Product and Technology Officer at OneTrust, about moving agentic governance from static policy documents into runtime execution.",
+      "source_name": "Stack Overflow Blog",
+      "source_url": "https://stackoverflow.blog/2026/12/25/a-markdown-file-isn-t-a-guardrail/",
+      "published_at": "2026-12-25T05:40:00Z",
+      "category": "developer_platforms",
+      "tags": [
+        "AI Agents",
+        "Data Governance",
+        "Developer Platforms"
+      ],
+      "confidence_score": 0.84,
+      "importance_score": 0.7029,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "adb92958-6ed9-460a-b99a-1bfbcf8992ac"
+    },
+    {
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "source_name": "TechCrunch - AI",
+      "source_url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "published_at": "2026-12-24T22:32:42Z",
+      "category": "enterprise_technology",
+      "tags": [
+        "AI",
+        "AI Agents",
+        "Enterprise Technology"
+      ],
+      "confidence_score": 0.82,
+      "importance_score": 0.6732,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://techcrunch.com/?p=3203542"
+    },
+    {
+      "title": "😺 Your laptop may match Fable next year",
+      "summary": "Epoch AI projects that a model small enough for a 48GB MacBook Pro could match Claude Fable 5’s benchmark score by mid-2027. See what runs locally today.",
+      "source_name": "The Neuron",
+      "source_url": "https://www.theneurondaily.com/p/december-24-thursday-the-neuron-daily",
+      "published_at": "2026-12-24T10:00:00Z",
+      "category": "ai_newsletters",
+      "tags": [
+        "AI",
+        "AI Models",
+        "Ai Newsletters"
+      ],
+      "confidence_score": 0.62,
+      "importance_score": 0.6209,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.theneurondaily.com/p/december-24-thursday-the-neuron-daily"
+    }
+  ]
+}
