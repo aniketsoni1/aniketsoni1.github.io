@@ -99,3 +99,12 @@ def test_a_failed_map_load_is_not_remembered():
 def test_skipped_sections_are_printed():
     css = (ROOT / "assets/css/profile.css").read_text(encoding="utf-8")
     assert "content-visibility: auto" in css and "@media print { .pf-section { content-visibility: visible; } }" in css
+
+
+def test_structured_data_names_the_current_extension_version():
+    """The version was typed by hand on three pages and stayed behind the Marketplace."""
+    import json
+    listed = {x["id"]: x["version"] for x in json.loads((ROOT / "_data/marketplace.json").read_text(encoding="utf-8"))["extensions"]}
+    for name, key in (("pipeline-failure-agent", "AniketSoni.pipeline-failure-agent-vscode"), ("code-trio", "AniketSoni.code-trio-compare-beautify-spellcheck"), ("docforge", "AniketSoni.docforge-vscode")):
+        page = (Path(SITE) / "extensions" / name / "index.html").read_text(encoding="utf-8")
+        assert re.search(r'"softwareVersion":\s*"([^"]+)"', page).group(1) == listed[key]

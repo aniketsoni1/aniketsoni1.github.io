@@ -40,7 +40,9 @@
     "description": {{ page.description | jsonify }},
     "applicationCategory": "DeveloperApplication",
     "operatingSystem": "Windows, macOS, Linux",
-    "softwareVersion": {{ page.version | jsonify }},
+    {%- comment -%} The daily Marketplace file knows the current version; the page value is only a fallback. {%- endcomment -%}
+    {%- assign listing = site.data.marketplace.extensions | where: "id", page.marketplace_id | first %}
+    "softwareVersion": {{ listing.version | default: page.version | jsonify }},
     "url": {{ page.url | absolute_url | jsonify }},
     "downloadUrl": {{ page.marketplace_url | jsonify }},
     "license": "https://www.apache.org/licenses/LICENSE-2.0",
