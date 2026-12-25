@@ -27,6 +27,7 @@
 .xp-tags { list-style: none; display: flex; flex-wrap: wrap; gap: .4rem; margin: .8rem 0 0; padding: 0; }
 .xp-tags li { font-size: .7rem; color: var(--lime); border: 1px solid var(--lime-line); border-radius: 4px; padding: .2rem .45rem; background: var(--lime-dim); }
 .xp-mentoring { color: var(--muted); margin-top: .3rem; }
+.xp-note { font-size: .78rem; line-height: 1.6; color: var(--muted); max-width: 88ch; }
 @media (max-width: 700px) {
   .xp-card { padding: 1.1rem; }
   .xp-header { grid-template-columns: minmax(0,1fr); gap: .5rem; }

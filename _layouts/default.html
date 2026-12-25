@@ -929,6 +929,11 @@ h2.sec-title{
   font-size:0.95rem;font-weight:500;
   color:var(--text);line-height:1.4;
 }
+/* One link per card: the title. Its ::after covers the card, so the whole card stays clickable. */
+.press-title a{color:inherit;text-decoration:none}
+.press-title a::after{content:'';position:absolute;inset:0;z-index:1}
+.press-title a:focus-visible{outline:none}
+.press-title a:focus-visible::after{outline:2px solid var(--lime);outline-offset:-3px;border-radius:6px}
 .press-desc{font-size:0.8rem;color:var(--muted);line-height:1.6;flex:1}
 .press-footer{
   display:flex;align-items:center;justify-content:space-between;
@@ -1946,7 +1951,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
 
 <!-- ════════════════════ NAV ════════════════════ -->
 <nav id="nav" role="navigation" aria-label="Main navigation">
-  <a href="#hero" class="nav-wordmark" aria-label="Aniket Abhishek Soni home">AS</a>
+  <a href="#hero" class="nav-wordmark" aria-label="AS, Aniket Abhishek Soni, home">AS</a>
   {% include site-nav-toggle.html %}
   <ul id="primary-navigation" class="nav-menu" role="list">
     <li><a href="#about">About</a></li>
@@ -2584,88 +2589,76 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
     <div class="press-grid press-grid--four reveal">
 
       <!-- Article 1 - MedCity News -->
-      <a href="https://medcitynews.com/2026/06/where-healthcare-data-systems-fail-and-how-to-build-them-better/"
-         target="_blank" rel="noopener noreferrer"
-         class="press-card"
-         aria-label="Read article: Where Healthcare Data Systems Fail and How to Build Them Better on MedCity News">
+      <article class="press-card">
         <div class="press-img-wrap press-img-wrap--mc">
           <div class="press-img-bg" aria-hidden="true"><span class="press-img-wm">MC</span></div>
         </div>
         <div class="press-pub">
-          <div class="press-pub-monogram" style="background:rgba(59,130,246,0.12);color:#3b82f6">MC</div>
+          <div class="press-pub-monogram" aria-hidden="true" style="background:rgba(59,130,246,0.12);color:#3b82f6">MC</div>
           <div class="press-pub-name">MedCity News</div>
           <div class="press-pub-type">Contributed article</div>
         </div>
-        <div class="press-title">Where Healthcare Data Systems Fail and How to Build Them Better</div>
+        <h3 class="press-title"><a href="https://medcitynews.com/2026/06/where-healthcare-data-systems-fail-and-how-to-build-them-better/" target="_blank" rel="noopener noreferrer">Where Healthcare Data Systems Fail and How to Build Them Better</a></h3>
         <div class="press-desc">Why healthcare data breaks down once it moves across systems, and why governance, clear definitions and early lineage tracking matter more than compliance rules alone.</div>
         <div class="press-footer">
           <div class="press-meta">Jun 15, 2026 · MedCity Influencers</div>
-          <div class="press-cta">Read Article <span aria-hidden="true">→</span></div>
+          <div class="press-cta" aria-hidden="true">Read Article <span aria-hidden="true">→</span></div>
         </div>
-      </a>
+      </article>
 
       <!-- Article 2 - The AI Journal -->
-      <a href="https://aijourn.com/why-ai-fails-without-data-foundations-lessons-from-building-platforms-in-regulated-industries/"
-         target="_blank" rel="noopener noreferrer"
-         class="press-card"
-         aria-label="Read interview: Why AI Fails Without Data Foundations on The AI Journal">
+      <article class="press-card">
         <div class="press-img-wrap press-img-wrap--aij">
           <div class="press-img-bg" aria-hidden="true"><span class="press-img-wm">AIJ</span></div>
         </div>
         <div class="press-pub">
-          <div class="press-pub-monogram" style="background:color-mix(in srgb, var(--blue) 10%, transparent);color:var(--blue)">AI</div>
+          <div class="press-pub-monogram" aria-hidden="true" style="background:color-mix(in srgb, var(--blue) 10%, transparent);color:var(--blue)">AI</div>
           <div class="press-pub-name">The AI Journal</div>
           <div class="press-pub-type">Written interview</div>
         </div>
-        <div class="press-title">Why AI Fails Without Data Foundations: Lessons from Building Platforms in Regulated Industries</div>
+        <h3 class="press-title"><a href="https://aijourn.com/why-ai-fails-without-data-foundations-lessons-from-building-platforms-in-regulated-industries/" target="_blank" rel="noopener noreferrer">Why AI Fails Without Data Foundations: Lessons from Building Platforms in Regulated Industries</a></h3>
         <div class="press-desc">A written interview on building secure, auditable and resilient enterprise data systems, and what AI readiness means at the data layer.</div>
         <div class="press-footer">
           <div class="press-meta">Feb 9, 2026 · interview by Tom Allen</div>
-          <div class="press-cta">Read Article <span aria-hidden="true">→</span></div>
+          <div class="press-cta" aria-hidden="true">Read Article <span aria-hidden="true">→</span></div>
         </div>
-      </a>
+      </article>
 
       <!-- Article 3 - All Tech Magazine -->
-      <a href="https://alltechmagazine.com/hidden-failures-behind-modern-data-systems/"
-         target="_blank" rel="noopener noreferrer"
-         class="press-card"
-         aria-label="Read interview: Hidden Failures Behind Modern Data Systems on All Tech Magazine">
+      <article class="press-card">
         <div class="press-img-wrap press-img-wrap--at">
           <div class="press-img-bg" aria-hidden="true"><span class="press-img-wm">AT</span></div>
         </div>
         <div class="press-pub">
-          <div class="press-pub-monogram" style="background:rgba(212,168,0,0.12);color:#c49800">AT</div>
+          <div class="press-pub-monogram" aria-hidden="true" style="background:rgba(212,168,0,0.12);color:#c49800">AT</div>
           <div class="press-pub-name">All Tech Magazine</div>
           <div class="press-pub-type">Written interview</div>
         </div>
-        <div class="press-title">Hidden Failures Behind Modern Data Systems</div>
+        <h3 class="press-title"><a href="https://alltechmagazine.com/hidden-failures-behind-modern-data-systems/" target="_blank" rel="noopener noreferrer">Hidden Failures Behind Modern Data Systems</a></h3>
         <div class="press-desc">A written interview on silent pipeline failures, governance gaps and architectural shortcuts that undermine enterprise data reliability.</div>
         <div class="press-footer">
           <div class="press-meta">Apr 2, 2026 · interview by Christy Alex</div>
-          <div class="press-cta">Read Article <span aria-hidden="true">→</span></div>
+          <div class="press-cta" aria-hidden="true">Read Article <span aria-hidden="true">→</span></div>
         </div>
-      </a>
+      </article>
 
       <!-- Article 6 - DZone -->
-      <a href="https://dzone.com/articles/containerize-development-with-docker"
-         target="_blank" rel="noopener noreferrer"
-         class="press-card"
-         aria-label="Read article: Containerizing Spark and Lakehouse Development with Docker on DZone">
+      <article class="press-card">
         <div class="press-img-wrap press-img-wrap--dz">
           <div class="press-img-bg" aria-hidden="true"><span class="press-img-wm">DZ</span></div>
         </div>
         <div class="press-pub">
-          <div class="press-pub-monogram" style="background:rgba(234,138,0,0.12);color:#e08600">DZ</div>
+          <div class="press-pub-monogram" aria-hidden="true" style="background:rgba(234,138,0,0.12);color:#e08600">DZ</div>
           <div class="press-pub-name">DZone</div>
           <div class="press-pub-type">Contributed article</div>
         </div>
-        <div class="press-title">Containerizing Spark and Lakehouse Development with Docker</div>
+        <h3 class="press-title"><a href="https://dzone.com/articles/containerize-development-with-docker" target="_blank" rel="noopener noreferrer">Containerizing Spark and Lakehouse Development with Docker</a></h3>
         <div class="press-desc">Soni shows data engineers how to run a production-like lakehouse on a laptop with Docker - Spark, Delta Lake, object storage, a catalog and orchestration - so pipelines can be tested in CI without mocks. Adapted from his own post first published on DEV and Medium. Featured on DZone's homepage, August 26, 2026.</div>
         <div class="press-footer">
           <div class="press-meta">Aug 25, 2026 · contributor article</div>
-          <div class="press-cta">Read Article <span aria-hidden="true">→</span></div>
+          <div class="press-cta" aria-hidden="true">Read Article <span aria-hidden="true">→</span></div>
         </div>
-      </a>
+      </article>
 
     </div>
 
@@ -2913,7 +2906,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
         <a href="https://www.researchgate.net/profile/Aniket-Abhishek-Soni" target="_blank" rel="noopener noreferrer" class="footer-icon" aria-label="ResearchGate">
           <img src="{% include asset-url.html path="/assets/img/optimized/ResearchGate_logo.png" %}" alt="ResearchGate" loading="lazy" decoding="async" width="16" height="16">
         </a>
-        <a href="https://www.semanticscholar.org/author/Aniket-Abhishek-Soni/2352272973" target="_blank" rel="noopener noreferrer" class="footer-icon footer-icon-text" aria-label="Semantic Scholar">SS</a>
+        <a href="https://www.semanticscholar.org/author/Aniket-Abhishek-Soni/2352272973" target="_blank" rel="noopener noreferrer" class="footer-icon footer-icon-text" aria-label="SS, Semantic Scholar">SS</a>
         {%- unless hp_hold contains "Medium" %}
         <a href="https://medium.com/@aniketsoni1" target="_blank" rel="noopener noreferrer" class="footer-icon footer-icon-text" aria-label="Medium">M</a>
         {%- endunless %}
