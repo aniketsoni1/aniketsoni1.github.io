@@ -1,36 +1,29 @@
 """
-generate_hero_image.py - optional AI hero image for the daily post.
+generate_hero_image.py - picture for the daily post.
 
-Runs in the gold-generate job BEFORE generate_post.py. Provider cascade,
-matching the repo's "never let one provider's failure kill the run" rule:
+Runs in the gold-generate job BEFORE generate_post.py. HERO_IMAGE_MODE decides:
 
-  1. Google `GEMINI_IMAGE_MODEL` (default: gemini-2.5-flash-image) via
-     GEMINI_API_KEY.
-     COST NOTE (verified against Google's pricing page, July 2026): this
-     model's image output has NO free tier - it is billed per image at
-     ~$0.039 / 1024px image. Small but REAL money (~$1.20/month at daily
-     cadence), despite third-party blog posts claiming otherwise.
-     LIFECYCLE NOTE (checked 2026-12-20): Google's deprecations table
-     currently lists gemini-2.5-flash-image for shutdown on 2027-03-15.
-     Recheck https://ai.google.dev/gemini-api/docs/deprecations before
-     selecting a replacement. The model name therefore
-     lives in the GEMINI_IMAGE_MODEL env var - swapping is a one-line
-     workflow change, no code edit.
-  2. Hugging Face serverless Inference (black-forest-labs/FLUX.1-schnell)
-     via HUGGINGFACE_API_KEY. Chosen for its Apache-2.0 license (safe for
-     reuse on a public blog) and speed.
-  3. Skip the image entirely - a missing hero must NEVER fail the job.
+  local (default)  scripts/signal_cover.py draws a 1200 x 630 link-preview card from
+                   this run's own data. No API, no key, no cost, same bytes every time.
+                   It is used for link previews only and is not shown in the article.
+  ai               paid or third-party artwork first (Gemini, then FLUX on Hugging Face),
+                   then the local card. Turn it on only with a billing decision.
+  off              no picture; the post uses the branded default preview.
 
-Every outcome (which provider served, or that both were skipped) is logged
-and recorded in data/runs/YYYY-MM-DD/hero_image.json so the Action log and
-audit trail show the path taken. generate_post.py reads that manifest and
-adds the image to the post's front matter when present.
+History: until 2026-12-24 the workflow always tried the AI route. All 147 recorded
+requests ended with HTTP 429, because Gemini image output has no free quota, and no
+Hugging Face key was set. The step reported success anyway, so nobody noticed.
+In `ai` mode three failed days in a row now raise a visible workflow warning.
 
-Style: abstract tech-minimal - geometric, circuit-inspired artwork in the
-site's palette (near-black + teal). Deliberately NOT a literal illustration
-of any story: abstract art can't misrepresent the news.
+  Gemini    GEMINI_API_KEY, model from GEMINI_IMAGE_MODEL. Default
+            gemini-3.1-flash-lite-image: Google names it as the replacement for
+            gemini-2.5-flash-image, which ends on 2027-03-15 at the earliest
+            (https://ai.google.dev/gemini-api/docs/deprecations, read 2026-12-24).
+            Image output is billed.
+  FLUX      HUGGINGFACE_API_KEY, black-forest-labs/FLUX.1-schnell (Apache-2.0).
 
-Exit code is ALWAYS 0.
+Every outcome is written to data/runs/YYYY-MM-DD/hero_image.json. generate_post.py
+reads that file. Exit code is always 0: a missing picture must not stop the post.
 """
 
 from __future__ import annotations
@@ -38,15 +31,19 @@ from __future__ import annotations
 import base64
 import json
 import os
-from image_metadata import dimensions
+from datetime import date, timedelta
+from pathlib import Path
 from typing import Optional
 
-from utils import REPO_ROOT, get_logger, ny_today, read_json, run_dir, write_json
+from image_metadata import dimensions
+from utils import REPO_ROOT, RUNS_DIR, get_logger, ny_today, read_json, redact, run_dir, write_json
 
 LOG = get_logger("hero_image")
 
 HERO_DIR = REPO_ROOT / "assets" / "img" / "signal"
-DEFAULT_GEMINI_IMAGE_MODEL = "gemini-2.5-flash-image"
+DEFAULT_GEMINI_IMAGE_MODEL = "gemini-3.1-flash-lite-image"
+MODES = ("local", "ai", "off")
+WARN_AFTER_DAYS = 3
 HF_MODEL = "black-forest-labs/FLUX.1-schnell"
 # HF's current serverless endpoint (the old api-inference.huggingface.co
 # host still aliases here; router is the documented form since 2025).
@@ -98,7 +95,7 @@ def _try_gemini(prompt: str) -> tuple[Optional[bytes], str]:
     try:
         resp = requests.post(
             url,
-            params={"key": api_key},
+            headers={"x-goog-api-key": api_key},  # never in the address: errors would repeat it
             json={
                 "contents": [{"parts": [{"text": prompt}]}],
                 "generationConfig": {"responseModalities": ["TEXT", "IMAGE"]},
@@ -106,7 +103,7 @@ def _try_gemini(prompt: str) -> tuple[Optional[bytes], str]:
             timeout=TIMEOUT,
         )
         if resp.status_code != 200:
-            reason = f"HTTP {resp.status_code}: {resp.text[:300]}"
+            reason = f"HTTP {resp.status_code}: {redact(resp.text[:300])}"
             LOG.warning("Gemini [%s] %s", model, reason)
             return None, reason
         data = resp.json()
@@ -121,8 +118,8 @@ def _try_gemini(prompt: str) -> tuple[Optional[bytes], str]:
         LOG.warning("Gemini [%s] %s", model, reason)
         return None, reason
     except Exception as exc:
-        LOG.warning("Gemini [%s] failed: %s", model, exc)
-        return None, f"exception: {exc}"
+        LOG.warning("Gemini [%s] failed: %s", model, redact(exc))
+        return None, f"exception: {redact(exc)}"
 
 
 def _try_flux(prompt: str) -> tuple[Optional[bytes], str]:
@@ -144,77 +141,116 @@ def _try_flux(prompt: str) -> tuple[Optional[bytes], str]:
         if resp.status_code == 200 and ctype.startswith("image/"):
             LOG.info("FLUX.1-schnell served the hero image")
             return resp.content, "ok"
-        reason = f"HTTP {resp.status_code} ({ctype}): {resp.text[:300]}"
+        reason = f"HTTP {resp.status_code} ({ctype}): {redact(resp.text[:300])}"
         LOG.warning("FLUX %s", reason)
         return None, reason
     except Exception as exc:
-        LOG.warning("FLUX failed: %s", exc)
-        return None, f"exception: {exc}"
+        LOG.warning("FLUX failed: %s", redact(exc))
+        return None, f"exception: {redact(exc)}"
+
+
+def _try_local(today: date) -> tuple[Optional[bytes], str, str]:
+    """The card drawn from this run's data. Returns (png|None, reason, alt text)."""
+    try:
+        import signal_cover
+
+        payload = read_json(run_dir(today, create=False) / "news_validated.json")
+        items, checked = payload.get("items") or [], int(payload.get("sources_checked") or 0)
+        if not items:
+            return None, "skipped: no validated items in this run", ""
+        return signal_cover.render(REPO_ROOT, today, items, checked), "ok", signal_cover.alt_text(today, items, checked)
+    except Exception as exc:
+        LOG.warning("Local card failed: %s", redact(exc))
+        return None, f"exception: {redact(exc)}", ""
+
+
+def failed_ai_days(today: date, runs: Path = RUNS_DIR, limit: int = 30) -> int:
+    """How many recorded days in a row, before today, had AI attempts and no AI picture."""
+    count = 0
+    for back in range(1, limit + 1):
+        path = runs / (today - timedelta(days=back)).isoformat() / "hero_image.json"
+        if not path.exists():
+            break
+        try:
+            tried = [a for a in read_json(path).get("attempts") or [] if a.get("provider") in ("gemini", "huggingface")]
+        except Exception:
+            break
+        if not tried or any(a.get("ok") for a in tried):
+            break
+        count += 1
+    return count
 
 
 def main() -> int:
     today = ny_today()
     rundir = run_dir(today)
-    prompt = _build_prompt()
-    LOG.info("Hero prompt: %s", prompt[:140])
+    mode = os.environ.get("HERO_IMAGE_MODE", "").strip().lower() or "local"
+    if mode not in MODES:
+        LOG.warning("Unknown HERO_IMAGE_MODE %r - using 'local'", mode)
+        mode = "local"
 
-    provider, model, image = None, None, None
+    provider, model, image, prompt = None, None, None, None
+    alt = f"Preview image for The Daily Tech Signal, {today:%B} {today.day}, {today.year}"
     attempts: list[dict] = []
 
-    gemini_model = os.environ.get("GEMINI_IMAGE_MODEL", "").strip() or DEFAULT_GEMINI_IMAGE_MODEL
-    image, reason = _try_gemini(prompt)
-    attempts.append({"provider": "gemini", "model": gemini_model, "ok": image is not None, "reason": reason})
-    if image is not None:
-        provider, model = "gemini", gemini_model
-    else:
-        image, reason = _try_flux(prompt)
-        attempts.append({"provider": "huggingface", "model": HF_MODEL, "ok": image is not None, "reason": reason})
+    if mode == "ai":
+        prompt = _build_prompt()
+        LOG.info("Prompt: %s", prompt[:140])
+        gemini_model = os.environ.get("GEMINI_IMAGE_MODEL", "").strip() or DEFAULT_GEMINI_IMAGE_MODEL
+        for name, used, call in (("gemini", gemini_model, _try_gemini), ("huggingface", HF_MODEL, _try_flux)):
+            image, reason = call(prompt)
+            if image is not None and not dimensions(image):
+                image, reason = None, "unsupported image format"
+            attempts.append({"provider": name, "model": used, "ok": image is not None, "reason": reason})
+            if image is not None:
+                provider, model, alt = name, used, "Abstract teal-on-dark circuit artwork for today's Daily Tech Signal"
+                break
+        else:
+            days = failed_ai_days(today) + 1
+            if days >= WARN_AFTER_DAYS:
+                print(f"::warning title=AI artwork has failed {days} days in a row::"
+                      f"{redact(attempts[0]['reason'])[:160]!r} - set HERO_IMAGE_MODE=local or fix the provider.")
+
+    if image is None and mode in ("local", "ai"):
+        image, reason, local_alt = _try_local(today)
+        attempts.append({"provider": "local", "model": "signal-cover-1", "ok": image is not None, "reason": reason})
         if image is not None:
-            provider, model = "huggingface", HF_MODEL
+            provider, model, alt = "local", "signal-cover-1", local_alt
+        else:
+            print("::warning title=No preview card today::The post uses the branded default preview.")
 
     manifest: dict = {
         "post_date": today.isoformat(),
+        "mode": mode,
         "provider": provider,
         "model": model,
-        "attempts": attempts,  # audit: exactly why each leg served or didn't
+        "attempts": attempts,  # audit: exactly why each step served or did not
         "prompt": prompt,
         "path": None,
-        "alt": "Abstract teal-on-dark circuit artwork for today's Daily Tech Signal",
+        "alt": alt,
     }
-
-    if image is None:
-        LOG.warning("No hero image today (both providers skipped/failed) - post ships without one.")
-    elif dimensions(image):
+    if image is not None:
         HERO_DIR.mkdir(parents=True, exist_ok=True)
-        ext = _ext_for(image)
-        path = HERO_DIR / f"{today.isoformat()}-hero{ext}"
+        path = HERO_DIR / f"{today.isoformat()}-{'card' if provider == 'local' else 'hero'}{_ext_for(image)}"
         path.write_bytes(image)
         manifest["path"] = f"/assets/img/signal/{path.name}"
         manifest["width"], manifest["height"] = dimensions(image)
-        LOG.info("Hero image (%d KB, %s) → %s", len(image) // 1024, provider, path)
-
-    if image is not None and manifest["path"] is None:
-        LOG.warning("Artwork has no supported image dimensions; using the branded preview instead.")
+        LOG.info("Preview image (%d KB, %s) -> %s", len(image) // 1024, provider, path)
     write_json(rundir / "hero_image.json", manifest)
 
-    # Surface the outcome on the Actions run summary page (no log digging).
+    # Show the outcome on the run's summary page.
     summary_path = os.environ.get("GITHUB_STEP_SUMMARY")
     if summary_path:
         try:
-            lines = ["### 🎨 Hero image", ""]
-            for a in attempts:
-                icon = "✅" if a["ok"] else "▫️"
-                lines.append(f"- {icon} `{a['provider']}` ({a['model']}): {a['reason']}")
-            if manifest["path"]:
-                lines.append(f"\n**Served:** `{manifest['path']}`")
-            else:
-                lines.append("\n**No image this run** - post ships without one (by design).")
+            lines = ["### Preview image", "", f"Mode: `{mode}`"]
+            lines += [f"- {'served' if a['ok'] else 'failed'}: `{a['provider']}` ({a['model']}): {a['reason']}" for a in attempts]
+            lines.append(f"\n**File:** `{manifest['path']}`" if manifest["path"] else "\n**No image in this run.** The post uses the branded default preview.")
             with open(summary_path, "a", encoding="utf-8") as fh:
                 fh.write("\n".join(lines) + "\n")
         except Exception:
             pass
 
-    return 0  # by design: a missing image never fails the pipeline
+    return 0  # a missing picture never stops the post
 
 
 if __name__ == "__main__":

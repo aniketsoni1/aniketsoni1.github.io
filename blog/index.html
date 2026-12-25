@@ -52,12 +52,24 @@ description: "The Daily Tech Signal: an AI-assisted daily brief on AI, data engi
 <!-- ══════════ Archive list ══════════ -->
 <section class="blog-archive-wrap">
   <div class="sec-eyebrow"><span class="eyebrow-mark">//</span> Archive</div>
-  <ul class="blog-archive" role="list">
+  <div class="archive-tools" id="archive" data-archive-tools hidden>
+    <label for="archive-q">Find an edition</label>
+    <input type="search" id="archive-q" autocomplete="off" spellcheck="false" placeholder="Topic, product or company" aria-describedby="archive-count">
+    <p id="archive-count" class="archive-count" role="status" aria-live="polite"></p>
+  </div>
+  <ul class="blog-archive" role="list" data-archive data-headlines="{{ '/blog/search.json' | relative_url }}">
+    {%- assign shown_month = "" -%}
     {%- for post in site.posts offset: 1 %}
-    <li class="archive-row">
+    {%- capture month %}{{ post.date | date: "%B %Y" }}{% endcapture -%}
+    {%- if month != shown_month %}
+    <li class="archive-month" data-month><h3>{{ month }}</h3></li>
+    {%- assign shown_month = month -%}
+    {%- endif %}
+    {%- capture lead %}{% include post-lead.html post=post %}{% endcapture %}
+    <li class="archive-row" data-t="{{ post.tags | join: ' ' | escape }}">
       <a href="{{ post.url | relative_url }}" class="archive-link">
         <time class="archive-date" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y·%m·%d" }}</time>
-        <span class="archive-title">{{ post.title }}{% if post.edition == "perspective" %} <span class="perspective-badge">Perspective</span>{% endif %}</span>
+        <span class="archive-title">{{ post.title }}{% if post.edition == "perspective" %} <span class="perspective-badge">Perspective</span>{% endif %}{% if lead != "" %}<span class="archive-lead">{{ lead }}</span>{% endif %}</span>
         <span class="archive-cats">
           {%- for cat in post.categories limit: 3 %}{{ cat }}{% unless forloop.last %} / {% endunless %}{%- endfor %}
           <span class="archive-views" data-views="{{ post.url }}" hidden><span data-views-n></span> views</span>
@@ -75,7 +87,7 @@ description: "The Daily Tech Signal: an AI-assisted daily brief on AI, data engi
 <section class="blog-tags-wrap">
   <div class="sec-eyebrow"><span class="eyebrow-mark">//</span> Signal tags</div>
   <div class="blog-tagcloud">
-    {%- for tag in all_tags %}{% if tag != "" %}<span class="cloud-tag">{{ tag | strip }}</span>{% endif %}{%- endfor %}
+    {%- for tag in all_tags %}{% if tag != "" %}<a class="cloud-tag" href="{{ '/blog/' | relative_url }}?q={{ tag | strip | url_encode }}#archive" data-tag="{{ tag | strip | escape }}">{{ tag | strip }}</a>{% endif %}{%- endfor %}
   </div>
 </section>
 {% endif %}
@@ -90,3 +102,4 @@ description: "The Daily Tech Signal: an AI-assisted daily brief on AI, data engi
   </p>
 </section>
 {% endif %}
+<script src="{% include asset-url.html path="/assets/js/blog-archive.js" %}" defer></script>

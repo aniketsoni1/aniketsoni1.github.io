@@ -175,19 +175,15 @@ jobs:
           name: silver-run-data
           path: data/runs
 
-      # Optional AI hero image - provider cascade (Gemini → FLUX → skip).
-      # Never fails the job; the log shows which provider served (or none).
-      # GEMINI_IMAGE_MODEL stays configurable. As of 2026-12-20, Google's
-      # lifecycle table lists 2027-03-15 for gemini-2.5-flash-image; recheck
-      # https://ai.google.dev/gemini-api/docs/deprecations before changing it.
-      - name: Generate Hero Image (cascade, never-fail)
+      # Link-preview card, drawn from this run's own data by scripts/signal_cover.py.
+      # No API, no key, no cost. The earlier AI image step failed on all 147 recorded
+      # days (HTTP 429: image output has no free quota). To use paid artwork instead,
+      # set HERO_IMAGE_MODE to "ai" and pass GEMINI_API_KEY or HUGGINGFACE_API_KEY here.
+      - name: Draw the link-preview card (local, no API)
         env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_IMAGE_MODEL: gemini-2.5-flash-image
-          HUGGINGFACE_API_KEY: ${{ secrets.HUGGINGFACE_API_KEY }}
-        # The script always exits 0; the `||` is a final backstop so even a
-        # crash (import error, OOM, …) cannot fail the gold job.
-        run: python scripts/generate_hero_image.py || echo "::warning::hero image generation crashed - continuing without an image"
+          HERO_IMAGE_MODE: local
+        # The script always exits 0; `||` also covers a crash, and says so.
+        run: python scripts/generate_hero_image.py || echo "::warning::preview card crashed - the post uses the default preview"
 
       # Deterministic Jinja2 rendering (AI only for language).
       - name: Generate Jekyll Markdown Post
@@ -221,7 +217,7 @@ jobs:
           retention-days: 7
           if-no-files-found: error
 
-      - name: Hand off hero image
+      - name: Hand off preview image
         uses: actions/upload-artifact@v4
         with:
           name: gold-hero
@@ -252,7 +248,7 @@ jobs:
           name: gold-post
           path: _posts
 
-      - name: Pull hero image
+      - name: Pull preview image
         uses: actions/download-artifact@v4
         # If no image was produced, this artifact may not exist - that must
         # never block publishing the post itself.

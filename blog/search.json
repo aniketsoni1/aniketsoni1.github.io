@@ -1,0 +1,8 @@
+---
+layout: null
+sitemap: false
+image: false
+---
+{%- comment -%} Story headlines of every edition, for the archive search. Loaded only when the search field is used. {%- endcomment -%}
+{ {% for post in site.posts %}{{ post.url | jsonify }}: {% capture heads %}{% assign parts = post.content | split: "<h3" %}{% for part in parts offset: 1 %}{{ part | split: ">" | slice: 1, 99 | join: ">" | split: "</h3>" | first | strip_html | strip_newlines }} | {% endfor %}{% endcapture %}{{ heads | strip | jsonify }}{% unless forloop.last %},
+{% endunless %}{% endfor %} }

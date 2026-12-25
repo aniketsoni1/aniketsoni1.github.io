@@ -11,9 +11,9 @@
 
 <!-- ═══ PRIMARY SEO ═══ -->
 <title>Aniket Abhishek Soni - Senior Data Engineer & IEEE Senior Member</title>
-<meta name="description" content="Aniket Abhishek Soni, Senior Data Engineer in New York: enterprise data pipelines and AI analytics. IEEE Senior Member, book co-author and researcher.">
+<meta name="description" content="Aniket Abhishek Soni, Senior Data Engineer in New York: data pipelines and data-quality controls on Databricks and Snowflake. IEEE Senior Member and researcher.">
 <meta name="google-site-verification" content="5ea494305f5de25e">
-<meta name="keywords" content="Aniket Abhishek Soni, Senior Data Engineer, IEEE Senior Member, Databricks, Snowflake, PySpark, Data Pipelines, Cloud Engineer, Research, SMIEEE, New York">
+<meta name="keywords" content="Aniket Abhishek Soni, Senior Data Engineer, IEEE Senior Member, Databricks, Snowflake, dbt, PySpark, Data Pipelines, Data Quality, Research, New York">
 <meta name="author" content="Aniket Abhishek Soni">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
 <meta name="theme-color" content="#050505" media="(prefers-color-scheme: dark)">
@@ -27,7 +27,7 @@
 <!-- ═══ OPEN GRAPH ═══ -->
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Aniket Abhishek Soni - Senior Data Engineer and IEEE Senior Member">
-<meta property="og:description" content="Senior Data Engineer focused on enterprise data pipelines and AI-powered analytics, with data engineering at Cognizant since 2021. Peer-reviewed researcher, book co-author, technology awards judge and conference peer reviewer.">
+<meta property="og:description" content="Senior Data Engineer building data pipelines, data-quality controls and reporting data on Databricks and Snowflake, at Cognizant since 2021. Peer-reviewed researcher, book co-author, technology awards judge and conference peer reviewer.">
 <meta property="og:url" content="https://aniketsoni.com/">
 <meta property="og:site_name" content="Aniket Abhishek Soni">
 <meta property="og:image" content="https://aniketsoni.com/assets/img/social/aniket-abhishek-soni-portfolio.jpg">
@@ -42,7 +42,7 @@
 <!-- ═══ TWITTER CARD ═══ -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Aniket Abhishek Soni - Senior Data Engineer and IEEE Senior Member">
-<meta name="twitter:description" content="Senior Data Engineer focused on enterprise data pipelines and AI-powered analytics, with data engineering at Cognizant since 2021. Peer-reviewed researcher, book co-author, technology awards judge and conference peer reviewer.">
+<meta name="twitter:description" content="Senior Data Engineer building data pipelines, data-quality controls and reporting data on Databricks and Snowflake, at Cognizant since 2021. Peer-reviewed researcher, book co-author, technology awards judge and conference peer reviewer.">
 <meta name="twitter:image" content="https://aniketsoni.com/assets/img/social/aniket-abhishek-soni-portfolio.jpg">
 <meta name="twitter:image:alt" content="Aniket Abhishek Soni, Senior Data Engineer - portrait with name and title">
 
@@ -64,7 +64,7 @@
       "additionalName": "Abhishek",
       "familyName": "Soni",
       "jobTitle": "Senior Data Engineer",
-      "description": "Senior Data Engineer designing enterprise data pipelines, AI-powered analytics systems and cloud infrastructure. Data engineering at Cognizant Technology Solutions since 2021. Co-author of a book on AI-enabled cloud operations and author of peer-reviewed conference papers in AI, data engineering and distributed systems{% if hp_gs_ok %}, with {{ hp_gs.citations }} citations on Google Scholar{% endif %}. Judge for the MIT $100K, SIIA Neal Awards, I-COM Data Creativity Awards and Anthem Awards; peer reviewer for IEEE-affiliated and other international conferences; and recipient of the AFCEA 40 Under Forty Award (2024). Senior Member of IEEE (SMIEEE). Has mentored students and early-career professionals.",
+      "description": "Senior Data Engineer building data pipelines, data-quality controls and reporting data on Databricks and Snowflake. Data engineering at Cognizant Technology Solutions since 2021. Co-author of a book on AI-enabled cloud operations and author of peer-reviewed conference papers in AI, data engineering and distributed systems{% if hp_gs_ok %}, with {{ hp_gs.citations }} citations on Google Scholar{% endif %}. Judge for the MIT $100K, SIIA Neal Awards, I-COM Data Creativity Awards and Anthem Awards; peer reviewer for IEEE-affiliated and other international conferences; and recipient of the AFCEA 40 Under Forty Award (2024). Senior Member of IEEE (SMIEEE). Has mentored students and early-career professionals.",
       "url": "https://aniketsoni.com",
       "image": {
         "@type": "ImageObject",
@@ -150,17 +150,12 @@
         "PySpark",
         "Python",
         "SQL",
-        "Cloud Architecture",
+        "dbt",
         "AWS",
-        "Google Cloud Platform",
-        "Azure",
-        "Machine Learning",
-        "Geospatial Analytics",
-        "Financial Data Systems",
-        "Healthcare Data",
+        "Data Quality",
         "Data Governance",
-        "Distributed Systems",
-        "AI/ML Integration"
+        "Healthcare Data",
+        "Financial Data Systems"
       ],
       "sameAs": [
         {% unless hp_hold contains "Wikidata" %}"https://www.wikidata.org/wiki/Q134969255",{% endunless %}
@@ -934,6 +929,11 @@ h2.sec-title{
   font-size:0.95rem;font-weight:500;
   color:var(--text);line-height:1.4;
 }
+/* One link per card: the title. Its ::after covers the card, so the whole card stays clickable. */
+.press-title a{color:inherit;text-decoration:none}
+.press-title a::after{content:'';position:absolute;inset:0;z-index:1}
+.press-title a:focus-visible{outline:none}
+.press-title a:focus-visible::after{outline:2px solid var(--lime);outline-offset:-3px;border-radius:6px}
 .press-desc{font-size:0.8rem;color:var(--muted);line-height:1.6;flex:1}
 .press-footer{
   display:flex;align-items:center;justify-content:space-between;
@@ -1951,7 +1951,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
 
 <!-- ════════════════════ NAV ════════════════════ -->
 <nav id="nav" role="navigation" aria-label="Main navigation">
-  <a href="#hero" class="nav-wordmark" aria-label="Aniket Abhishek Soni home">AS</a>
+  <a href="#hero" class="nav-wordmark" aria-label="AS, Aniket Abhishek Soni, home">AS</a>
   {% include site-nav-toggle.html %}
   <ul id="primary-navigation" class="nav-menu" role="list">
     <li><a href="#about">About</a></li>
@@ -1987,11 +1987,11 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
     </h1>
 
     <p class="hero-role">
-      <span>Senior Data Engineer</span> - Databricks · Snowflake · Cloud · AI/ML
+      <span>Senior Data Engineer</span> - Databricks · Snowflake · dbt · Data quality
     </p>
 
     <p class="hero-bio">
-      At Cognizant since 2021, I build enterprise data pipelines, data-quality controls and AI analytics. I also research, write and review work in data engineering and applied AI.
+      At Cognizant since 2021, I build data pipelines, data-quality rules and the reporting data teams rely on. I also research, write and review work in data engineering and applied AI.
     </p>
 
     <div class="hero-cta">
@@ -2022,7 +2022,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
       <div class="status-row">
         <div class="status-dot" aria-hidden="true"></div>
         <span class="status-text">Professional focus</span>
-        <span class="status-val">Data engineering &amp; AI analytics</span>
+        <span class="status-val">Data engineering &amp; data quality</span>
       </div>
       <div class="status-row">
         <div class="status-dot" aria-hidden="true"></div>
@@ -2116,7 +2116,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
     <h2 class="sec-title">About</h2>
     <div class="about-grid reveal">
       <div class="about-text">
-        <p>Aniket Abhishek Soni is a <strong>Senior Data Engineer</strong> based in New York. His data engineering work at Cognizant Technology Solutions since 2021 spans financial services, asset management and healthcare. He designs data pipelines, validation workflows and production monitoring with Databricks, Snowflake, Python and SQL, and mentors colleagues on data modeling and pipeline design.</p>
+        <p>Aniket Abhishek Soni is a <strong>Senior Data Engineer</strong> based in New York. His data engineering work at Cognizant Technology Solutions since 2021 spans financial services, asset management and healthcare. He builds data pipelines, data-quality rules and automated reporting workflows with Databricks, dbt, Snowflake, Python and SQL. He also runs first-round technical interviews and helps new engineers get started.</p>
         <p>Beyond his engineering role, Aniket is an active <strong>researcher and published author</strong>: peer-reviewed conference papers in AI, data engineering, distributed systems and cybersecurity, a co-authored book with Technical Press, a forthcoming book chapter with Wiley-Scrivener and a published US patent application.{% if hp_gs_ok %} His research has been cited {{ hp_gs.citations }} times on Google Scholar (as of {{ hp_gs.as_of | date: "%B %Y" }}).{% endif %}</p>
         <p>He serves the technology community as a <strong>judge, peer reviewer, speaker and mentor</strong>: judging for {{ jm_award_short | array_to_sentence_string }}; IEEE Senior Member application review panels; conference and open preprint peer review; and mentoring through Freedom Employability Academy (India), ENGin (Ukraine), Southern Arkansas University's Career AIM program and TopMate. Earlier, as a volunteer with Climate Change Xplorers (2020 - 2021), he analyzed public weather data with geospatial methods to suggest locations for additional IoT weather stations.</p>
       </div>
@@ -2156,12 +2156,12 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
         <div class="expertise-card">
           <div class="expertise-card-label">Areas of Expertise</div>
           <div class="expertise-tags">
-            <span class="expertise-tag">Enterprise Data Architecture</span>
-            <span class="expertise-tag">AI/ML Integration</span>
-            <span class="expertise-tag">Cloud-Native Systems</span>
-            <span class="expertise-tag">Distributed Systems Research</span>
-            <span class="expertise-tag">Climate Tech &amp; Geospatial</span>
-            <span class="expertise-tag">Data Governance</span>
+            <span class="expertise-tag">Data Pipelines</span>
+            <span class="expertise-tag">Data Quality &amp; Reconciliation</span>
+            <span class="expertise-tag">Pipeline Reliability</span>
+            <span class="expertise-tag">dbt &amp; Analytics Engineering</span>
+            <span class="expertise-tag">Healthcare &amp; Financial Data</span>
+            <span class="expertise-tag">Applied AI Research</span>
           </div>
         </div>
       </div>
@@ -2182,9 +2182,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
             <div class="pipe-item" role="listitem"><span class="pipe-dot" aria-hidden="true"></span>Python</div>
             <div class="pipe-item" role="listitem"><span class="pipe-dot" aria-hidden="true"></span>SQL</div>
             <div class="pipe-item" role="listitem"><span class="pipe-dot" aria-hidden="true"></span>PySpark</div>
-            <div class="pipe-item" role="listitem"><span class="pipe-dot" aria-hidden="true"></span>Java</div>
-            <div class="pipe-item" role="listitem"><span class="pipe-dot" aria-hidden="true"></span>Go (Golang)</div>
-            <div class="pipe-item" role="listitem"><span class="pipe-dot" aria-hidden="true"></span>Scala</div>
+            <div class="pipe-item" role="listitem"><span class="pipe-dot" aria-hidden="true"></span>TypeScript</div>
           </div>
         </div>
         <div class="pipe-col">
@@ -2193,53 +2191,47 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
             <div class="pipe-item" role="listitem"><span class="pipe-dot" aria-hidden="true"></span>Databricks</div>
             <div class="pipe-item" role="listitem"><span class="pipe-dot" aria-hidden="true"></span>Snowflake</div>
             <div class="pipe-item" role="listitem"><span class="pipe-dot" aria-hidden="true"></span>Delta Lake</div>
+            <div class="pipe-item" role="listitem"><span class="pipe-dot" aria-hidden="true"></span>Unity Catalog</div>
             <div class="pipe-item" role="listitem"><span class="pipe-dot" aria-hidden="true"></span>PostgreSQL</div>
-            <div class="pipe-item" role="listitem"><span class="pipe-dot" aria-hidden="true"></span>MongoDB</div>
-            <div class="pipe-item" role="listitem"><span class="pipe-dot" aria-hidden="true"></span>SQL Server</div>
           </div>
         </div>
         <div class="pipe-col">
           <div class="pipe-header"><span class="pipe-header-icon" aria-hidden="true">🔄</span>Pipelines</div>
           <div class="pipe-items" role="list">
-            <div class="pipe-item" role="listitem"><span class="pipe-dot" aria-hidden="true"></span>Apache Airflow</div>
-            <div class="pipe-item" role="listitem"><span class="pipe-dot" aria-hidden="true"></span>Spark Streaming</div>
+            <div class="pipe-item" role="listitem"><span class="pipe-dot" aria-hidden="true"></span>dbt</div>
+            <div class="pipe-item" role="listitem"><span class="pipe-dot" aria-hidden="true"></span>Databricks Workflows</div>
+            <div class="pipe-item" role="listitem"><span class="pipe-dot" aria-hidden="true"></span>Apache Airflow (operations)</div>
             <div class="pipe-item" role="listitem"><span class="pipe-dot" aria-hidden="true"></span>ETL / ELT</div>
-            <div class="pipe-item" role="listitem"><span class="pipe-dot" aria-hidden="true"></span>Data Observability</div>
-            <div class="pipe-item" role="listitem"><span class="pipe-dot" aria-hidden="true"></span>CI/CD Pipelines</div>
-            <div class="pipe-item" role="listitem"><span class="pipe-dot" aria-hidden="true"></span>GitLab / GitHub</div>
+            <div class="pipe-item" role="listitem"><span class="pipe-dot" aria-hidden="true"></span>Run alerts and retries</div>
           </div>
         </div>
         <div class="pipe-col">
-          <div class="pipe-header"><span class="pipe-header-icon" aria-hidden="true">☁️</span>Cloud</div>
+          <div class="pipe-header"><span class="pipe-header-icon" aria-hidden="true">☁️</span>Cloud &amp; delivery</div>
           <div class="pipe-items" role="list">
-            <div class="pipe-item" role="listitem"><span class="pipe-dot" aria-hidden="true"></span>AWS (S3, Glue, EC2)</div>
-            <div class="pipe-item" role="listitem"><span class="pipe-dot" aria-hidden="true"></span>GCP</div>
-            <div class="pipe-item" role="listitem"><span class="pipe-dot" aria-hidden="true"></span>Azure / OneLake</div>
+            <div class="pipe-item" role="listitem"><span class="pipe-dot" aria-hidden="true"></span>AWS (S3, CodePipeline)</div>
+            <div class="pipe-item" role="listitem"><span class="pipe-dot" aria-hidden="true"></span>GitHub</div>
+            <div class="pipe-item" role="listitem"><span class="pipe-dot" aria-hidden="true"></span>GitLab CI/CD</div>
             <div class="pipe-item" role="listitem"><span class="pipe-dot" aria-hidden="true"></span>Docker</div>
-            <div class="pipe-item" role="listitem"><span class="pipe-dot" aria-hidden="true"></span>Kubernetes</div>
-            <div class="pipe-item" role="listitem"><span class="pipe-dot" aria-hidden="true"></span>IAM / KMS</div>
           </div>
         </div>
         <div class="pipe-col">
-          <div class="pipe-header"><span class="pipe-header-icon" aria-hidden="true">📊</span>Analytics</div>
+          <div class="pipe-header"><span class="pipe-header-icon" aria-hidden="true">📊</span>Quality &amp; reporting</div>
           <div class="pipe-items" role="list">
-            <div class="pipe-item" role="listitem"><span class="pipe-dot" aria-hidden="true"></span>Power BI</div>
-            <div class="pipe-item" role="listitem"><span class="pipe-dot" aria-hidden="true"></span>Tableau</div>
+            <div class="pipe-item" role="listitem"><span class="pipe-dot" aria-hidden="true"></span>YAML data-quality rules</div>
+            <div class="pipe-item" role="listitem"><span class="pipe-dot" aria-hidden="true"></span>Quarantine tables</div>
+            <div class="pipe-item" role="listitem"><span class="pipe-dot" aria-hidden="true"></span>Source-to-report reconciliation</div>
+            <div class="pipe-item" role="listitem"><span class="pipe-dot" aria-hidden="true"></span>Power BI (KPI tables)</div>
             <div class="pipe-item" role="listitem"><span class="pipe-dot" aria-hidden="true"></span>Matplotlib / Seaborn</div>
-            <div class="pipe-item" role="listitem"><span class="pipe-dot" aria-hidden="true"></span>Folium / Geoplot</div>
-            <div class="pipe-item" role="listitem"><span class="pipe-dot" aria-hidden="true"></span>KPI Dashboards</div>
-            <div class="pipe-item" role="listitem"><span class="pipe-dot" aria-hidden="true"></span>Scikit-learn</div>
           </div>
         </div>
         <div class="pipe-col">
           <div class="pipe-header"><span class="pipe-header-icon" aria-hidden="true">🧠</span>Domains</div>
           <div class="pipe-items" role="list">
-            <div class="pipe-item" role="listitem"><span class="pipe-dot" aria-hidden="true"></span>Financial Data</div>
-            <div class="pipe-item" role="listitem"><span class="pipe-dot" aria-hidden="true"></span>Geospatial Analytics</div>
-            <div class="pipe-item" role="listitem"><span class="pipe-dot" aria-hidden="true"></span>NLP / Speech AI</div>
-            <div class="pipe-item" role="listitem"><span class="pipe-dot" aria-hidden="true"></span>Climate / NOAA</div>
-            <div class="pipe-item" role="listitem"><span class="pipe-dot" aria-hidden="true"></span>Data Governance</div>
             <div class="pipe-item" role="listitem"><span class="pipe-dot" aria-hidden="true"></span>Healthcare Data</div>
+            <div class="pipe-item" role="listitem"><span class="pipe-dot" aria-hidden="true"></span>Financial Data</div>
+            <div class="pipe-item" role="listitem"><span class="pipe-dot" aria-hidden="true"></span>Data Governance</div>
+            <div class="pipe-item" role="listitem"><span class="pipe-dot" aria-hidden="true"></span>Speech recognition (research)</div>
+            <div class="pipe-item" role="listitem"><span class="pipe-dot" aria-hidden="true"></span>Climate / NOAA (volunteer)</div>
           </div>
         </div>
       </div>
@@ -2267,8 +2259,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
         <span class="t-line"><span class="t-prompt">$</span> <span class="t-cmd">load_career --all --format=timeline</span></span>
         <span class="t-line t-out">Initializing career data...</span>
         {%- assign X = site.data.profile.experience -%}
-        {%- assign inds = "" | split: "" -%}{%- for e in X -%}{%- assign inds = inds | concat: e.industries -%}{%- endfor -%}
-        <span class="t-line t-out">Found {{ X.size }} roles across {{ inds | uniq | size }} industries</span>
+        <span class="t-line t-out">Found {{ X.size }} organizations</span>
         <span class="t-line t-out">Sorting by recency...</span>
         <span class="t-line t-out" id="tl-active-line">▸ Scroll to navigate timeline</span>
         <span class="t-line"><span class="t-cursor"></span></span>
@@ -2598,88 +2589,76 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
     <div class="press-grid press-grid--four reveal">
 
       <!-- Article 1 - MedCity News -->
-      <a href="https://medcitynews.com/2026/06/where-healthcare-data-systems-fail-and-how-to-build-them-better/"
-         target="_blank" rel="noopener noreferrer"
-         class="press-card"
-         aria-label="Read article: Where Healthcare Data Systems Fail and How to Build Them Better on MedCity News">
+      <article class="press-card">
         <div class="press-img-wrap press-img-wrap--mc">
           <div class="press-img-bg" aria-hidden="true"><span class="press-img-wm">MC</span></div>
         </div>
         <div class="press-pub">
-          <div class="press-pub-monogram" style="background:rgba(59,130,246,0.12);color:#3b82f6">MC</div>
+          <div class="press-pub-monogram" aria-hidden="true" style="background:rgba(59,130,246,0.12);color:#3b82f6">MC</div>
           <div class="press-pub-name">MedCity News</div>
           <div class="press-pub-type">Contributed article</div>
         </div>
-        <div class="press-title">Where Healthcare Data Systems Fail and How to Build Them Better</div>
+        <h3 class="press-title"><a href="https://medcitynews.com/2026/06/where-healthcare-data-systems-fail-and-how-to-build-them-better/" target="_blank" rel="noopener noreferrer">Where Healthcare Data Systems Fail and How to Build Them Better</a></h3>
         <div class="press-desc">Why healthcare data breaks down once it moves across systems, and why governance, clear definitions and early lineage tracking matter more than compliance rules alone.</div>
         <div class="press-footer">
           <div class="press-meta">Jun 15, 2026 · MedCity Influencers</div>
-          <div class="press-cta">Read Article <span aria-hidden="true">→</span></div>
+          <div class="press-cta" aria-hidden="true">Read Article <span aria-hidden="true">→</span></div>
         </div>
-      </a>
+      </article>
 
       <!-- Article 2 - The AI Journal -->
-      <a href="https://aijourn.com/why-ai-fails-without-data-foundations-lessons-from-building-platforms-in-regulated-industries/"
-         target="_blank" rel="noopener noreferrer"
-         class="press-card"
-         aria-label="Read interview: Why AI Fails Without Data Foundations on The AI Journal">
+      <article class="press-card">
         <div class="press-img-wrap press-img-wrap--aij">
           <div class="press-img-bg" aria-hidden="true"><span class="press-img-wm">AIJ</span></div>
         </div>
         <div class="press-pub">
-          <div class="press-pub-monogram" style="background:color-mix(in srgb, var(--blue) 10%, transparent);color:var(--blue)">AI</div>
+          <div class="press-pub-monogram" aria-hidden="true" style="background:color-mix(in srgb, var(--blue) 10%, transparent);color:var(--blue)">AI</div>
           <div class="press-pub-name">The AI Journal</div>
           <div class="press-pub-type">Written interview</div>
         </div>
-        <div class="press-title">Why AI Fails Without Data Foundations: Lessons from Building Platforms in Regulated Industries</div>
+        <h3 class="press-title"><a href="https://aijourn.com/why-ai-fails-without-data-foundations-lessons-from-building-platforms-in-regulated-industries/" target="_blank" rel="noopener noreferrer">Why AI Fails Without Data Foundations: Lessons from Building Platforms in Regulated Industries</a></h3>
         <div class="press-desc">A written interview on building secure, auditable and resilient enterprise data systems, and what AI readiness means at the data layer.</div>
         <div class="press-footer">
           <div class="press-meta">Feb 9, 2026 · interview by Tom Allen</div>
-          <div class="press-cta">Read Article <span aria-hidden="true">→</span></div>
+          <div class="press-cta" aria-hidden="true">Read Article <span aria-hidden="true">→</span></div>
         </div>
-      </a>
+      </article>
 
       <!-- Article 3 - All Tech Magazine -->
-      <a href="https://alltechmagazine.com/hidden-failures-behind-modern-data-systems/"
-         target="_blank" rel="noopener noreferrer"
-         class="press-card"
-         aria-label="Read interview: Hidden Failures Behind Modern Data Systems on All Tech Magazine">
+      <article class="press-card">
         <div class="press-img-wrap press-img-wrap--at">
           <div class="press-img-bg" aria-hidden="true"><span class="press-img-wm">AT</span></div>
         </div>
         <div class="press-pub">
-          <div class="press-pub-monogram" style="background:rgba(212,168,0,0.12);color:#c49800">AT</div>
+          <div class="press-pub-monogram" aria-hidden="true" style="background:rgba(212,168,0,0.12);color:#c49800">AT</div>
           <div class="press-pub-name">All Tech Magazine</div>
           <div class="press-pub-type">Written interview</div>
         </div>
-        <div class="press-title">Hidden Failures Behind Modern Data Systems</div>
+        <h3 class="press-title"><a href="https://alltechmagazine.com/hidden-failures-behind-modern-data-systems/" target="_blank" rel="noopener noreferrer">Hidden Failures Behind Modern Data Systems</a></h3>
         <div class="press-desc">A written interview on silent pipeline failures, governance gaps and architectural shortcuts that undermine enterprise data reliability.</div>
         <div class="press-footer">
           <div class="press-meta">Apr 2, 2026 · interview by Christy Alex</div>
-          <div class="press-cta">Read Article <span aria-hidden="true">→</span></div>
+          <div class="press-cta" aria-hidden="true">Read Article <span aria-hidden="true">→</span></div>
         </div>
-      </a>
+      </article>
 
       <!-- Article 6 - DZone -->
-      <a href="https://dzone.com/articles/containerize-development-with-docker"
-         target="_blank" rel="noopener noreferrer"
-         class="press-card"
-         aria-label="Read article: Containerizing Spark and Lakehouse Development with Docker on DZone">
+      <article class="press-card">
         <div class="press-img-wrap press-img-wrap--dz">
           <div class="press-img-bg" aria-hidden="true"><span class="press-img-wm">DZ</span></div>
         </div>
         <div class="press-pub">
-          <div class="press-pub-monogram" style="background:rgba(234,138,0,0.12);color:#e08600">DZ</div>
+          <div class="press-pub-monogram" aria-hidden="true" style="background:rgba(234,138,0,0.12);color:#e08600">DZ</div>
           <div class="press-pub-name">DZone</div>
           <div class="press-pub-type">Contributed article</div>
         </div>
-        <div class="press-title">Containerizing Spark and Lakehouse Development with Docker</div>
+        <h3 class="press-title"><a href="https://dzone.com/articles/containerize-development-with-docker" target="_blank" rel="noopener noreferrer">Containerizing Spark and Lakehouse Development with Docker</a></h3>
         <div class="press-desc">Soni shows data engineers how to run a production-like lakehouse on a laptop with Docker - Spark, Delta Lake, object storage, a catalog and orchestration - so pipelines can be tested in CI without mocks. Adapted from his own post first published on DEV and Medium. Featured on DZone's homepage, August 26, 2026.</div>
         <div class="press-footer">
           <div class="press-meta">Aug 25, 2026 · contributor article</div>
-          <div class="press-cta">Read Article <span aria-hidden="true">→</span></div>
+          <div class="press-cta" aria-hidden="true">Read Article <span aria-hidden="true">→</span></div>
         </div>
-      </a>
+      </article>
 
     </div>
 
@@ -2927,7 +2906,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
         <a href="https://www.researchgate.net/profile/Aniket-Abhishek-Soni" target="_blank" rel="noopener noreferrer" class="footer-icon" aria-label="ResearchGate">
           <img src="{% include asset-url.html path="/assets/img/optimized/ResearchGate_logo.png" %}" alt="ResearchGate" loading="lazy" decoding="async" width="16" height="16">
         </a>
-        <a href="https://www.semanticscholar.org/author/Aniket-Abhishek-Soni/2352272973" target="_blank" rel="noopener noreferrer" class="footer-icon footer-icon-text" aria-label="Semantic Scholar">SS</a>
+        <a href="https://www.semanticscholar.org/author/Aniket-Abhishek-Soni/2352272973" target="_blank" rel="noopener noreferrer" class="footer-icon footer-icon-text" aria-label="SS, Semantic Scholar">SS</a>
         {%- unless hp_hold contains "Medium" %}
         <a href="https://medium.com/@aniketsoni1" target="_blank" rel="noopener noreferrer" class="footer-icon footer-icon-text" aria-label="Medium">M</a>
         {%- endunless %}

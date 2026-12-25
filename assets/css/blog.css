@@ -181,6 +181,23 @@ nav#nav.scrolled {
 .archive-arrow { color:var(--muted2); transition:color 0.2s,transform 0.2s; }
 .archive-link:hover .archive-arrow { color:var(--lime); transform:translateX(3px); }
 
+.archive-lead { display:block; margin-top:0.2rem; font-size:0.84rem; line-height:1.5; color:var(--muted); }
+.archive-month h3 { margin:1.6rem 0 0.2rem; font-family:'JetBrains Mono',monospace; font-size:0.72rem; font-weight:500; letter-spacing:0.08em; color:var(--muted); }
+.archive-tools { display:flex; flex-wrap:wrap; align-items:center; gap:0.6rem 1rem; margin-bottom:0.8rem; }
+.archive-tools label { font-size:0.88rem; color:var(--text); }
+.archive-tools input {
+  flex:1 1 16rem; max-width:26rem; min-height:44px; padding:0.5rem 0.9rem; font:inherit; font-size:1rem;
+  color:var(--text); background:var(--surface); border:1px solid var(--border2); border-radius:var(--r);
+}
+.archive-count { flex-basis:100%; min-height:1.4em; margin:0; font-size:0.84rem; color:var(--muted); }
+.archive-more {
+  margin:1.4rem 0 0; min-height:44px; padding:0.6rem 1.2rem; font:inherit; font-size:0.9rem; cursor:pointer;
+  color:var(--lime); background:none; border:1px solid var(--lime-line); border-radius:var(--r);
+}
+.archive-more:hover { background:var(--lime-dim); }
+.archive-tools input:focus-visible, .archive-more:focus-visible, .cloud-tag:focus-visible, .post-tag:focus-visible { outline:2px solid var(--lime); outline-offset:2px; }
+.archive-row[hidden], .archive-month[hidden], .archive-tools[hidden], .archive-more[hidden] { display:none; }
+
 /* ══════════ VIEW COUNTS (GoatCounter) ══════════
    Every counter ships with the `hidden` attribute and is revealed by
    _includes/view-counts.html once a real number arrives, so nothing reflows
@@ -207,7 +224,7 @@ nav#nav.scrolled {
 .blog-tagcloud { display:flex; flex-wrap:wrap; gap:0.5rem; padding-bottom:1rem; }
 .cloud-tag {
   font-family:'JetBrains Mono',monospace; font-size:0.62rem; letter-spacing:0.06em;
-  padding:0.3rem 0.7rem; border:1px solid var(--border2); border-radius:100px; color:var(--muted); transition:all 0.2s;
+  padding:0.3rem 0.7rem; border:1px solid var(--border2); border-radius:100px; color:var(--muted); text-decoration:none; transition:all 0.2s;
 }
 .cloud-tag:hover { border-color:var(--lime-line); color:var(--lime); }
 
@@ -231,7 +248,8 @@ nav#nav.scrolled {
 .meta-author { color:var(--text); }
 .meta-rss { color:var(--lime); text-decoration:none; border-bottom:1px solid var(--lime-line); }
 .post-tags { list-style:none; display:flex; flex-wrap:wrap; gap:0.4rem; margin-top:1.2rem; }
-.post-tag { font-family:'JetBrains Mono',monospace; font-size:0.56rem; letter-spacing:0.06em; padding:0.2rem 0.5rem; border:1px solid var(--border2); border-radius:100px; color:var(--muted); }
+.post-tag { font-family:'JetBrains Mono',monospace; font-size:0.56rem; letter-spacing:0.06em; padding:0.2rem 0.5rem; border:1px solid var(--border2); border-radius:100px; color:var(--muted); text-decoration:none; }
+.post-tag:hover { border-color:var(--lime-line); color:var(--lime); }
 .post-rule { height:1px; background:linear-gradient(90deg,var(--lime-line),transparent); margin:1.6rem 0 2.4rem; }
 
 /* Rendered markdown body */
@@ -269,7 +287,7 @@ nav#nav.scrolled {
 .post-content pre code { background:none; color:#cfcfcd; padding:0; }
 .post-content hr { border:none; height:1px; background:var(--border); margin:2.2rem 0; }
 .post-content img { max-width:100%; border-radius:var(--r); border:1px solid var(--border); }
-.post-content table { width:100%; border-collapse:collapse; font-size:0.86rem; }
+.post-content table { display:block; width:max-content; max-width:100%; overflow-x:auto; border-collapse:collapse; font-size:0.86rem; }
 .post-content th, .post-content td { text-align:left; padding:0.6rem 0.9rem; border-bottom:1px solid var(--border); }
 .post-content th { font-family:'JetBrains Mono',monospace; font-size:0.62rem; letter-spacing:0.1em; text-transform:uppercase; color:var(--muted); }
 
@@ -292,6 +310,7 @@ nav#nav.scrolled {
 .post-nav-next { text-align:right; margin-left:auto; }
 .pn-label { font-family:'JetBrains Mono',monospace; font-size:0.56rem; letter-spacing:0.12em; text-transform:uppercase; color:var(--muted2); }
 .pn-title { font-size:0.82rem; color:var(--muted); transition:color 0.2s; }
+.pn-lead { font-size:0.8rem; line-height:1.45; color:var(--muted); }
 .post-nav-prev:hover .pn-title, .post-nav-next:hover .pn-title { color:var(--lime); }
 
 /* ══════════ FOOTER ══════════ */

@@ -90,9 +90,11 @@ def test_career_map_records_classified():
 def test_date_precision_preserved():
     # Year-only and month-only records keep their recorded text; no invented day.
     alok = next(x for x in P["career"] if x.get("id") == "career-alok-2018")
-    assert alok["date"] == "2018"
+    # Employer letter of Aug 5, 2018: Sep 5, 2016 - Jul 31, 2018. The id keeps its old suffix so links stay valid.
+    assert alok["date"] == "Sep 2016 - Jul 2018" and alok["year"] == 2016
     ccx = next(x for x in P["career"] if x.get("id") == "career-ccx-2020")
-    assert ccx["date"] == "2020 - 2021"
+    # Start date settled in Dec 2026: signed letter, Sep 28, 2020 - Mar 14, 2021.
+    assert ccx["date"] == "Sep 2020 - Mar 2021"
 
 
 def test_patent_one_record_two_events():

@@ -30,3 +30,19 @@ Direct profile links use `person.profiles` in `_data/profile.yml`. A held link i
 omitted from the homepage, detailed profile and structured data. Individual
 article links remain independent of the profile hold. Restore a held profile
 only after reviewing its current public biography and works.
+
+## Checks in a real browser
+
+`tests/browser/site_check.py` opens the built site at 1440, 1280, 1024, 768, 390, 375 and 320 pixels in light and dark
+theme and checks sideways scrolling, script errors, images, keyboard focus, reduced motion, content without JavaScript,
+the print view, WCAG 2.2 AA rules (axe-core), metadata, the map markers, the timeline filter and the archive search. It
+serves the site from 127.0.0.1 and blocks every other host, so analytics never counts a test.
+
+```sh
+python3 -m pip install playwright && python3 -m playwright install chromium webkit firefox
+npm install --prefix /tmp/axe axe-core
+python3 tests/browser/site_check.py --site _site --out /tmp/site-check --axe /tmp/axe/node_modules/axe-core/axe.min.js
+python3 tests/browser/site_check.py --site _site --out /tmp/site-check-webkit --browser webkit
+```
+
+Check by hand in addition: Safari on a Mac and on a phone, VoiceOver, 200% zoom, and the print dialog.

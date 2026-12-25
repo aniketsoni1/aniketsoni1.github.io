@@ -128,7 +128,7 @@
 
   <!-- ══ Navigation (native to the portfolio) ══ -->
   <nav id="nav" role="navigation" aria-label="Main navigation">
-    <a href="{{ '/' | absolute_url }}" class="nav-wordmark" aria-label="{{ me.name }} - home">AS</a>
+    <a href="{{ '/' | absolute_url }}" class="nav-wordmark" aria-label="AS, {{ me.name }}, home">AS</a>
     {% include site-nav-toggle.html %}
     <ul id="primary-navigation" class="nav-menu" role="list">
       <li><a href="{{ '/' | absolute_url }}">Home</a></li>
@@ -334,7 +334,8 @@
             {%- assign pr = P.peer_review.venues | where: "year", y -%}
           {%- assign pr_conferences = pr | where_exp: "v", "v.open != true" -%}
             {%- assign c = yev.size -%}{%- if pr.size > 0 %}{% assign c = c | plus: 1 %}{% endif %}
-            <a class="pf-chart-col" href="#tl-{{ y }}" data-y="{{ y }}" data-n="{{ c }}" aria-label="{{ y }}: {{ c }} milestones. Open year." aria-describedby="pf-chart-tip">
+            <a class="pf-chart-col" href="#tl-{{ y }}" data-y="{{ y }}" data-n="{{ c }}" aria-label="{{ y }}: {{ c }} milestone{% if c != 1 %}s{% endif %}. Open year." aria-describedby="pf-chart-tip">
+              <span class="pf-chart-y">{{ y }}</span>
               <span class="pf-chart-area"><span class="pf-bar" style="height:{{ c | times: 100 | divided_by: peak }}%">
               <span class="pf-chart-n">{{ c }}</span>
               <span class="pf-chart-stack">
@@ -346,7 +347,6 @@
                 {%- endfor -%}
               </span>
               </span></span>
-              <span class="pf-chart-y">{{ y }}</span>
             </a>
           {%- endfor %}
         </div>
@@ -661,7 +661,7 @@
             <button type="button" data-zoom="out" aria-label="Zoom out">&minus;</button>
             <button type="button" data-zoom="reset" aria-label="Reset map view">&#x21BA;</button>
             <button type="button" data-zoom="pan" aria-label="Drag to pan map" aria-pressed="false">&#x2194;</button>
-            <button type="button" data-zoom="full" aria-label="Expand map" aria-pressed="false">&#x26F6;</button>
+            <button type="button" data-zoom="full" aria-label="Expand map" aria-pressed="false"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M14 10v4h-4M6 14H2v-4"/></svg></button>
           </div>
           <div class="pm-tip" role="tooltip" hidden></div>
         </div>

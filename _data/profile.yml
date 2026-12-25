@@ -32,16 +32,16 @@ person:
   location: "New York, NY, USA"
   employer: "Cognizant Technology Solutions"
   summary: >-
-    Senior Data Engineer whose data engineering work at Cognizant began in 2021, covering enterprise data pipelines,
-    data quality and applied AI. Co-author of a book on AI-enabled cloud operations,
+    Senior Data Engineer whose work at Cognizant since 2021 covers data pipelines, data quality and reporting data
+    for healthcare, financial-services and asset-management clients. Co-author of a book on AI-enabled cloud operations,
     IEEE Senior Member, technology awards judge and conference peer reviewer.
   expertise:
-    - Enterprise Data Engineering
-    - Data Pipelines & ETL/ELT
-    - Machine Learning Systems
-    - Cloud-Native & Distributed Systems
-    - Data Governance & Quality
-    - Geospatial & Climate Analytics
+    - Data Engineering
+    - Data Pipelines
+    - Data Quality and Reconciliation
+    - Analytics Engineering (dbt)
+    - Healthcare and Financial Data
+    - Applied AI Research
   # Independent profiles. `hold: true` keeps a link off the site (profile links, structured
   # data, homepage buttons and footers) until that external profile matches the curated
   # record (Phase 5, D5-18). To restore a link, delete `hold: true` here and add it back
@@ -577,7 +577,7 @@ memberships:
     date: "Admitted Sep 2026"
     year: 2026
     kind: "Academy"
-    summary: "Admitted to the Academy and its jury for the Webby Awards and Anthem Awards."
+    summary: "Admitted as an Associate Member. Judged the Anthem Awards in 2026."
     related:
       - { href: "#j-iadas", label: "Anthem Awards judging, in Expert Judging" }
   - group: association
@@ -595,6 +595,13 @@ memberships:
     date: "Admitted Jul 2024"
     kind: "Professional society"
     row_meta: "Individual member · admitted July 2024"
+  - group: association
+    title: "Member"
+    org: "AFCEA International"
+    tier: affiliation
+    date: "Joined Dec 2023"
+    kind: "Professional association"
+    row_meta: "Individual member · since December 2023 · renewed December 2026"
 
 # ── 06 · Interviews, Articles & Speaking ─────────────────────────────
 #  Phase 6B (Dec 2026). Every record names one of the groups configured in
@@ -969,7 +976,7 @@ publications:
       - { name: "Rakesh Kumar Mali" }
       - { name: "Aniket Abhishek Soni", me: true }
       - { name: "Milan Parikh" }
-    note: "Presented at the conference. Proceedings not yet published."
+    note: "Presented at the conference by co-author Milan Parikh. Proceedings not yet published."
   - id: pub-daset-2026
     title: "Big Data Workload Profiling for Energy-Aware Cloud Resource Management"
     map_note: "; conference based in Dundee, with an online session"
@@ -1030,6 +1037,7 @@ publications:
       - { name: "Ayush Raj Jha" }
       - { name: "Milan Parikh" }
       - { name: "Aniket Abhishek Soni", me: true }
+    note: "Presented at the conference by co-author Milan Parikh."
     evidence:
       - { label: "DOI 10.1109/DASA68193.2025.11498880", url: "https://doi.org/10.1109/DASA68193.2025.11498880", type: doi }
       - { label: "TechRxiv", url: "https://doi.org/10.36227/techrxiv.177126538.80978891/v1", type: preprint }
@@ -1118,32 +1126,37 @@ experience:
   cmd: load_role --id cognizant --since 2021
   period: 2021 - present
   company: Cognizant
-  role: Sr. Associate - Projects
-  role_label: Official designation
+  role: Data Engineer
+  role_label: Current internal designation
   location: New York, US
   engagement: Full-time
-  focus: Data engineering and ML pipelines
-  summary: Senior Data Engineer (functional role) building and supporting enterprise data platforms across financial
-    services, asset management and healthcare. Responsibilities include data integration, financial reporting and
-    reconciliation, data quality, production support and mentoring, using Microsoft Fabric, Power BI, Databricks
-    and Snowflake.
+  focus: Data pipelines, data quality and reporting data
+  summary: Senior Data Engineer (functional role) building and supporting client data platforms in healthcare, financial
+    services and asset management. The work covers Databricks and Snowflake pipelines, dbt models, configuration-driven
+    data-quality rules, production batch processing, run alerting and automated reporting workflows.
   progression:
   - role: Associate - Projects (joined as Hadoop Developer)
     period: 2021 - Oct 2024
   - role: Sr. Associate - Projects
-    period: Nov 2024 - present
+    period: Nov 2024 - about Oct 2026
+  - role: Data Engineer
+    period: about Oct 2026 - present
+  progression_note: The 2026 change was a company-wide realignment of internal titles. Its month is approximate.
+  closing: Runs first-round technical interviews for data engineering, data science and MLOps roles, and helps new engineers
+    get started.
   industries:
   - Financial services
   - Healthcare
+  - Asset management
   bullets:
-  - Designs data pipelines and validation workflows with Databricks, Snowflake, Python and SQL.
-  - Works on enterprise data integration, financial reporting and reconciliation, and production support, using
-    Microsoft Fabric, Power BI, Databricks and Snowflake.
-  - Works on data integration, production monitoring and deployment automation across financial-services and
-    healthcare engagements.
-  - Mentors colleagues on SQL, data modeling and pipeline design.
+  - Builds data pipelines and data-quality checks with Databricks, dbt, Snowflake, Python and SQL.
+  - Runs production batch processing and automated reporting workflows, reviewed before each weekly or monthly delivery.
+  - Ships changes through pull requests and automated deployment pipelines.
+  - Runs first-round technical interviews for data engineering, data science and MLOps roles, and helps new engineers
+    get started.
   tags:
   - Databricks
+  - dbt
   - Snowflake
   - Python
   - PySpark
@@ -1152,51 +1165,51 @@ experience:
   - CI/CD
   projects:
   - id: claims-integrity
-    title: Healthcare claims integrity and ML scoring
+    title: Healthcare claims-integrity platform
     period: '2026'
-    summary: Data pipeline design and implementation for a healthcare scoring workflow.
+    summary: Core build team member on a claims coding-integrity platform. Batch scoring runs in production.
     bullets:
-    - Developed medallion data pipelines with Databricks Delta Live Tables and Unity Catalog.
-    - Implemented schema-driven data contracts, data-quality validation and pipeline observability.
-    - Worked on versioned deployment workflows and auditable data outputs.
+    - Built Bronze, Silver and Gold pipelines with PySpark and Delta Lake on Databricks.
+    - Implemented data-quality rules defined in YAML configuration, with quarantine tables for failing records.
+    - Proposed and carried out the move from Delta Live Tables to batch workflows with retries for each task.
+    - Built the model serving endpoint for the data science team's model (real-time use is in testing).
+    - Builds automated reporting workflows for several health plans.
     tags:
-    - Databricks DLT
-    - Unity Catalog
-    - Python
+    - Databricks
+    - Delta Lake
+    - PySpark
+    - dbt
     - Data quality
   - id: asset-management
-    title: Asset and wealth management data integration
-    period: Late 2025 - Mar 2026
-    summary: Integration and workflow development across enterprise data stores.
+    title: Asset-management data integration
+    period: Dec 2025 - Mar 2026
+    summary: dbt models and batch-job maintenance on Snowflake.
     bullets:
-    - Translated business requirements and data dependencies into integration workflows using SQL Server, Snowflake
-      and MongoDB.
-    - Worked on validation and CI/CD practices for data pipeline delivery.
+    - Built dbt models on Snowflake.
+    - Tuned and fixed existing batch jobs after checking upstream and downstream dependencies.
     tags:
-    - SQL Server
     - Snowflake
-    - MongoDB
-    - CI/CD
+    - dbt
+    - PySpark
   - id: healthcare-analytics
-    title: Healthcare analytics and reporting
+    title: Healthcare reporting analytics
     period: Sep - Nov 2025
-    summary: Data engineering and reporting support for healthcare analytics.
+    summary: Curated tables behind KPI dashboards.
     bullets:
-    - Developed Databricks processing workflows and Power BI reporting datasets.
-    - Supported user acceptance testing and stakeholder data validation.
+    - Built curated Databricks tables for Power BI KPI dashboards.
+    - Checked each KPI against source data before every release.
     tags:
     - Databricks
     - Power BI
-    - UAT
   - id: financial-data
-    title: Financial-services data platforms
+    title: Financial-services data platform
     period: 2021 - Jul 2025
-    summary: ETL development and production support for financial data workflows.
+    summary: Pipeline development, a platform migration and daily production operations.
     bullets:
-    - Developed SQL and PySpark workflows in Databricks and Snowflake for financial data processing.
-    - Implemented reconciliation, error handling and operational monitoring, including incident alerts and
-      follow-up.
-    - Documented workflows and mentored colleagues on SQL, data modeling and pipeline design.
+    - Built and supported batch pipelines into Snowflake and Databricks with SQL and PySpark.
+    - Moved data-quality results into governed Snowflake tables with seven-year retention.
+    - Rewrote the data-quality notebook around explicit validation, consistency and completeness rules.
+    - Added file-arrival checks with automatic reruns, and run alerts by email and Slack.
     tags:
     - Databricks
     - Snowflake
@@ -1205,10 +1218,10 @@ experience:
     - Production support
 - id: climate
   cmd: load_role --id climate --year 2020
-  period: 2020 - 2021
+  period: Sep 2020 - Mar 2021
   company: Climate Change Xplorers
   role: Research Assistant and Data Scientist
-  location: New York, US
+  location: Remote
   engagement: Volunteer
   focus: Geospatial data engineering for climate research
   summary: Contributed data pipelines and geospatial analysis to a weather-station siting study at a climate-science
@@ -1252,19 +1265,20 @@ experience:
   location: Magnolia, Arkansas
   engagement: Part-time appointments
   focus: Academic data analysis and university systems
-  summary: Held separate university appointments alongside graduate study, with work in academic data analysis
-    and Honors College web and administrative systems.
+  summary: Held three separate university appointments alongside graduate study, with work in academic data analysis,
+    library operations and Honors College web and administrative systems.
   progression:
   - role: Student Worker, College of Science and Engineering
     period: Nov 2018 - May 2019
-  - role: Graduate Assistant
-    period: Fall 2019
+  - role: Graduate Assistant, Magale Library
+    period: Aug - Dec 2019
   - role: Graduate Assistant, Honors College
     period: Spring 2020
   industries:
   - Higher education
   bullets:
   - Generated, visualized and analyzed academic data for the College of Science and Engineering.
+  - Supervised student workers and handled after-hours technical issues at the Magale Library.
   - Maintained Honors College web pages and supported administrative and recruiting records during the Spring
     2020 appointment.
   tags:
@@ -1272,11 +1286,12 @@ experience:
   - Visualization
   - Web systems
 - id: alok
-  cmd: load_role --id alok --year 2018
-  period: '2018'
+  cmd: load_role --id alok --years 2016-2018
+  period: Sep 2016 - Jul 2018
   company: Alok Enterprise
-  role: Software development and data reporting
+  role: Computer Programmer and Data Analyst
   location: Ahmedabad, India
+  engagement: Part-time
   focus: Business applications and reporting
   summary: Early software development and business reporting experience.
   industries:
@@ -1466,16 +1481,16 @@ certifications:
 
 # Career milestones shown on the timeline under "Career".
 career:
-  - { id: "career-bsnl-2013", title: "Intern - cybersecurity and networking", geo: IN, mode: location, basis: "Employer location; attendance not established", map_cat: education, org: "Bharat Sanchar Nigam Limited (BSNL), Ahmedabad", date: "Oct - Dec 2013", year: 2013 }
+  - { id: "career-bsnl-2013", title: "Student training - cybersecurity and networking", geo: IN, mode: location, basis: "Employer location; attendance not established", map_cat: education, org: "Bharat Sanchar Nigam Limited (BSNL), Ahmedabad", date: "Oct - Dec 2013", year: 2013 }
   - { id: "career-be-2016", title: "B.E. in Computer Engineering", geo: IN, mode: location, basis: "University location; attendance not established", map_cat: education, org: "Gujarat Technological University", date: "2016", year: 2016 }
-  - { id: "career-alok-2018", title: "Software development and data reporting", geo: IN, mode: location, basis: "Employer location; attendance not established", map_cat: experience, org: "Alok Enterprise, Ahmedabad", date: "2018", year: 2018 }
+  - { id: "career-alok-2018", title: "Computer Programmer and Data Analyst (part-time)", geo: IN, mode: location, basis: "Employer location; attendance not established", map_cat: experience, org: "Alok Enterprise, Ahmedabad", date: "Sep 2016 - Jul 2018", year: 2016 }
   - { id: "career-sau-2018", title: "Student and graduate assistantships", geo: US, mode: location, basis: "University location; attendance not established", map_cat: experience, org: "Southern Arkansas University", date: "2018 - 2020", year: 2018 }
   - { id: "career-ms-2020", title: "M.S. in Computer Science conferred", geo: US, mode: location, basis: "University location; attendance not established", map_cat: education, org: "Southern Arkansas University", date: "May 8, 2020", year: 2020 }
   - { id: "career-converseon-2020", title: "Junior Software Developer (part-time)", geo: US, mode: location, basis: "Employer location; attendance not established", map_cat: experience, org: "Converseon.AI, New York", date: "Jul - Sep 2020", year: 2020 }
-  - { id: "career-ccx-2020", title: "Research Assistant & Data Scientist (volunteer)", geo: US, mode: remote, basis: "Organization (remote volunteer work)", map_cat: experience, org: "Climate Change Xplorers", date: "2020 - 2021", year: 2020 }
+  - { id: "career-ccx-2020", title: "Research Assistant & Data Scientist (volunteer)", geo: US, mode: remote, basis: "Organization (remote volunteer work)", map_cat: experience, org: "Climate Change Xplorers", date: "Sep 2020 - Mar 2021", year: 2020 }
   - { id: "career-cognizant-2021", title: "Joined Cognizant Technology Solutions", geo: US, mode: location, basis: "Employer location; attendance not established", map_cat: experience, org: "New York - enterprise data platforms for regulated financial services", date: "2021", year: 2021 }
   - { id: "career-promotion-2024", title: "Promoted to Sr. Associate - Projects", org: "Cognizant Technology Solutions", date: "Nov 1, 2024", year: 2024 }
-  - { id: "career-claims-2026", title: "Healthcare claims-integrity ML scoring engagement", org: "Cognizant Technology Solutions", date: "2026", year: 2026 }
+  - { id: "career-claims-2026", title: "Healthcare claims-integrity data platform", org: "Cognizant Technology Solutions", date: "2026", year: 2026 }
 
 # One-line summary per year, shown at the top of each year on the timeline.
 # [peer_reviews] is filled in at build time with that year's completed peer
@@ -1491,7 +1506,7 @@ acclaim_years:
 # Career progression phases (rendered above the year list).
 # [peer_reviews] is filled in at build time with the total completed peer reviews.
 career_phases:
-  - { span: "2013 - 2018", label: "Foundations", summary: "Telecom internship, engineering degree and early software and data roles in India." }
-  - { span: "2018 - 2021", label: "Graduate study and research", summary: "M.S. in Computer Science, university service, and applied climate and NLP analytics in New York." }
-  - { span: "2021 - 2024", label: "Enterprise builder", summary: "Enterprise data engineering, production support and technical mentoring; the AFCEA 40 Under Forty Award and first judging roles." }
+  - { span: "2013 - 2018", label: "Foundations", summary: "Student training in telecom, an engineering degree and a first part-time software and data role in India." }
+  - { span: "2018 - 2021", label: "Graduate study and research", summary: "M.S. in Computer Science, three university appointments, a part-time software role and volunteer climate-data analysis." }
+  - { span: "2021 - 2024", label: "Professional data engineering", summary: "Data pipelines, data quality and daily production support at Cognizant; the AFCEA 40 Under Forty Award and first judging roles." }
   - { span: "2025 - 2026", label: "Research and service", summary: "IEEE Senior Member, book and conference papers, patent filing, international judging, [peer_reviews] peer reviews and program committees, written interviews and contributed articles." }

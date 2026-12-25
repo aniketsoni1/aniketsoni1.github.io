@@ -41,7 +41,7 @@
   function save() { try { sessionStorage.setItem('pm-state', JSON.stringify(state)); } catch (e) {} }
 
   // ── Statistics, table and worldwide list follow the filters ──
-  function update() {
+  function update(temporary) {
     hideTip();
     var vis = visible(), cs = {}, n = { in_person: 0, remote: 0, location: 0, online: 0 };
     vis.forEach(function (it) { n[it.m]++; if (it.c !== 'WW') cs[it.c] = 1; });
@@ -63,7 +63,7 @@
     else if (selC) openPanel(selC, false);
     countryMenu.innerHTML = '<option value="">Choose a country</option>' + Object.keys(cs).sort(function (a, b) { return D.geo[a][0].localeCompare(D.geo[b][0]); }).map(function (c) { return '<option value="' + c + '">' + esc(D.geo[c][0]) + '</option>'; }).join('');
     countryMenu.value = selC || ''; countryMenu.disabled = !cn;
-    save();
+    if (!temporary) save();
   }
 
   // ── Map ──
@@ -114,7 +114,7 @@
       var grp = mkLayer.querySelector('[data-c="' + c + '"]');
       if (!grp) { grp = document.createElementNS(NS, 'g'); grp.dataset.c = c; grp.setAttribute('tabindex', '0'); grp.setAttribute('role', 'button'); mkLayer.appendChild(grp); }
       grp.setAttribute('class', 'pm-mk' + (c === selC ? ' is-sel' : ''));
-      grp.setAttribute('aria-label', g[0] + ': ' + list.length + ' records (' + breakdown(info.n) + '). Open details.');
+      grp.setAttribute('aria-label', c + ', ' + g[0] + ': ' + list.length + (list.length === 1 ? ' record (' : ' records (') + breakdown(info.n) + '). Open details.');
       grp.setAttribute('aria-expanded', String(c === selC)); grp.setAttribute('aria-controls', 'pm-country-panel');
       // Keep the focusable group itself stable through zoom, pan and filtering.
       grp.replaceChildren();
@@ -226,7 +226,11 @@
       svg.querySelectorAll('.pm-land path').forEach(function (p) { p.setAttribute('aria-hidden', 'true'); });
       mkLayer = document.createElementNS(NS, 'g'); mkLayer.setAttribute('class', 'pm-markers'); svg.appendChild(mkLayer);
       setVB(VB0); wire(); performance.mark('pm-ready'); performance.measure('pm-initialize', 'pm-load-start', 'pm-ready');
-    }).catch(function () { canvas.textContent = 'The map could not be loaded. The table lists every record.'; state.view = 'table'; update(); });
+    }).catch(function () { 
+      // Also reached when a visitor leaves while the map is loading. Show the table now, but do not
+      // remember it as the visitor's choice, and let "Map view" try again.
+      loading = false; canvas.textContent = 'The map could not be loaded. The table lists every record. Choose "Map view" to try again.'; state.view = 'table'; update(true);
+    });
   }
   function wire() {
     var drag = null, moved = false;
@@ -275,7 +279,7 @@
     var b = e.target.closest('button'); if (!b) return;
     if (b.hasAttribute('data-mode')) state.mode = b.getAttribute('data-mode');
     else if (b.hasAttribute('data-k')) state.k = b.getAttribute('data-k');
-    else if (b.hasAttribute('data-view')) state.view = b.getAttribute('data-view');
+    else if (b.hasAttribute('data-view')) { state.view = b.getAttribute('data-view'); if (state.view === 'map') load(); }
     else if (b.classList.contains('pm-clear')) { state.mode = 'all'; state.k = 'all'; }
     update();
   });
