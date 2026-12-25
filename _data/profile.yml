@@ -407,8 +407,8 @@ peer_review:
         name: "IEEE PuneCon 2026", org: "IEEE Pune Section International Conference · DES Pune University", where: "Pune, India", papers: 4, year: 2026, geo: IN }
     - { series: icoac, edition: 2026, completed: { 2026: 3 }, link: "https://www.icoac.mitindia.edu/",
         name: "ICoAC 2026", org: "13th Intl. Conf. on Advanced Computing · MIT Campus, Anna University", where: "Chennai, India", papers: 3, year: 2026, geo: IN }
-    - { series: iatmsi, edition: 2027, completed: { 2026: 2 }, link: "https://ieeeiatmsi.iiitm.ac.in/",
-        name: "IEEE IATMSI 2027", org: "5th IEEE Intl. Conf. on Interdisciplinary Approaches in Technology and Management for Social Innovation · ABV-IIITM", where: "Gwalior, India", papers: 2, year: 2026, geo: IN }
+    - { series: iatmsi, edition: 2027, completed: { 2026: 5 }, link: "https://ieeeiatmsi.iiitm.ac.in/",
+        name: "IEEE IATMSI 2027", org: "5th IEEE Intl. Conf. on Interdisciplinary Approaches in Technology and Management for Social Innovation · ABV-IIITM", where: "Gwalior, India", papers: 5, year: 2026, geo: IN }
     - { series: csnt, edition: 2027, completed: { 2026: 2 },
         name: "IEEE CSNT 2027", org: "16th IEEE Intl. Conf. on Communication Systems and Network Technologies", where: "Gwalior / Khajuraho, India", papers: 2, year: 2026, geo: IN }
     - { series: csae, edition: 2026, completed: { 2026: 1 },
