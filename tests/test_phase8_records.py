@@ -143,10 +143,33 @@ def test_core_totals_unchanged():
     venues = [v for v in P["peer_review"]["venues"] if v.get("completed")]
     conf = sum(sum(v["completed"].values()) for v in venues)
     opn = len(P["peer_review"]["open_reviews"]["records"])
-    assert (conf, opn, conf + opn) == (76, 4, 80)
+    assert (conf, opn, conf + opn) == (80, 4, 84)
     done = [(j, r) for j in P["judging"] if j.get("area") != "committee" for r in j["rows"] if r["status"] == "completed"]
     assert len(done) == 16
     assert len({j["org_id"] for j, _ in done}) == 8
+
+
+def test_reviews_reconciled_on_december_25():
+    rows = {v["name"]: v for v in P["peer_review"]["venues"] if v.get("series")}
+    # Two reviews confirmed by the review system.
+    assert rows["ICoMMS 2025"]["completed"] == {2025: 2}
+    # Completed in December 2026 for 2027 editions.
+    assert rows["IEEE SysCon 2027"]["completed"] == {2026: 3} and rows["IEEE SysCon 2027"]["geo"] == "CA"
+    assert rows["IEEE EDUCON 2027"]["completed"] == {2026: 2} and rows["IEEE EDUCON 2027"]["geo"] == "RO"
+    assert len(rows) == 30 and len({v["series"] for v in rows.values()}) == 24
+    by_year = Counter()
+    for v in rows.values():
+        by_year.update(v["completed"])
+    assert by_year == {2025: 47, 2026: 33}
+
+
+def test_abstract_reviews_stay_out_of_every_peer_review_figure():
+    records = P["abstract_reviews"]
+    assert [(r["id"], r["abstracts"]) for r in records] == [("ar-ags-2027", 56)]
+    text = json.dumps(P["peer_review"]).lower()
+    assert "geriatric" not in text and "abstract" not in text
+    # Count only: a record never carries titles, authors or scores.
+    assert all(set(r) == {"id", "name", "field", "abstracts", "date", "link"} for r in records)
 
 
 # ── Rendered page ───────────────────────────────────────────────────────────
@@ -275,6 +298,15 @@ def test_bsnl_occurs_once_and_table_links_identify_records():
         assert row.select_one('td').get_text(strip=True)
         assert row.select_one('a')['href'][1:] in ids
     assert soup.select_one('#tl-ev-c-engin-2023-2023')
+
+
+def test_abstract_reviews_are_shown_as_separate():
+    from bs4 import BeautifulSoup
+    soup = BeautifulSoup(site_page(), 'html.parser')
+    section = soup.select_one('.pr-abstracts').get_text(' ', strip=True)
+    assert 'not part of the 84 peer reviews' in section and '56 abstracts scored' in section
+    assert soup.select_one('#peer-review .pr-stat--lead .pr-stat-v').get_text(strip=True) == '84'
+    assert 'eriatric' not in str(soup.select_one('#pf-map-data')) and 'eriatric' not in soup.select_one('#peer-review .pr-summary').get_text()
 
 
 def test_annual_summaries_do_not_call_open_reviews_conference_editions():

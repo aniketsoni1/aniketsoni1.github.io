@@ -127,17 +127,18 @@
   // .pf-searchable rows; the collapse/filter rules are off while it runs.
   // Here: show only the parts of the dashboard that contain a match.
   var q = document.getElementById('pf-q');
-  var confs = dash.querySelector('.pr-confs'), open = dash.querySelector('.pr-open');
+  var confs = dash.querySelector('.pr-confs'), open = dash.querySelector('.pr-open'), abs = dash.querySelector('.pr-abstracts');
   function anyVisible(scope) {
     return !!scope && [].some.call(scope.querySelectorAll('.pf-searchable'), function (el) { return el.style.display !== 'none'; });
   }
   function onSearch() {
     var active = !!(q && q.value.trim());
     dash.classList.toggle('is-search', active);
-    var c = !active || anyVisible(confs), o = !active || anyVisible(open);
+    var c = !active || anyVisible(confs), o = !active || anyVisible(open), a = !active || anyVisible(abs);
     if (confs) confs.setAttribute('data-empty', String(!c));
     if (open) open.setAttribute('data-empty', String(!o));
-    dash.setAttribute('data-empty', String(active && !c && !o));
+    if (abs) abs.setAttribute('data-empty', String(!a));
+    dash.setAttribute('data-empty', String(active && !c && !o && !a));
     if (!active) apply();
   }
   if (q) q.addEventListener('input', onSearch);

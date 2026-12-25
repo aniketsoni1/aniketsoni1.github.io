@@ -38,15 +38,15 @@ description: "Three open-source VS Code extensions by Aniket Abhishek Soni: Code
     <div class="ext-card-cat">Data Science · Testing · Debuggers</div>
     <h2 class="ext-card-title">Pipeline Failure Agent</h2>
     <p class="ext-card-desc">
-      Investigate failed data pipelines, jobs, queries and workflows without leaving the
-      editor. Isolates the earliest meaningful failure from cascading noise and produces a
-      ranked, evidence-labeled incident report. Optional AI, off by default.
+      Reads the log of a failed pipeline run, or dbt artifacts, without leaving the editor.
+      Finds the first real error among the ones that follow it, and writes a ranked report
+      that says how well each finding is supported.
     </p>
     <div class="ext-card-tags">
       <span class="ext-card-tag">Root cause</span>
-      <span class="ext-card-tag">Databricks</span>
-      <span class="ext-card-tag">Snowflake</span>
-      <span class="ext-card-tag">dbt</span>
+      <span class="ext-card-tag">Log files</span>
+      <span class="ext-card-tag">dbt artifacts</span>
+      <span class="ext-card-tag">Offline</span>
     </div>
   </a>
 
@@ -55,7 +55,7 @@ description: "Three open-source VS Code extensions by Aniket Abhishek Soni: Code
     <h2 class="ext-card-title">DocForge - Document Generator</h2>
     <p class="ext-card-desc">
       Generate polished Markdown or HTML documents from a prompt, using whatever AI you
-      already have - with an always-on offline template fallback so it never hard-fails.
+      already have, with an offline outline from built-in templates when no AI is available.
       Every document tells you which generator produced it.
     </p>
     <div class="ext-card-tags">
@@ -86,8 +86,8 @@ description: "Three open-source VS Code extensions by Aniket Abhishek Soni: Code
   </li>
   <li>
     <strong>Explicit network access.</strong> Code Trio makes no network calls at all.
-    DocForge and Pipeline Failure Agent only contact services you have explicitly
-    configured and approved.
+    Version 0.1 of Pipeline Failure Agent makes none either. DocForge only contacts an AI
+    service that you have configured and approved.
   </li>
   <li>
     <strong>Workspace Trust aware.</strong> Operations that write to disk or execute

@@ -339,7 +339,7 @@ judging:
 #  appointments are never counted (committee service is listed under Judging).
 #  Organizers' thanks for peer review live in `appreciation` (cat: judging).
 peer_review:
-  as_of: "2026-12-10"   # date the inventory was last reconciled (shown on the page)
+  as_of: "2026-12-25"   # date the inventory was last reconciled (shown on the page)
 
   # One entry per recurring conference (a series has one or more editions).
   #   ieee.role   organizer     the conference is an IEEE unit's own (the unit organizes or sponsors it)
@@ -429,6 +429,10 @@ peer_review:
     - { series: mpcon, edition: 2026, completed: { 2026: 2 }, link: "https://rjit.ac.in/mpcon2026.php",
         proceedings: { url: "https://www.proceedings.com/86110.html", ref: "IEEE catalog number CFP260K0-POD" },
         name: "IEEE MPCON 2026", org: "IEEE Madhya Pradesh Section Conference · RJIT, BSF Academy", where: "Gwalior, India", papers: 2, year: 2026, geo: IN }
+    - { series: syscon, edition: 2027, completed: { 2026: 3 },
+        name: "IEEE SysCon 2027", org: "IEEE International Systems Conference", where: "Vancouver, Canada", papers: 3, year: 2026, geo: CA }
+    - { series: educon, edition: 2027, completed: { 2026: 2 }, link: "https://educon-conference.org/2027",
+        name: "IEEE EDUCON 2027", org: "IEEE Global Engineering Education Conference · Politehnica University of Timisoara", where: "Timisoara, Romania", papers: 2, year: 2026, geo: RO }
     - { series: syscon, edition: 2026, completed: { 2025: 3, 2026: 2 }, link: "https://2026.ieeesyscon.org/",
         proceedings: { url: "https://www.proceedings.com/86094.html", ref: "IEEE catalog number CFP26SYT-POD" },
         name: "IEEE SysCon 2026", org: "IEEE International Systems Conference", where: "Halifax, Canada", papers: 5, year: [2025, 2026], geo: CA }
@@ -452,9 +456,9 @@ peer_review:
     - { series: cicn, edition: 2025, completed: { 2025: 3 },
         proceedings: { url: "https://www.proceedings.com/84376.html", ref: "IEEE catalog number CFP2527L-POD" },
         name: "IEEE CICN 2025", org: "17th IEEE Intl. Conf. on Computational Intelligence and Communication Networks", where: "Goa, India", papers: 3, year: 2025, geo: IN }
-    - { series: icomms, edition: 2025, completed: { 2025: 3 }, link: "https://sites.google.com/unimap.edu.my/icomms2025",
+    - { series: icomms, edition: 2025, completed: { 2025: 2 }, link: "https://sites.google.com/unimap.edu.my/icomms2025",
         proceedings: { url: "https://ieeexplore.ieee.org/xpl/conhome/11200170/proceeding", ref: "IEEE Xplore" },
-        name: "ICoMMS 2025", org: "9th Intl. Conf. on Man-Machine Systems · Universiti Malaysia Perlis", where: "Malacca, Malaysia", papers: 3, year: 2025, geo: MY }
+        name: "ICoMMS 2025", org: "9th Intl. Conf. on Man-Machine Systems · Universiti Malaysia Perlis", where: "Malacca, Malaysia", papers: 2, year: 2025, geo: MY }
     - { series: nmitcon, edition: 2025, completed: { 2025: 2 }, link: "https://nitte.edu.in/nmit/nmitcon/",
         proceedings: { url: "https://ieeexplore.ieee.org/xpl/conhome/1851010/all-proceedings", ref: "IEEE Xplore (NMITCON proceedings series)" },
         name: "IEEE NMITCON 2025", org: "3rd IEEE Intl. Conf. on Networks, Multimedia and Information Technology · NMIT", where: "Bengaluru, India", papers: 2, year: 2025, geo: IN }
@@ -488,6 +492,19 @@ peer_review:
       - { type: individual,    date: "2025-03-28", work: p1, title: "Second structured review of the same preprint, published separately", url: "https://prereview.org/reviews/15102348" }
       - { type: collaborative, date: "2025-04-29", work: p2, title: "Live review of a preprint on machine learning for clinical speech classification, hosted by PREreview and JMIR Publications", url: "https://prereview.org/reviews/15304661" }
       - { type: collaborative, date: "2025-06-03", work: p3, title: "Live review of a preprint on predictive modelling of lower-limb kinematics, hosted by PREreview and JMIR Publications", url: "https://prereview.org/reviews/15586283" }
+
+# ── Abstract reviewing (separate from peer review) ───────────────────
+#  Scoring of short abstracts for a scientific meeting. It is a different task
+#  from reviewing a full paper and this one is outside engineering, so these
+#  records are listed on their own and are NEVER added to a peer-review figure,
+#  the timeline summary or the map. Count only: no titles, authors or scores.
+abstract_reviews:
+  - id: ar-ags-2027
+    name: "American Geriatrics Society 2027 Annual Scientific Meeting"
+    field: "Medicine"
+    abstracts: 56
+    date: "December 2026"
+    link: "https://meeting.americangeriatrics.org/"
 
 # ── Appreciation: organizers', chairs' and editors' own words ───────
 # Quoted verbatim from certificates, letters and emails on file. Each quote
@@ -812,11 +829,11 @@ contributions:
     marketplace_id: "AniketSoni.pipeline-failure-agent-vscode"
     date: "Jul 2026"
     year: 2026
-    summary: "Investigates failed data pipelines, jobs and queries inside VS Code and produces a ranked root-cause report. One TypeScript core powers both the extension and a CLI."
+    summary: "Reads the log of a failed pipeline run, or dbt artifacts, inside VS Code and produces a ranked root-cause report. One TypeScript core powers both the extension and a CLI."
     highlights:
-      - "Isolates the earliest meaningful failure and compares the failed run against a healthy baseline"
-      - "Correlates root causes across Databricks, Snowflake, dbt, GitHub, MongoDB and Jira, labeling every finding by evidence strength"
-      - "Runs locally with secret and PII redaction; AI is optional and off by default"
+      - "Finds the first meaningful error among the errors that follow it"
+      - "Labels every finding by evidence strength; connectors for Databricks, Snowflake, GitHub, MongoDB and Jira run on recorded sample data in this version"
+      - "Runs locally, masks secrets and personal data, and makes no network requests"
     evidence:
       - { label: "Visual Studio Marketplace", url: "https://marketplace.visualstudio.com/items?itemName=AniketSoni.pipeline-failure-agent-vscode" }
       - { label: "Source on GitHub", url: "https://github.com/aniketsoni1/pipeline-failure-agent" }
@@ -842,7 +859,7 @@ contributions:
     marketplace_id: "AniketSoni.docforge-vscode"
     date: "Jul 2026"
     year: 2026
-    summary: "Turns a prompt into a Markdown or HTML document using the AI already available in VS Code, with an offline template path that never hard-fails."
+    summary: "Turns a prompt into a Markdown or HTML document using the AI already available in VS Code, with an offline outline from built-in templates when no AI is available."
     highlights:
       - "Transparent generator ladder: VS Code Language Model API, a compatible extension, the user's own key, then built-in templates"
       - "Sanitized, themed HTML preview under a strict Content Security Policy"

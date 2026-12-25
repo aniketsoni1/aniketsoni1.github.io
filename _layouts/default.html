@@ -929,6 +929,8 @@ h2.sec-title{
   font-size:0.95rem;font-weight:500;
   color:var(--text);line-height:1.4;
 }
+.skip-link{position:fixed;left:-999px;top:0;z-index:10001;background:var(--card-bg);color:var(--text);padding:.7rem 1.1rem;border:2px solid var(--lime)}
+.skip-link:focus{left:1rem;top:1rem}
 /* One link per card: the title. Its ::after covers the card, so the whole card stays clickable. */
 .press-title a{color:inherit;text-decoration:none}
 .press-title a::after{content:'';position:absolute;inset:0;z-index:1}
@@ -1950,6 +1952,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
 <div id="cursor-ring" aria-hidden="true"></div>
 
 <!-- ════════════════════ NAV ════════════════════ -->
+<a class="skip-link" href="#main">Skip to content</a>
 <nav id="nav" role="navigation" aria-label="Main navigation">
   <a href="#hero" class="nav-wordmark" aria-label="AS, Aniket Abhishek Soni, home">AS</a>
   {% include site-nav-toggle.html %}
@@ -1971,6 +1974,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
 
 
 <!-- ════════════════════ HERO ════════════════════ -->
+<main id="main">
 <section id="hero" aria-label="Introduction">
   <div class="hero-scanline" aria-hidden="true"></div>
 
@@ -2333,11 +2337,11 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
       <article class="proj-card">
         <div class="proj-cat">VS Code · Data Engineering · Root Cause</div>
         <h3 class="proj-title">Pipeline Failure Agent</h3>
-        <p class="proj-desc">Investigates failed data pipelines, jobs, queries and workflows without leaving the editor. Isolates the earliest meaningful failure from cascading noise, diffs the failed run against a healthy baseline, and correlates root causes across Databricks, Snowflake, dbt, GitHub, MongoDB and Jira into a ranked report where every finding is labeled by evidence strength. Deterministic-first; AI optional and off by default.</p>
+        <p class="proj-desc">Reads the log of a failed pipeline run, or dbt artifacts, without leaving the editor. Finds the first real error among the ones that follow it and writes a ranked report in which every finding is labeled by evidence strength. Runs locally with rules.</p>
         <div class="proj-stats">
           <span class="proj-stat">Evidence-Labeled</span>
           <span class="proj-stat">PII Redaction</span>
-          <span class="proj-stat">6 Connectors</span>
+          <span class="proj-stat">Logs and dbt</span>
         </div>
         <a href="/extensions/pipeline-failure-agent/" class="proj-link">Details →</a>
         <a href="https://marketplace.visualstudio.com/items?itemName=AniketSoni.pipeline-failure-agent-vscode" target="_blank" rel="noopener noreferrer" class="proj-link">Marketplace ↗</a>
@@ -2348,7 +2352,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
       <article class="proj-card">
         <div class="proj-cat">VS Code · Document Generation · AI</div>
         <h3 class="proj-title">DocForge - Document Generator</h3>
-        <p class="proj-desc">Turns a prompt into a polished Markdown or HTML document, resolving the best available generator through a transparent ladder - the VS Code Language Model API, a compatible AI extension, your own API key, or built-in deterministic templates - and always reporting which one ran. The offline template path means it never hard-fails, even with no AI and no network.</p>
+        <p class="proj-desc">Turns a prompt into a Markdown or HTML document. It uses the first generator that is available - the VS Code Language Model API, a compatible AI extension or your own API key - and always says which one ran. Without AI or a network it writes an outline from built-in templates.</p>
         <div class="proj-stats">
           <span class="proj-stat">Offline Fallback</span>
           <span class="proj-stat">Sanitized HTML</span>
@@ -2883,6 +2887,7 @@ tr.pub-row[data-href]:hover .pub-doi { color: var(--lime); }
 </section>
 
 <!-- ════════════════════ FOOTER ════════════════════ -->
+</main>
 <footer role="contentinfo">
   <div class="footer-grid">
     <div class="footer-brand">

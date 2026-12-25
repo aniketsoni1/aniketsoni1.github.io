@@ -107,3 +107,14 @@ def test_profile_page_shows_three_titles_and_the_approximate_note():
     text = page_text("profile/index.html")
     for want in ("Nov 2024 - about Oct 2026", "about Oct 2026 - present", "Its month is approximate", "Graduate Assistant, Magale Library", "Computer Programmer and Data Analyst (part-time)"):
         assert want in text, want
+
+
+@built
+def test_extension_pages_do_not_promise_connections_that_do_not_exist():
+    """Version 0.1 of Pipeline Failure Agent has no network code: its platform connectors run on recorded samples."""
+    page = page_text("extensions/pipeline-failure-agent/index.html")
+    assert "Sample data only" in page and "makes no network requests" in page
+    for name in ("index.html", "profile/index.html", "extensions/index.html", "extensions/privacy/index.html", "extensions/pipeline-failure-agent/index.html"):
+        text = page_text(name)
+        for claim in ("correlates root causes across", "6 Connectors", "files the incident to Jira", "platforms you explicitly connect", "never hard-fails"):
+            assert claim.lower() not in text.lower(), (name, claim)
