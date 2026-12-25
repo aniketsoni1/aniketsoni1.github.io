@@ -1,0 +1,48 @@
+{%- comment -%}
+  Drawn cover for an edition without artwork: the date, its place in the year and
+  the stories as a linked contents list. No image file, no API and no script, so it
+  exists for every edition, old and new, and cannot fail to load.
+  Use: {% raw %}{% include edition-cover.html html=content %}{% endraw %}
+  Stories are the numbered headings ("1. Title"). A column without numbered stories
+  lists its main sections instead. Fewer than three entries print nothing.
+{%- endcomment -%}
+{%- assign ec_digits = "123456789" -%}
+{%- capture ec_list -%}
+{%- assign ec_parts = include.html | split: '<h3 id="' -%}
+{%- for ec_p in ec_parts offset: 1 -%}
+  {%- assign ec_id = ec_p | split: '"' | first -%}
+  {%- assign ec_t = ec_p | split: '</h3>' | first | split: '">' | last | strip_html | strip -%}
+  {%- assign ec_c = ec_t | slice: 0, 1 -%}{%- assign ec_n = ec_t | split: '. ' | first -%}
+  {%- if ec_digits contains ec_c and ec_n.size < 3 -%}
+    {%- assign ec_pre = ec_n | append: '. ' -%}
+    <li><a href="#{{ ec_id }}">{{ ec_t | remove_first: ec_pre | truncate: 64 }}</a></li>
+  {%- endif -%}
+{%- endfor -%}
+{%- endcapture -%}
+{%- assign ec_size = ec_list | split: '<li>' | size -%}
+{%- assign ec_tag = 'ol' -%}{%- assign ec_label = 'Stories in this edition' -%}
+{%- if ec_size < 4 -%}
+{%- assign ec_tag = 'ul' -%}{%- assign ec_label = 'Sections of this column' -%}
+{%- capture ec_list -%}
+{%- assign ec_parts = include.html | split: '<h2 id="' -%}
+{%- for ec_p in ec_parts offset: 1 -%}
+  <li><a href="#{{ ec_p | split: '"' | first }}">{{ ec_p | split: '</h2>' | first | split: '">' | last | strip_html | strip }}</a></li>
+{%- endfor -%}
+{%- endcapture -%}
+{%- assign ec_size = ec_list | split: '<li>' | size -%}
+{%- endif -%}
+{%- if ec_size > 3 -%}
+{%- assign ec_day = page.date | date: "%-j" | plus: 0 -%}{%- assign ec_x = ec_day | times: 2 -%}
+<figure class="edition-cover">
+  <div class="ec-date" aria-hidden="true"><b>{{ page.date | date: "%-d" }}</b><span>{{ page.date | date: "%B" }}<br>{{ page.date | date: "%Y" }}</span></div>
+  <nav class="ec-contents" aria-label="{{ ec_label }}">
+    <figcaption>{{ ec_label }}</figcaption>
+    <{{ ec_tag }}>{{ ec_list }}</{{ ec_tag }}>
+  </nav>
+  <svg class="ec-year" viewBox="0 0 732 18" role="img" aria-label="Day {{ ec_day }} of {{ page.date | date: '%Y' }}" preserveAspectRatio="none">
+    <path class="ec-axis" d="M0 17H732"/>
+    <path class="ec-ticks" d="M1 8V17M62 8V17M118 8V17M180 8V17M240 8V17M302 8V17M362 8V17M424 8V17M486 8V17M546 8V17M608 8V17M668 8V17"/>
+    <path class="ec-now" d="M{{ ec_x }} 0V17"/>
+  </svg>
+</figure>
+{%- endif -%}
