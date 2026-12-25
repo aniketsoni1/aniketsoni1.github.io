@@ -577,7 +577,7 @@ memberships:
     date: "Admitted Sep 2026"
     year: 2026
     kind: "Academy"
-    summary: "Admitted to the Academy and its jury for the Webby Awards and Anthem Awards."
+    summary: "Admitted as an Associate Member. Judged the Anthem Awards in 2026."
     related:
       - { href: "#j-iadas", label: "Anthem Awards judging, in Expert Judging" }
   - group: association
@@ -595,6 +595,13 @@ memberships:
     date: "Admitted Jul 2024"
     kind: "Professional society"
     row_meta: "Individual member · admitted July 2024"
+  - group: association
+    title: "Member"
+    org: "AFCEA International"
+    tier: affiliation
+    date: "Joined Dec 2023"
+    kind: "Professional association"
+    row_meta: "Individual member · since December 2023 · renewed December 2026"
 
 # ── 06 · Interviews, Articles & Speaking ─────────────────────────────
 #  Phase 6B (Dec 2026). Every record names one of the groups configured in
@@ -969,7 +976,7 @@ publications:
       - { name: "Rakesh Kumar Mali" }
       - { name: "Aniket Abhishek Soni", me: true }
       - { name: "Milan Parikh" }
-    note: "Presented at the conference. Proceedings not yet published."
+    note: "Presented at the conference by co-author Milan Parikh. Proceedings not yet published."
   - id: pub-daset-2026
     title: "Big Data Workload Profiling for Energy-Aware Cloud Resource Management"
     map_note: "; conference based in Dundee, with an online session"
@@ -1030,6 +1037,7 @@ publications:
       - { name: "Ayush Raj Jha" }
       - { name: "Milan Parikh" }
       - { name: "Aniket Abhishek Soni", me: true }
+    note: "Presented at the conference by co-author Milan Parikh."
     evidence:
       - { label: "DOI 10.1109/DASA68193.2025.11498880", url: "https://doi.org/10.1109/DASA68193.2025.11498880", type: doi }
       - { label: "TechRxiv", url: "https://doi.org/10.36227/techrxiv.177126538.80978891/v1", type: preprint }
