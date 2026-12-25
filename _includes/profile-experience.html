@@ -12,6 +12,7 @@
     <ol class="xp-progression{% if job.progression.size == 3 %} xp-progression--three{% endif %}" aria-label="{{ job.company | escape }} appointments">
       {%- for step in job.progression %}<li><span>{{ step.period | escape }}</span><strong>{{ step.role | escape }}</strong></li>{% endfor %}
     </ol>
+    {%- if job.progression_note %}<p class="xp-note">{{ job.progression_note | escape }}</p>{% endif %}
     {%- endif %}
     {%- if job.projects %}
     <h4 class="xp-subhead">Selected engagements</h4>
@@ -25,7 +26,7 @@
       </details>
       {%- endfor %}
     </div>
-    <p class="xp-mentoring">Mentors colleagues on SQL, data modeling and pipeline design.</p>
+    {%- if job.closing %}<p class="xp-mentoring">{{ job.closing | escape }}</p>{% endif %}
     {%- else %}
     <ul class="xp-responsibilities">{% for bullet in job.bullets %}<li>{{ bullet | escape }}</li>{% endfor %}</ul>
     <ul class="xp-tags" aria-label="Technologies">{% for tag in job.tags %}<li>{{ tag | escape }}</li>{% endfor %}</ul>
