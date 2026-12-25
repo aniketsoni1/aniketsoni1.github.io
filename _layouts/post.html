@@ -87,6 +87,8 @@ layout: signal
          loading="eager" decoding="async" itemprop="image">
     {%- if page.image_credit %}<figcaption class="post-hero-credit">{{ page.image_credit }}</figcaption>{%- endif %}
   </figure>
+  {%- else %}
+  {% include edition-cover.html html=content %}
   {%- endif %}
 
   <!-- ══ Post body (rendered Markdown from the pipeline) ══ -->

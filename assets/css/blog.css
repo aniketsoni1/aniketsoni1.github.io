@@ -485,3 +485,19 @@ body, nav#nav, .blog-hero, .bf-card, .archive-row, .post-content, .signal-footer
   .signal-body h1, .signal-body h2, .signal-body h3 { break-after:avoid; }
   .signal-body pre { white-space:pre-wrap; overflow-wrap:anywhere; }
 }
+
+/* Drawn cover for editions without artwork (_includes/edition-cover.html) */
+.edition-cover{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 2.2rem;margin:0 0 2.6rem;border:1px solid var(--border);background:var(--card-bg);padding:1.5rem 1.6rem 0}
+.ec-date{display:flex;flex-direction:column;border-right:1px solid var(--border);padding:0 2rem 1.4rem 0;color:var(--text)}
+.ec-date b{font:400 clamp(4.6rem,11vw,7.4rem)/.82 'Bebas Neue',sans-serif;color:var(--lime)}
+.ec-date span{margin-top:.9rem;font-size:.95rem;line-height:1.35;color:var(--muted)}
+.ec-contents figcaption{font-weight:700;font-size:.95rem;color:var(--text);margin:0 0 .55rem}
+.ec-contents ol,.ec-contents ul{margin:0;padding:0 0 1.4rem 1.6rem;columns:2;column-gap:2.4rem}
+.ec-contents li{break-inside:avoid;margin:0 0 .42rem;font-size:.9rem;line-height:1.4;color:var(--muted)}
+.ec-contents a{color:var(--text);text-decoration:none;border-bottom:1px solid transparent}
+.ec-contents a:hover,.ec-contents a:focus-visible{color:var(--lime);border-bottom-color:currentColor}
+.ec-year{grid-column:1/-1;display:block;width:calc(100% + 3.2rem);margin:0 -1.6rem;height:18px}
+.ec-axis,.ec-ticks{fill:none;stroke:var(--border);stroke-width:2;vector-effect:non-scaling-stroke}
+.ec-now{fill:none;stroke:var(--lime);stroke-width:4;vector-effect:non-scaling-stroke}
+@media (max-width:760px){.edition-cover{grid-template-columns:1fr;padding:1.1rem 1.1rem 0}.ec-date{flex-direction:row;align-items:flex-end;gap:.9rem;border-right:0;border-bottom:1px solid var(--border);padding:0 0 .8rem;margin-bottom:.9rem}.ec-date span{margin:0 0 .1rem}.ec-contents ol,.ec-contents ul{columns:1}.ec-year{width:calc(100% + 2.2rem);margin:0 -1.1rem}}
+@media print{.edition-cover{break-inside:avoid;background:none}.ec-contents a{color:inherit}}
