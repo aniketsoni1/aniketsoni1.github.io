@@ -31,13 +31,13 @@ The extensions do not implement telemetry of any kind. They do not use VS Code's
 | --- | --- |
 | Code Trio | **No network access at all.** The extension makes zero outbound requests under any configuration. |
 | DocForge | **Opt-in only.** No requests unless you explicitly enable AI generation. The built-in template generator is fully offline. |
-| Pipeline Failure Agent | **Opt-in only.** Requests are made solely to platforms you have explicitly configured and connected (for example Databricks, Snowflake, dbt, GitHub, MongoDB or Jira), and only when you initiate an action. |
+| Pipeline Failure Agent | **None in version 0.1.** It reads local log files and dbt artifacts. The platform connectors use recorded sample data. A later version that connects to a platform will ask first. |
 
 Where an extension does make a request on your behalf, it goes directly from your machine to the service you configured. No request is proxied through, logged by, or visible to the extension author or any third party acting for them.
 
 ### Optional AI features
 
-DocForge and Pipeline Failure Agent can optionally use AI. In both cases AI is **off by default** and the extension is fully functional without it.
+DocForge can optionally use AI. Pipeline Failure Agent has a setting for it, but version 0.1 includes no provider and sends nothing. AI is **off by default**, and both extensions work without it.
 
 When you enable it, content is sent to the provider **you** choose and configure - either through the VS Code Language Model API (which uses your existing Copilot or other configured provider) or with your own API key for Anthropic or OpenAI. That content is then subject to that provider's privacy policy, not this one. The extension author receives none of it and has no visibility into it.
 

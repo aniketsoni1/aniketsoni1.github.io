@@ -4,7 +4,7 @@ title: "DocForge"
 permalink: /extensions/docforge/
 eyebrow: "VS Code extension"
 ext_name: "DocForge - Document Generator"
-tagline: "Generate polished Markdown or HTML documents from a prompt, using whatever AI you already have - with an always-on offline fallback so it never hard-fails."
+tagline: "Generate polished Markdown or HTML documents from a prompt, using whatever AI you already have - with an offline outline from built-in templates when no AI is available."
 description: "DocForge for VS Code: generate Markdown or HTML documents from a prompt, using a language model you choose or offline built-in templates."
 marketplace_id: "AniketSoni.docforge-vscode"
 marketplace_url: "https://marketplace.visualstudio.com/items?itemName=AniketSoni.docforge-vscode"
@@ -13,7 +13,7 @@ version: "0.2.0"
 first_published: "July 2026"
 ---
 
-Generate polished **Markdown** or **HTML** documents from a prompt - using whatever AI you already have, with an always-on **offline fallback** so it never hard-fails.
+Generate polished **Markdown** or **HTML** documents from a prompt - using whatever AI you already have, with an **offline outline** from built-in templates when no AI is available.
 
 ## What it does
 
@@ -26,7 +26,7 @@ DocForge resolves the best available generator in a transparent priority ladder,
 3. **Bring-your-own-key** - Anthropic or OpenAI, with the key stored in VS Code SecretStorage.
 4. **Built-in templates** - deterministic, fully offline, always available.
 
-If no AI is available - or the workspace is untrusted, or you are offline - DocForge still produces a clean document from its built-in templates.
+If no AI is available - or the workspace is untrusted, or you are offline - DocForge still writes an outline with headings from its built-in templates, for you to fill in.
 
 ## Features
 

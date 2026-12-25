@@ -812,11 +812,11 @@ contributions:
     marketplace_id: "AniketSoni.pipeline-failure-agent-vscode"
     date: "Jul 2026"
     year: 2026
-    summary: "Investigates failed data pipelines, jobs and queries inside VS Code and produces a ranked root-cause report. One TypeScript core powers both the extension and a CLI."
+    summary: "Reads the log of a failed pipeline run, or dbt artifacts, inside VS Code and produces a ranked root-cause report. One TypeScript core powers both the extension and a CLI."
     highlights:
       - "Isolates the earliest meaningful failure and compares the failed run against a healthy baseline"
-      - "Correlates root causes across Databricks, Snowflake, dbt, GitHub, MongoDB and Jira, labeling every finding by evidence strength"
-      - "Runs locally with secret and PII redaction; AI is optional and off by default"
+      - "Labels every finding by evidence strength; connectors for Databricks, Snowflake, GitHub, MongoDB and Jira run on recorded sample data in this version"
+      - "Runs locally, masks secrets and personal data, and makes no network requests"
     evidence:
       - { label: "Visual Studio Marketplace", url: "https://marketplace.visualstudio.com/items?itemName=AniketSoni.pipeline-failure-agent-vscode" }
       - { label: "Source on GitHub", url: "https://github.com/aniketsoni1/pipeline-failure-agent" }
@@ -842,7 +842,7 @@ contributions:
     marketplace_id: "AniketSoni.docforge-vscode"
     date: "Jul 2026"
     year: 2026
-    summary: "Turns a prompt into a Markdown or HTML document using the AI already available in VS Code, with an offline template path that never hard-fails."
+    summary: "Turns a prompt into a Markdown or HTML document using the AI already available in VS Code, with an offline outline from built-in templates when no AI is available."
     highlights:
       - "Transparent generator ladder: VS Code Language Model API, a compatible extension, the user's own key, then built-in templates"
       - "Sanitized, themed HTML preview under a strict Content Security Policy"
