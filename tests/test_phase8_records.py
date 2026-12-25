@@ -143,7 +143,7 @@ def test_core_totals_unchanged():
     venues = [v for v in P["peer_review"]["venues"] if v.get("completed")]
     conf = sum(sum(v["completed"].values()) for v in venues)
     opn = len(P["peer_review"]["open_reviews"]["records"])
-    assert (conf, opn, conf + opn) == (80, 4, 84)
+    assert (conf, opn, conf + opn) == (83, 4, 87)
     done = [(j, r) for j in P["judging"] if j.get("area") != "committee" for r in j["rows"] if r["status"] == "completed"]
     assert len(done) == 16
     assert len({j["org_id"] for j, _ in done}) == 8
@@ -156,11 +156,15 @@ def test_reviews_reconciled_on_december_25():
     # Completed in December 2026 for 2027 editions.
     assert rows["IEEE SysCon 2027"]["completed"] == {2026: 3} and rows["IEEE SysCon 2027"]["geo"] == "CA"
     assert rows["IEEE EDUCON 2027"]["completed"] == {2026: 2} and rows["IEEE EDUCON 2027"]["geo"] == "RO"
+    # Two in November and three on December 25, one confirmation for each paper.
+    assert rows["IEEE IATMSI 2027"]["completed"] == {2026: 5} and rows["IEEE IATMSI 2026"]["completed"] == {2026: 2}
     assert len(rows) == 30 and len({v["series"] for v in rows.values()}) == 24
     by_year = Counter()
     for v in rows.values():
         by_year.update(v["completed"])
-    assert by_year == {2025: 47, 2026: 33}
+    assert by_year == {2025: 47, 2026: 36}
+    # The two typed forms of the same number agree in every row.
+    assert all(v["papers"] == sum(v["completed"].values()) for v in rows.values())
 
 
 def test_abstract_reviews_stay_out_of_every_peer_review_figure():
@@ -304,8 +308,9 @@ def test_abstract_reviews_are_shown_as_separate():
     from bs4 import BeautifulSoup
     soup = BeautifulSoup(site_page(), 'html.parser')
     section = soup.select_one('.pr-abstracts').get_text(' ', strip=True)
-    assert 'not part of the 84 peer reviews' in section and '56 abstracts scored' in section
-    assert soup.select_one('#peer-review .pr-stat--lead .pr-stat-v').get_text(strip=True) == '84'
+    total = sum(sum(v['completed'].values()) for v in P['peer_review']['venues'] if v.get('completed')) + len(P['peer_review']['open_reviews']['records'])
+    assert f'not part of the {total} peer reviews' in section and '56 abstracts scored' in section
+    assert soup.select_one('#peer-review .pr-stat--lead .pr-stat-v').get_text(strip=True) == str(total)
     assert 'eriatric' not in str(soup.select_one('#pf-map-data')) and 'eriatric' not in soup.select_one('#peer-review .pr-summary').get_text()
 
 
