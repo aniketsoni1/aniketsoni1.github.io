@@ -11,3 +11,4 @@ python-dateutil>=2.9.0    # robust date parsing
 beautifulsoup4>=4.12.3    # HTML cleaning of feed summaries
 tenacity>=8.3.0           # retry logic for AI provider calls
 tzdata>=2024.1            # IANA tz database for zoneinfo (America/New_York)
+Pillow>=10.1               # local link-preview card (signal_cover.py)

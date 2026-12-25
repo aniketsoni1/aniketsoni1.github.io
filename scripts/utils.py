@@ -408,6 +408,23 @@ def fetch_url(
     return None
 
 
+_SECRET_NAME = re.compile(r"(KEY|TOKEN|SECRET|PASSWORD)$")
+_SECRET_SHAPE = re.compile(r"(?i)\b(key|token|access_key|client_id)=[^&\s\"']+|AIza[0-9A-Za-z_-]{20,}|\b(?:hf|gsk)_[0-9A-Za-z]{16,}|\bsk-[0-9A-Za-z_-]{16,}")
+
+
+def redact(text: object) -> str:
+    """Text without API keys. Use it for every error that is logged or written to data/runs.
+
+    Error messages from `requests` contain the full address. When a key is part of the
+    address, the message would carry the key into a file that is committed and public.
+    """
+    out = str(text)
+    for name, value in os.environ.items():
+        if _SECRET_NAME.search(name) and value and len(value.strip()) >= 8:
+            out = out.replace(value.strip(), "[redacted]")
+    return _SECRET_SHAPE.sub(lambda m: (m.group(1) + "=" if m.group(1) else "") + "[redacted]", out)
+
+
 def env_flag(name: str) -> bool:
     """True when an env var is present and non-empty (secret detection)."""
     return bool(os.environ.get(name, "").strip())

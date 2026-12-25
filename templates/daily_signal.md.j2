@@ -12,7 +12,9 @@ image:
   alt: {{ hero_image.alt | e | tojson }}
   width: {{ hero_image.width }}
   height: {{ hero_image.height }}
+{% if hero_image.provider != "local" %}
 image_credit: "AI-generated abstract artwork ({{ hero_image.provider }})"
+{% endif %}
 {% endif %}
 edition: {{ edition }}
 ---

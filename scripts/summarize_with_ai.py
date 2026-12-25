@@ -36,7 +36,7 @@ from typing import Optional
 from tenacity import retry, stop_after_attempt, wait_exponential
 
 from schemas import EventItem, HistoryItem, NewsItem
-from utils import env_flag, get_logger, truncate
+from utils import env_flag, get_logger, redact, truncate
 
 LOG = get_logger("summarize_ai")
 
@@ -75,7 +75,7 @@ class Provider(ABC):
             text = self._retry_complete(system, prompt)
             return (text or "").strip() or None
         except Exception as exc:
-            LOG.warning("[%s] completion failed: %s", self.name, exc)
+            LOG.warning("[%s] completion failed: %s", self.name, redact(exc))
             return None
         finally:
             self._last_call = time.monotonic()
@@ -117,7 +117,10 @@ class GeminiProvider(Provider):
 
     @property
     def model(self) -> str:
-        return os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
+        # gemini-2.5-flash was shut down on 2026-12-01; Google now answers those calls with
+        # gemini-3.5-flash-lite, so naming it directly keeps the published records true.
+        # Dates: https://ai.google.dev/gemini-api/docs/deprecations (read 2026-12-24).
+        return os.environ.get("GEMINI_MODEL", "").strip() or "gemini-3.5-flash-lite"
 
     def available(self) -> bool:
         return env_flag("GEMINI_API_KEY")
@@ -126,7 +129,7 @@ class GeminiProvider(Provider):
         key = os.environ["GEMINI_API_KEY"]
         url = (
             f"https://generativelanguage.googleapis.com/v1beta/models/"
-            f"{self.model}:generateContent?key={key}"
+            f"{self.model}:generateContent"
         )
         payload = {
             "system_instruction": {"parts": [{"text": system}]},
@@ -134,14 +137,15 @@ class GeminiProvider(Provider):
             "generationConfig": {
                 "temperature": _TEMP,
                 "maxOutputTokens": _MAXTOK,
-                # gemini-2.5-flash "thinks" by default and those hidden tokens
+                # Flash models "think" by default and those hidden tokens
                 # count against maxOutputTokens - with a small budget the reply
                 # came back with no text at all, so every call fell back. These
                 # are short, extractive tasks: turn thinking off.
                 "thinkingConfig": {"thinkingBudget": int(os.environ.get("GEMINI_THINKING_BUDGET", "0"))},
             },
         }
-        data = _post_json(url, {"Content-Type": "application/json"}, payload)
+        # The key travels in a header. In the address it would end up in error messages.
+        data = _post_json(url, {"Content-Type": "application/json", "x-goog-api-key": key}, payload)
         cands = data.get("candidates") or []
         if not cands:
             raise ValueError(f"gemini: no candidates ({data.get('promptFeedback', {})})")

@@ -28,6 +28,7 @@ def test_optional_artwork_fallback_is_offline_and_keeps_dimensions(tmp_path, mon
     image=(ROOT/'assets/img/optimized/github-icon.png').read_bytes()
     monkeypatch.setattr(module,'_try_gemini',lambda _: (None,'fixture skip'))
     monkeypatch.setattr(module,'_try_flux',lambda _: (image,'fixture success'))
+    monkeypatch.setenv('HERO_IMAGE_MODE','ai')  # the AI route is opt-in since Dec 2026
     monkeypatch.setattr(module,'run_dir',lambda *a,**k:tmp_path/'run')
     monkeypatch.setattr(module,'HERO_DIR',tmp_path/'assets')
     monkeypatch.delenv('GITHUB_STEP_SUMMARY',raising=False)
@@ -41,6 +42,7 @@ def test_invalid_optional_artwork_does_not_break_publication(tmp_path, monkeypat
     import json
     import generate_hero_image as module
     monkeypatch.setattr(module,'_try_gemini',lambda _: (b'not an image','fixture'))
+    monkeypatch.setenv('HERO_IMAGE_MODE','ai')  # the AI route is opt-in since Dec 2026
     monkeypatch.setattr(module,'run_dir',lambda *a,**k:tmp_path/'run')
     monkeypatch.setattr(module,'HERO_DIR',tmp_path/'assets')
     monkeypatch.delenv('GITHUB_STEP_SUMMARY',raising=False)
