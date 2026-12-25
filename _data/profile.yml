@@ -339,7 +339,7 @@ judging:
 #  appointments are never counted (committee service is listed under Judging).
 #  Organizers' thanks for peer review live in `appreciation` (cat: judging).
 peer_review:
-  as_of: "2026-12-10"   # date the inventory was last reconciled (shown on the page)
+  as_of: "2026-12-25"   # date the inventory was last reconciled (shown on the page)
 
   # One entry per recurring conference (a series has one or more editions).
   #   ieee.role   organizer     the conference is an IEEE unit's own (the unit organizes or sponsors it)
@@ -429,6 +429,10 @@ peer_review:
     - { series: mpcon, edition: 2026, completed: { 2026: 2 }, link: "https://rjit.ac.in/mpcon2026.php",
         proceedings: { url: "https://www.proceedings.com/86110.html", ref: "IEEE catalog number CFP260K0-POD" },
         name: "IEEE MPCON 2026", org: "IEEE Madhya Pradesh Section Conference · RJIT, BSF Academy", where: "Gwalior, India", papers: 2, year: 2026, geo: IN }
+    - { series: syscon, edition: 2027, completed: { 2026: 3 },
+        name: "IEEE SysCon 2027", org: "IEEE International Systems Conference", where: "Vancouver, Canada", papers: 3, year: 2026, geo: CA }
+    - { series: educon, edition: 2027, completed: { 2026: 2 }, link: "https://educon-conference.org/2027",
+        name: "IEEE EDUCON 2027", org: "IEEE Global Engineering Education Conference · Politehnica University of Timisoara", where: "Timisoara, Romania", papers: 2, year: 2026, geo: RO }
     - { series: syscon, edition: 2026, completed: { 2025: 3, 2026: 2 }, link: "https://2026.ieeesyscon.org/",
         proceedings: { url: "https://www.proceedings.com/86094.html", ref: "IEEE catalog number CFP26SYT-POD" },
         name: "IEEE SysCon 2026", org: "IEEE International Systems Conference", where: "Halifax, Canada", papers: 5, year: [2025, 2026], geo: CA }
@@ -452,9 +456,9 @@ peer_review:
     - { series: cicn, edition: 2025, completed: { 2025: 3 },
         proceedings: { url: "https://www.proceedings.com/84376.html", ref: "IEEE catalog number CFP2527L-POD" },
         name: "IEEE CICN 2025", org: "17th IEEE Intl. Conf. on Computational Intelligence and Communication Networks", where: "Goa, India", papers: 3, year: 2025, geo: IN }
-    - { series: icomms, edition: 2025, completed: { 2025: 3 }, link: "https://sites.google.com/unimap.edu.my/icomms2025",
+    - { series: icomms, edition: 2025, completed: { 2025: 2 }, link: "https://sites.google.com/unimap.edu.my/icomms2025",
         proceedings: { url: "https://ieeexplore.ieee.org/xpl/conhome/11200170/proceeding", ref: "IEEE Xplore" },
-        name: "ICoMMS 2025", org: "9th Intl. Conf. on Man-Machine Systems · Universiti Malaysia Perlis", where: "Malacca, Malaysia", papers: 3, year: 2025, geo: MY }
+        name: "ICoMMS 2025", org: "9th Intl. Conf. on Man-Machine Systems · Universiti Malaysia Perlis", where: "Malacca, Malaysia", papers: 2, year: 2025, geo: MY }
     - { series: nmitcon, edition: 2025, completed: { 2025: 2 }, link: "https://nitte.edu.in/nmit/nmitcon/",
         proceedings: { url: "https://ieeexplore.ieee.org/xpl/conhome/1851010/all-proceedings", ref: "IEEE Xplore (NMITCON proceedings series)" },
         name: "IEEE NMITCON 2025", org: "3rd IEEE Intl. Conf. on Networks, Multimedia and Information Technology · NMIT", where: "Bengaluru, India", papers: 2, year: 2025, geo: IN }
