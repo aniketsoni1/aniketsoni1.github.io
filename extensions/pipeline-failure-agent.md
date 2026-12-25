@@ -13,7 +13,7 @@ version: "0.1.1"
 first_published: "July 2026"
 ---
 
-Open a failed run's log file, or a dbt project's run artifacts, and the extension looks for the **first meaningful error** instead of the hundred errors that follow it. It classifies the error, compares the run with a good one when you have it, and writes a ranked report in which every finding says **how well it is supported**.
+Open a failed run's log file, or a dbt project's run artifacts, and the extension looks for the **first meaningful error** instead of the hundred errors that follow it. It classifies the error and writes a ranked report in which every finding says **how well it is supported**.
 
 > **Rules first, and private.** The analysis runs on your computer. Secrets and personal data are masked before anything is inspected. There is **no telemetry**, and version 0.1 makes **no network requests**.
 
@@ -33,7 +33,7 @@ The extension and the `pipeline-agent` command-line tool use the same core, so b
 - **First real error** - separates the first meaningful error from the errors it causes later.
 - **Root-cause report** - ranked explanations with a visible score from 0 to 1.
 - **Labeled evidence** - each finding is marked `confirmed`, `strong_correlation`, `inference`, `assumption` or `missing_information`.
-- **Comparison with a good run** - shows what changed, when a baseline run is available.
+- **Comparison with a good run** - shown in the recorded examples. For your own logs it needs the command-line tool and a small metadata file.
 - **Works on a log file** - run it on the open `.log` file, or right-click a `.log` file in the Explorer.
 - **Markdown report** - save the full report as a `.md` file.
 - **Masked secrets** - passwords, tokens and personal data are masked before the analysis starts.

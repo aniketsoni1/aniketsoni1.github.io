@@ -814,7 +814,7 @@ contributions:
     year: 2026
     summary: "Reads the log of a failed pipeline run, or dbt artifacts, inside VS Code and produces a ranked root-cause report. One TypeScript core powers both the extension and a CLI."
     highlights:
-      - "Isolates the earliest meaningful failure and compares the failed run against a healthy baseline"
+      - "Finds the first meaningful error among the errors that follow it"
       - "Labels every finding by evidence strength; connectors for Databricks, Snowflake, GitHub, MongoDB and Jira run on recorded sample data in this version"
       - "Runs locally, masks secrets and personal data, and makes no network requests"
     evidence:
