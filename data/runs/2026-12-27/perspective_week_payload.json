@@ -1,0 +1,141 @@
+{
+  "post_date": "2026-12-27",
+  "week_start": "2026-12-21",
+  "week_label": "December 21–27, 2026",
+  "theme": "AI",
+  "related_themes": [
+    "Cloud",
+    "Cloud Providers",
+    "Open Source Foundations",
+    "Mainstream Press",
+    "Ai Model Companies"
+  ],
+  "tag_counts": [
+    {
+      "tag": "AI",
+      "count": 19
+    },
+    {
+      "tag": "Cloud",
+      "count": 15
+    },
+    {
+      "tag": "Cloud Providers",
+      "count": 14
+    },
+    {
+      "tag": "Open Source Foundations",
+      "count": 14
+    },
+    {
+      "tag": "Mainstream Press",
+      "count": 10
+    },
+    {
+      "tag": "Ai Model Companies",
+      "count": 7
+    }
+  ],
+  "stories_reviewed": 63,
+  "runs_used": [
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27"
+  ],
+  "sources_count": 16,
+  "citations": [
+    {
+      "date": "2026-12-21",
+      "title": "Beyond one Pod per Agent: Inside Agent Substrate on Kubernetes",
+      "url": "https://www.cncf.io/blog/2026/12/21/beyond-one-pod-per-agent-inside-agent-substrate-on-kubernetes/",
+      "source_name": "CNCF",
+      "tags": [
+        "AI",
+        "AI Agents",
+        "Kubernetes",
+        "Databases",
+        "AI Models",
+        "Research",
+        "Open Source Foundations"
+      ],
+      "summary": "Autonomous AI agents behave differently than stateless microservices and long-lived stateful databases on Kubernetes. They operate as coding assistants, research workflows, or stateful Model Context Protocol applications.",
+      "why": "Understanding how AI agents differ from traditional workloads helps technical leaders and architects manage their deployment models on Kubernetes.",
+      "score": 0.8844
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Fighting maintainer fatigue in Kyverno: Automation first, AI second, and an OpenShell sandbox around it all",
+      "url": "https://www.cncf.io/blog/2026/12/23/fighting-maintainer-fatigue-in-kyverno-automation-first-ai-second-and-an-openshell-sandbox-around-it-all/",
+      "source_name": "CNCF",
+      "tags": [
+        "AI",
+        "Open Source",
+        "Security",
+        "Open Source Foundations"
+      ],
+      "summary": "The cheap generation of code via AI has led to an influx of pull requests, issues, and security reports in open source projects like Kyverno. To combat maintainer fatigue, the project utilizes an approach combining automation, AI, and an OpenShell sandbox.",
+      "why": "This highlights how open-source infrastructure projects are adapting to the high volume of AI-generated contributions through automated tooling and sandboxing.",
+      "score": 0.8815
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "source_name": "Google DeepMind",
+      "tags": [
+        "AI",
+        "AI Agents",
+        "Security",
+        "Ai Model Companies"
+      ],
+      "summary": "Google DeepMind presents an early assessment of its built-in security oversight agent designed to provide real-time security monitoring for AI agents.",
+      "why": "This provides technical leaders with an approach for implementing real-time security oversight and monitoring for autonomous AI agents.",
+      "score": 0.8754
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "source_name": "OpenAI",
+      "tags": [
+        "AI",
+        "Research",
+        "Ai Model Companies"
+      ],
+      "summary": "OpenAI Voyager is a new program designed to provide companies and researchers with access to advanced AI capabilities aimed at solving longstanding problems.",
+      "why": "It provides enterprise tech leaders and AI engineers direct access to advanced AI capabilities for tackling complex, previously unsolvable computational challenges.",
+      "score": 0.8678
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "source_name": "Hacker News",
+      "tags": [
+        "AI",
+        "AI Models",
+        "Hacker News"
+      ],
+      "summary": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "why": "Community-surfaced signal worth scanning for emerging developer sentiment.",
+      "score": 0.8621
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "source_name": "Hacker News",
+      "tags": [
+        "AI",
+        "Hacker News"
+      ],
+      "summary": "Mistral Discovery brings frontier AI capabilities to scientists.",
+      "why": "This development is important for data and AI engineers looking to leverage advanced frontier models for scientific and enterprise applications.",
+      "score": 0.8534
+    }
+  ]
+}
