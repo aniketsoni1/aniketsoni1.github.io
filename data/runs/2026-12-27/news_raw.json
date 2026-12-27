@@ -1,0 +1,789 @@
+{
+  "generated_at": "2026-12-27T18:30:49.294932+00:00",
+  "post_date": "2026-12-27",
+  "sources_checked": 48,
+  "candidates": 45,
+  "items": [
+    {
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "summary": "",
+      "source_name": "Google DeepMind",
+      "source_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "published_at": "2026-12-27T14:50:31+00:00",
+      "category": "ai_model_companies",
+      "tags": [
+        "Ai Model Companies"
+      ],
+      "confidence_score": 0.97,
+      "importance_score": 0.8847,
+      "source_type": "official_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+    },
+    {
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "published_at": "2026-12-27T13:29:24+00:00",
+      "category": "aggregators",
+      "tags": [
+        "AI",
+        "GPUs",
+        "Hacker News"
+      ],
+      "confidence_score": 0.655,
+      "importance_score": 0.8491,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51073598"
+    },
+    {
+      "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
+      "summary": "Intro: Every once in a while, you encounter an explanation that fundamentally changes how you see something. A seemingly complicated phenomenon suddenly makes sense, several unrelated observations fall into place, or something you've taken for granted becomes profoundly interesting. It could be an…",
+      "source_name": "Hacker News",
+      "source_url": "https://news.ycombinator.com/item?id=51073273",
+      "published_at": "2026-12-27T12:48:39+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.6535,
+      "importance_score": 0.8462,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51073273"
+    },
+    {
+      "title": "Build in the cloud, ship behind the air gap: Cloud-speed DevX with GDC Sandbox",
+      "summary": "",
+      "source_name": "Google Cloud Blog",
+      "source_url": "https://cloud.google.com/blog/topics/hybrid-cloud/develop-for-behind-the-air-gap-with-gdc-sandbox/",
+      "published_at": "2026-12-27T18:30:29.486586+00:00",
+      "category": "cloud_providers",
+      "tags": [
+        "Cloud",
+        "Cloud Providers"
+      ],
+      "confidence_score": 0.92,
+      "importance_score": 0.84,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://cloud.google.com/blog/topics/hybrid-cloud/develop-for-behind-the-air-gap-with-gdc-sandbox/"
+    },
+    {
+      "title": "Code behind the air gap, ship at cloud speed: High-side DevX with Google Antigravity on Google Distributed Cloud",
+      "summary": "",
+      "source_name": "Google Cloud Blog",
+      "source_url": "https://cloud.google.com/blog/topics/hybrid-cloud/high-side-devx-with-antigravity-on-google-distributed-cloud/",
+      "published_at": "2026-12-27T18:30:29.486748+00:00",
+      "category": "cloud_providers",
+      "tags": [
+        "Cloud",
+        "Cloud Providers"
+      ],
+      "confidence_score": 0.92,
+      "importance_score": 0.84,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://cloud.google.com/blog/topics/hybrid-cloud/high-side-devx-with-antigravity-on-google-distributed-cloud/"
+    },
+    {
+      "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://eprint.iacr.org/2026/3595",
+      "published_at": "2026-12-27T11:10:56+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.7,
+      "importance_score": 0.8395,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51072633"
+    },
+    {
+      "title": "Asahi Linux Progress Linux 7.4",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+      "published_at": "2026-12-27T10:13:54+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.7,
+      "importance_score": 0.8355,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51072336"
+    },
+    {
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://www.nippon.com/en/articles/-/58275",
+      "published_at": "2026-12-27T09:16:39+00:00",
+      "category": "aggregators",
+      "tags": [
+        "AI",
+        "Hacker News"
+      ],
+      "confidence_score": 0.7,
+      "importance_score": 0.8315,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51072023"
+    },
+    {
+      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://tinyapps.org/",
+      "published_at": "2026-12-27T13:45:12+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.6425,
+      "importance_score": 0.8315,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51073734"
+    },
+    {
+      "title": "Dav1d 1.6.0 Concorde",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+      "published_at": "2026-12-27T06:48:48+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.6665,
+      "importance_score": 0.8212,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51071146"
+    },
+    {
+      "title": "He was one of the World's most wanted men. So he bought a west African country",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
+      "published_at": "2026-12-27T10:48:46+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.6425,
+      "importance_score": 0.8192,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51072509"
+    },
+    {
+      "title": "Pulling Up the Ladder, Locking Down the Future",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "published_at": "2026-12-27T15:02:38+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.6345,
+      "importance_score": 0.8167,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51074546"
+    },
+    {
+      "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+      "published_at": "2026-12-27T03:47:52+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.64,
+      "importance_score": 0.7837,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51070087"
+    },
+    {
+      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+      "published_at": "2026-12-26T20:01:22+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.7,
+      "importance_score": 0.7763,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51065904"
+    },
+    {
+      "title": "Dither is a programming language for creative coding",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://dither-lang.netlify.app/",
+      "published_at": "2026-12-27T03:57:34+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.632,
+      "importance_score": 0.7644,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51070142"
+    },
+    {
+      "title": "Elon Musk says SpaceX will donate more shares to Trump Accounts 'as soon as possible'",
+      "summary": "Elon Musk says more American children will be getting SpaceX shares added to their Trump Accounts.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/trump-accounts-elon-musk-spacex-shares-2026-12",
+      "published_at": "2026-12-27T17:51:15+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7573,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/trump-accounts-elon-musk-spacex-shares-2026-12"
+    },
+    {
+      "title": "I'm a dad of 8 kids, ages 8 to 27. Raising a large family requires a lot of negotiation.",
+      "summary": "Gregory Downey and his wife have raised eight children with an appreciation for secondhand shopping and giving belongings a new life.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/large-family-eight-kids-thrift-shopping-parenting-2026-12",
+      "published_at": "2026-12-27T17:45:01+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7568,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/large-family-eight-kids-thrift-shopping-parenting-2026-12"
+    },
+    {
+      "title": "😺 Your first job might be managing AI",
+      "summary": "Sam Altman wants limits on AI, and a Dutch court bans Meta’s smart glasses.",
+      "source_name": "The Neuron",
+      "source_url": "https://www.theneurondaily.com/p/your-first-job-might-be-managing-ai",
+      "published_at": "2026-12-27T17:30:00+00:00",
+      "category": "ai_newsletters",
+      "tags": [
+        "AI",
+        "Ai Newsletters"
+      ],
+      "confidence_score": 0.64,
+      "importance_score": 0.7558,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.theneurondaily.com/p/your-first-job-might-be-managing-ai"
+    },
+    {
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "source_name": "TechCrunch - AI",
+      "source_url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "published_at": "2026-12-27T17:00:00+00:00",
+      "category": "enterprise_technology",
+      "tags": [
+        "AI",
+        "Enterprise Technology"
+      ],
+      "confidence_score": 0.82,
+      "importance_score": 0.7537,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://techcrunch.com/?p=3203711"
+    },
+    {
+      "title": "The ‘Godfather of AI’ says the industry could face its Chernobyl moment in 2027",
+      "summary": "Geoffrey Hinton says humanity could soon face a large-scale crisis as AI models become smarter and more efficient.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/geoffrey-hinton-ai-disaster-chernobyl-2027-2026-12",
+      "published_at": "2026-12-27T16:54:40+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "AI",
+        "AI Models",
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7533,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/geoffrey-hinton-ai-disaster-chernobyl-2027-2026-12"
+    },
+    {
+      "title": "The Biggest Threat From A.I. May Be to the Infrastructure of Daily Life",
+      "summary": "It’s never been easier for A.I.-enabled hackers to attack the daily infrastructure we take for granted.",
+      "source_name": "The New York Times - Technology",
+      "source_url": "https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html",
+      "published_at": "2026-12-27T16:40:22+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.84,
+      "importance_score": 0.7523,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html"
+    },
+    {
+      "title": "I spent years trying to become a morning person. Having 3 kids couldn't change me, but getting a puppy did.",
+      "summary": "I always wanted to become a morning person, especially as a working mom. Getting a puppy finally helped me wake up early and upgrade my routines.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/getting-puppy-helped-me-become-morning-person-routine-2026-12",
+      "published_at": "2026-12-27T15:42:01+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7483,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/getting-puppy-helped-me-become-morning-person-routine-2026-12"
+    },
+    {
+      "title": "The happiest part of my marriage takes just 20 minutes a day and involves a martini and no phones",
+      "summary": "My wife and I have a daily 6 p.m. ritual that helps us unwind, reconnect, and strengthen our marriage. Here's why we swear by it.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/regular-sundowner-time-helps-wife-husband-truly-connect-ritual-2026-12",
+      "published_at": "2026-12-27T15:12:01+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7462,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/regular-sundowner-time-helps-wife-husband-truly-connect-ritual-2026-12"
+    },
+    {
+      "title": "A Flying Wing Jet Speeds Toward a 2027 First Flight",
+      "summary": "Can the startup behind it hang on for commercial clearance?",
+      "source_name": "IEEE Spectrum",
+      "source_url": "https://spectrum.ieee.org/jetzero-blended-wing-body",
+      "published_at": "2026-12-27T15:00:02+00:00",
+      "category": "research_feeds",
+      "tags": [
+        "Research Feeds"
+      ],
+      "confidence_score": 0.89,
+      "importance_score": 0.7454,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://spectrum.ieee.org/jetzero-blended-wing-body"
+    },
+    {
+      "title": "Former Microsoft tester recalls the bugs that kept Windows printing on hold",
+      "summary": "Alan Morris on overflowing printer labs, disappearing test teams, and waiting nearly 50 days for something to go wrong",
+      "source_name": "The Register",
+      "source_url": "https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834",
+      "published_at": "2026-12-27T14:28:00+00:00",
+      "category": "enterprise_technology",
+      "tags": [
+        "Enterprise Technology"
+      ],
+      "confidence_score": 0.82,
+      "importance_score": 0.7431,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.theregister.com/a/5309834"
+    },
+    {
+      "title": "The Top 5 Energy Stories of 2026",
+      "summary": "Power grids, clean energy, and a historical wind turbine caught our readers’ eyes this year",
+      "source_name": "IEEE Spectrum",
+      "source_url": "https://spectrum.ieee.org/top-power-energy-news-2026",
+      "published_at": "2026-12-27T14:00:01+00:00",
+      "category": "research_feeds",
+      "tags": [
+        "Research Feeds"
+      ],
+      "confidence_score": 0.89,
+      "importance_score": 0.7412,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://spectrum.ieee.org/top-power-energy-news-2026"
+    },
+    {
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "http://chunkofcoal.com/posts/gpu-json/",
+      "published_at": "2026-12-27T16:51:00+00:00",
+      "category": "aggregators",
+      "tags": [
+        "GPUs",
+        "Hacker News"
+      ],
+      "confidence_score": 0.5995,
+      "importance_score": 0.7369,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51075712"
+    },
+    {
+      "title": "I tried hash browns from McDonald's, Chick-fil-A, and Taco Bell. There was a clear winner.",
+      "summary": "I tried hash browns at McDonald's, Chick-fil-A, and Taco Bell to see which fast-food chain had the best take on this breakfast side.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/best-hash-browns-fast-food-chain-comparison-clear-winner-2026-12",
+      "published_at": "2026-12-27T12:18:01+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7341,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/best-hash-browns-fast-food-chain-comparison-clear-winner-2026-12"
+    },
+    {
+      "title": "XGody Gimbal N8 Projector Review: Outclassed by the Competition",
+      "summary": "This budget projector is frustrating to use and costs the same as much-better alternatives from Element and Soundcore.",
+      "source_name": "Wired",
+      "source_url": "https://www.wired.com/review/xgody-gimbal-n8-projector/",
+      "published_at": "2026-12-27T12:00:00+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.82,
+      "importance_score": 0.7329,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "6b22f043f30d6eb58d2befb1"
+    },
+    {
+      "title": "I'm embracing 'soft retirement' while still working full time. I'm already building my next career.",
+      "summary": "Before turning 50, I began exploring what I wanted my life after corporate work to look like. I'm building that future while still employed.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/soft-retirement-full-time-job-career-transition-2026-12",
+      "published_at": "2026-12-27T11:43:01+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7317,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/soft-retirement-full-time-job-career-transition-2026-12"
+    },
+    {
+      "title": "Supercomputing gets trendy as the AI kids confront the same problems HPC boffins have been solving for decades",
+      "summary": "Cluster around ceepie-geepie wizards and hear our tales of rack-breaking efforts to make the grid cry",
+      "source_name": "The Register",
+      "source_url": "https://www.theregister.com/hpc/2026/12/27/supercomputing-gets-trendy-as-the-ai-kids-confront-the-same-problems-hpc-boffins-have-been-solving-for-decades/5313276",
+      "published_at": "2026-12-27T11:41:00+00:00",
+      "category": "enterprise_technology",
+      "tags": [
+        "AI",
+        "Enterprise Technology"
+      ],
+      "confidence_score": 0.82,
+      "importance_score": 0.7316,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.theregister.com/a/5313276"
+    },
+    {
+      "title": "The Dream of Cold Fusion Is Trying to Rise From the Dead",
+      "summary": "Scientific scandal killed the brief promise of cold fusion, but some physicists are reviving the idea as they search for new fundamental laws of nature.",
+      "source_name": "Wired",
+      "source_url": "https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/",
+      "published_at": "2026-12-27T11:30:00+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.82,
+      "importance_score": 0.7308,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "6b1b11a71eefe0241eda7d89"
+    },
+    {
+      "title": "How Anthropic CEO Dario Amodei uses Claude to make company decisions",
+      "summary": "\"It helps me to see through my own biases, the things I might miss because I'm looking through a cloudy lens,\" Anthropic CEO Dario Amodei said.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/anthropic-ceo-dario-amodei-uses-claude-to-make-company-decisions-2026-12",
+      "published_at": "2026-12-27T11:14:01+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "Cloud",
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7297,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/anthropic-ceo-dario-amodei-uses-claude-to-make-company-decisions-2026-12"
+    },
+    {
+      "title": "The Best Air Quality Monitor for Outdoors and Indoors in 2026",
+      "summary": "These WIRED-tested indoor and outdoor air quality monitors give you insights into your home’s air quality, warn of potentially harmful pollutant levels, and help keep tabs on your environment.",
+      "source_name": "Wired",
+      "source_url": "https://www.wired.com/story/best-air-quality-monitors/",
+      "published_at": "2026-12-27T11:05:00+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.82,
+      "importance_score": 0.729,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "6a8f2d0ad3e1aef7edef665b"
+    },
+    {
+      "title": "Trump’s Feds Have Been Overusing Specialized Subpoenas. Now Congress Gets Its Turn",
+      "summary": "After two years of the executive branch flexing its investigative powers, Congress finally gets a chance to show off its own. It’s time for the Trump administration to lawyer up.",
+      "source_name": "Wired",
+      "source_url": "https://www.wired.com/story/expired-tired-wired-congressional-subpoenas/",
+      "published_at": "2026-12-27T11:00:00+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.82,
+      "importance_score": 0.7287,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "6b1b1918ecd0320f632d06a0"
+    },
+    {
+      "title": "Vibe Printing Is the Future of Manufacturing",
+      "summary": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.",
+      "source_name": "Wired",
+      "source_url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+      "published_at": "2026-12-27T11:00:00+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "AI",
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.82,
+      "importance_score": 0.7287,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "6b1b175a8bedcbea2e92cce5"
+    },
+    {
+      "title": "The words that defined tech's bonkers 2026",
+      "summary": "Robots running around, AI threatening our jobs (or giving us abundance?), and some AI slop! Here are the words that described our tech-filled 2026.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/words-define-tech-this-year-2026-12",
+      "published_at": "2026-12-27T10:41:01+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "AI",
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7274,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/words-define-tech-this-year-2026-12"
+    },
+    {
+      "title": "An investment bank flags 9 tech stocks to buy in a ‘make-or-break year’ for the AI trade",
+      "summary": "William Blair laid out its top tech stock picks for 2027 as it eyes another potentially volatile year for the AI trade.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/ai-tech-stocks-to-buy-in-2027-rbrk-amzn-2026-12",
+      "published_at": "2026-12-27T10:35:01+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "AI",
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.727,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/ai-tech-stocks-to-buy-in-2027-rbrk-amzn-2026-12"
+    },
+    {
+      "title": "Climate Change Is Coming for Your Cup of Coffee",
+      "summary": "With rising temperatures and increasing water stress, the quality of coffee is already on the decline and is only expected to drop further.",
+      "source_name": "Wired",
+      "source_url": "https://www.wired.com/story/climate-change-is-coming-for-your-cup-of-coffee/",
+      "published_at": "2026-12-27T10:30:00+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.82,
+      "importance_score": 0.7266,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "6b11edb5dc208911efd0f2ec"
+    },
+    {
+      "title": "It’s Official. I’m a Widget Guy Now",
+      "summary": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
+      "source_name": "Wired",
+      "source_url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+      "published_at": "2026-12-27T10:30:00+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.82,
+      "importance_score": 0.7266,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "6b217797bfb402530cb905f5"
+    },
+    {
+      "title": "I spent 28 hours in Emirates Premium Economy. The food tasted restaurant-quality, but I was surprised WiFi cost extra.",
+      "summary": "The cabin is elegant, dining is elevated, and there is more than enough space to stretch out. It was easily distinguishable from coach.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/flew-emirates-premium-economy-cabin-review-long-haul-2026-11",
+      "published_at": "2026-12-27T10:27:01+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7264,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/flew-emirates-premium-economy-cabin-review-long-haul-2026-11"
+    },
+    {
+      "title": "Tech leaders and CEOs' parenting advice on screen time, chores, and AI",
+      "summary": "Besides having screen time limits for their kids, many tech execs also have philosophies around encouraging curiosity and learning in their children.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/tech-ceo-parenting-advice-screen-time-chores-for-kids-2024-8",
+      "published_at": "2026-12-27T10:26:01+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "AI",
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7263,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/tech-ceo-parenting-advice-screen-time-chores-for-kids-2024-8"
+    },
+    {
+      "title": "AT&T vs. Verizon: Strengths and Weaknesses of the Best Plans",
+      "summary": "AT&T and Verizon are two major 5G cellular carriers, but their plans and features differ. We take a dive into both services.",
+      "source_name": "Wired",
+      "source_url": "https://www.wired.com/story/att-vs-verizon/",
+      "published_at": "2026-12-27T10:00:00+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.82,
+      "importance_score": 0.7245,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "6b2925e37236c73bae2114e1"
+    },
+    {
+      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+      "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details. In a small number of cases, the breach also led",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+      "published_at": "2026-12-26T08:47:44+00:00",
+      "category": "cybersecurity",
+      "tags": [
+        "Cybersecurity"
+      ],
+      "confidence_score": 0.74,
+      "importance_score": 0.6195,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
+    },
+    {
+      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+      "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the retailer's checkout page from November 10 until December 24, 2026. In a statement shared with Australia's public broadcaster, a",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+      "published_at": "2026-12-26T06:46:11+00:00",
+      "category": "cybersecurity",
+      "tags": [
+        "Cybersecurity"
+      ],
+      "confidence_score": 0.74,
+      "importance_score": 0.6111,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html"
+    }
+  ]
+}
