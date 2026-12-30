@@ -1,0 +1,809 @@
+{
+  "generated_at": "2026-12-30T20:19:02.622969+00:00",
+  "post_date": "2026-12-30",
+  "sources_checked": 48,
+  "candidates": 45,
+  "items": [
+    {
+      "title": "SpaceX covertly used Anthropic AI to train Grok",
+      "summary": "https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert...",
+      "source_name": "Hacker News",
+      "source_url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "published_at": "2026-12-30T18:09:34+00:00",
+      "category": "aggregators",
+      "tags": [
+        "AI",
+        "Hacker News"
+      ],
+      "confidence_score": 0.657,
+      "importance_score": 0.861,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51121955"
+    },
+    {
+      "title": "Ladybird is now available for Windows",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://ladybird.org/posts/windows-alpha/",
+      "published_at": "2026-12-30T16:50:14+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.7,
+      "importance_score": 0.8555,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51120999"
+    },
+    {
+      "title": "How LLMs work, an intuitive and visual guide",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://www.jonathanlhuang.com/llms/",
+      "published_at": "2026-12-30T16:38:29+00:00",
+      "category": "aggregators",
+      "tags": [
+        "LLMs",
+        "Hacker News"
+      ],
+      "confidence_score": 0.7,
+      "importance_score": 0.8547,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51120884"
+    },
+    {
+      "title": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
+      "published_at": "2026-12-30T17:52:33+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.646,
+      "importance_score": 0.8498,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51121758"
+    },
+    {
+      "title": "Down the USB-C rabbit hole",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://chuck.is/usb-c/",
+      "published_at": "2026-12-30T17:21:28+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.646,
+      "importance_score": 0.8477,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51121362"
+    },
+    {
+      "title": "'I'd like to speak to a human.' In California, that will soon be a right",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
+      "published_at": "2026-12-30T14:15:09+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.7,
+      "importance_score": 0.8447,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51119124"
+    },
+    {
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://github.com/xraymemory/shrooms.md",
+      "published_at": "2026-12-30T16:34:35+00:00",
+      "category": "aggregators",
+      "tags": [
+        "AI Agents",
+        "Hacker News"
+      ],
+      "confidence_score": 0.6445,
+      "importance_score": 0.8407,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51120843"
+    },
+    {
+      "title": "Build in the cloud, ship behind the air gap: Cloud-speed DevX with GDC Sandbox",
+      "summary": "",
+      "source_name": "Google Cloud Blog",
+      "source_url": "https://cloud.google.com/blog/topics/hybrid-cloud/develop-for-behind-the-air-gap-with-gdc-sandbox/",
+      "published_at": "2026-12-30T20:18:48.362171+00:00",
+      "category": "cloud_providers",
+      "tags": [
+        "Cloud",
+        "Cloud Providers"
+      ],
+      "confidence_score": 0.92,
+      "importance_score": 0.84,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://cloud.google.com/blog/topics/hybrid-cloud/develop-for-behind-the-air-gap-with-gdc-sandbox/"
+    },
+    {
+      "title": "Code behind the air gap, ship at cloud speed: High-side DevX with Google Antigravity on Google Distributed Cloud",
+      "summary": "",
+      "source_name": "Google Cloud Blog",
+      "source_url": "https://cloud.google.com/blog/topics/hybrid-cloud/high-side-devx-with-antigravity-on-google-distributed-cloud/",
+      "published_at": "2026-12-30T20:18:48.362300+00:00",
+      "category": "cloud_providers",
+      "tags": [
+        "Cloud",
+        "Cloud Providers"
+      ],
+      "confidence_score": 0.92,
+      "importance_score": 0.84,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://cloud.google.com/blog/topics/hybrid-cloud/high-side-devx-with-antigravity-on-google-distributed-cloud/"
+    },
+    {
+      "title": "A list of websites that are closed for the holidays",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+      "published_at": "2026-12-30T10:37:45+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.7,
+      "importance_score": 0.8296,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51117176"
+    },
+    {
+      "title": "Query Atlan metadata using catalog federation in AWS Glue Data Catalog",
+      "summary": "Many customers run analytics on AWS while keeping metadata and governance in Atlan. This post shows how AWS Glue Data Catalog catalog federation lets you query Atlan-registered Apache Iceberg tables from Amazon Athena without copying metadata, and walks through three tested use cases plus reference patterns for AI agents.",
+      "source_name": "AWS Big Data Blog",
+      "source_url": "https://aws.amazon.com/blogs/big-data/query-atlan-metadata-using-catalog-federation-in-aws-glue-data-catalog/",
+      "published_at": "2026-12-30T16:25:28+00:00",
+      "category": "cloud_providers",
+      "tags": [
+        "AI",
+        "AI Agents",
+        "AWS",
+        "Data Governance",
+        "Cloud Providers"
+      ],
+      "confidence_score": 0.92,
+      "importance_score": 0.8238,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "92023fe218c59cce1386d89fdfe0b5eb79926265"
+    },
+    {
+      "title": "Amazon S3 Tables as a cold tier for Amazon OpenSearch Service",
+      "summary": "Amazon OpenSearch Service can now publish aged indices from optimized-engine domains directly into Apache Iceberg tables in Amazon S3 Tables, giving you a low-cost cold tier for logs. Keep recent data searchable on the domain and query the aged data in place with DuckDB or Spark on Amazon EMR Serverless.",
+      "source_name": "AWS Big Data Blog",
+      "source_url": "https://aws.amazon.com/blogs/big-data/amazon-s3-tables-as-a-cold-tier-for-amazon-opensearch-service/",
+      "published_at": "2026-12-30T16:08:40+00:00",
+      "category": "cloud_providers",
+      "tags": [
+        "Apache Spark",
+        "Cloud Providers"
+      ],
+      "confidence_score": 0.92,
+      "importance_score": 0.8226,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "3e8b886e3dd576594f68eef44f36c5df7363f2eb"
+    },
+    {
+      "title": "When can an AI agent benefit from a Lakehouse?",
+      "summary": "AI agents are changing how enterprises use their data, raising a practical architecture question: when does an AI agent need a lakehouse? This post presents a decision framework, working backward from a real insurance use case, for when an agent can read directly from individual systems and when a shared lakehouse is the right choice.",
+      "source_name": "AWS Big Data Blog",
+      "source_url": "https://aws.amazon.com/blogs/big-data/when-can-an-ai-agent-benefit-from-a-lakehouse/",
+      "published_at": "2026-12-30T16:06:07+00:00",
+      "category": "cloud_providers",
+      "tags": [
+        "AI",
+        "AI Agents",
+        "Lakehouse",
+        "Cloud Providers"
+      ],
+      "confidence_score": 0.92,
+      "importance_score": 0.8225,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "669a8f03764ec784e1cfa0718a3672bd2ebba6f1"
+    },
+    {
+      "title": "6 Best Tools to Pair with Claude Code",
+      "summary": "Six tools that make Claude Code safer and more effective, with install commands: Docker Sandboxes, Context7, LSP plugins, Playwright MCP, gh, and ccusage.",
+      "source_name": "Docker Blog",
+      "source_url": "https://www.docker.com/blog/best-tools-claude-code/",
+      "published_at": "2026-12-30T16:00:00+00:00",
+      "category": "developer_platforms",
+      "tags": [
+        "Containers",
+        "Developer Platforms"
+      ],
+      "confidence_score": 0.87,
+      "importance_score": 0.822,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.docker.com/?p=96978"
+    },
+    {
+      "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "summary": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. The post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog .",
+      "source_name": "The GitHub Blog",
+      "source_url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+      "published_at": "2026-12-30T16:00:00+00:00",
+      "category": "developer_platforms",
+      "tags": [
+        "AI Agents",
+        "Developer Tools",
+        "Developer Platforms"
+      ],
+      "confidence_score": 0.92,
+      "importance_score": 0.822,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://github.blog/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026"
+    },
+    {
+      "title": "Beating Neural Nets with Code",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://trinkle23897.github.io/beating-neural-nets/",
+      "published_at": "2026-12-30T06:35:19+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.6935,
+      "importance_score": 0.8128,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51115249"
+    },
+    {
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "published_at": "2026-12-30T04:39:27+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.7,
+      "importance_score": 0.8048,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51114459"
+    },
+    {
+      "title": "A fast, formally verified, and trustworthy Wasm compiler",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://arxiv.org/abs/2612.42643",
+      "published_at": "2026-12-30T07:55:12+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.6445,
+      "importance_score": 0.8045,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51115843"
+    },
+    {
+      "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+      "published_at": "2026-12-30T13:37:33+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.625,
+      "importance_score": 0.7796,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51118740"
+    },
+    {
+      "title": "60 of our biggest announcements in 2026",
+      "summary": "Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals",
+      "source_name": "Google AI (The Keyword)",
+      "source_url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "published_at": "2026-12-29T15:00:00+00:00",
+      "category": "ai_model_companies",
+      "tags": [
+        "AI",
+        "Ai Model Companies"
+      ],
+      "confidence_score": 0.92,
+      "importance_score": 0.7779,
+      "source_type": "official_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/"
+    },
+    {
+      "title": "The latest AI news we announced in December 2026",
+      "summary": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
+      "source_name": "Google AI (The Keyword)",
+      "source_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "published_at": "2026-12-29T15:00:00+00:00",
+      "category": "ai_model_companies",
+      "tags": [
+        "AI",
+        "AI Models",
+        "Ai Model Companies"
+      ],
+      "confidence_score": 0.92,
+      "importance_score": 0.7779,
+      "source_type": "official_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
+    },
+    {
+      "title": "Running shared MCP memory for coding agents on Kubernetes: Stateless replicas, lease coordination, and guardrails",
+      "summary": "Most teams start with AI coding agents the same way: a local markdown file in the repo, or a single-container Model Context Protocol (MCP) server on a laptop. For one engineer on one repo, that’s fine....",
+      "source_name": "CNCF",
+      "source_url": "https://www.cncf.io/blog/2026/12/29/running-shared-mcp-memory-for-coding-agents-on-kubernetes-stateless-replicas-lease-coordination-and-guardrails/",
+      "published_at": "2026-12-29T12:00:00+00:00",
+      "category": "open_source_foundations",
+      "tags": [
+        "AI",
+        "AI Agents",
+        "Kubernetes",
+        "AI Models",
+        "Open Source Foundations"
+      ],
+      "confidence_score": 0.87,
+      "importance_score": 0.7654,
+      "source_type": "official_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.cncf.io/?p=179279"
+    },
+    {
+      "title": "Withings' reverses banning GrapheneOS after pressure",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://support.withings.com/hc/en-us/community/posts/54581480694033",
+      "published_at": "2026-12-30T17:30:17+00:00",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.609,
+      "importance_score": 0.7558,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51121469"
+    },
+    {
+      "title": "Elon Musk says Tesla signed a 'long-term' AI agreement with Anthropic after a brief dispute",
+      "summary": "Elon Musk said a \"dispute\" between his companies and Anthropic was quickly resolved and that his relationship with the rival AI company is positive.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/tesla-anthropic-dispute-ai-agreement-elon-musk-spacex-nyt-report-2026-12",
+      "published_at": "2026-12-30T19:11:26+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "AI",
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7553,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/tesla-anthropic-dispute-ai-agreement-elon-musk-spacex-nyt-report-2026-12"
+    },
+    {
+      "title": "Snap Will Pay $350 Million and Change Snapchat App Over Social Media Addiction Claims",
+      "summary": "The company said it would introduce limits on how much time teens could spend on Snapchat as it seeks to fend off more lawsuits.",
+      "source_name": "The New York Times - Technology",
+      "source_url": "https://www.nytimes.com/2026/12/30/technology/snapchat-child-safety-claims-penalties.html",
+      "published_at": "2026-12-30T19:02:34+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.84,
+      "importance_score": 0.7547,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.nytimes.com/2026/12/30/technology/snapchat-child-safety-claims-penalties.html"
+    },
+    {
+      "title": "Trump signs ban on prediction market death bets",
+      "summary": "Prediction markets will no longer be allowed to offer trades tied to terrorism, war, US military operations, or individual deaths.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/trump-signs-prediction-market-death-bets-ban-law-2026-12",
+      "published_at": "2026-12-30T18:39:18+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7531,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/trump-signs-prediction-market-death-bets-ban-law-2026-12"
+    },
+    {
+      "title": "Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations",
+      "summary": "Whenever a large Kubernetes cluster slows down, etcd usually takes the blame. This however has not been the case for many years as Kubernetes stopped requesting multi-gigabyte unpaginated reads from etcd . Closing this gap exposed a very different bottleneck. With enough disk performance headroom, etcd is able to sustain very large clusters, while kube-apiserver hits a hard Go garbage collection wall. Updating an object in Kubernetes requires decoding, converting, merging…",
+      "source_name": "Kubernetes Blog",
+      "source_url": "https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/",
+      "published_at": "2026-12-29T18:30:00+00:00",
+      "category": "open_source_foundations",
+      "tags": [
+        "Kubernetes",
+        "APIs",
+        "Open Source Foundations"
+      ],
+      "confidence_score": 0.9,
+      "importance_score": 0.7524,
+      "source_type": "release_notes",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/"
+    },
+    {
+      "title": "Meta AI chief Alexandr Wang’s provocative remarks set off an online firestorm",
+      "summary": "Both critics and defenders have weighed in on Meta exec Alexandr Wang's comments, which included the R-word.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/alexandr-wangs-r-word-ai-remarks-critics-defenders-debate-2026-12",
+      "published_at": "2026-12-30T18:04:04+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "AI",
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7506,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/alexandr-wangs-r-word-ai-remarks-critics-defenders-debate-2026-12"
+    },
+    {
+      "title": "Epic CEO doesn't think 'low quality' vibe-coded games will become the standard",
+      "summary": "On Wednesday, Epic Games CEO Tim Sweeney said he doesn't believe the gaming industry will embrace a quantity-over-quality mindset as a result of AI.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/epic-ceo-tim-sweeney-ai-vibe-coded-games-not-threat-2026-12",
+      "published_at": "2026-12-30T17:49:37+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "AI",
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7496,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/epic-ceo-tim-sweeney-ai-vibe-coded-games-not-threat-2026-12"
+    },
+    {
+      "title": "They learned the hard way that pushing through burnout doesn't work. Here's what helped them recover.",
+      "summary": "From a caregiver working in tech to a single mom on a two-year job search, five people share the mindset shifts that helped them recover from burnout.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/overcoming-burnout-mindset-recovery-strategies-2026-12",
+      "published_at": "2026-12-30T17:34:09+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7486,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/overcoming-burnout-mindset-recovery-strategies-2026-12"
+    },
+    {
+      "title": "I've been to all 20 regions in Italy. The whole country has great food, but one region is a step above the rest.",
+      "summary": "After visiting all 20 regions of Italy, my favorite for food is Emilia-Romagna. This region has the best cheese, truffles, tortellini, and tomatoes.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/best-part-of-italy-for-food-emilia-romagna-region-2026-12",
+      "published_at": "2026-12-30T17:29:08+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7482,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/best-part-of-italy-for-food-emilia-romagna-region-2026-12"
+    },
+    {
+      "title": "13 times US presidents conducted military operations without congressional authorization",
+      "summary": "Congress hasn't officially declared war since 1942. Presidents launched these military operations anyway.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/military-operations-without-authorization-from-congress",
+      "published_at": "2026-12-30T16:37:01+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7446,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/military-operations-without-authorization-from-congress"
+    },
+    {
+      "title": "I spend half my year in Florida — and the other half living in a campervan on my mom's property in the Midwest",
+      "summary": "I go back and forth between my boyfriend's place in Florida and a camper on my mom's property in Ohio. I feel like I get the best of both worlds.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/living-part-time-camper-van-on-mom-property-midwest-2026-12",
+      "published_at": "2026-12-30T16:21:01+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7435,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/living-part-time-camper-van-on-mom-property-midwest-2026-12"
+    },
+    {
+      "title": "6 things to know about Alexandr Wang, Meta's chief AI officer",
+      "summary": "Mark Zuckerberg's biggest bet on Meta AI rides on the back of a fellow dropout who has dazzled Silicon Valley over the last decade.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/alexandr-wang-scale-ai-meta-zuckerberg-mit-dropout-net-worth-2025-6",
+      "published_at": "2026-12-30T16:14:42+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "AI",
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.743,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/alexandr-wang-scale-ai-meta-zuckerberg-mit-dropout-net-worth-2025-6"
+    },
+    {
+      "title": "A Microsoft developer says engineering skills are 'largely useless now'",
+      "summary": "Burke Holland, a developer advocate at Microsoft, wrote an essay titled \"I'm done with software.\" He said he misses getting amazed by human-made apps.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/microsoft-developer-done-software-ai-2026-12",
+      "published_at": "2026-12-30T15:48:07+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7412,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/microsoft-developer-done-software-ai-2026-12"
+    },
+    {
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "source_name": "TechCrunch - AI",
+      "source_url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "published_at": "2026-12-30T15:27:00+00:00",
+      "category": "enterprise_technology",
+      "tags": [
+        "AI",
+        "Enterprise Technology"
+      ],
+      "confidence_score": 0.82,
+      "importance_score": 0.7397,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://techcrunch.com/?p=3134048"
+    },
+    {
+      "title": "SpaceX unveils plans to sling satellites at the the Moon",
+      "summary": "Not content with filling Earth orbit with Starlinks, Musk's rocketeers want to have a go at the Moon",
+      "source_name": "The Register",
+      "source_url": "https://www.theregister.com/science/2026/12/30/spacex-unveils-plans-to-sling-satellites-at-the-the-moon/5318627",
+      "published_at": "2026-12-30T15:26:56+00:00",
+      "category": "enterprise_technology",
+      "tags": [
+        "Enterprise Technology"
+      ],
+      "confidence_score": 0.82,
+      "importance_score": 0.7397,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.theregister.com/a/5318627"
+    },
+    {
+      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+      "summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on December 24, 2026, scanned 9,337 Citrix NetScaler endpoints located in 69 countries for CVE-2026-19490 (CVSS score: 9.3), an authentication bypass vulnerability that was patched by",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+      "published_at": "2026-12-30T15:18:58+00:00",
+      "category": "cybersecurity",
+      "tags": [
+        "Security",
+        "Cybersecurity"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7392,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html"
+    },
+    {
+      "title": "I got my kids interested in hobbies I like, including crochet and cross-stitch. Here's how I did it.",
+      "summary": "I started sharing my hobbies with my daughters when they were 4. Now we crochet, cross-stitch, and do jigsaw puzzles together.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/how-to-share-adult-hobbies-with-kids-crochet-cross-stitch-2026-12",
+      "published_at": "2026-12-30T15:13:01+00:00",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7388,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/how-to-share-adult-hobbies-with-kids-crochet-cross-stitch-2026-12"
+    },
+    {
+      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+      "summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of critical- and high-severity flaws is below - CVE-2026-162355 (CVSS score: 9.6) - An external control of file name or path vulnerability that could be exploited by an attacker with access to the",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+      "published_at": "2026-12-30T15:07:26+00:00",
+      "category": "cybersecurity",
+      "tags": [
+        "Security",
+        "Cybersecurity"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7384,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html"
+    },
+    {
+      "title": "11 Engineering Milestones to Expect in 2027",
+      "summary": "Fusion reactors, the end of the leap second, and more",
+      "source_name": "IEEE Spectrum",
+      "source_url": "https://spectrum.ieee.org/engineering-milestones-in-2027",
+      "published_at": "2026-12-30T15:00:03+00:00",
+      "category": "research_feeds",
+      "tags": [
+        "Research Feeds"
+      ],
+      "confidence_score": 0.89,
+      "importance_score": 0.7379,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://spectrum.ieee.org/engineering-milestones-in-2027"
+    },
+    {
+      "title": "Google gets hacked in first AI theft of its kind",
+      "summary": "Google gets hacked in first AI theft of its kind Superhuman AI",
+      "source_name": "Superhuman (Zain Kahn)",
+      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWWtJSHFTRy1aa1VqOWN4ckJuXzU1R1BPdVlTTTNYLWpVXzJ3QVNIdF9OdGJVNnloSFlpMEEyUzdYODRNYUdwTGhpOU5JMjY5QmtUVFludndVdXJJM0d5VmJEYlZEb01UMjZvVm1kaUNzNzRZZ3pzRWdsOG1PeHBWMkpn?oc=5",
+      "published_at": "2026-12-30T12:28:23+00:00",
+      "category": "ai_newsletters",
+      "tags": [
+        "AI",
+        "Ai Newsletters"
+      ],
+      "confidence_score": 0.64,
+      "importance_score": 0.7273,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "CBMiggFBVV95cUxNWWtJSHFTRy1aa1VqOWN4ckJuXzU1R1BPdVlTTTNYLWpVXzJ3QVNIdF9OdGJVNnloSFlpMEEyUzdYODRNYUdwTGhpOU5JMjY5QmtUVFludndVdXJJM0d5VmJEYlZEb01UMjZvVm1kaUNzNzRZZ3pzRWdsOG1PeHBWMkpn"
+    },
+    {
+      "title": "Job titles of the future: Neural implant trainer",
+      "summary": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had implanted four microelectrode arrays in Harrell’s speech motor cortex, positioned to record commands his body could no…",
+      "source_name": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+      "published_at": "2026-12-30T10:00:00+00:00",
+      "category": "research_feeds",
+      "tags": [
+        "Research Feeds"
+      ],
+      "confidence_score": 0.89,
+      "importance_score": 0.717,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.technologyreview.com/?p=1151811"
+    },
+    {
+      "title": "😺 Someone stole Gemini code for Christmas",
+      "summary": "Plus, an anonymous GitHub account may have cracked one of math’s biggest mysteries, and Claude checked your phone.",
+      "source_name": "The Neuron",
+      "source_url": "https://www.theneurondaily.com/p/someone-stole-gemini-code-for-christmas",
+      "published_at": "2026-12-30T10:00:00+00:00",
+      "category": "ai_newsletters",
+      "tags": [
+        "Developer Tools",
+        "Ai Newsletters"
+      ],
+      "confidence_score": 0.64,
+      "importance_score": 0.717,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.theneurondaily.com/p/someone-stole-gemini-code-for-christmas"
+    },
+    {
+      "title": "How Redis Agent Memory turns team notes into durable memories",
+      "summary": "An AI agent that forgets everything when the conversation ends is frustrating. But the fix isn't to save every conversation. Send all of it back and the prompt bloats. Throw it away and nothing carries over. The real work is deciding what stays in the...",
+      "source_name": "Redis Blog",
+      "source_url": "https://redis.io/blog/how-redis-agent-memory-turns-team-notes-into-durable-memories/",
+      "published_at": "2026-12-29T00:00:00+00:00",
+      "category": "databases",
+      "tags": [
+        "AI",
+        "AI Agents",
+        "Databases"
+      ],
+      "confidence_score": 0.8,
+      "importance_score": 0.6554,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://redis.io/blog/how-redis-agent-memory-turns-team-notes-into-durable-memories/"
+    }
+  ]
+}
