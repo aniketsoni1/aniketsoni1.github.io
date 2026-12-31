@@ -6,9 +6,9 @@
   "metric": "install",
   "metric_label": "installs",
   "metric_note": "Marketplace installation counts, not unique or active users.",
-  "as_of": "2026-12-29",
-  "retrieved_at": "2026-12-29T20:54:16Z",
-  "total_installs": 132,
+  "as_of": "2026-12-31",
+  "retrieved_at": "2026-12-31T20:39:41Z",
+  "total_installs": 133,
   "extensions": [
     {
       "id": "AniketSoni.pipeline-failure-agent-vscode",
@@ -24,7 +24,7 @@
     {
       "id": "AniketSoni.code-trio-compare-beautify-spellcheck",
       "name": "Code Trio - Compare Beautify Spellcheck",
-      "installs": 56,
+      "installs": 57,
       "version": "0.2.2",
       "published": "2026-07-19",
       "updated": "2026-08-03",
