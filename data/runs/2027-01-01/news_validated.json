@@ -1,0 +1,798 @@
+{
+  "post_date": "2027-01-01",
+  "sources_checked": 48,
+  "count": 45,
+  "items": [
+    {
+      "title": "OoOpsie: A new project from Matt Godbolt",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://ooopsie.dev/#program=sum-array",
+      "published_at": "2027-01-01T18:32:25Z",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.664,
+      "importance_score": 0.8601,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51150192"
+    },
+    {
+      "title": "TRELLIS.3",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://microsoft.github.io/TRELLIS.3/",
+      "published_at": "2027-01-01T17:06:58Z",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.7,
+      "importance_score": 0.8541,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51148915"
+    },
+    {
+      "title": "What if the bottleneck is software demand, not supply?",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+      "published_at": "2027-01-01T15:43:02Z",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.686,
+      "importance_score": 0.8483,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51147917"
+    },
+    {
+      "title": "The frustrations of Show HN in the AI age",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://timjansen.id/p/feed/post/21",
+      "published_at": "2027-01-01T15:42:20Z",
+      "category": "aggregators",
+      "tags": [
+        "AI",
+        "Hacker News"
+      ],
+      "confidence_score": 0.6525,
+      "importance_score": 0.8483,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51147905"
+    },
+    {
+      "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+      "published_at": "2027-01-01T15:04:49Z",
+      "category": "aggregators",
+      "tags": [
+        "AI",
+        "Hacker News"
+      ],
+      "confidence_score": 0.7,
+      "importance_score": 0.8457,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51147543"
+    },
+    {
+      "title": "Build in the cloud, ship behind the air gap: Cloud-speed DevX with GDC Sandbox",
+      "summary": "",
+      "source_name": "Google Cloud Blog",
+      "source_url": "https://cloud.google.com/blog/topics/hybrid-cloud/develop-for-behind-the-air-gap-with-gdc-sandbox/",
+      "published_at": "2027-01-01T20:55:11.256081Z",
+      "category": "cloud_providers",
+      "tags": [
+        "Cloud",
+        "Cloud Providers"
+      ],
+      "confidence_score": 0.92,
+      "importance_score": 0.84,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://cloud.google.com/blog/topics/hybrid-cloud/develop-for-behind-the-air-gap-with-gdc-sandbox/"
+    },
+    {
+      "title": "Code behind the air gap, ship at cloud speed: High-side DevX with Google Antigravity on Google Distributed Cloud",
+      "summary": "",
+      "source_name": "Google Cloud Blog",
+      "source_url": "https://cloud.google.com/blog/topics/hybrid-cloud/high-side-devx-with-antigravity-on-google-distributed-cloud/",
+      "published_at": "2027-01-01T20:55:11.256159Z",
+      "category": "cloud_providers",
+      "tags": [
+        "Cloud",
+        "Cloud Providers"
+      ],
+      "confidence_score": 0.92,
+      "importance_score": 0.84,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://cloud.google.com/blog/topics/hybrid-cloud/high-side-devx-with-antigravity-on-google-distributed-cloud/"
+    },
+    {
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "summary": "Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779",
+      "source_name": "Hacker News",
+      "source_url": "https://news.ycombinator.com/item?id=51146328",
+      "published_at": "2027-01-01T13:04:49Z",
+      "category": "aggregators",
+      "tags": [
+        "AI",
+        "Hacker News"
+      ],
+      "confidence_score": 0.6725,
+      "importance_score": 0.8373,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51146328"
+    },
+    {
+      "title": "localhost has automatic subdomains",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "published_at": "2027-01-01T12:46:10Z",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.7,
+      "importance_score": 0.836,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51146184"
+    },
+    {
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "published_at": "2027-01-01T16:38:30Z",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.639,
+      "importance_score": 0.8247,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51148557"
+    },
+    {
+      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+      "published_at": "2027-01-01T08:13:18Z",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.7,
+      "importance_score": 0.8171,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51144190"
+    },
+    {
+      "title": "SpaceX takes ownership of all inputs to Grok",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://twitter.com/Senerman/status/2138786177440219534",
+      "published_at": "2027-01-01T17:37:41Z",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.6335,
+      "importance_score": 0.815,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51149357"
+    },
+    {
+      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+      "published_at": "2027-01-01T05:54:22Z",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.7,
+      "importance_score": 0.8074,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51143406"
+    },
+    {
+      "title": "Chongqing on Cyberpunk 35mm",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+      "published_at": "2027-01-01T16:32:13Z",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.6295,
+      "importance_score": 0.8004,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51148479"
+    },
+    {
+      "title": "Welp, my thesis problem is probably solved now",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://juliptic.github.io/posts/2026/12/welp/",
+      "published_at": "2027-01-01T09:35:36Z",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.632,
+      "importance_score": 0.7778,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51144680"
+    },
+    {
+      "title": "Public Domain Day 2027 in Literature",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_url": "https://standardebooks.org/blog/public-domain-day-2027",
+      "published_at": "2027-01-01T15:09:29Z",
+      "category": "aggregators",
+      "tags": [
+        "Hacker News"
+      ],
+      "confidence_score": 0.6215,
+      "importance_score": 0.7748,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51147592"
+    },
+    {
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "summary": "https://x.com/river_ai_inc/status/2138699338805301254",
+      "source_name": "Hacker News",
+      "source_url": "https://river.ai/river-1-base",
+      "published_at": "2026-12-31T18:35:42Z",
+      "category": "aggregators",
+      "tags": [
+        "AI Models",
+        "Hacker News"
+      ],
+      "confidence_score": 0.7,
+      "importance_score": 0.7603,
+      "source_type": "aggregator",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "hn-51136885"
+    },
+    {
+      "title": "After visiting all 50 states and hundreds of US cities, there are only 5 cities that I'd choose to live in",
+      "summary": "After traveling to all 50 states and over 400 cities, there are five cities I'd want to choose to live in if I could, from Los Angeles to New Orleans.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/cities-i-would-live-in-after-visiting-all-50-states-2027-1",
+      "published_at": "2027-01-01T19:03:01Z",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7522,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/cities-i-would-live-in-after-visiting-all-50-states-2027-1"
+    },
+    {
+      "title": "Kubernetes v1.38: Reporting Node Drain Progress",
+      "summary": "When a Kubernetes administrator runs kubectl drain on a Node, the operation is visible through the command's output. There are also signs that the Node is cordoned and that Pods are being evicted, but there is no clear signal showing when the command completes or whether a drain is in fact ongoing. Other components would benefit from knowing whether a Node is currently being drained and whether its drain criteria have been met. Kubernetes v1.38 adds an alpha capability that…",
+      "source_name": "Kubernetes Blog",
+      "source_url": "https://kubernetes.io/blog/2026/12/31/kubernetes-v1-38-kubectl-drain-node-conditions/",
+      "published_at": "2026-12-31T18:30:00Z",
+      "category": "open_source_foundations",
+      "tags": [
+        "Kubernetes",
+        "Open Source Foundations"
+      ],
+      "confidence_score": 0.9,
+      "importance_score": 0.7499,
+      "source_type": "release_notes",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://kubernetes.io/blog/2026/12/31/kubernetes-v1-38-kubectl-drain-node-conditions/"
+    },
+    {
+      "title": "Video Friday: Feeling the Board Is the Best Way to Learn Ollies",
+      "summary": "Your weekly selection of awesome robot videos",
+      "source_name": "IEEE Spectrum",
+      "source_url": "https://spectrum.ieee.org/video-friday-skateboarding-robot",
+      "published_at": "2027-01-01T18:00:02Z",
+      "category": "research_feeds",
+      "tags": [
+        "Research Feeds"
+      ],
+      "confidence_score": 0.89,
+      "importance_score": 0.7478,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://spectrum.ieee.org/video-friday-skateboarding-robot"
+    },
+    {
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+      "source_name": "TechCrunch - AI",
+      "source_url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "published_at": "2027-01-01T18:00:00Z",
+      "category": "enterprise_technology",
+      "tags": [
+        "Enterprise Technology"
+      ],
+      "confidence_score": 0.82,
+      "importance_score": 0.7478,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://techcrunch.com/?p=3133770"
+    },
+    {
+      "title": "I went on a girls' trip to Mexico with my mom and her friends. I got to see a different side of her.",
+      "summary": "A girls' trip to Cancún gave me a new appreciation for my mom, her friendships, and the importance of making time to play as adults.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/girls-trip-mexico-mother-daughter-female-friendship-2027-1",
+      "published_at": "2027-01-01T17:58:01Z",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7477,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/girls-trip-mexico-mother-daughter-female-friendship-2027-1"
+    },
+    {
+      "title": "How to prepare for peak hiring season from a professional résumé writer — and one big trick to avoid",
+      "summary": "In a competitive job search, a career strategist explains why outcome-focused résumés matter.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/resume-advice-what-to-include-job-searching-2027-1",
+      "published_at": "2027-01-01T16:55:58Z",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7434,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/resume-advice-what-to-include-job-searching-2027-1"
+    },
+    {
+      "title": "Meet Blood, an agent-first programming language coders actually enjoy",
+      "summary": "Anomaly's agent-first Blood draws 31k GitHub stars despite pre-alpha growing pains.",
+      "source_name": "The Register",
+      "source_url": "https://www.theregister.com/devops/2027/01/01/meet-blood-an-agent-first-programming-language-coders-actually-enjoy/5318776",
+      "published_at": "2027-01-01T16:30:00Z",
+      "category": "enterprise_technology",
+      "tags": [
+        "AI Agents",
+        "Developer Tools",
+        "Enterprise Technology"
+      ],
+      "confidence_score": 0.82,
+      "importance_score": 0.7416,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.theregister.com/a/5318776"
+    },
+    {
+      "title": "8 new state laws aimed at keeping work and life more human in 2027",
+      "summary": "New laws going into effect this year are geared towards slowing AI's takeover of everyday work and life.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/new-state-laws-mandate-companies-disclose-ai-layoffs-human-service-2027-1",
+      "published_at": "2027-01-01T16:18:55Z",
+      "category": "mainstream_press",
+      "tags": [
+        "AI",
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7408,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/new-state-laws-mandate-companies-disclose-ai-layoffs-human-service-2027-1"
+    },
+    {
+      "title": "I lost my job as a Boston news anchor at 28. I'm now a content creator making $4,000 per Instagram reel on average.",
+      "summary": "After losing her news anchor job, Alaina Pinto worked at a spray tan salon while building her career as a travel content creator.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/leaving-tv-news-content-creator-brand-partnerships-income-2027-1",
+      "published_at": "2027-01-01T16:11:01Z",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7403,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/leaving-tv-news-content-creator-brand-partnerships-income-2027-1"
+    },
+    {
+      "title": "How every Avenger in the Marvel Cinematic Universe compares to their comic-book counterpart",
+      "summary": "The Marvel Cinematic Universe has been going strong since \"Iron Man\" in 2008, but Marvel heroes have been around since as early as 1939.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/what-mcu-heroes-avengers-look-like-movies-comics-2021-7",
+      "published_at": "2027-01-01T15:20:01Z",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7367,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/what-mcu-heroes-avengers-look-like-movies-comics-2021-7"
+    },
+    {
+      "title": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers",
+      "summary": "At a private retreat this summer, Alexandr Wang had used unsparing terms and a slur in predicting that artificial intelligence would supplant human labor.",
+      "source_name": "The New York Times - Technology",
+      "source_url": "https://www.nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html",
+      "published_at": "2027-01-01T15:16:44Z",
+      "category": "mainstream_press",
+      "tags": [
+        "AI",
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.84,
+      "importance_score": 0.7365,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html"
+    },
+    {
+      "title": "No Dumb Questions: What is an MCP server and why do I care?",
+      "summary": "Welcome to No Dumb Questions, a column where our least technical writer asks our technical staff the simple, basic tech questions people are afraid to ask. In this first entry, Stack's Director of Ecosystem Strategy Ben Marconi teaches us the basics of MCP servers and why they matter.",
+      "source_name": "Stack Overflow Blog",
+      "source_url": "https://stackoverflow.blog/2027/01/01/no-dumb-questions-mcp/",
+      "published_at": "2027-01-01T15:00:00Z",
+      "category": "developer_platforms",
+      "tags": [
+        "Developer Platforms"
+      ],
+      "confidence_score": 0.84,
+      "importance_score": 0.7353,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "e75348ca-0e90-43f1-84bd-ac842a62343e"
+    },
+    {
+      "title": "Vercel’s CEO sparks SpaceX speculation with 4 words and an emoji",
+      "summary": "A short post from Vercel's CEO sparked a flurry of speculation on social media about its future and relationship with SpaceX.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/vercel-ceo-spacex-acquisition-speculation-takeoff-emoji-2027-1",
+      "published_at": "2027-01-01T14:49:52Z",
+      "category": "mainstream_press",
+      "tags": [
+        "Apache Spark",
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7346,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/vercel-ceo-spacex-acquisition-speculation-takeoff-emoji-2027-1"
+    },
+    {
+      "title": "The Trillion-Dollar Dead Heat in R&D Spending",
+      "summary": "China and the US have both reached a 13-figure peak",
+      "source_name": "IEEE Spectrum",
+      "source_url": "https://spectrum.ieee.org/rd-spending",
+      "published_at": "2027-01-01T14:00:02Z",
+      "category": "research_feeds",
+      "tags": [
+        "Research Feeds"
+      ],
+      "confidence_score": 0.89,
+      "importance_score": 0.7312,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://spectrum.ieee.org/rd-spending"
+    },
+    {
+      "title": "Another US state has declared an AI-powered cyberattack emergency",
+      "summary": "Cyberattacks over Christmas affected Virginia's online platforms for applying for healthcare benefits and food assistance.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/ai-cyberattack-state-of-emergency-virginia-2027-1",
+      "published_at": "2027-01-01T13:51:00Z",
+      "category": "mainstream_press",
+      "tags": [
+        "AI",
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7305,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/ai-cyberattack-state-of-emergency-virginia-2027-1"
+    },
+    {
+      "title": "After years of trying to optimize every minute of my family's lives with extracurriculars and activities, I stopped",
+      "summary": "I spent years trying to optimize my family's lives and pack schedules with extracurriculars and activities. Simplifying has been better for us all.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/stopped-trying-to-optimize-family-life-activities-schedule-better-2027-1",
+      "published_at": "2027-01-01T13:34:01Z",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7294,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/stopped-trying-to-optimize-family-life-activities-schedule-better-2027-1"
+    },
+    {
+      "title": "Job stress changed how I ate and slept. Getting laid off gave me a chance to rethink my habits and reclaim my health.",
+      "summary": "Unemployment taught me how much I'd been relying on work to structure my days. Having time off allowed me to reset and start some new healthy habits.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/unemployment-gave-me-time-to-rethink-habits-get-healthy-2027-1",
+      "published_at": "2027-01-01T13:13:01Z",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7279,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/unemployment-gave-me-time-to-rethink-habits-get-healthy-2027-1"
+    },
+    {
+      "title": "I visited DC's oldest restaurant located steps from the White House and ate like a politician for $80",
+      "summary": "Old Ebbitt Grill, which has a history dating back to 1856, claims to be the oldest restaurant in the nation's capital. Look inside.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/old-ebbitt-grill-dcs-oldest-restaurant-near-the-white-house-2026-7",
+      "published_at": "2027-01-01T12:47:01Z",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7261,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/old-ebbitt-grill-dcs-oldest-restaurant-near-the-white-house-2026-7"
+    },
+    {
+      "title": "Hyte Y50 Review: A PC Case With Endless Aura",
+      "summary": "Hyte brings its iconic fishbowl design under $100 with many of the top features in tow.",
+      "source_name": "Wired",
+      "source_url": "https://www.wired.com/review/hyte-y50/",
+      "published_at": "2027-01-01T12:00:00Z",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.82,
+      "importance_score": 0.7228,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "6b241a614d7c4c8e68ef2c4e"
+    },
+    {
+      "title": "11 creator economy trends to watch in 2027",
+      "summary": "They're betting creators will start acquiring Hollywood IP, relaunch legacy publications, and more.",
+      "source_name": "Business Insider - Tech",
+      "source_url": "https://www.businessinsider.com/11-creator-economy-trends-to-watch-2027-19-insiders-2026-12",
+      "published_at": "2027-01-01T12:00:01Z",
+      "category": "mainstream_press",
+      "tags": [
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7228,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.businessinsider.com/11-creator-economy-trends-to-watch-2027-19-insiders-2026-12"
+    },
+    {
+      "title": "Best Humidifier for Home, Travel & More (2026)",
+      "summary": "From a quiet-looking bedroom pick to a warm-mist model for cold nights, these are the humidifiers I’d use again.",
+      "source_name": "Wired",
+      "source_url": "https://www.wired.com/story/best-humidifiers/",
+      "published_at": "2027-01-01T11:34:00Z",
+      "category": "mainstream_press",
+      "tags": [
+        "AI Models",
+        "Mainstream Press"
+      ],
+      "confidence_score": 0.82,
+      "importance_score": 0.721,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "6b10767cd43386ec85df7475"
+    },
+    {
+      "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+      "summary": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and quarterly penetration tests can no longer keep up with the pace of new application updates and releases, infrastructure changes, and",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+      "published_at": "2027-01-01T11:30:00Z",
+      "category": "cybersecurity",
+      "tags": [
+        "AI",
+        "Security",
+        "Cybersecurity"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7207,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html"
+    },
+    {
+      "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+      "summary": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious code into nuclei-templates. The cybersecurity company blamed the incident on an internal red team exercise and",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+      "published_at": "2027-01-01T11:20:28Z",
+      "category": "cybersecurity",
+      "tags": [
+        "AI",
+        "AI Agents",
+        "Open Source",
+        "Security",
+        "Cybersecurity"
+      ],
+      "confidence_score": 0.76,
+      "importance_score": 0.7201,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html"
+    },
+    {
+      "title": "😺 My AI predictions for 2027",
+      "summary": "Why personal AI agents will take off, which apps you might cancel and what your laptop can do offline.",
+      "source_name": "The Neuron",
+      "source_url": "https://www.theneurondaily.com/p/my-ai-predictions-for-2027",
+      "published_at": "2027-01-01T10:00:00Z",
+      "category": "ai_newsletters",
+      "tags": [
+        "AI",
+        "AI Agents",
+        "Ai Newsletters"
+      ],
+      "confidence_score": 0.64,
+      "importance_score": 0.7145,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.theneurondaily.com/p/my-ai-predictions-for-2027"
+    },
+    {
+      "title": "Pull once, serve every replica: faster vLLM model loading with MatrixHub",
+      "summary": "When a vLLM cluster scales out, every new GPU node downloads the same model from the public Hugging Face Hub. It is one of the most common startup bottlenecks in self-hosted inference: the weights of a...",
+      "source_name": "CNCF",
+      "source_url": "https://www.cncf.io/blog/2026/12/30/pull-once-serve-every-replica-faster-vllm-model-loading-with-matrixhub/",
+      "published_at": "2026-12-30T21:45:28Z",
+      "category": "open_source_foundations",
+      "tags": [
+        "GPUs",
+        "AI Models",
+        "Open Source Foundations"
+      ],
+      "confidence_score": 0.87,
+      "importance_score": 0.7035,
+      "source_type": "official_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://www.cncf.io/?p=179282"
+    },
+    {
+      "title": "Engineering coffee orders over GraphQL",
+      "summary": "Ryan chats with Sharon Gorla, Lead Engineer for the next-gen point of sale product at Starbucks, about using GraphQL and MCP as reusable orchestration layers to tame global multi-channel complexity.",
+      "source_name": "Stack Overflow Blog",
+      "source_url": "https://stackoverflow.blog/2027/01/01/engineering-coffee-orders-over-graphql/",
+      "published_at": "2027-01-01T05:40:00Z",
+      "category": "developer_platforms",
+      "tags": [
+        "Developer Platforms"
+      ],
+      "confidence_score": 0.84,
+      "importance_score": 0.6964,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "062c06ad-6b05-4fb2-a120-3b2ba5fa5be0"
+    },
+    {
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "summary": "",
+      "source_name": "Hugging Face",
+      "source_url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "published_at": "2026-12-31T00:00:00Z",
+      "category": "ai_model_companies",
+      "tags": [
+        "AI Agents",
+        "Ai Model Companies"
+      ],
+      "confidence_score": 0.88,
+      "importance_score": 0.6528,
+      "source_type": "product_blog",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "https://huggingface.co/blog/agentic-resource-discovery"
+    },
+    {
+      "title": "Anthropic's week goes from bad to worse",
+      "summary": "Anthropic's week goes from bad to worse Superhuman AI",
+      "source_name": "Superhuman (Zain Kahn)",
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DcnFLUExTa3p1LVhRUVdpUmhOYnRJWXp5c0RFNVFzVU15TGVDSkdxZWI0SzJ4dU9kSU5KbURkZm9SWDB4dVQ0OUNYZUpvbW05UTVrVEFxUDVYOHZIeDMwdW52SUpPVmxWZGdMVkhLbV9kYllnc2c?oc=5",
+      "published_at": "2026-12-31T12:24:35Z",
+      "category": "ai_newsletters",
+      "tags": [
+        "AI",
+        "Ai Newsletters"
+      ],
+      "confidence_score": 0.62,
+      "importance_score": 0.6245,
+      "source_type": "news",
+      "ai_generated_summary": null,
+      "why_it_matters": null,
+      "guid": "CBMidkFVX3lxTE1DcnFLUExTa3p1LVhRUVdpUmhOYnRJWXp5c0RFNVFzVU15TGVDSkdxZWI0SzJ4dU9kSU5KbURkZm9SWDB4dVQ0OUNYZUpvbW05UTVrVEFxUDVYOHZIeDMwdW52SUpPVmxWZGdMVkhLbV9kYllnc2c"
+    }
+  ]
+}
